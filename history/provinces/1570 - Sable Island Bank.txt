@@ -1,0 +1,2 @@
+﻿#1570 - Sable Island Bank
+discovered_by = aboriginal_tech

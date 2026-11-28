@@ -1,0 +1,14 @@
+﻿#4571 - Tlacopan
+owner = AZT
+controller = AZT
+culture = aztek
+religion = nahuatl
+trade_goods = gold
+discovered_by = mesoamerican
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Tlacopan"
+add_core = AZT
+hre = no

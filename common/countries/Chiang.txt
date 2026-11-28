@@ -1,0 +1,119 @@
+#Country Name: Please see filename.
+
+graphical_culture = asiangfx
+
+color = { 75  155  156 }
+
+historical_idea_groups = {
+	offensive_ideas
+	administrative_ideas
+	quantity_ideas
+	humanist_ideas
+	influence_ideas
+	economic_ideas
+	diplomatic_ideas
+	quality_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"Sönam Sangpo #0" = 20
+	"Lodr?Tob #0" = 20
+	"坚赞巴姆 #0" = 20  # 来源:原版
+	"班禅阿纳 #0" = 20  # 来源:原版
+	"雅坚培 #0" = 20  # 来源:原版
+	"南喀 #0" = 20  # 来源:原版
+	"Lhündrub #0" = 20
+	"禄培 #0" = 20  # 来源:原版
+	"乌金 扎西 #0" = 20  # 来源:原版
+	"绛曲 #0" = 1  # 来源:原版
+	"萨迦坚赞 #0" = 1  # 来源:原版
+	"札巴仁钦 #0" = 1  # 来源:原版
+	"札巴绛曲 #0" = 1  # 来源:原版
+	"札巴 迥乃 #0" = 1  # 来源:原版
+	"桑杰嘉措 #0" = 0  # 来源:原版
+	"洛桑 益西 #0" = 0  # 来源:原版
+	"班丹 益西 #0" = 0  # 来源:原版
+	"阿沛达那 #0" = 0  # 来源:原版
+	"晋美 旺杰 #0" = 0  # 来源:原版
+	"扎西群培 #0" = 0  # 来源:原版
+	"巴普 格敦 #0" = 0  # 来源:原版
+	"饶登 #0" = 0  # 来源:原版
+	"僧格 #0" = 0  # 来源:原版
+	"噶尔丹 #0" = 0  # 来源:原版
+	"固始 #0" = 0  # 来源:原版
+	
+	"迦摩罗 #0" = -1  # 来源:原版
+	"英迪拉 #0" = -1  # 来源:原版
+	"苏拉 巴里涅 #0" = -1  # 来源:原版
+	"贡桑 #0" = -1  # 来源:原版
+	"德吉 曲登 #0" = -1  # 来源:原版
+}
+
+leader_names = {
+	Se
+	Rmu
+	Ldong
+	Stong
+	Dbra
+	Dru
+	Nyang
+	Sbas
+	Gnon
+	Chespong
+	Thonmi
+	Mgar
+	Bri
+	Mong
+	Zhang
+	Mchims
+	Bal
+	Lang
+	Cogro
+	Bro
+	Dbas
+	Shudpu
+	Gnyags
+	Mgus
+	Mjang
+	Snang
+	Sgro
+	Rma
+	Snyiba
+	Khu
+	Khun
+	Mkar
+	Rlangs
+	Rinspungs
+	Zhingshag
+	Phjongsrgjas
+	Nganlam
+	Sba
+	Lig
+	Khjungpo
+	Dbas
+	Mnyammed
+}
+
+ship_names = {
+	Barkam
+	Dartsendo
+	Gyantse Gartse
+	Lhasa Lhotse
+	Makalu 
+	Nagqu Nyingchi Nedong
+	Pelbar
+	Qamdo
+	Shigatse Sakya
+	Tinggri
+}

@@ -1,0 +1,457 @@
+country_decisions = {
+
+	1_sinicized_vietnamese = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = vietnamese
+			any_owned_province = {
+				culture = vietnamese
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = vietnamese
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = vietnamese_new
+			every_owned_province = {
+				limit = {
+					culture = vietnamese
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = vietnamese_new
+			}
+		}
+	}
+
+	1_sinicized_korean = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = korean
+			any_owned_province = {
+				culture_group = korean_g
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture_group = korean_g
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = korean_new
+			every_owned_province = {
+				limit = {
+					culture_group = korean_g
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = korean_new
+			}
+		}
+	}
+
+	1_sinicized_tibetan = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = tibetan
+			any_owned_province = {
+				culture = tibetan
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = tibetan
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = tibetan_new
+			every_owned_province = {
+				limit = {
+					culture = tibetan
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = tibetan_new
+			}
+		}
+	}
+
+	1_sinicized_mongol = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			OR = {
+					primary_culture = mongol
+					primary_culture = chahar
+					primary_culture = khorchin
+					primary_culture = khalkha
+					primary_culture = oirats
+				}
+			any_owned_province = {
+				OR = {
+					culture = mongol
+					culture = chahar
+					culture = khorchin
+					culture = khalkha
+					culture = oirats
+				}
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				OR = {
+					culture = mongol
+					culture = chahar
+					culture = khorchin
+					culture = khalkha
+					culture = oirats
+				}
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = altaic_new
+			every_owned_province = {
+				limit = {
+					OR = {
+						culture = mongol
+						culture = chahar
+						culture = khorchin
+						culture = khalkha
+						culture = oirats
+					}
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = altaic_new
+			}
+		}
+	}
+
+	1_sinicized_zhuang = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = zhuang
+			any_owned_province = {
+				culture = zhuang
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = zhuang
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = zhuang_new
+			every_owned_province = {
+				limit = {
+					culture = zhuang
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = zhuang_new
+			}
+		}
+	}
+
+	1_sinicized_manchu = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = manchu
+			any_owned_province = {
+				culture = manchu
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = manchu
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = manchu_new
+			every_owned_province = {
+				limit = {
+					culture = manchu
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = manchu_new
+			}
+		}
+	}
+
+	1_sinicized_liuqiu = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = japanese
+			any_owned_province = {
+				culture_group = japanese_g
+				province_id = 1015
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture_group = japanese_g
+				province_id = 1015
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = liuqiu
+			every_owned_province = {
+				limit = {
+					culture_group = japanese_g
+					province_id = 1015
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = liuqiu
+			}
+		}
+	}
+
+	1_sinicized_uyghur = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = uyghur
+			any_owned_province = {
+				culture = uyghur
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = uyghur
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = uyghur_new
+			every_owned_province = {
+				limit = {
+					culture = uyghur
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = uyghur_new
+			}
+		}
+	}
+
+	1_sinicized_yi = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = yi
+			any_owned_province = {
+				culture = yi
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = yi
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = yi_new
+			every_owned_province = {
+				limit = {
+					culture = yi
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = yi_new
+			}
+		}
+	}
+
+	1_sinicized_bai = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = bai
+			any_owned_province = {
+				culture = bai
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = bai
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = bai_new
+			every_owned_province = {
+				limit = {
+					culture = bai
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = bai_new
+			}
+		}
+	}
+
+	1_sinicized_miao = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			primary_culture = miao
+			any_owned_province = {
+				culture = miao
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture = miao
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = miao_new
+			every_owned_province = {
+				limit = {
+					culture = miao
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = miao_new
+			}
+		}
+	}
+
+	1_sinicized_japanese = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			or = {
+			primary_culture = togoku
+			primary_culture = kyushuan
+			}
+			any_owned_province = {
+				culture_group = japanese_g
+				NOT = {
+					province_id = 1015
+				}
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture_group = japanese_g
+				NOT = {
+					province_id = 1015
+				}
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = japanese_new
+			every_owned_province = {
+				limit = {
+					culture_group = japanese_g
+					NOT = {
+						province_id = 1015
+					}
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = japanese_new
+			}
+		}
+	}
+
+		1_sinicized_dravidian = {
+		major = no
+		potential = {
+			has_country_flag = complete_chinization
+			capital_scope = { superregion = india_superregion }
+			any_owned_province = {
+				culture_group = dravidian
+			}
+		}
+		allow = {
+			has_country_flag = complete_chinization
+			any_owned_province = {
+				culture_group = dravidian
+				is_core = ROOT
+				is_state = yes
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			change_primary_culture = india_shendu
+			every_owned_province = {
+				limit = {
+					culture_group = dravidian
+					is_core = ROOT
+					is_state = yes
+					controlled_by = ROOT
+				}
+				change_culture = india_shendu
+			}
+		}
+	}
+}

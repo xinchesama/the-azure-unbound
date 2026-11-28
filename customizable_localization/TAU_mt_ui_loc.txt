@@ -1,0 +1,755 @@
+# ============================================================================
+#  MT v3.0 融合总览面板动态文本映射（由 tools/build_economy_ui.py 生成）
+#  注意：EU4 check_variable 语义为 >=，故一律按枚举值从高到低排列。
+# ============================================================================
+
+defined_text = {
+    name = NE_mt_geo_terr_text
+    random = no
+    text = { localisation_key = NE_mt_geo_terr_18 trigger = { check_variable = { which = NE_mt_geo_terr value = 18 } } }
+    text = { localisation_key = NE_mt_geo_terr_17 trigger = { check_variable = { which = NE_mt_geo_terr value = 17 } } }
+    text = { localisation_key = NE_mt_geo_terr_16 trigger = { check_variable = { which = NE_mt_geo_terr value = 16 } } }
+    text = { localisation_key = NE_mt_geo_terr_15 trigger = { check_variable = { which = NE_mt_geo_terr value = 15 } } }
+    text = { localisation_key = NE_mt_geo_terr_14 trigger = { check_variable = { which = NE_mt_geo_terr value = 14 } } }
+    text = { localisation_key = NE_mt_geo_terr_13 trigger = { check_variable = { which = NE_mt_geo_terr value = 13 } } }
+    text = { localisation_key = NE_mt_geo_terr_12 trigger = { check_variable = { which = NE_mt_geo_terr value = 12 } } }
+    text = { localisation_key = NE_mt_geo_terr_11 trigger = { check_variable = { which = NE_mt_geo_terr value = 11 } } }
+    text = { localisation_key = NE_mt_geo_terr_10 trigger = { check_variable = { which = NE_mt_geo_terr value = 10 } } }
+    text = { localisation_key = NE_mt_geo_terr_9 trigger = { check_variable = { which = NE_mt_geo_terr value = 9 } } }
+    text = { localisation_key = NE_mt_geo_terr_8 trigger = { check_variable = { which = NE_mt_geo_terr value = 8 } } }
+    text = { localisation_key = NE_mt_geo_terr_7 trigger = { check_variable = { which = NE_mt_geo_terr value = 7 } } }
+    text = { localisation_key = NE_mt_geo_terr_6 trigger = { check_variable = { which = NE_mt_geo_terr value = 6 } } }
+    text = { localisation_key = NE_mt_geo_terr_5 trigger = { check_variable = { which = NE_mt_geo_terr value = 5 } } }
+    text = { localisation_key = NE_mt_geo_terr_4 trigger = { check_variable = { which = NE_mt_geo_terr value = 4 } } }
+    text = { localisation_key = NE_mt_geo_terr_3 trigger = { check_variable = { which = NE_mt_geo_terr value = 3 } } }
+    text = { localisation_key = NE_mt_geo_terr_2 trigger = { check_variable = { which = NE_mt_geo_terr value = 2 } } }
+    text = { localisation_key = NE_mt_geo_terr_1 trigger = { check_variable = { which = NE_mt_geo_terr value = 1 } } }
+    text = { localisation_key = NE_mt_geo_terr_0 trigger = { check_variable = { which = NE_mt_geo_terr value = 0 } } }
+    text = { localisation_key = NE_mt_geo_terr_1 }
+}
+
+defined_text = {
+    name = NE_mt_geo_clim_text
+    random = no
+    text = { localisation_key = NE_mt_geo_clim_3 trigger = { check_variable = { which = NE_mt_geo_clim value = 3 } } }
+    text = { localisation_key = NE_mt_geo_clim_2 trigger = { check_variable = { which = NE_mt_geo_clim value = 2 } } }
+    text = { localisation_key = NE_mt_geo_clim_1 trigger = { check_variable = { which = NE_mt_geo_clim value = 1 } } }
+    text = { localisation_key = NE_mt_geo_clim_0 trigger = { check_variable = { which = NE_mt_geo_clim value = 0 } } }
+    text = { localisation_key = NE_mt_geo_clim_0 }
+}
+
+defined_text = {
+    name = NE_mt_geo_port_text
+    random = no
+    text = { localisation_key = NE_mt_geo_port_5 trigger = { check_variable = { which = NE_mt_geo_port value = 5 } } }
+    text = { localisation_key = NE_mt_geo_port_4 trigger = { check_variable = { which = NE_mt_geo_port value = 4 } } }
+    text = { localisation_key = NE_mt_geo_port_3 trigger = { check_variable = { which = NE_mt_geo_port value = 3 } } }
+    text = { localisation_key = NE_mt_geo_port_2 trigger = { check_variable = { which = NE_mt_geo_port value = 2 } } }
+    text = { localisation_key = NE_mt_geo_port_1 trigger = { check_variable = { which = NE_mt_geo_port value = 1 } } }
+    text = { localisation_key = NE_mt_geo_port_0 trigger = { check_variable = { which = NE_mt_geo_port value = 0 } } }
+    text = { localisation_key = NE_mt_geo_port_0 }
+}
+
+defined_text = {
+    name = NE_mt_sol_tier_text
+    random = no
+    text = { localisation_key = NE_mt_sol_tier_5 trigger = { check_variable = { which = NE_ec_sol_tier value = 5 } } }
+    text = { localisation_key = NE_mt_sol_tier_4 trigger = { check_variable = { which = NE_ec_sol_tier value = 4 } } }
+    text = { localisation_key = NE_mt_sol_tier_3 trigger = { check_variable = { which = NE_ec_sol_tier value = 3 } } }
+    text = { localisation_key = NE_mt_sol_tier_2 trigger = { check_variable = { which = NE_ec_sol_tier value = 2 } } }
+    text = { localisation_key = NE_mt_sol_tier_1 trigger = { check_variable = { which = NE_ec_sol_tier value = 1 } } }
+    text = { localisation_key = NE_mt_sol_tier_3 }
+}
+
+defined_text = {
+    name = NE_mt_geo_coal_text
+    random = no
+    text = { localisation_key = NE_mt_geo_coal_yes trigger = { check_variable = { which = NE_mt_geo_coal value = 1 } } }
+    text = { localisation_key = NE_mt_geo_coal_no }
+}
+
+defined_text = {
+    name = NE_mt_food_lock_text
+    random = no
+    text = { localisation_key = NE_mt_food_lock_on trigger = { check_variable = { which = NE_mt_food_lock value = 1 } } }
+    text = { localisation_key = NE_mt_food_lock_off }
+}
+
+defined_text = {
+    name = NE_mt_audit_ok_text
+    random = no
+    text = { localisation_key = NE_mt_audit_ok_yes trigger = { check_variable = { which = NE_mt_audit_ok value = 1 } } }
+    text = { localisation_key = NE_mt_audit_ok_no }
+}
+
+defined_text = {
+    name = NE_mt_cat_s1_agr
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s1k_agr value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s2_agr
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s2k_agr value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s1_for
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s1k_for value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s2_for
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s2k_for value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s1_ext
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s1k_ext value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s2_ext
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s2k_ext value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s1_fish
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s1k_fish value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s2_fish
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s2k_fish value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s1_ind
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s1k_ind value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s2_ind
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s2k_ind value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s1_comm
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s1k_comm value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s2_comm
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s2k_comm value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s1_acad
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s1k_acad value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}
+
+defined_text = {
+    name = NE_mt_cat_s2_acad
+    random = no
+    text = { localisation_key = NE_mt_ind_name_41 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 41 } } }
+    text = { localisation_key = NE_mt_ind_name_40 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 40 } } }
+    text = { localisation_key = NE_mt_ind_name_39 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 39 } } }
+    text = { localisation_key = NE_mt_ind_name_38 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 38 } } }
+    text = { localisation_key = NE_mt_ind_name_37 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 37 } } }
+    text = { localisation_key = NE_mt_ind_name_36 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 36 } } }
+    text = { localisation_key = NE_mt_ind_name_35 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 35 } } }
+    text = { localisation_key = NE_mt_ind_name_34 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 34 } } }
+    text = { localisation_key = NE_mt_ind_name_33 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 33 } } }
+    text = { localisation_key = NE_mt_ind_name_32 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 32 } } }
+    text = { localisation_key = NE_mt_ind_name_31 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 31 } } }
+    text = { localisation_key = NE_mt_ind_name_30 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 30 } } }
+    text = { localisation_key = NE_mt_ind_name_29 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 29 } } }
+    text = { localisation_key = NE_mt_ind_name_28 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 28 } } }
+    text = { localisation_key = NE_mt_ind_name_27 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 27 } } }
+    text = { localisation_key = NE_mt_ind_name_26 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 26 } } }
+    text = { localisation_key = NE_mt_ind_name_25 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 25 } } }
+    text = { localisation_key = NE_mt_ind_name_24 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 24 } } }
+    text = { localisation_key = NE_mt_ind_name_23 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 23 } } }
+    text = { localisation_key = NE_mt_ind_name_22 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 22 } } }
+    text = { localisation_key = NE_mt_ind_name_21 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 21 } } }
+    text = { localisation_key = NE_mt_ind_name_20 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 20 } } }
+    text = { localisation_key = NE_mt_ind_name_19 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 19 } } }
+    text = { localisation_key = NE_mt_ind_name_18 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 18 } } }
+    text = { localisation_key = NE_mt_ind_name_17 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 17 } } }
+    text = { localisation_key = NE_mt_ind_name_16 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 16 } } }
+    text = { localisation_key = NE_mt_ind_name_15 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 15 } } }
+    text = { localisation_key = NE_mt_ind_name_14 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 14 } } }
+    text = { localisation_key = NE_mt_ind_name_13 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 13 } } }
+    text = { localisation_key = NE_mt_ind_name_12 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 12 } } }
+    text = { localisation_key = NE_mt_ind_name_11 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 11 } } }
+    text = { localisation_key = NE_mt_ind_name_10 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 10 } } }
+    text = { localisation_key = NE_mt_ind_name_9 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 9 } } }
+    text = { localisation_key = NE_mt_ind_name_8 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 8 } } }
+    text = { localisation_key = NE_mt_ind_name_7 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 7 } } }
+    text = { localisation_key = NE_mt_ind_name_6 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 6 } } }
+    text = { localisation_key = NE_mt_ind_name_5 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 5 } } }
+    text = { localisation_key = NE_mt_ind_name_4 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 4 } } }
+    text = { localisation_key = NE_mt_ind_name_3 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 3 } } }
+    text = { localisation_key = NE_mt_ind_name_2 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 2 } } }
+    text = { localisation_key = NE_mt_ind_name_1 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 1 } } }
+    text = { localisation_key = NE_mt_ind_name_0 trigger = { check_variable = { which = NE_mt_cat_s2k_acad value = 0 } } }
+    text = { localisation_key = NE_mt_ind_name_none }
+}

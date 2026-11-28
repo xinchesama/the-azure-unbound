@@ -1,0 +1,14 @@
+﻿#4590 - Xiu
+owner = XIU
+controller = XIU
+culture = yucatec
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Mani"
+add_core = XIU
+hre = no

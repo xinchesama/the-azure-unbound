@@ -1,0 +1,8 @@
+﻿#2864 - Senqu
+culture = khoisan
+religion = shamanism
+trade_goods = unknown
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no

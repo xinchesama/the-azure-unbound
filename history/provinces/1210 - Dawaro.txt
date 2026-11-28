@@ -1,0 +1,17 @@
+﻿#1210 - Ifat
+owner = HDY
+controller = HDY
+culture = amhara
+religion = sunni
+trade_goods = coffee
+discovered_by = east_african
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Assela"
+add_core = HDY
+hre = no

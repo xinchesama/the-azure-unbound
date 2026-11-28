@@ -1,0 +1,16 @@
+﻿#312 - Vologda
+owner = NOV
+controller = NOV
+culture = russian
+religion = orthodox
+trade_goods = fur
+discovered_by = eastern
+discovered_by = western
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Velsk"
+add_core = NOV
+hre = no

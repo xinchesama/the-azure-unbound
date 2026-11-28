@@ -1,0 +1,14 @@
+﻿#5192 - 须贺川
+owner = UTN
+controller = UTN
+culture = togoku
+religion = shinto
+trade_goods = wine
+discovered_by = chinese
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Utsunomiya"
+add_core = UTN
+hre = no

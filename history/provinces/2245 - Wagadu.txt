@@ -1,0 +1,14 @@
+﻿#2245 - Wagadu
+owner = MAL
+controller = MAL
+culture = soninke
+religion = shamanism
+trade_goods = wool
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Dia"
+add_core = MAL
+hre = no

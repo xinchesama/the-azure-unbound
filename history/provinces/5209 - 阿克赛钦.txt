@@ -1,0 +1,15 @@
+﻿#5209 - 阿克赛钦
+discovered_by = chinese
+discovered_by = nomad_group
+owner = LDK
+controller = LDK
+culture = ali
+religion = sunni
+trade_goods = gems
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Leh"
+add_core = LDK
+hre = no

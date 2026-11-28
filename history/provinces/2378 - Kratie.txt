@@ -1,0 +1,15 @@
+﻿#2378 - Kratie
+owner = KHM
+controller = KHM
+culture = khmer
+religion = animism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Kratie"
+add_core = KHM
+hre = no

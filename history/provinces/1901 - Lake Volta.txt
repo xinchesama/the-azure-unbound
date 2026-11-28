@@ -1,0 +1,15 @@
+﻿#1901 - Mpangu
+owner = KON
+controller = KON
+culture = kongolese
+religion = shamanism
+trade_goods = copper
+discovered_by = central_african
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Sundi"
+add_core = KON
+hre = no

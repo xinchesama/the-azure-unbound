@@ -1,0 +1,277 @@
+NE_XIBEI_1 = {
+    infantry_power = 0.1
+    core_creation = -0.05
+    all_estate_loyalty_equilibrium = 0.05
+}
+
+NE_XIBEI_2 = {
+    infantry_power = 0.05
+    province_warscore_cost = -0.1
+    all_estate_loyalty_equilibrium = 0.05
+}
+
+NE_XIBEI_3 = {
+    discipline = 0.05
+    province_warscore_cost = -0.1
+    culture_conversion_cost = -0.1
+}
+
+NE_TIANMING = {
+    country_admin_power = 1
+    country_diplomatic_power = 1
+    country_military_power = 1
+}
+
+NE_TONGYI = {
+    core_creation = -0.1
+    imperial_mandate = 0.25
+    all_power_cost = -0.05
+}
+
+NE_zaizao_huaxia = {
+    country_admin_power = 1
+    country_diplomatic_power = 1
+    country_military_power = 1
+    all_power_cost = -0.05
+    imperial_mandate = 0.25
+    core_creation = -0.1
+}
+
+NE_chongkai_keju = {
+    yearly_corruption  = -0.1
+    adm_tech_cost_modifier = -0.1
+    development_cost = -0.1
+    advisor_cost = -0.25
+}
+
+NE_XIBEI_4 = {
+    infantry_fire = 0.5
+    ae_impact = -0.15
+    warscore_cost_vs_other_religion = -0.25
+    spy_offence = -1
+    fabricate_claims_cost= 5
+}
+NE_XIBEI_5 = {
+    discipline = 0.05
+    ae_impact = -0.1
+    warscore_cost_vs_other_religion = -0.15
+}
+
+NE_sixiang_jingu_xianshi = {#思想禁锢现实
+    embracement_cost = 1
+    institution_spread_from_true_faith = -1
+    fire_damage = -0.15
+    shock_damage = 0.15
+}
+NE_gewu_zhizhi = {#格物致知
+    adm_tech_cost_modifier = -0.1
+    tolerance_own = 1
+}
+NE_mingli_youhuo_quanbugu = {#名利诱惑全不顾
+    administrative_efficiency = 0.05
+}
+NE_jishhi_anguo = {#济世安国 战斗胜利获得一点贤能值
+    yearly_corruption  = -0.1
+}
+NE_queli_lixue_shixiang = {#确立理学思想
+    embracement_cost = 0.5
+    institution_spread_from_true_faith = -0.5
+    administrative_efficiency = 0.05
+}
+
+NE_wuxing_zizu = {#吾性自足
+    dip_tech_cost_modifier = -0.1
+    harmonization_speed = 0.2
+}
+
+NE_xinsheng_yuwu = {#心胜于物
+    all_power_cost = -0.05
+}
+
+NE_cunxin_anbang = {#存心安邦 战斗胜利获得一点和谐度
+    yearly_innovativeness = 0.1
+}
+
+NE_queli_xinxue_shixiang = {#确立心学思想
+    embracement_cost = 0.25
+    institution_spread_from_true_faith = -0.25
+    all_power_cost = -0.05
+}
+
+NE_gujin_tongbian = {#古今通变
+    adm_tech_cost_modifier = 0.1
+    tolerance_own = -1
+}
+
+NE_gaige_sixiang = {#_改革思想
+    administrative_efficiency = -0.05
+}
+
+NE_jishhi_xinggup = {#济世兴国 战斗胜利失去一点贤能值
+    yearly_corruption = 0.1
+}
+
+NE_queli_shixue_shixiang = {#确立实学思想
+    embracement_cost = -0.25
+    institution_spread_from_true_faith = 0.25
+    administrative_efficiency = 0.05
+}
+
+NE_gujin_tongjie = {#古今通解
+    dip_tech_cost_modifier = 0.1
+    harmonization_speed = -0.2
+}
+
+NE_yudiao_xianxian = {#欲吊先贤
+    all_power_cost = 0.05
+}
+
+NE_cunxin_xingbang = {#存心兴邦 战斗胜利失去一点和谐度
+    yearly_innovativeness = -0.25
+}
+
+NE_xiangxian_xianqu_zhi = {#向先贤取智
+    embracement_cost = -0.15
+    institution_spread_from_true_faith = 0.15
+    all_power_cost = -0.05
+}
+
+NE_baijia_zhengming = {#百家争鸣
+    advisor_pool = 1
+}
+NE_poer_buli = {#破而不立
+    advisor_cost = 0.25
+    ae_impact = 0.25
+    yearly_innovativeness = 0.05
+}
+NE_wenzi_yu = {#文字狱
+    global_unrest = -2
+    tolerance_own = 1
+    institution_spread_from_true_faith = -0.1
+}
+NE_jiangbo_weipo = {#将破未破
+    advisor_cost = 0.05
+    global_unrest = -1
+}
+NE_poer_houli = {#破而后立
+    yearly_innovativeness = 0.1
+    institution_spread_from_true_faith = 0.1
+    embracement_cost = -0.1
+}
+NE_taoluan_tianxia_zhao = { #讨乱天下诏
+    province_warscore_cost = -0.1
+    ae_impact = -0.1
+    relation_with_same_culture_group = -10
+}
+
+NE_xiangzhe_tongyi_jinfa = {#向着统一进发
+    global_tax_income = 10
+    land_forcelimit = 5
+    relation_with_same_culture_group = -10
+}
+
+NE_mingshi_jiangqin = {#明室将倾
+    siege_ability = 0.1
+    manpower_recovery_speed = 0.1
+}
+NE_kaishe_jungai = {#开始军改
+    land_maintenance_modifier = 0.1
+    global_regiment_cost = 0.1
+    global_regiment_recruit_speed = 0.1
+}
+
+NE_zhaomu_fujun = {   #招募营兵府军
+    has_samurai = yes
+    allowed_samurai_fraction = 0.1
+}
+
+NE_qiangjun_chujian = { #强军初建
+    has_samurai = yes
+    allowed_samurai_fraction = 0.25
+}
+
+NE_guopo_shanhe_zai = {#国破山河在
+    infantry_fire = 0.5
+    ae_impact = -0.15
+    warscore_cost_vs_other_religion = -0.25
+    spy_offence = -1
+    fabricate_claims_cost= 5
+}
+
+NE_youlong_yiruhai = {#游龙已入海
+    discipline = 0.05
+    ae_impact = -0.1
+    warscore_cost_vs_other_religion = -0.15
+}
+NE_yigu_zuoqi = {#一鼓作气
+    land_morale = 0.1
+    morale_damage = 0.1
+    province_warscore_cost = -0.2
+    unjustified_demands = -0.5
+}
+NE_xinchao_huanghuang_yie = {#新朝煌煌业
+    # yearly_corruption  = -0.2
+    # monarch_military_power = 1
+    # monarch_diplomatic_power = 1
+    # monarch_admin_power = 1
+    yearly_absolutism = 1
+    max_absolutism = 10
+    # development_cost_modifier = -0.1
+}
+
+NE_daya_jiubu_zuo = {#大雅久不作
+    prestige = 0.5
+    diplomatic_reputation = 1
+}
+NE_xianguan_zhengweiyan = {#雄关正威严
+    fort_level = 1
+    local_garrison_size = 0.15
+    local_defender_dice_roll_bonus = 1
+    local_defensiveness = 0.15
+}
+
+NE_longhu_xiangdan_shi = {#龙虎相啖食
+    land_morale = 0.1
+    cavalry_power = 0.25
+}
+
+NE_changan_rumeng_li = {#长安如梦里
+    fort_level = 1
+    institution_growth = 1
+    local_defender_dice_roll_bonus = 1
+    local_development_cost = -0.1
+    local_manpower_modifier = 0.25
+}
+NE_mingshi_fudong_chu = {#明日复东出
+    province_warscore_cost = -0.1
+    siege_ability = 0.2
+}
+
+NE_xiewo = { #血沃中原肥
+    local_development_cost = -0.1
+    local_autonomy = -0.1
+}
+NE_zhongyuan_fei = { #血沃中原肥
+    local_unrest = -2
+    min_local_autonomy = -25
+    local_years_of_nationalism = -10
+}
+NE_heluo = {#长驱河洛昏
+    core_creation = -0.1
+    war_exhaustion = -0.05
+}
+NE_tongshi = { #同室相操戈
+    own_territory_dice_roll_bonus = 1
+    movement_speed = 0.2
+}
+NE_jinjing = {#进京赶考去
+    fort_level = 1
+    institution_growth = 1
+    local_defender_dice_roll_bonus = 1
+    local_development_cost = -0.1
+    local_tax_modifier = 0.5
+}
+NE_hongyan = {#鸿雁缚南龙
+    advisor_cost = -0.25
+    governing_capacity_modifier = 0.1
+}

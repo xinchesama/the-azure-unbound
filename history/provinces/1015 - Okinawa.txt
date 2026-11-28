@@ -1,0 +1,14 @@
+﻿#1015 - Okinawa
+owner = RYU
+controller = RYU
+culture = kyushuan
+religion = animism
+trade_goods = chinaware
+discovered_by = chinese
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Shuri"
+add_core = RYU
+hre = no

@@ -1,0 +1,17 @@
+﻿#345 - Safi
+owner = MRK
+controller = MRK
+culture = moroccan
+religion = sunni
+trade_goods = sugar
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Safi"
+add_core = MRK
+hre = no

@@ -1,0 +1,14 @@
+﻿#4031 - Antsalova
+owner = SKA
+controller = SKA
+culture = madagasque
+religion = shamanism
+trade_goods = slaves
+discovered_by = east_african
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Antsalova"
+add_core = SKA
+hre = no

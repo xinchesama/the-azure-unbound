@@ -1,0 +1,14 @@
+﻿#2805 - Uyapari
+owner = CAB
+controller = CAB
+culture = carib
+religion = animism
+trade_goods = coffee
+discovered_by = south_american
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Uyapari"
+add_core = CAB
+hre = no

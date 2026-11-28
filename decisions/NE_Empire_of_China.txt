@@ -1,0 +1,177 @@
+
+country_decisions = {
+
+    empire_of_china = {
+        major = yes
+        potential = {
+            is_emperor_of_china = no
+            num_of_owned_provinces_with = {	 # 有25个省份之后解锁
+                value = 1
+                is_core = ROOT
+                culture_group = east_asian
+            }
+            # is_colonial_nation = no
+            OR = {
+                is_former_colonial_nation = no
+                AND = {
+                    is_former_colonial_nation = yes
+                    ai = yes
+                }
+            }
+            or = {
+                religion = confucianism
+                religion = shixue_religion
+                religion = taoism
+                religion = jingxue
+                religion = jing_xue_religion
+            }
+        }
+        provinces_to_highlight = {
+            OR = {
+                province_id = 1816
+                province_id = 1821
+                province_id = 700
+                province_id = 1836
+                province_id = 679
+                province_id = 684
+                province_id = 667
+                province_id = 688
+            }
+            NOT = { country_or_non_sovereign_subject_holds = ROOT }
+        }
+        allow = {
+            is_subject = no
+            is_free_or_tributary_trigger = yes
+            or = {
+                and = {
+                    all_known_country = {
+                        is_emperor_of_china = no
+                    }
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 1
+                        OR = {
+                            province_id = 1816
+                            province_id = 1821
+                            province_id = 700
+                            province_id = 1836
+                            province_id = 679
+                            province_id = 684
+                            province_id = 667
+                            province_id = 688
+                        }
+                    }
+                }
+                and = {
+                    any_known_country = {
+                        is_emperor_of_china = yes
+                        not = {
+                            army_strength = {
+                                who = root
+                                value = 0.5
+                            }
+                        }
+                        defensive_war_with = root
+                        is_in_war = {
+                            attacker_leader = ROOT
+                            casus_belli = cb_take_mandate
+                            war_score = 90
+                        }
+                    }
+                    # num_of_cities = 100
+                    # total_development = 1000
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 1
+                        OR = {
+                            province_id = 1816
+                            province_id = 1821
+                            province_id = 700
+                            province_id = 1836
+                            province_id = 679
+                            province_id = 684
+                            province_id = 667
+                            province_id = 688
+                        }
+                    }
+                }
+                and = {
+                    num_of_cities = 150
+                    total_development = 2000
+                    any_known_country = {
+                        is_emperor_of_china = yes
+                    }
+                    num_of_owned_provinces_with = {
+                        value = 5
+                        OR = {
+                            province_id = 1816
+                            province_id = 1821
+                            province_id = 700
+                            province_id = 1836
+                            province_id = 679
+                            province_id = 684
+                            province_id = 667
+                            province_id = 688
+                        }
+                    }
+                }
+            }
+            # }
+        }
+        effect = {
+            country_event = { id = empire_of_china.1 }
+        }
+        ai_will_do = {
+            factor = 1000
+        }
+        ai_importance = 1000
+    }
+
+}
+
+# country_decisions = {	# 改革成为中华朝代
+#     Consolidate_into_Chinese_Dynasty = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             is_emperor_of_china = no
+#             normal_or_historical_nations = yes
+#             is_colonial_nation = no
+#             OR = {
+#                 religion_group = eastern
+#                 religion_group = pagan
+#             }
+#             culture_group = east_asian # 中华文化国家
+#             has_reform = chinese_warlord
+#         }
+
+#         allow = {
+#             is_at_war = no
+#             is_free_or_tributary_trigger = yes
+#             has_reform = chinese_warlord
+#             OR = {
+#                 total_development = 200
+#                 num_of_owned_provinces_with = {
+#                     value = 20
+#                     is_core = ROOT
+#                     superregion = china_superregion
+#                 }
+#             }
+#         }
+
+#         effect = {
+#             swap_non_generic_missions = yes
+#             set_country_flag = can_select_chinese_dyansty_flag
+#             add_government_reform = chinese_dynasty
+#             hidden_effect = {
+#                 if = {
+#                     limit = { NOT = { government_rank = 2 } }
+#                     set_government_rank = 2
+#                 }
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 500
+#         }
+#         ai_importance = 400
+#     }
+# }
+

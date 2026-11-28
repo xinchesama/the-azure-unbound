@@ -1,0 +1,429 @@
+china_zhili_mechanics = {#平等理想-精英现实
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 14
+    available = {
+        or = {
+            religion = jing_xue_religion
+            religion = shixue_religion
+            TAG = CSH
+            TAG = CXI
+        }
+    }
+
+    powers = {
+        china_zhili_power = {#平等理想-精英现实
+            gui = NE_china_zhili_power_gui
+            show_before_interactions = yes
+            max = 100
+            min = -100
+            # base_monthly_growth = 0.1
+            # monarch_power = ADM
+            # monarch_power = DIP
+            # monarch_power = MIL
+            # reset_on_new_ruler = yes
+            scaled_modifier = {#精英现实
+                modifier = {
+                    max_absolutism = 25
+                    # discipline = 0.05
+                    tolerance_own = -5
+                    church_power_modifier = -0.5
+                    all_estate_influence_modifier = 0.25
+                }
+                start_value = 0
+                end_value = 100
+            }
+            reverse_scaled_modifier = {#平等理想
+                modifier = {
+                    max_absolutism = -50
+                    land_morale = 0.1
+                    tolerance_own = 5
+                    church_power_modifier = 0.5
+                }
+                start_value = -100
+                end_value = 0
+            }
+            # scaled_modifier = {#平等理想
+            #     modifier = {
+            #         monthly_china_zhili_power = -0.3
+            #     }
+            #     start_value = -100
+            #     end_value = 0
+            # }
+            # reverse_scaled_modifier = {#平等理想
+            #     modifier = {
+            #         monthly_china_zhili_power = -0.3
+            #     }
+            #     start_value = 0
+            #     end_value = 100
+            # }
+            #####################################教士（士族）##################################
+
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_church
+            #             value = 1
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_church
+            #             value = 2
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_church
+            #             value = 3
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_church
+            #             value = 4
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_church
+            #             value = 5
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_church
+            #             value = 6
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_church
+            #             value = 7
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+
+            # #####################################贵族（亲王）##################################
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_nobles
+            #             value = 1
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_nobles
+            #             value = 2
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_nobles
+            #             value = 3
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_nobles
+            #             value = 4
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_nobles
+            #             value = 5
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_nobles
+            #             value = 6
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_nobles
+            #             value = 7
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # #####################################市民（商帮）##################################
+
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_burghers
+            #             value = 1
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_burghers
+            #             value = 2
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_burghers
+            #             value = 3
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_burghers
+            #             value = 4
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_burghers
+            #             value = 5
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_burghers
+            #             value = 6
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            # range_modifier = {#平等理想
+            #     trigger = {
+            #         num_of_estate_privileges = {
+            #             estate = estate_burghers
+            #             value = 7
+            #         }
+            #     }
+            #     modifier = {
+            #         monthly_china_zhili_power = 0.05
+            #     }
+            # }
+            on_min_reached = {
+                custom_tooltip = pingdeng_lixiang
+            }
+        }
+    }
+
+    interactions = {
+        NE_lingting_ianqi_shenyu = {#聆听天启神谕
+            gui = NE_china_zhili_interactions_gui
+            icon = GFX_china_zhili_1
+            trigger = {
+            }
+            effect = {
+                add_country_modifier = {
+                    name = NE_lingting_ianqi_shenyu#聆听天启神谕
+                    duration = 1825
+                }
+                add_prestige = 5
+                add_government_power = {
+                    mechanic_type = china_zhili_mechanics
+                    power_type = china_zhili_power
+                    value = 10
+                }
+            }
+            cooldown_years = 20
+            ai_chance = {
+                factor = 1
+                modifier = {
+                    factor = 10
+                    is_at_war = yes
+                }
+            }
+        }
+        NE_zhengfeng_chengwu_daan = {#整风惩贪大案
+            gui = NE_china_zhili_interactions_gui
+            icon = GFX_china_zhili_2
+            trigger = {
+            }
+            effect = {
+                kill_advisor = random
+                add_meritocracy = -5
+                add_corruption = -2
+                add_stability = -1
+                add_country_modifier = {
+                    name = NE_zhengfeng_chengwu_daan#整风惩贪大案
+                    duration = 3650
+                }
+                add_government_power = {
+                    mechanic_type = china_zhili_mechanics
+                    power_type = china_zhili_power
+                    value = -5
+                }
+                custom_tooltip = NE_zhengfeng_chengwu_daan_province_modifier_tooltip
+                hidden_effect = {
+                    every_owned_province = {
+                        # limit = {
+                        #     religion = root
+                        # }
+                        add_province_modifier = {
+                            name = NE_zhengfeng_chengwu_daan_province_modifier#整风惩贪大案
+                            duration = 1825
+                        }
+                    }
+                }
+            }
+            cooldown_years = 20
+            ai_chance = {
+                factor = 1
+                modifier = {
+                    factor = 10
+                    corruption = 30
+                }
+            }
+        }
+        NE_tuijin_jiti_gaizao = {#推进集体改造
+            gui = NE_china_zhili_interactions_gui
+            icon = GFX_china_zhili_3
+            trigger = {
+            }
+            effect = {
+                add_country_modifier = {
+                    name = NE_tuijin_jiti_gaizao#推进集体改造
+                    duration = 3650
+                }
+                add_government_power = {
+                    mechanic_type = china_zhili_mechanics
+                    power_type = china_zhili_power
+                    value = -5
+                }
+                custom_tooltip = NE_tuijin_jiti_gaizao_province_modifier_tooltip
+                hidden_effect = {
+                    every_owned_province = {
+                        # limit = {
+                        #     capital_scope  = {
+                        #         province_distance = {
+                        #             who = ROOT
+                        #             distance = 400
+                        #         }
+                        #     }
+                        # }
+                        add_province_modifier = {
+                            name = NE_tuijin_jiti_gaizao_province_modifier_1#整风惩贪大案
+                            duration = 1825
+                        }
+                    }
+                }
+                # every_owned_province = {
+                #     limit = {
+                #         capital_scope  = {
+                #             not = {
+                #                 province_distance = {
+                #                     who = ROOT
+                #                     distance = 400
+                #                 }
+                #             }
+                #         }
+                #     }
+                #     add_province_modifier = {
+                #         name = NE_tuijin_jiti_gaizao_province_modifier_2#整风惩贪大案
+                #         duration = 1825
+                #     }
+                # }
+            }
+            cooldown_years = 20
+            ai_chance = {
+                factor = 1
+                modifier = {
+                    factor = 10
+                    num_of_loans = 1
+                }
+            }
+        }
+    }
+}

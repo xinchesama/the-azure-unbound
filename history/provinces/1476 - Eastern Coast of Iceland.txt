@@ -1,0 +1,3 @@
+﻿#1476 - Eastern Coast of Iceland
+discovered_by = western
+discovered_by = eastern

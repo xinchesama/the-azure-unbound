@@ -1,0 +1,14 @@
+﻿#1140 - Abomey
+owner = DAH
+controller = DAH
+culture = fon
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Allada"
+add_core = DAH
+hre = no

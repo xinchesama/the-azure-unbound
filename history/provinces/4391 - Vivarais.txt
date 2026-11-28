@@ -1,0 +1,17 @@
+﻿#4391 - Vivarais
+owner = FRA
+controller = FRA
+culture = occitain
+religion = catholic
+trade_goods = wine
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Viviers"
+add_core = FRA
+hre = no

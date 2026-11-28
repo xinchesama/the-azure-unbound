@@ -1,0 +1,17 @@
+﻿#274 - Pskov
+owner = PSK
+controller = PSK
+culture = novgorodian
+religion = orthodox
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Pskov"
+add_core = PSK
+hre = no
+fort_15th = yes
+center_of_trade = 1

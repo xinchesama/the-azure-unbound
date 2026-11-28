@@ -1,0 +1,57 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_tianchao_neisheng_power"
+        texturefile = "gfx//interface//government_mechanics/tianchao_mechanic/tianchao_neisheng_power.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_tianchao_jianbing_power"
+        texturefile = "gfx//interface//government_mechanics/tianchao_mechanic/tianchao_jianbing_power.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_tianchao_waiwang_power"
+        texturefile = "gfx//interface//government_mechanics/tianchao_mechanic/tianchao_waiwang_power.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    # progressbartype = {
+    #     name = "GFX_tianchao_bar"
+    #     color = { 1.0 0.0 0.0 }
+    #     colortwo = { 1.0 1.0 1.0 }
+    #     textureFile1 = "gfx/interface/government_mechanics/tianchao_mechanic/tianchao_bar.dds"
+    #     textureFile2 = "gfx/interface/government_mechanics/tianchao_mechanic/tianchao_progressbar.dds"
+    #     size = { x = 74 y = 17 }
+    #     effectFile = "gfx/FX/progress.lua"
+    # }
+    
+    # spriteType = {
+    #     name = "GFX_tianchao_bar_frame"
+    #     texturefile = "gfx//interface//government_mechanics/tianchao_mechanic/tianchao_bar_frame.dds"
+    #     loadType = "INGAME"
+    #     transparencecheck = yes
+    # }
+    
+    progressbartype = {
+        name = "GFX_NE_tianchao_jianbing_power_bar"
+        color = { 1.0 0.0 0.0 }
+        colortwo = { 1.0 1.0 1.0 }
+        textureFile1 = "gfx/interface/government_mechanics/tianchao_mechanic/interaction_down_low.dds"
+        textureFile2 = "gfx/interface/government_mechanics/tianchao_mechanic/interaction_down.dds"
+        size = { x = 221 y = 41 }
+        effectFile = "gfx/FX/progress.lua"
+    }
+
+    spriteType = {
+        name = "GFX_NE_tianchao_jianbing_power_frame"
+        texturefile = "gfx/interface/government_mechanics/tianchao_mechanic/interaction_frame.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+}

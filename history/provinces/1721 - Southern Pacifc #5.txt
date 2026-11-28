@@ -1,0 +1,2 @@
+﻿#1721 - Southern Pacifc #5
+discovered_by = polynesian_tech

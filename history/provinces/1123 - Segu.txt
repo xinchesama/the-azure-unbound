@@ -1,0 +1,14 @@
+﻿#1123 - Segu
+owner = MAL
+controller = MAL
+culture = bambara
+religion = shamanism
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Kirina"
+add_core = MAL
+hre = no

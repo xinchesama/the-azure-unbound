@@ -1,0 +1,277 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = chihan
+capital = 5390
+
+# 1402.6.6 = { 
+# 	capital = 2477
+# 	primary_culture = liao
+# 	technology_group = high_american
+# #	add_government_reform = celestial_empire_kaituotuan
+# 	monarch = {
+# 		name = "世丰"
+# 		dynasty = "¿王"
+# 		adm = 2
+#         dip = 2
+#         mil = 3
+# 		birth_date = 1373.6.6
+# 		death_date = 1402.6.7
+# 	}
+# }
+# 1402.6.7 = { 
+# 	capital = 694
+# 	primary_culture = xibei
+# 	technology_group = chinese
+# 	add_government_reform = chinese_warlord
+# }
+1444.11.11 = {
+	# capital = 5337
+	primary_culture = chihan
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "邺"
+		dynasty = "¿王"
+		birth_date = 1420.1.1
+		death_date = 1444.11.13
+		adm = 0
+		dip = 4
+		mil = 3
+	} 
+	#add_ruler_personality = industrious_personality
+	#add_ruler_personality = fertile_personality
+	#add_ruler_personality = strict_personality
+	queen = { 
+		country_of_origin = ZH2
+		name = "紫衣"
+		monarch_name = "紫衣"
+		dynasty = "¿李"
+		birth_date = 1421.1.1
+		death_date = 1444.11.13
+		adm = 2
+		dip = 2
+		mil = 2
+		female = yes
+	}
+	add_queen_personality = fertile_personality
+	leader = {
+        name = "王触机"  
+        type = general
+        fire = 2
+        shock = 3
+        manuever = 3
+        siege = 0
+		personality = ruthless_personality
+		birth_date = 1400.1.1
+		death_date = 1444.11.13
+    }
+}
+# 1444.11.13 = {
+# 	capital = 694
+# 	primary_culture = zhongyuan
+# 	add_government_reform = chinese_warlord
+# }
+# 1630.3.28 = { 
+# 	#capital = 5265
+# 	primary_culture = xibei
+# 	#add_government_reform = CE_uprising_army
+# 	monarch = {
+# 		name = "嘉胤"
+# 		dynasty = "¿王"
+# 		death_date = 1631.1.1 
+# 		adm = 0
+# 		dip = 4
+# 		mil = 3
+# 		leader = { 
+# 			name = "王嘉胤"
+# 			type = general
+# 			fire = 3
+# 			shock = 3
+# 			manuever = 5
+# 			siege = 1
+# 			personality = frontline_holder_personality
+# 		}
+# 	}
+# 	leader = {
+#         name = "王子顺"  
+#         type = general
+#         fire = 3
+#         shock = 3
+#         manuever = 3
+#         siege = 1
+# 		personality = goal_oriented_personality
+# 		death_date = 1631.1.1 
+#     }
+# 	leader = {
+#         name = "张一川"  
+#         type = general
+#         fire = 2
+#         shock = 3
+#         manuever = 5
+#         siege = 0
+# 		personality = glory_seeker_personality
+#         death_date = 1640.1.1
+#     }
+# 	leader = {
+#         name = "贺一龙"  
+#         type = general
+#         fire = 3
+#         shock = 3
+#         manuever = 5
+#         siege = 1
+# 		personality = glory_seeker_personality
+#         death_date = 1643.1.1
+#     }
+# 	leader = {
+#         name = "贺锦"  
+#         type = general
+#         fire = 3
+#         shock = 5
+#         manuever = 4
+#         siege = 0
+# 		personality = hardy_warrior_personality
+#         death_date = 1636.7.20 #归降李自成
+#     }
+# 	leader = {
+#         name = "刘体纯"  
+#         type = general
+#         fire = 3
+#         shock = 4
+#         manuever = 5
+#         siege = 2
+# 		personality = inspirational_leader_general_personality
+#         death_date = 1644.4.17 #归降李自成
+#     }
+# 	leader = {
+# 		name = "马进忠"  
+# 		type = general
+# 		fire = 3
+# 		shock = 3
+# 		manuever = 5
+# 		siege = 0
+# 		personality = goal_oriented_personality
+# 		death_date = 1644.4.17 #归降左良玉
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = inspiring_leader_personality #激励者
+# 	# set_government_power = { 
+# 	# 	mechanic_type = CE_people_army_struggle_mechanic
+# 	# 	power_type = CE_people_army_mechanic_struggle_power
+# 	# 	value = 100
+# 	# }
+# # 	add_ruler_modifier = {
+# # 		name = "CE_yijun_mengzhu"
+# # 		duration = -1
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "qiyi_regime_of_china"
+# # 		duration = -1
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "CE_flexible_warfare"
+# # 		duration = -1 
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "CE_chijio_doctors_modifer"
+# # 		duration = 7300
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "ce_yigu_zuoqi"
+# # 		duration = 1825
+# # 	}
+# # }
+# 1644.4.18 = { 
+# 	capital = 2168
+# 	primary_culture = sichuanese
+# 	add_government_reform = reform_weisuo_system
+# 	add_government_reform = restore_shizu_factions
+# 	set_government_power = { 
+# 		mechanic_type = CE_people_army_struggle_mechanic
+# 		power_type = CE_people_army_mechanic_struggle_power
+# 		value = 0
+# 	}
+# 	# remove_country_modifier = CE_yijun_mengzhu
+# 	# remove_country_modifier = qiyi_regime_of_china
+# 	# remove_country_modifier = CE_flexible_warfare
+# 	# remove_country_modifier = CE_chijio_doctors_modifer
+# 	# remove_country_modifier = ce_yigu_zuoqi
+# 	monarch = {
+# 		name = "应熊"
+# 		dynasty = "¿王"
+# 		birth_date = 1589.1.1
+# 		death_date = 1647.1.1 
+# 		adm = 2
+# 		dip = 3
+# 		mil = 2
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = kind_hearted_personality
+# 	#add_ruler_personality = charismatic_negotiator_personality
+# 	# set_estate_privilege = cestate_officier_training
+# #	add_country_modifier = {
+# #		name = "junfa_regime_of_china"
+# #		duration = -1
+# #	}
+# }
+# 1645.2.1 = { 
+# 	monarch = {
+# 		name = "祥"
+# 		dynasty = "¿王"
+# 		birth_date = 1608.1.1
+# 		death_date = 1650.1.1 
+# 		adm = 0
+# 		dip = 0
+# 		mil = 3
+# 		leader = { 
+# 			name = "王祥"
+# 			type = general
+# 			fire = 1
+# 			shock = 4
+# 			manuever = 3
+# 			siege = 1
+# 			personality = inspirational_leader_general_personality
+# 		}
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = inspiring_leader_personality
+# 	#add_ruler_personality = bold_fighter_personality
+# }
+# 1674.12.1 = {
+# 	capital = 2181
+# 	primary_culture = xibei
+# 	monarch = {
+# 		name = "辅臣"
+# 		dynasty = "¿王"
+# 		death_date = 1681.1.1 
+# 		adm = 1
+# 		dip = 3
+# 		mil = 3
+# 		leader = { 
+# 			name = "王辅臣"
+# 			type = general
+# 			fire = 3
+# 			shock = 6
+# 			manuever = 4
+# 			siege = 1
+# 			personality = glory_seeker_personality
+# 		}
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = greedy_personality
+# 	#add_ruler_personality = inspiring_leader_personality
+# 	#add_ruler_personality = silver_tongue_personality
+# 	add_country_modifier = {
+# 		name = "hanjiang_chaoting"
+# 		duration = 3600
+# 	}
+# 	add_country_modifier = {
+# 		name = "ce_yigu_zuoqi"
+# 		duration = 1825
+# 	}
+# }
+

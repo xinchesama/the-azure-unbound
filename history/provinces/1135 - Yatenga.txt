@@ -1,0 +1,14 @@
+﻿#1135 - Yatenga
+owner = YAT
+controller = YAT
+culture = mossi
+religion = shamanism
+trade_goods = livestock
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Gursi"
+add_core = YAT
+hre = no

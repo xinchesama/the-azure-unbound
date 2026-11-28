@@ -1,0 +1,418 @@
+﻿# 由 tools/gen_panel_fmt.py 生成 —— 不要手改，改生成器后重跑。
+# 作用：让省份详览 tooltip 里的每一行因子按数值正负自动着色（绿=有益，红=有害）。
+
+defined_text = {
+    name = NE_fmt_src_growth_tax
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_growth_tax_p
+        trigger = { check_variable = { which = src_growth_tax value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_growth_tax_n
+        trigger = { NOT = { check_variable = { which = src_growth_tax value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_death_tax
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_death_tax_p
+        trigger = { check_variable = { which = src_death_tax value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_death_tax_n
+        trigger = { NOT = { check_variable = { which = src_death_tax value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_other_tax
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_other_tax_p
+        trigger = { check_variable = { which = src_other_tax value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_other_tax_n
+        trigger = { NOT = { check_variable = { which = src_other_tax value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_bonus_tax
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_bonus_tax_p
+        trigger = { check_variable = { which = src_bonus_tax value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_bonus_tax_n
+        trigger = { NOT = { check_variable = { which = src_bonus_tax value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_growth_production
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_growth_production_p
+        trigger = { check_variable = { which = src_growth_production value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_growth_production_n
+        trigger = { NOT = { check_variable = { which = src_growth_production value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_death_production
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_death_production_p
+        trigger = { check_variable = { which = src_death_production value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_death_production_n
+        trigger = { NOT = { check_variable = { which = src_death_production value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_other_production
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_other_production_p
+        trigger = { check_variable = { which = src_other_production value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_other_production_n
+        trigger = { NOT = { check_variable = { which = src_other_production value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_bonus_production
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_bonus_production_p
+        trigger = { check_variable = { which = src_bonus_production value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_bonus_production_n
+        trigger = { NOT = { check_variable = { which = src_bonus_production value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_growth_manpower
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_growth_manpower_p
+        trigger = { check_variable = { which = src_growth_manpower value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_growth_manpower_n
+        trigger = { NOT = { check_variable = { which = src_growth_manpower value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_death_manpower
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_death_manpower_p
+        trigger = { check_variable = { which = src_death_manpower value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_death_manpower_n
+        trigger = { NOT = { check_variable = { which = src_death_manpower value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_other_manpower
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_other_manpower_p
+        trigger = { check_variable = { which = src_other_manpower value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_other_manpower_n
+        trigger = { NOT = { check_variable = { which = src_other_manpower value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_src_bonus_manpower
+    random = no
+    text = {
+        localisation_key = NE_fmt_src_bonus_manpower_p
+        trigger = { check_variable = { which = src_bonus_manpower value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_src_bonus_manpower_n
+        trigger = { NOT = { check_variable = { which = src_bonus_manpower value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_tax_gov
+    random = no
+    text = {
+        localisation_key = NE_fmt_tax_gov_p
+        trigger = { check_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_tax_gov_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_tax_church_loyalty
+    random = no
+    text = {
+        localisation_key = NE_fmt_tax_church_loyalty_p
+        trigger = { check_variable = { which = years_dev_progress_church_loyalty_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_tax_church_loyalty_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_church_loyalty_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_tax_church_inf
+    random = no
+    text = {
+        localisation_key = NE_fmt_tax_church_inf_p
+        trigger = { check_variable = { which = years_dev_progress_church_influence_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_tax_church_inf_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_church_influence_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_tax_estate_inf
+    random = no
+    text = {
+        localisation_key = NE_fmt_tax_estate_inf_p
+        trigger = { check_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_tax_estate_inf_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_tax_estate_loy
+    random = no
+    text = {
+        localisation_key = NE_fmt_tax_estate_loy_p
+        trigger = { check_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_tax_estate_loy_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_tp
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_tp_p
+        trigger = { check_variable = { which = years_production_progress_province_trade_power value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_tp_n
+        trigger = { NOT = { check_variable = { which = years_production_progress_province_trade_power value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_gov
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_gov_p
+        trigger = { check_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_gov_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_burg_loy
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_burg_loy_p
+        trigger = { check_variable = { which = years_dev_progress_burghers_loyalty_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_burg_loy_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_burghers_loyalty_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_estate_loy
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_estate_loy_p
+        trigger = { check_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_estate_loy_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_burg_inf
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_burg_inf_p
+        trigger = { check_variable = { which = years_dev_progress_burghers_influence_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_burg_inf_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_burghers_influence_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_estate_inf
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_estate_inf_p
+        trigger = { check_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_estate_inf_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_sailor_rec
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_sailor_rec_p
+        trigger = { check_variable = { which = years_dev_progress_sailors_recovery_speed value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_sailor_rec_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_sailors_recovery_speed value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_prod_sailor_glob
+    random = no
+    text = {
+        localisation_key = NE_fmt_prod_sailor_glob_p
+        trigger = { check_variable = { which = years_dev_progress_global_sailors_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_prod_sailor_glob_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_global_sailors_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_man_gov
+    random = no
+    text = {
+        localisation_key = NE_fmt_man_gov_p
+        trigger = { check_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_man_gov_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_man_nob_loy
+    random = no
+    text = {
+        localisation_key = NE_fmt_man_nob_loy_p
+        trigger = { check_variable = { which = years_dev_progress_nobles_loyalty_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_man_nob_loy_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_nobles_loyalty_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_man_estate_loy
+    random = no
+    text = {
+        localisation_key = NE_fmt_man_estate_loy_p
+        trigger = { check_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_man_estate_loy_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_man_nob_inf
+    random = no
+    text = {
+        localisation_key = NE_fmt_man_nob_inf_p
+        trigger = { check_variable = { which = years_dev_progress_nobles_influence_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_man_nob_inf_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_nobles_influence_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_man_estate_inf
+    random = no
+    text = {
+        localisation_key = NE_fmt_man_estate_inf_p
+        trigger = { check_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_man_estate_inf_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_man_autonomy
+    random = no
+    text = {
+        localisation_key = NE_fmt_man_autonomy_p
+        trigger = { check_variable = { which = years_dev_progress_local_autonomy value = 0 } }
+    }
+    text = {
+        localisation_key = NE_fmt_man_autonomy_n
+        trigger = { NOT = { check_variable = { which = years_dev_progress_local_autonomy value = 0 } } }
+    }
+}
+
+defined_text = {
+    name = NE_fmt_grade_note
+    random = no
+    text = {
+        localisation_key = NE_fmt_grade_note_cached
+        trigger = { owner = { NOT = { has_country_modifier = NE_panel_open } } }
+    }
+    text = {
+        localisation_key = NE_fmt_grade_note_full
+        trigger = { owner = { has_country_modifier = NE_panel_open } }
+    }
+}

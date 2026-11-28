@@ -1,0 +1,3 @@
+﻿#1436 - Yap Islands
+discovered_by = polynesian_tech
+discovered_by = chinese

@@ -1,0 +1,14 @@
+﻿#4085 - Yaka
+owner = YAK
+controller = YAK
+culture = yaka
+religion = shamanism
+trade_goods = slaves
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Yaka"
+add_core = YAK
+hre = no

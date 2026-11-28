@@ -1,0 +1,8 @@
+﻿#496 - Antigua
+culture = carib
+religion = animism
+trade_goods = unknown
+base_tax = 4
+base_production = 4
+base_manpower = 3
+hre = no

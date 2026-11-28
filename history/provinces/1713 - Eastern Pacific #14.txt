@@ -1,0 +1,2 @@
+﻿#1713 - Eastern Pacific #14
+discovered_by = polynesian_tech

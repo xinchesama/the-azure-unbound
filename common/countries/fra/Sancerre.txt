@@ -1,0 +1,677 @@
+#Country Name: Please see filename.
+
+graphical_culture = westerngfx
+
+color = { 45  75  215 }
+
+historical_idea_groups = {
+	defensive_ideas
+	trade_ideas
+	religious_ideas
+	diplomatic_ideas
+	economic_ideas
+	innovativeness_ideas
+	offensive_ideas
+	spy_ideas
+}
+
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	swiss_landsknechten
+	dutch_maurician
+	french_caracolle
+	anglofrench_line
+	french_dragoon
+	french_bluecoat
+	french_carabinier
+	french_impulse
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+monarch_names = {
+  "?¨C¡¤V¡À?¡¤V #0" = -10  # Ad¨¦la?de #0
+  "?s<hKNyr #0" = -10  # Marguerite #0
+  "¡ëR?Y #0" = -10  # Anne #0
+  "Ymyr #0" = -1  # Charlotte #0
+  "?sKN #0" = -1  # Marie #0
+  "??Z #0" = -10  # Jeanne #0
+  "¡ë?? #0" = 0  # Simon #0
+  "^X?T¡¥e??¡ëR #0" = 0  # S¨¦bastien #0
+  "¨°R¡­Q #0" = 0  # Ren¨¦ #0
+  "?v?WS #0" = 0  # Pierre #0
+  "^¡¥eaS #0" = 0  # Pascal #0
+  "<S?S¨¦b #0" = 0  # Nicolas #0
+  "s|GkS #0" = 0  # Michel #0
+  "l?KQ¡ës|)R¡ëR #0" = 0  # Maximilien #0
+  "??¨¬¡®¡¥e #0" = 0  # Maurice #0
+  "l?KQ #0" = 0  # Marc #0
+  "Q¨°R #0" = 0  # Jules #0
+  "??¡¥eNW #0" = 0  # Josquin #0
+  "|umt+Y #0" = 0  # Joseph #0
+  "??-S??R #0" = 0  # Jean-Philippe #0
+  "??-?¨CKQ #0" = 0  # Jean-Jacques #0
+  "??-?T??¡¥eyr #0" = 0  # Jean-Baptiste #0
+  "??-¡ëRXbN #0" = 0  # Jean-Antoine #0
+  "O<S?N¡¥e #0" = 0  # Ignace #0
+  "au'S?Y #0" = 0  # Guillaume #0
+  "ESO #0" = 0  # Guy #0
+  "TN?l #0" = 0  # Georges #0
+  "¨°?S¨¹f #0" = 0  # Firmin #0
+  "????¡ëR #0" = 0  # ¨¦tienne #0
+  "9N<S¡¥e #0" = 0  # Denis #0
+  "KQ¡À?¡¯? #0" = 0  # Cl¨¦ment #0
+  "KQm¡¤V #0" = 0  # Claude #0
+  "^¡À?¡¥e #0" = 0  # Blaise #0
+  "=O3u¡¤V #0" = 0  # Bernard #0
+  "=OaR?t #0" = 0  # Beno?t #0
+  "?Tel¨°Rs| #0" = 0  # Barth¨¦lemy #0
+  "eY?S¡¥eN #0" = 0  # Augustin #0
+  "?¨CS¡¯? #0" = 0  # Armand #0
+  "¡ëR^???tyQ #0" = 0  # Ambroise #0
+  "?¨CS0N¡¥e #0" = 0  # Alphonse #0
+  "?N?SqS'Y #0" = 0  # Alexandre #0
+  "¨¦bLNS #1" = 1  # Raoul #1
+  "¨¨¨C?g #1" = 1  # Hugues #1
+  "W?S #2" = 1  # Robert #2
+  "<hNb?u?W #0" = 5  # Xavier #0
+  "|u?¨C^?Y #0" = 5  # Joachim #0
+  "?¨CKQ #0" = 5  # Jacques #0
+  "??f-Vg0t?t #0" = 5  # Louis-Fran?ois #0
+  "<S?S¨¦b-¡§N)R #0" = 10  # Nicolas-Henri #0
+  "?R¡¥e? #0" = 10  # Gaston #0
+  "|ue #2" = 10  # Jean #2
+  "S??R #6" = 10  # Philippe #6
+  "Vg0t?t #0" = 40  # Fran?ois #0
+  "¡§N)R #1" = 60  # Henri #1
+  "YS #5" = 80  # Charles #5
+  "??f #10" = 160  # Louis #10
+}
+leader_names = {
+  "¡¤V f^¨°Ryr¡¥e"  # d'Ambleteuse
+  "¡¤V 'kHY"  # d'Aulnay
+  "¡¤V ZS?¨CS¡­Q"  # de Beauharnais
+  "¡¤V ?¡ë"  # de Bercy
+  "¡¤V ???¡¤?"  # de B¨¦thune
+  "¡¤V ^?t¡ë?S"  # de Boissieu
+  "¡¤V ZS3u¨¬R?t"  # de Bonnefoy
+  "¡¤V ZS3uO"  # de Bonneuil
+  "jg ZS¡¥e?Q"  # du Bosquet
+  "¡¤V ¨¦b ^¨°RXb<S?W"  # de la Bretonni¨¨re
+  "¡¤V ^Wa"  # de Broglie
+  "¡¤V aS¡¥efW"  # de Castaing
+  "¡¤V ?gl?N"  # de Caumartin
+  "¡¤V S^)R"  # de Chambly
+  "¡¤V S^?¨C<S"  # de Chambronne
+  "¡¤V Snfl?N"  # de Champmartin
+  "¡¤V ??u<S"  # de Chevigny
+  "¡¤V ?y?¨C¡¥e"  # des Coulons
+  "¡¤V KQ¡Â¨C+Y?yS"  # de Cr¨¨vecSur
+  "¡¤V KQT0tS"  # de Crussol
+  "¡¤V SV?v?WS"  # de Dampierre
+  "¡¤V?Syr"  # Desgouttes
+  "¨º??Q3u"  # Duquesne
+  "¡¤V ?WHSS"  # des ¨¦cures
+  "¡¤V i`yr¡À?NY¡¥e"  # d'Entraigues
+  "¡¤V ?W¡¥eyr¡Â¨C"  # d'Estr¨¦es
+  "jg ¨¬R?t¡­Q"  # du Fournay
+  "¡¤V ?R¨¦bS"  # de Galard
+  "¡¤V ^X?k6w"  # des Herbiers
+  "¡¤V ¨¦b ?Tyr"  # de La Barthe
+  "¡¤V ¨¦b Vg??"  # de La Ferrandie
+  "¡¤V ¨¦b ?R)R0t<S?W"  # de La Galissoni¨¨re
+  "¡¤V ¨¦b ??yr"  # de La Mothe
+  "¡¤V ¨¦b ??yr ¡¤V?WpQ"  # de La Motte d'Airan
+  "¡¤V ¨¦b alyr"  # de La Porte
+  "¨°R el)R6w"  # Le Tellier
+  "¡¤V 6w¨¬¡®"  # de Lh¨¦ry
+  "¡¤V T¡­Q"  # de Luynes
+  "¡¤V l?S?v6w"  # de Marguerye
+  "¡¤V ??¨°R^"  # de Maurepas
+  "¡¤V ¡¤??lel¨°R"  # de Neufchatel
+  "¡¤V eYS3u¨²?"  # d'Ornano
+  "¡¤V ?v¨°R6w?y"  # de Pellefort
+  "¡¤V ¨¬¡®¨¤N??"  # de Richemont
+  "¡¤V W¨¤N??¨CS"  # de Rochechouart
+  "¡¤V W¨¤N??S"  # de Rochemaure
+  "¡¤V ¨¬¡®?S"  # de Rieu
+  "¡¤V 1W?l??"  # de Saint-Chamond
+  "¡¤V 1W?W¡¥enf¨¬¡®"  # de Saint-Esprit
+  "¡¤V 1W?eS¨¹f"  # de Saint-Germain
+  "¡¤V 1WeY¡­hS"  # de Saint-Omer
+  "¡¤V ¡ëeY¨¦bKQ"  # de Siorac
+  "¡¤V XbKQ?uS"  # de Tocqueville
+  "¡¤V ¨¦btVS ¡¤VeYV¡­m"  # de La Tour d'Auvergne
+  "¡¤V yr¡Â¨C?uS"  # de Tr¨¦ville
+  "¡¤V ?N?g"  # d'Usson
+  "¨º? ?t&O??¨²?"  # du Valentinois
+  "¡¤V ?¡ªS¨ªp3u"  # de Vergennes
+  "¡¤V ?u?k¡ëR"  # de Vibien
+  "¡¤V ?u<S"  # de Vigny
+  "¡¤V ?uS3u+Y"  # de Villeneuve
+}
+ship_names = {
+  "?k¡¥eVwm?Q"  # Amiral de Biscaye
+  "?R)R¡ë?Nwm?Q"  # Amiral de Galice
+  "iVy?"  # Arc-en-Ciel
+  "?KNSsY"  # Belle Poule
+  "?U1rw"  # Bien-Aim¨¦
+  "?gt II"  # Charles II
+  "wml?"  # Cheval Marin
+  "alSYFU9?"  # Commerce de Bordeaux
+  "l?i?FU9?"  # Commerce de Marseille
+  "?T??FU9?"  # Commerce de Paris
+  "¨¬¡®fFU9?"  # Commerce du Lyon
+  "eY¡¥e¨¹f?v?Q"  # Couronne Ottomane
+  "^¡ª2mKN¨°¡ë"  # Croissant d'Afrique
+  "?v*YPR"  # Dauphin Royal
+  "¨¬S?¨C"  # Deux Fr¨¨res
+  ")YP?"  # Don de Dieu
+  "?¡®??"  # Dragon d'Or
+  "f?S¡À??YlQ5r"  # Duc d'Angoul¨ºme
+  "?¨C¨²WfWlQ5r"  # Duc d'Aquitaine
+  "?¨¬¡®lQ5r"  # Duc de Berry
+  "?Rn?,rlQ5r"  # Duc de Bourgogne
+  "??<hpQKNIQ"  # ¨¦sperance d'Angleterre
+  "N^KNIQ"  # ¨¦sperance de Dieu
+  ")YP?KNIQ"  # ¨¦sperance en Dieu
+  "?Rn?,rTT"  # ¨¦tats de Bourgogne
+  "??¡ëRZKNf"  # ¨¦toile de Diane
+  "??<hpQKNp?"  # Faucon Anglais
+  "?vT¡À?"  # Fleur de Lys
+  "?v?Rb0?"  # Fr¨¦gate Royale
+  "  T¡¥e^9?"  # Galion de Guise
+  "'Y??<hpQ"  # Grand Anglais
+  "'Y?l¡À?"  # Grand Chalain
+  "'Y9N|?"  # Grand Danois
+  "O'Y?v¡§N)R"  # Grand Henry
+  "O'Y?v1W??f"  # Grand Saint Louis
+  "O'Y?v¨¹w)Rw"  # Grand Vainqueur
+  "yV?s¨¨T0?"  # Grand Vasseau du Roi
+  "l?S?N'Y^9?"  # Grande Galion de Malte
+  "??<hpQIN0?"  # Grande Nef d'¨¦cosse
+  "O'Y?v1W??"  # Grande Saint Jean
+  "?lpQ¡ë?S"  # ?le de France
+  "?KN¡À?¨ªV"  # Le Beau Parterre
+  "?r?s"  # Lion Couronn¨¦
+  "?¡®?r"  # Lion d'Or
+  "^¡Â¨C¡¥eyr?V¡±`w"  # Madeleine de Brest
+  "'Y¡ëm¨ªs¨¤s"  # Marguerite du Ponant
+  "?sKN ?yS¡¤V)R6wS"  # Marie la Cordeli¨¨re
+  "?sKN OKN?l?v"  # Marie-Elisabeth
+  "1W=O3u¡¤VqS"  # Mont Saint-Bernard
+  "yV?s0?"  # Navire-du-Roi
+  "??^"  # Noire Gal¨¨re
+  "N¨¹w1W¨ªk"  # Notre Dame de la Victoire
+  "1W¨ªk¡ëkS?w"  # Notre Dame des Martyres
+  "1W¨ªkKNl"  # Notre Dame du Peuple
+  "1W¨ªk"  # Notre Dame
+  "?v?q"  # Ours Blanc
+  "?¡®?q"  # Ours d'Or
+  "S1W|ue"  # Petit Saint Jean
+  "S1W??f"  # Petit Saint Louis
+  "¡§N)R?sPR"  # Prince Henri
+  "?VDQV"  # Quatre Fr¨¨res
+  "Wl??s"  # Roi de Rome
+  "?v?RlQ5r"  # Royal Duc
+  "?v?Rw?pQ"  # Royal Hollandais
+  "?v?Ra'Y)R"  # Royal Italien
+  "?v?R??f"  # Royal Louis
+  "?v?Rel?¡­N"  # Royale Th¨¦r¨¨se
+  "1W¡ëR¡¤V¨¨p"  # Saint Andr¨¦
+  "¨ªp¡À??N?v1W¡ëRXbN"  # Saint Antoine de G¨ºnes
+  "1W¡ëRXbN"  # Saint Antoine
+  "1WeY?S¡¥eN"  # Saint Augustin
+  "1W?T¡ëS"  # Saint Basile
+  "1W?Qmt3t"  # Saint Catherine
+  "1WYS"  # Saint Charles
+  "1Wb¡¥e?Y"  # Saint Cosme
+  "1WYs|<SKQ"  # Saint Dominique
+  "1W?W¡¤V?Y"  # Saint Edm¨¦
+  "1W?W¡¥enf)Ryr"  # Saint Esprit
+  "1WVg0t?t"  # Saint Fran?ois
+  "&Ofe?v1WTN?l"  # Saint Georges de Londres
+  "1WO<S?N¡¥e"  # Saint Ignace
+  "a??Yr?v1W?¨CKQ"  # Saint Jacques du Portugal
+  "1W?¨CKQ"  # Saint Jacques
+  "alSY?v1W|ue"  # Saint Jean de Bordeaux
+  "w?pQ?v1W|ue"  # Saint Jean de Hollande
+  "1W|ue"  # Saint Jean
+  "1W|umt+Y"  # Saint Joseph
+  "?V¡±`w1W??f"  # Saint Louis de Brest
+  "3u?¡ªS?v1W??f"  # Saint Louis de Nevers
+  "1Wl?m?v1W??f"  # Saint Louis de Saint-Malo
+  "1W??f"  # Saint Louis
+  "1Ws|GkS"  # Saint Michel
+  "1WYOW"  # Saint Paul
+  "1W¨°?)Rnf"  # Saint Philippe
+  "1W?v?WS"  # Saint Pierre
+  "1W^X?T¡¥e??¡ëR"  # Saint S¨¦bastien
+  "?¨C¨²W3u?v1WXbl?¡¥e"  # Saint Thomas d'Aquin
+  "1W?e?hyr"  # Saint Vincent
+  "1WASWR"  # Sainte Croix
+  "1W¨ªp3u?u+Y"  # Sainte Genevi¨¨ve
+  "1W?sKN"  # Sainte Marie
+  "1Wl?m"  # Saint-Malo
+  "1WQhKQ¡À???"  # Saint-Sacrement
+  "¨¤e9S"  # Sans Pareil
+  "^¡ª2m*Y3¨C"  # Soleil d'Afrique
+  "?¨CS¨ºSSKNIQ"  # Soleil d'Alger
+  "?v?R*Y3¨C"  # Soleil Royal
+  "  NIQ"  # Trois Fanaux
+  "  N?v"  # Trois Rois
+  "T?R0?"  # Vaisseau de Torais
+  "yV?sKN0?"  # Vaisseau du Roi
+  "l?i??W"  # Ville-de-Marseille
+  "?T???W"  # Ville-de-Paris
+  "??f?W"  # Ville-de-Rouen
+  "?¨C¨²W¨¬¡®¡¥e"  # Achille
+  "Im??"  # Actif
+  "?wN"  # Actionnaire
+  "?¨C¡¤V¡À?¡¤V"  # Adela?de
+  "|¡±le"  # Admirable
+  "4Z?q"  # Adroit
+  "^¡ª2moN"  # Africain
+  "?¨CKO¨¨??Q"  # Agamemnon
+  "?¨Cp?"  # Aigle
+  "?W<h)Ryr"  # Aigrette
+  "2NR"  # Aimable
+  "?W?¨C¡¥e"  # Ajax
+  "?¨CS¡ë¡¤V"  # Alcide
+  "¨¤?"  # Alcyon
+  "?N?SqS'Y"  # Alexandre
+  "T?v"  # Alliance
+  "?¨CS(?¡¥e"  # Alsace
+  "??2P"  # Altier
+  "?¨Cl?pQ??"  # Amarante
+  "?Nl??"  # Amazone
+  "?¨C?V"  # Ambitieux
+  "?)RZW"  # America
+  "CQ^"  # Amiral
+  "¡ëR¨°?¨¢"  # Amphion
+  "¡ëR¨°?yr¨¬¡®¨°V"  # Amphitrite
+  "¡ëR¡¤Vm?sIR"  # Andromaque
+  "??<hpQ"  # Anglais
+  "¡ëRZ"  # Anna
+  "Il<S?b"  # Annibal
+  "¨¤eT"  # Anonyme
+  "¡ëRyrkSnfoN"  # Anversois
+  "?¨CalW"  # Apollon
+  "?¨CNY?¨C"  # Aquilon
+  "?¨CS?g"  # Arcole
+  "¨ªp?V"  # Ardent
+  "?¨C?¡­????"  # Ar¨¦thuse
+  "?¨CSb"  # Argonaute
+  "?¨CSyr¨´N"  # Art¨¦sien
+  "?N?u?N"  # Asie
+  "¨º?¨¢O"  # Assur¨¦
+  "?¨C¡¥eyr?¡­"  # Astr¨¦e
+  "f?v"  # Astrolabe
+  "?¨CxQoN"  # Ath¨¦nien
+  "?NyrpQyr"  # Atlante
+  "?Rbe"  # Audacieux
+  "eY?S¡¥eyr"  # Auguste
+  "¨´fIQ"  # Aurore
+  "¡ÁS1rw"  # Avenant
+  "¡¯Qi¨Cw"  # Aventurier
+  "?TN"  # Badine
+  "?T¡­QS"  # Banel
+  "?T¡¥eKQ"  # Basque
+  "alVyr"  # Beaufort
+  "?Yb"  # Belliqueux
+  "?m¡­Q"  # Bellone
+  "Ha?U"  # Bienfaisant
+  "GYV"  # Bizarre
+  "SS??"  # Bon
+  "Yu&O"  # Bonne
+  "alSYoN"  # Bordelais
+  "S??"  # Bor¨¦e
+  ".a`"  # Boudeuse
+  "N¨°¡ë"  # Bouffonne
+  "al¨¢e"  # Bourbon
+  "W?v"  # Boussole
+  "?Rbe"  # Brave
+  ")YMb"  # Br¨¦l¨¦
+  "^RTX<S"  # Bretagne
+  "^RTX<S"  # Breton
+  "¡ë?Lq"  # Brillant
+  "?kw¡®w"  # Brutal
+  "^?hv¨CS"  # Bucentaure
+  "aSTnf0t"  # Calypso
+  "L?¡§Rw"  # Capable
+  "¨¤e8^"  # Capricieux
+  "aS¨¦b?Q"  # Caraquon
+  "¡égHg"  # Cardinal
+  "aS¨¬¡®^"  # Caribou
+  "aS(?S"  # Cassard
+  "aS¡¥e???^¡­Q"  # Castiglione
+  ")YINYe"  # Catholique
+  "aS?"  # Caton
+  "?v?R?R"  # Censeur
+  "JSoNl?"  # Centaure
+  "^X(?S"  # C¨¦sar
+  "?l¡À?"  # Chalain
+  "Yg¡¤V"  # Charente
+  "?gt¨¹f"  # Charlemagne
+  "¡Â?oN"  # Charmante
+  "y?sw"  # Chasseur
+  "?¡ë?v¨º`?V"  # Choquante
+  "KQ¨¬¡®¡¥e??Z"  # Christine
+  "lQl"  # Citoyen
+  "KQ¨¬¡®eY^yr¨¦b"  # Cl¨¦opatre
+  "KQm¡ªg??"  # Clorinde
+  "¨¨ToN"  # Colosse
+  "WVf"  # Com¨¨te
+  "=O5r"  # Comte
+  "?T?"  # Concorde
+  "?Vgw"  # Conqu¨¦rant
+  "¡ëR?bw"  # Consolante
+  "?w3?w"  # Content
+  "?¨C!?"  # Coq
+  "¨ºsZt"  # Corail
+  "?Rbew"  # Courageux
+  "?v?Q"  # Couronne
+  "IYbw"  # Courtisan
+  "¡ãeg"  # Croissant
+  "?YGYw"  # Curieux
+  ")YE?"  # Cygne
+  "??Sl?Dc?N"  # Dalmate
+  "?w"  # Dans¨¦
+  "FOyl"  # Dantzig
+  "S???"  # Dauphin
+  "2Pbaw"  # D¨¦daigneuse
+  "MckSw"  # D¨¦fenseur
+  "?Nb"  # Dego
+  "¡¤Vi?"  # Desaix
+  "?TD?"  # Destin
+  "?s?Q"  # Diad¨¨me
+  "?¡®R"  # Diamant
+  "¨¬r¨¢?w"  # Dictateur
+  "¨¨T??"  # Dragon
+  "¡ªg¨´N"  # Dryade
+  "¨º?^?t"  # Dubois
+  "lQ5r"  # Duc
+  "?vKQpQ"  # Duguesclin
+  "feIRSKQoN"  # Dunkerquois
+  "¨º?iO¡Â¨C"  # Duperre
+  "¨º??Q3u"  # Duquesne
+  "ZWlx"  # Dur
+  "IQ¡ë?"  # ¨¦clatant
+  "¡ªfy"  # ¨¦cueil
+  "?g.?"  # ¨¦cureuil
+  "YeX"  # ¨¦glise
+  "?WS=O+Y"  # Elbeuf
+  "O?Q"  # Embuscade
+  "pp¨¬w?¨C"  # ¨¦merillon
+  "SS??"  # ¨¦minent
+  "?v^"  # Empereur
+  "kp¨ªp"  # Emporte
+  "??oN"  # Engageante
+  "?N¡ÁS"  # Enjouree
+  "???S"  # Entendu
+  "???S"  # Entreprenant
+  "??^y"  # ¨¦ole
+  "^g"  # ¨¦sperance
+  "'kW?T"  # Europe
+  "Hgup"  # ¨¦veill¨¦
+  "SS??"  # Excellent
+  "p???"  # Facheux
+  "?N'`"  # Fantasque
+  "?¨C"  # Faucon
+  "?R?Q"  # Favori
+  "¨´NsY"  # F¨¦e
+  "?gPN"  # F¨¦licit¨¦
+  "0NN"  # Fendant
+  "9??¨C?Y?S"  # Ferroni¨¨re
+  "¨¤V¨²?"  # Fid¨¨le
+  "??2P"  # Fier
+  "9?6w¡¥eP?"  # Fiesque
+  "V¨¦b¡¯?oN"  # Flamand
+  "V¨°R??"  # Fleuron
+  "Auc?"  # Florissant
+  "¨¤eLe"  # Formidable
+  "HV?X"  # Fort
+  "x^D?"  # Fortune
+  "¡ªQa"  # Foudroyant
+  "?r¨ªp"  # Fougueux
+  "?lpQ¡ëoN"  # Fran?ais
+  "V¡Â¨C¡¤V¨¬¡®KQ"  # Fr¨¦d¨¦ric
+  "cc??<?"  # Friponne
+  "?T?T"  # Fulminant
+  "ZW¨²V"  # Gaillard
+  "O?¨C"  # Galant
+  "?R¨¦b??"  # Galath¨¦e
+  " ??bSoN"  # Gaulois
+  "aw?"  # Gazelle
+  "??5?"  # G¨¦n¨¦reux
+  "¨ªp¡À??NoN"  # G¨ºnois
+  ")n?T"  # Gentille
+  "¨ªpSR"  # Gerze
+  "IQc?"  # Gloire
+  "O?"  # Gracieuse
+  "?R'Y"  # Grand
+  "?rk?"  # Griffon
+  "b?X"  # Guerrier
+  "¡À??Q"  # Guirlande
+  "?Rbe"  # Hardi
+  "¡¯Qi¨C"  # Hasardeux
+  "?¨CVS"  # Havre
+  "R¡ª%fsY^y"  # H¨¦b¨¦
+  "¡§N)R"  # Henri
+  "k?N)R"  # Hercule
+  "?WSs|eY3u"  # Hermione
+  "sY???¨C"  # H¨¦ro?ne
+  "???¨C"  # H¨¦ros
+  "x^?y"  # Heureux
+  "3ll?"  # Hippopotame
+  "?qPR"  # Hirondelle
+  "wm¨¨?"  # Hymen
+  "¨¤e8^"  # Inconstante
+  "pS|^"  # Indien
+  "NHS"  # Indomptable
+  "2N?s"  # Infante
+  "ZWHV"  # Inflexible
+  "¨¤eOu"  # Intr¨¦pide
+  "¨¤eLe"  # Invincible
+  "O¨°?¨¬Y<S"  # Iphigh¨¦nie
+  "O???S"  # Isabelle
+  "O?¨C?R"  # Jason
+  "¨ªp?snf"  # Jemmapes
+  "Tz?b"  # Jeux
+  "o?N"  # Joli
+  "Q¨°R"  # Jules
+  "1g¨²?"  # Junon
+  "1g?^yr"  # Jupiter
+  "lQck"  # Juste
+  "g<hYKQ"  # Languedoc
+  "?R?R"  # Laurier
+  "¡ë??¨C"  # L¨¦ger
+  "y?"  # L¨¦opard
+  "¨¬r¨°¡ë?Q"  # Licorne
+  ")R??k??t"  # Ligourois
+  "?¨C?r"  # Lion
+  "¨¬¨C?r"  # Lionne
+  "g?N"  # Lune
+  "T¡Â^"  # Lutine
+  "?vT¡À?"  # Lys
+  "+YoN"  # Madame
+  "l?¡¤V3t"  # Madeleine
+  "T?=g^"  # Magicienne
+  "?R?R"  # Magnanime
+  "?t¡§t"  # Magnifique
+  "sYINoN"  # Maistresse
+  "Z%N"  # Majestueux
+  "l??QY"  # Maquedo
+  "l?¨¦b^yr"  # Marabout
+  "?s<hKNyr"  # Marguerite
+  "wmm"  # Marin
+  "¡¥O5r+YoN"  # Marquise
+  "b^y"  # Mars
+  "idS"  # Maure
+  "??¨°R^"  # Maurepas
+  "l?(?¡ªg"  # Mazarin
+  "?jg??"  # M¨¦duse
+  "¡­hKQS"  # MercSur
+  "¡§XN)R"  # Mercure
+  "^yGY"  # Merveilleux
+  "?S1r"  # Mignonne
+  "%V¨²?v¨Cm¡¥e"  # Minotaure
+  ")n?T"  # Mod¨¦r¨¦
+  "TIN"  # Monarque
+  "??yr?m"  # Montebello
+  "??yr¨²?yr"  # Montenotte
+  "????g¡ë"  # Montmorency
+  "??Xb)R?S"  # Montolieu
+  "¨ªS?S"  # Mutine
+  "?b??"  # Nassau
+  "3u?t¨¦b"  # Navarrais
+  "¡­mnf?"  # Neptune
+  "¡­m^tO¡ªV¡¥e"  # N¨¦r¨¦ide
+  "?ualyr"  # Nieuport
+  "¨²?¨¹f?^"  # Normand
+  "'Ym"  # Oc¨¦an
+  "T??"  # Oiseau
+  "¨²Vgb"  # Opiniatre
+  "??2P"  # Orgueilleux
+  "N1e"  # Orient
+  "¡éur??s¡Áe"  # Oriflamme
+  "?O¨¬¡®¨¢"  # Orion
+  "?O3w+u¡¥e"  # Orph¨¦e
+  "?q"  # Ours
+  "s^?Rw"  # Pacificateur
+  "?h?i"  # Palmier
+  "?R?"  # Parfait
+  "?T??"  # Paris
+  "1ryVw"  # Patriote
+  "T?l?¦Ì^"  # P¨¦gase
+  "H?U?"  # P¨¦lican
+  "iO)R?yi`"  # P¨¦licorne
+  "¨ªs¨¤s"  # Perle
+  "??¨´N¦Ì^"  # Pers¨¦e
+  "ZW¨ªV"  # Pers¨¦v¨¦rante
+  "Nf¡Á?>y"  # Pl¨¦iade
+  "?e?¨C"  # Poli
+  "alpQoN"  # Polonais
+  "alT?eid¡¥e"  # Polyph¨¨me
+  "?^?"  # Pomp¨¦e
+  "¨¬RKN"  # Pompeux
+  "?O¡±^w"  # Pourvoyeuse
+  "?sPR"  # Prince
+  "lQIN"  # Princesse
+  "??wc"  # Prompt
+  "?v?Ow"  # Pros¨¦lyte
+  "nfm?¡¥e"  # Prot¨¦e
+  "nfW¨²e¡¥e"  # Proven?al
+  "(?Na"  # Prudent
+  "YsY"  # Pucelle
+  "HV'Y"  # Puissant
+  "?vm?X"  # Pyrrhus
+  "2V??"  # Railleuse
+  "Tt"  # Raisonnable
+  "leOu"  # Redoutable
+  "?RNa"  # R¨¦fl¨¦chi
+  "1W4l"  # R¨¦g¨¦n¨¦rateur
+  "¨¬¡®>?3u"  # Regina
+  "¡Â¨C?S¨¦b¡¥e"  # Regulus
+  "sY?s"  # Reine
+  "Tg"  # Renomm¨¦e
+  "¨ªS¡ªb"  # R¨¦sistance
+  "ZW¨²V"  # Robuste
+  "W¨¤N?yS"  # Rochefort
+  "WpQ"  # Roland
+  "??f"  # Rouen
+  "?v?R"  # Royal
+  "¡éu?R¨®w"  # Rubis
+  "1WoN"  # Sage
+  "SKb¦Ì^"  # Sagittaire
+  "????"  # Salamandre
+  "CgVg"  # Sceptre
+  "¡ë?^?¨C"  # Scipion
+  "¡Â?oN"  # S¨¦duisant
+  "^X3u"  # Seine
+  "Im¨¹l"  # S¨¦millante
+  "?^¨ª¡®"  # S¨¦rieux
+  "?oN|?"  # Sir¨¨ne
+  "*Y3¨C"  # Soleil
+  "ZW¨²V"  # Solide
+  "0t¨°?"  # Sophie
+  "0tpQ2?S"  # Sorlingue
+  "??S¨º?¡¥e"  # Sourdis
+  "¨®?S"  # Souverain
+  "¡¥e??KQ¡¥e"  # Sphinx
+  "?V?Y"  # Subtile
+  "¨º??"  # Suffisant
+  "¨´SVg"  # Suffren
+  "¨®???"  # Superbe
+  "?vcw"  # Surveillante
+  "??¨ºs"  # Suzanne
+  "¡ëS?u"  # Sylvie
+  "¨¤eOu"  # T¨¦m¨¦raire
+  "¡äf??"  # Temp¨ºte
+  "yr3w¡ë?y^t"  # Terpsichore
+  "?S`"  # Terreur
+  "?p?S"  # Terrible
+  "0Ws|¡¥eXbKQ)R"  # Th¨¦mistocle
+  "yr?¡­??"  # Th¨¦r¨¨se
+  "¨°V?O¡¥e"  # Th¨¦s¨¦e
+  "¨°VDc¡¥e"  # Th¨¦tis
+  "N?"  # Tigre
+  "¡Â¨C¡ª"  # Tonnant
+  "??¡ës"  # Topaze
+  "W&O"  # Toulon
+  "?e??"  # Tourbillon
+  "tVS?uS"  # Tourville
+  "tV¨¦bw"  # Trajan
+  "  N¨¦Sb"  # Trident
+  "?Q?e"  # Triomphe
+  "yr¨¬¡®T"  # Triton
+  "yrWaS¡¤VW"  # Trocadero
+  "??¨¹R"  # Trompeuse
+  "LNLR<S?N"  # Uranie
+  "  g¨ºv"  # Utile
+  "???R"  # Vaillant
+  "¨¹w)Rw"  # Vainqueur
+  "¡ÂN<P"  # Valeur
+  "¨²eY?Y"  # Vend?me
+  "Y?Nw"  # Vengeur
+  "?u3u¡¥e"  # V¨¦nus
+  "?¡¤V"  # Vertu
+  "?u¡¥eTX"  # Vestale
+  "wS"  # V¨¦t¨¦ran
+  "¨¹w)R"  # Victoire
+  "¨¹w)R"  # Victorieux
+  "1Wm"  # Vierge
+  "¡ë?nm"  # Volage
+  "¨º??a"  # Volontaire
+  "?t?¨C"  # Wallon
+  "¡ãe¡ëpQ"  # Z¨¦landais
+  "T?le"  # Z¨¦l¨¦
+  "??S?"  # Zodiaque
+}
+army_names = {
+  "?v?RF¨C?Q"  # Arm¨¦e royale
+  "iOpQ¡¤V?Q"  # Arm¨¦e des Flandres
+  "S1e?Q"  # Arm¨¦e du Nord
+  "N1e?Q"  # Arm¨¦e de l'Est
+  "kl¨¦b?Q"  # Arm¨¦e du Jura
+  "¨¬¡®f?Q"  # Arm¨¦e du Lyonnais
+  "?¨CSQS¡¥e?Q"  # Arm¨¦e des Alpes
+  "WS1e?Q"  # Arm¨¦e du Midi
+  "?k)Rir¡¥e?Q"  # Arm¨¦e des Pyr¨¦n¨¦es
+  "'Y¡ëm?Q"  # Arm¨¦e de l'Atlantique
+  "^RTX<S?Q"  # Arm¨¦e de Bretagne
+  "a'Y)R?Q"  # Arm¨¦e d'Italie
+  "$PROVINCE$?Q"  # Arm¨¦e de $PROVINCE$
+}
+fleet_names = {
+  "¨¦b¡¯?¨¤Nwm¨¢S0?¨C"  # Escadre de la Manche
+  "'Y¡ëm0?¨C"  # Escadre de l'Atlantique
+  "0W-Nwm0?¨C"  # Escadre de M¨¦diterran¨¦e
+  "?R¡¥e?y¡­m0?¨C"  # Escadre de Gascogne
+  "¦ÌxY?0?¨C"  # Escadre Bleue
+  "?u¡éu0?¨C"  # Escadre Rouge
+  "¡¥u?v0?¨C"  # Escadre Blanche
+}

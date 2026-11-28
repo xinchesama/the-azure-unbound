@@ -1,0 +1,15 @@
+﻿#5111 - 哈喇温隘
+owner = OIR
+controller = OIR
+culture = khalkha
+religion = tengri_pagan_reformed
+trade_goods = fur
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Orkhon"
+add_core = OIR
+hre = no

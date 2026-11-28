@@ -1,0 +1,14 @@
+﻿#4573 - Acambaro
+owner = OTO
+controller = OTO
+culture = otomi
+religion = nahuatl
+trade_goods = wool
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Acambaro"
+add_core = OTO
+hre = no

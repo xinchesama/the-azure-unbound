@@ -1,0 +1,16 @@
+﻿#601 - Sukthothai
+owner = SUK
+controller = SUK
+culture = central_thai
+religion = buddhism
+trade_goods = chinaware
+discovered_by = chinese
+discovered_by = indian
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Sukhothai"
+add_core = SUK
+hre = no
+fort_15th = yes

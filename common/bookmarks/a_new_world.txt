@@ -1,0 +1,24 @@
+# [NE] 非 1444 年剧本，已停用（原版内容注释保留，需恢复时去掉行首 # 即可）
+# bookmark =
+# {
+# 	name = "NEWWORLD_NAME"
+# 	desc = "NEWWORLD_DESC"
+# 	date = 1492.1.1
+#
+# 	country = CAS
+# 	country = ENG
+# 	country = FRA
+# 	country = POR
+#
+# #	effect = {
+# #		#Country 1
+# #		SWE = {
+# #			add_stability = 4
+# #		}
+# #		
+# #		#Province 1
+# #		1 = {
+# #			add_base_tax = 5
+# #		}
+# #	}
+# }

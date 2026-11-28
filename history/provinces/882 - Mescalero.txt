@@ -1,0 +1,14 @@
+﻿#882 - Mescalero
+owner = MSC
+controller = MSC
+culture = mescalero
+religion = totemism
+trade_goods = wool
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Mescalero"
+add_core = MSC
+hre = no

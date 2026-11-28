@@ -1,0 +1,17 @@
+﻿#200 - Languedoc
+owner = FRA
+controller = FRA
+culture = occitain
+religion = catholic
+trade_goods = cloth
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 4
+is_city = yes
+capital = "Montpellier"
+add_core = FRA
+hre = no

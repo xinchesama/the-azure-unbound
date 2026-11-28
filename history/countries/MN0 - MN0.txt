@@ -1,0 +1,57 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = qin
+#capital = 5233
+
+1444.11.11 = {
+	capital = 700
+	primary_culture = qin
+	add_government_reform = chinese_warlord
+   	monarch = {
+		name = "烺初"
+		dynasty = "¿韦"
+		birth_date = 1415.1.1
+		death_date = 1444.11.13
+		adm = 4
+		dip = 3
+		mil = 2
+	} 
+	#add_ruler_personality = fertile_personality
+	#add_ruler_personality = just_personality
+	#add_ruler_personality = lawgiver_personality
+	queen = { 
+		country_of_origin = MN0
+		name = "长歌"
+		monarch_name = "长歌"
+		dynasty = "¿李"
+		birth_date = 1418.1.1
+		death_date = 1444.11.13
+		adm = 2
+		dip = 3
+		mil = 4
+		female = yes
+	}
+	add_queen_personality = kind_hearted_personality
+	leader = {
+        name = "李侃"  
+        type = general
+		birth_date = 1414.1.1
+		death_date = 1444.11.13
+        fire = 2
+        shock = 4
+        manuever = 3
+        siege = 4
+		personality = battlefield_medic_personality
+    }
+}
+1444.11.13 = {
+	#capital = 5233
+	primary_culture = shandong_culture
+	add_government_reform = chinese_warlord
+}

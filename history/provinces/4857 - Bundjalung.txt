@@ -1,0 +1,12 @@
+﻿#4857 - Bundjalung
+culture = aboriginal
+religion = dreamtime
+trade_goods = unknown
+discovered_by = aboriginal_tech
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no
+latent_trade_goods = {
+	coal
+}

@@ -1,0 +1,302 @@
+#################### 省份详览 v5（自定义界面）####################
+# 显隐统一由**全局国家 flag** `NE_province_panel_open` 控制（需求 8）：
+# 开一次即全局生效，无需逐个省份点击。
+#
+# ⚠ 作用域铁律（2026-10-15 修复）：
+#   province_window 的 ROOT = **被点击的省份**，不是国家！
+#   因此 `has_country_flag` / `set_country_flag` / `clr_country_flag`
+#   必须挂在 `owner = { ... }` 里，否则报：
+#     [triggerimplementation.cpp:16491] Trigger condition set on the wrong scope
+#     [effectimplementation.cpp:4588]  Effect condition set on the wrong scope
+#   后果：effect 静默失败 → flag 永不置位 → 面板永不出现（按钮"无响应"）。
+#   参考：MEIOU&Taxes 的 ProvinceViewExtension.txt 用 `owner = { ... }` 576 次。
+#   （FROM 才是点击者国家；province 的属主用 owner。）
+#
+# 每一处 scripted = yes 的 GUI 元素在此都有同名定义 —— 缺一个就会刷
+# [scriptable_gui.cpp:53] Scripted ... hasn't been defined in common/custom_gui!
+
+# 面板容器（整体显隐）
+custom_window = {
+    name = NE_province_panel
+    potential = {
+        owner = { has_country_modifier = NE_panel_open }
+    }
+}
+
+# 遮盖层（盖住 vanilla 省窗口内容；无 alwaystransparent => 拦截点击，需求 5）
+# custom_icon = {
+#     name = NE_province_cloak
+#     potential = {
+#         owner = { has_country_modifier = NE_panel_open }
+#     }
+# }
+
+# 开关按钮：切换全局 flag
+custom_button = {
+    name = NE_province_panel_button
+    potential = { }
+    trigger = { }
+    effect = {
+        # v6.2：整个 effect 包 hidden_effect —— 否则 EU4 会把每条 effect 展开成
+        # tooltip 列表，悬停即卡死（这就是旧「完整口径」按钮的病根）。
+        hidden_effect = {
+            if = {
+                limit = { owner = { has_country_modifier = NE_panel_open } }
+                owner = { remove_country_modifier = NE_panel_open }
+            }
+            else = {
+                owner = {
+                    # v7：面板打开 = 本省归属国切到与玩家相同的每月完整结算。
+                    # 状态载体是空修正 NE_panel_open，duration 1095 天 ≈ 3 个游戏年，
+                    # 到期自动消失 —— 忘关面板也不会永久拖性能。
+                    every_country = {
+                        limit = { has_country_modifier = NE_panel_open }
+                        remove_country_modifier = NE_panel_open
+                    }
+                    add_country_modifier = { name = NE_panel_open duration = 1095 }
+                }
+            }
+        }
+    }
+    tooltip = NE_province_panel_button_tt
+    frame = {
+        number = 1
+        trigger = {
+            owner = { has_country_modifier = NE_panel_open }
+        }
+    }
+}
+
+# 关闭按钮
+custom_button = {
+    name = NE_province_panel_close
+    potential = {
+        owner = { has_country_modifier = NE_panel_open }
+    }
+    trigger = { }
+    effect = {
+        hidden_effect = {
+            owner = { remove_country_modifier = NE_panel_open }
+        }
+    }
+    tooltip = NE_province_panel_close_tt
+}
+custom_text_box = {
+    name = NE_panel_title
+    potential = { }
+    tooltip = NE_province_panel_title_tt
+}
+custom_text_box = {
+    name = NE_panel_sec_prox
+    potential = { }
+    tooltip = NE_province_panel_title_tt
+}
+custom_text_box = {
+    name = NE_panel_sec_pop
+    potential = { }
+    tooltip = NE_province_panel_title_tt
+}
+custom_text_box = {
+    name = NE_panel_lbl_prox
+    potential = { is_city = yes }
+    tooltip = local_proximity_tooltip
+}
+custom_text_box = {
+    name = NE_panel_lbl_res
+    potential = { is_city = yes }
+    tooltip = local_alt_change_tooltip
+}
+custom_text_box = {
+    name = NE_panel_lbl_cap
+    potential = { is_city = yes }
+    tooltip = local_dev_capacity_tooltip
+}
+custom_text_box = {
+    name = NE_panel_lbl_diff
+    potential = { is_city = yes }
+    tooltip = local_diff_tooltip
+}
+custom_text_box = {
+    name = NE_panel_val_prox
+    potential = { is_city = yes }
+    tooltip = local_proximity_tooltip
+}
+custom_text_box = {
+    name = NE_panel_val_res
+    potential = { is_city = yes }
+    tooltip = local_alt_change_tooltip
+}
+custom_text_box = {
+    name = NE_panel_val_cap
+    potential = { is_city = yes }
+    tooltip = local_dev_capacity_tooltip
+}
+custom_text_box = {
+    name = NE_panel_val_diff
+    potential = { is_city = yes }
+    tooltip = local_diff_tooltip
+}
+custom_text_box = {
+    name = NE_panel_col_pop_name
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pop_name_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pop_val
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pop_val_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pop_sub
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pop_sub_tt
+}
+custom_text_box = {
+    name = NE_panel_col_ptax_name
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_ptax_name_tt
+}
+custom_text_box = {
+    name = NE_panel_col_ptax_val
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_ptax_val_tt
+}
+custom_text_box = {
+    name = NE_panel_col_ptax_sub
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_ptax_sub_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pprod_name
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pprod_name_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pprod_val
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pprod_val_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pprod_sub
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pprod_sub_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pman_name
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pman_name_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pman_val
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pman_val_tt
+}
+custom_text_box = {
+    name = NE_panel_col_pman_sub
+    potential = { is_city = yes }
+    tooltip = NE_panel_col_pman_sub_tt
+}
+custom_icon = {
+    name = NE_panel_icon_pop
+    potential = { is_city = yes }
+    tooltip = NE_panel_icon_pop_tt
+}
+custom_icon = {
+    name = NE_panel_icon_ptax
+    potential = { is_city = yes }
+    tooltip = NE_panel_icon_ptax_tt
+}
+custom_icon = {
+    name = NE_panel_icon_pprod
+    potential = { is_city = yes }
+    tooltip = NE_panel_icon_pprod_tt
+}
+custom_icon = {
+    name = NE_panel_icon_pman
+    potential = { is_city = yes }
+    tooltip = NE_panel_icon_pman_tt
+}
+
+# ============================================================================
+#  v6.2（2026-10-22）：完整口径 = 「打开面板即自动切换」
+# ----------------------------------------------------------------------------
+#  口径约定：
+#   · AI 国家默认走缓存（每 12 个月整跑 + 其余月份便宜路径），面板数字可能滞后；
+#   · 打开别国面板 / 关闭面板 都会清除上一个国家的标记；
+#   · 故意不提供「立即重算」按钮：effect 里调 scripted effect 会让引擎展开
+#     几百行 tooltip，实测悬停即卡死。
+# ============================================================================
+
+# ---- 「设为完整口径」：清掉别国标记 → 给自己打标记 → 立即整跑一次 ----
+
+# ---- 「取消完整口径」：只清自己 ----
+
+
+
+# v6 基态门控：不带星的只在「非完整口径」显示（与 _s 变体互斥）
+# ---- 星号变体：仅在「非完整口径」时显示，与不带星的同位置互斥 ----
+
+custom_text_box = {
+    name = NE_panel_sec_dev
+    potential = { }
+    tooltip = NE_province_panel_title_tt
+}
+custom_text_box = {
+    name = NE_panel_lbl_dtax
+    potential = { is_city = yes }
+    tooltip = local_tax_progress_tooltip
+}
+custom_text_box = {
+    name = NE_panel_lbl_dprod
+    potential = { is_city = yes }
+    tooltip = local_production_progress_tooltip
+}
+custom_text_box = {
+    name = NE_panel_lbl_dman
+    potential = { is_city = yes }
+    tooltip = local_manpower_progress_tooltip
+}
+custom_text_box = {
+    name = NE_panel_val_dtax
+    potential = { is_city = yes }
+    tooltip = local_tax_progress_tooltip
+}
+custom_text_box = {
+    name = NE_panel_val_dprod
+    potential = { is_city = yes }
+    tooltip = local_production_progress_tooltip
+}
+custom_text_box = {
+    name = NE_panel_val_dman
+    potential = { is_city = yes }
+    tooltip = local_manpower_progress_tooltip
+}
+custom_button = {
+    name = NE_province_prod_button
+    potential = { is_city = yes }
+    trigger = { }
+    effect = {
+        hidden_effect = {
+            if = {
+                limit = { FROM = { has_country_flag = NE_ec_ledger_open } }
+                FROM = { clr_country_flag = NE_ec_ledger_open }
+                owner = { remove_country_modifier = NE_panel_open }
+            }
+            else = {
+                FROM = { set_country_flag = NE_ec_ledger_open }
+                owner = { add_country_modifier = { name = NE_panel_open duration = 1095 } }
+                if = {
+                    limit = { 1 = { check_variable = { which = TAU_native_active value = 1 } } }
+                    set_province_flag = NE_ec_inited
+                    TAU_bridge_ui = yes
+                }
+                else_if = {
+                    limit = { OR = { province_group = hf_trade_node_african_great_lakes province_group = hf_trade_node_kongo province_group = hf_trade_node_zambezi province_group = hf_trade_node_patagonia province_group = hf_trade_node_amazonas_node province_group = hf_trade_node_james_bay province_group = hf_trade_node_california province_group = hf_trade_node_mississippi_river province_group = hf_trade_node_ohio province_group = hf_trade_node_rio_grande province_group = hf_trade_node_polynesia_node province_group = hf_trade_node_laplata province_group = hf_trade_node_cuiaba province_group = hf_trade_node_lima province_group = hf_trade_node_panama province_group = hf_trade_node_mexico province_group = hf_trade_node_australia province_group = hf_trade_node_the_moluccas province_group = hf_trade_node_philippines province_group = hf_trade_node_katsina province_group = hf_trade_node_ethiopia province_group = hf_trade_node_brazil province_group = hf_trade_node_timbuktu province_group = hf_trade_node_tunis province_group = hf_trade_node_safi province_group = hf_trade_node_lhasa province_group = hf_trade_node_yunnan province_group = hf_trade_node_burma province_group = hf_trade_node_gulf_of_siam province_group = hf_trade_node_chengdu province_group = hf_trade_node_nurgan province_group = hf_trade_node_east_siberia province_group = hf_trade_node_girin province_group = hf_trade_node_east_nippon province_group = hf_trade_node_nippon province_group = hf_trade_node_korea_pen province_group = hf_trade_node_yenisey province_group = hf_trade_node_siberia province_group = hf_trade_node_altai_node province_group = hf_trade_node_mongol province_group = hf_trade_node_taiyuan province_group = hf_trade_node_xian province_group = hf_trade_node_kaifeng province_group = hf_trade_node_wuchang province_group = hf_trade_node_canton province_group = hf_trade_node_beijing province_group = hf_trade_node_quanzhou province_group = hf_trade_node_malacca province_group = hf_trade_node_ganges_delta province_group = hf_trade_node_doab province_group = hf_trade_node_lahore province_group = hf_trade_node_deccan province_group = hf_trade_node_comorin_cape province_group = hf_trade_node_gujarat province_group = hf_trade_node_gulf_of_aden province_group = hf_trade_node_zanzibar province_group = hf_trade_node_cape_of_good_hope province_group = hf_trade_node_ivory_coast province_group = hf_trade_node_carribean_trade province_group = hf_trade_node_chesapeake_bay province_group = hf_trade_node_st_lawrence province_group = hf_trade_node_bordeaux province_group = hf_trade_node_sevilla province_group = hf_trade_node_valencia province_group = hf_trade_node_hangzhou province_group = hf_trade_node_chorasan_node province_group = hf_trade_node_yumen province_group = hf_trade_node_hormuz province_group = hf_trade_node_basra province_group = hf_trade_node_samarkand province_group = hf_trade_node_persia province_group = hf_trade_node_aleppo province_group = hf_trade_node_alexandria province_group = hf_trade_node_astrakhan province_group = hf_trade_node_crimea province_group = hf_trade_node_constantinople province_group = hf_trade_node_kiev province_group = hf_trade_node_kazan province_group = hf_trade_node_novgorod province_group = hf_trade_node_ragusa province_group = hf_trade_node_pest province_group = hf_trade_node_krakow province_group = hf_trade_node_wien province_group = hf_trade_node_saxony province_group = hf_trade_node_baltic_sea province_group = hf_trade_node_rheinland province_group = hf_trade_node_white_sea province_group = hf_trade_node_north_sea province_group = hf_trade_node_lubeck province_group = hf_trade_node_champagne province_group = hf_trade_node_genua province_group = hf_trade_node_venice province_group = hf_trade_node_english_channel } }
+                    NE_ec_bootstrap = yes
+                }
+            }
+        }
+    }
+    tooltip = NE_province_prod_button_tt
+    frame = { number = 1 trigger = { FROM = { has_country_flag = NE_ec_ledger_open } } }
+}

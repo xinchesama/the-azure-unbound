@@ -1,0 +1,68 @@
+government = tribal 
+add_government_reform = jiangjun_fu
+government_rank = 1
+primary_culture = saris
+religion = mingjiao
+religious_school = kongzi_school
+technology_group = nomad_group
+capital = 710	# Yumen
+
+# 1399.1.1 = {
+# 	monarch = {
+# 		name = "Talini"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 4
+# 	}
+# }
+
+# 1420.1.1 = {
+# 	monarch = {
+# 		name = "Qiewangshijia"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 4
+# 	}
+# }
+
+1444.1.1 = {
+	monarch = {
+		name = "Asu"
+		dynasty = "孛儿꫃S늴e"
+		adm = 2
+		dip = 2
+		mil = 4
+	}
+}
+
+# 1466.1.1 = {
+# 	monarch = {
+# 		name = "Wasataer"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 4
+# 	}
+# }
+
+# 1471.1.1 = {
+# 	monarch = {
+# 		name = "Shangbutaer"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 4
+# 	}
+# }
+
+# 1528.1.1 = {
+# 	monarch = {
+# 		name = "Suonanshu"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 4
+# 	}
+# }

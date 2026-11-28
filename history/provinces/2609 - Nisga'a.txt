@@ -1,0 +1,9 @@
+﻿#2609 - Nisga'a
+culture = chinook
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+hre = no

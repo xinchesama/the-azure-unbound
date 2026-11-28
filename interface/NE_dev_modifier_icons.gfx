@@ -1,0 +1,48 @@
+spriteTypes = {
+
+	# NE 发展系统修正图标：复用原版 ideas_EU4 贴图，避免新增 DDS。
+	spriteType = {
+		name = "GFX_NE_dev_cap"
+		texturefile = "gfx/interface/ideas_EU4/local_development_cost.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_dev_cap_modifier"
+		texturefile = "gfx/interface/ideas_EU4/local_development_cost_modifier.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_govern_resistance"
+		texturefile = "gfx/interface/ideas_EU4/local_governing_cost_increase.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_govern_efficiency"
+		texturefile = "gfx/interface/ideas_EU4/local_governing_cost.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_tax_dev_efficiency"
+		texturefile = "gfx/interface/ideas_EU4/global_tax_modifier.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_tax_dev_gain"
+		texturefile = "gfx/interface/ideas_EU4/global_tax_income.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_production_dev_efficiency"
+		texturefile = "gfx/interface/ideas_EU4/production_efficiency.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_production_dev_gain"
+		texturefile = "gfx/interface/ideas_EU4/global_trade_income_modifier.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_manpower_dev_efficiency"
+		texturefile = "gfx/interface/ideas_EU4/global_manpower_modifier.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_manpower_dev_gain"
+		texturefile = "gfx/interface/ideas_EU4/global_manpower.dds"
+	}
+	spriteType = {
+		name = "GFX_NE_local_proximity"
+		texturefile = "gfx/interface/ideas_EU4/governing_capacity.dds"
+	}
+}

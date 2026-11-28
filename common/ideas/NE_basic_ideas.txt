@@ -1,0 +1,974 @@
+# # =============================================================================
+# # 思潮专属理念组 (Institution Idea Groups)
+# # 每个思潮对应一组理念，体现其核心特征与历史进步
+# # =============================================================================
+
+# #######################################
+# # 1. 封建制度 (Feudalism)
+# #######################################
+# # feudalism_ideas = {
+# #     category = MIL
+# #     trigger = {
+# #         has_institution = feudalism
+# #     }
+# #     bonus = {
+# #         global_manpower_modifier = 0.15    # 封建等级制度提供了稳定的军事与社会结构
+# #         nobles_loyalty_modifier = 0.1       # 骑士与领主对君主的忠诚
+# #     }
+
+# #     # 理念1：贵族骑士
+# #     feudal_knights = {
+# #         # 贵族骑士是封建军队的骨干，他们的勇武与装备是战场上最可靠的力量
+# #         cavalry_power = 0.15
+# #     }
+# #     # 理念2：封建契约
+# #     feudal_contract = {
+# #         # 土地与军役的纽带是封建制度的核心，保障了领主的忠诚与王国的兵力
+# #         land_forcelimit_modifier = 0.1
+# #         vassal_income = 0.1
+# #     }
+# #     # 理念3：城堡网络
+# #     castle_network = {
+# #         # 遍布各地的城堡是封建权力的象征与基石，守护着领土的安危
+# #         defensiveness = 0.2
+# #         fort_maintenance_modifier = -0.1
+# #     }
+# #     # 理念4：农奴经济
+# #     serfdom_economy = {
+# #         # 农奴是封建经济的基础，他们的劳作保障了稳定的粮食供给与人口增长
+# #         global_tax_modifier = 0.1
+# #         global_manpower_modifier = 0.1
+# #     }
+# #     # 理念5：骑士精神
+# #     chivalric_code = {
+# #         # 骑士精神塑造了封建精英的战争与行为准则，为王国带来了威望与荣誉
+# #         army_tradition_decay = -0.01
+# #         prestige_from_land = 0.5
+# #     }
+# #     # 理念6：世袭继承
+# #     hereditary_succession = {
+# #         # 稳定的世袭继承避免了权力交接的动荡，确保了王朝的延续性
+# #         legitimacy = 0.5
+# #         monthly_reform_progress = -0.05
+# #     }
+# #     # 理念7：地方领主
+# #     local_lords = {
+# #         # 地方领主是王权在地方的延伸，他们的治理维系着广袤领土的秩序
+# #         global_autonomy = -0.025
+# #         state_maintenance_modifier = -0.1
+# #     }
+
+# #     ai_will_do = {
+# #         factor = 3.75
+# #         modifier = {
+# #             factor = 1.25
+# #             has_government_attribute = enables_aristocratic_idea_group
+# #         }
+# #         modifier = {
+# #             factor = 1.25
+# #             cavalry_fraction = 0.3
+# #         }
+# #         modifier = {
+# #             factor = 0.5
+# #             NOT = { monthly_mil = 7 }
+# #         }
+# #         modifier = {
+# #             factor = 1.1
+# #             personality = ai_militarist
+# #         }
+# #     }
+# # }
+
+# #######################################
+# # 2. 选贤任能 (Centralisation)
+# #######################################
+# meritocracy_ideas = {
+#     category = ADM
+#     trigger = {
+#         has_institution = xuanxian_renneng
+#     }
+#     bonus = {
+#         movement_speed = 0.1          # 任人唯贤提升了行政效率
+#     }
+
+#     # 理念1：科举制度
+#     imperial_exams = {
+#         # 通过考试选拔人才，打破了贵族对官职的垄断，为国家引入了新鲜血液
+#         administrative_efficiency = 0.05           
+#         imperial_mandate = 0.05
+#     }
+#     # 理念2：官僚体系
+#     bureaucratic_system = {
+#         # 专业的文官阶层是国家治理的基石，确保了政令的畅通与执行
+#         governing_capacity_modifier = 0.1
+#         core_creation = -0.25         # 完善的官僚体系降低了治理成本
+#     }
+#     # 理念3：功绩晋升
+#     merit_promotion = {
+#         # 以功绩而非血统决定晋升，激发了官员的积极性与忠诚
+#         all_estate_loyalty_equilibrium = 0.1
+#     }
+#     # 理念4：文官治政
+#     civil_rule = {
+#         # 强调文官对军队的控制，防止武将专权，确保了文治的稳定
+#         global_tax_modifier = 0.1
+#     }
+#     # 理念5：教育普及
+#     public_education = {
+#         # 推广教育，为国家储备更多可用之才，提升国家的文化实力
+#         advisor_pool = 2
+#     }
+#     # 理念6：中央集权
+#     centralization_policy = {
+#         # 削弱地方势力，强化中央权威，打造一个强大的核心政府
+#         max_absolutism = 20
+#     }
+#     # 理念7：御史监察
+#     censorate = {
+#         # 独立的监察体系是防止官僚腐败的关键，维护了国家的廉洁与公正
+#         yearly_corruption = -0.2
+#     }
+
+#     ai_will_do = {
+#         factor = 5
+#         modifier = {
+#             factor = 1.25
+#             has_government_attribute = enables_bureaucratic_idea_group
+#         }
+#         modifier = {
+#             factor = 0.75
+#             NOT = { monthly_adm = 8 }
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_capitalist
+#         }
+#         modifier = {
+#             factor = 1.25
+#             governing_capacity_percentage = 0.8
+#         }
+#     }
+# }
+
+# #######################################
+# # 3. 火药应用 (Gunpowder)
+# #######################################
+# gunpowder_ideas = {
+#     category = MIL
+#     trigger = {
+#         has_institution = huoyao_yunyong
+#     }
+#     bonus = {
+#         infantry_fire = 0.1
+#     }
+
+#     # 理念1：火器部队
+#     firearm_corps = {
+#         # 组建装备火绳枪与火炮的专业部队，标志着军队的现代化转型
+#         fire_damage = 0.1
+#     }
+#     # 理念2：攻城炮兵
+#     siege_artillery = {
+#         # 火炮是攻克中世纪城堡的关键，为征服者打开了胜利之门
+#         siege_ability = 0.15
+#     }
+#     # 理念3：火药生产
+#     gunpowder_production = {
+#         # 建立国有火药工坊，保障军需供应，摆脱对进口的依赖
+#         artillery_cost = -0.1
+#     }
+#     # 理念4：军事革新
+#     military_innovation = {
+#         # 火药应用催生了新的战术与军事思想，引发了一场军事革命
+#         land_morale = 0.1
+#     }
+#     # 理念5：职业军队
+#     professional_army = {
+#         # 常备的火器部队取代了封建征召兵，成为国家实力的核心
+#         morale_damage_received = -0.1
+#     }
+#     # 理念6：堡垒革命
+#     fortress_revolution = {
+#         # 棱堡等新式防御工事应运而生，改变了攻防的平衡
+#         defensiveness = 0.25
+#     }
+#     # 理念7：海军火炮
+#     naval_artillery = {
+#         # 火炮被广泛应用于海战，标志着风帆与火药时代海战的到来
+#         galley_number_of_cannons_modifier = 0.5
+#     }
+
+#     ai_will_do = {
+#         factor = 10
+#         modifier = {
+#             factor = 1.5
+#             monthly_mil = 8
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_militarist
+#         }
+#         modifier = {
+#             factor = 1.25
+#             num_of_artillery = 20
+#         }
+#         modifier = {
+#             factor = 2
+#             has_strong_mil_national_ideas = yes
+#         }
+#         modifier = {
+#             factor = 1.05
+#             is_great_power = yes
+#         }
+#         modifier = {
+#             factor = 1.05
+#             national_focus = MIL
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_militarist
+#         }
+#         modifier = {
+#             factor = 1.25
+#             OR = {
+#                 has_global_modifier_value = {
+#                     which = global_manpower_modifier
+#                     value = 0.2
+#                 }
+#                 has_global_modifier_value = {
+#                     which = land_forcelimit_modifier
+#                     value = 0.15
+#                 }
+#             }
+#         }
+#         modifier = {
+#             factor = 1.05
+#             OR = {
+#                 has_idea_group = trade_ideas
+#                 has_idea_group = economic_ideas
+#             }
+#         }
+#     }
+# }
+
+# #######################################
+# # 4. 高炉铸铁 (Blast Furnace)
+# #######################################
+# blast_furnace_ideas = {
+#     category = DIP
+#     trigger = {
+#         has_institution = gaolu_zutie
+#     }
+#     bonus = {
+#         global_prov_trade_power_modifier = 0.2            # 优质铸铁推动了各行业发展
+#     }
+
+#     # 理念1：冶铁技术
+#     iron_smelting = {
+#         # 高炉技术大幅提高了铁产量与质量，为工业化奠定了材料基础
+#         global_trade_goods_size_modifier = 0.1
+#     }
+#     # 理念2：水利锻锤
+#     water_hammer = {
+#         # 利用水力驱动锻锤，提高了生产效率，解放了人力
+#         build_time = -0.1
+#     }
+#     # 理念3：武器制造
+#     weapons_manufacturing = {
+#         # 优质铁材为制造精良武器提供了保障，增强了国家的军事实力
+#         discipline = 0.05
+#     }
+#     # 理念4：民用铁器
+#     civilian_ironworks = {
+#         # 铸铁技术惠及农业与日常工具，促进了社会生产力的发展
+#         development_cost = -0.1
+#     }
+#     # 理念5：焦炭炼铁
+#     coke_smelting = {
+#         # 焦炭的使用解决了燃料短缺问题，降低了生产成本
+#         build_cost = -0.1
+#     }
+#     # 理念6：标准件生产
+#     standardized_parts = {
+#         # 标准化零件生产理念的萌芽，为未来的大工业生产铺平了道路
+#         production_efficiency = 0.2   # 生产效率的提升
+#     }
+#     # 理念7：军工复合体
+#     military_industrial_complex = {
+#         # 国家对铁器生产的控制，保障了军需，也为国家积累了财富
+#         land_forcelimit_modifier = 0.33
+#     }
+
+#     ai_will_do = {
+#         factor = 1
+#         modifier = {
+#             factor = 1.25
+#             trade_goods = iron
+#         }
+#         modifier = {
+#             factor = 1.25
+#             trade_goods = copper
+#         }
+#         modifier = {
+#             factor = 0.8
+#             NOT = { monthly_adm = 7 }
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_capitalist
+#         }
+#     }
+# }
+
+# #######################################
+# # 5. 远洋航行 (Oceanic Navigation)
+# #######################################
+# # navigation_ideas = {
+# #     category = DIP
+# #     trigger = {
+# #         has_institution = yuanying_hanghai
+# #     }
+# #     bonus = {
+# #         merchants = 1                 # 远洋航行开启了全球贸易的新时代
+# #         trade_range_modifier = 0.25   # 船只航行更远更安全
+# #     }
+
+# #     # 理念1：远洋航海术
+# #     oceanic_seamanship = {
+# #         # 掌握了季风与洋流的规律，能够进行远洋航行，将世界连接在了一起
+# #         naval_attrition = -0.25
+# #     }
+# #     # 理念2：探险与殖民
+# #     exploration_colonization = {
+# #         # 远洋航行使得发现与征服新大陆成为可能，开启了全球殖民时代
+# #         range = 0.5
+# #         colonists = 1
+# #         effect = { remove_temporary_colonist = yes }
+# #     }
+# #     # 理念3：港口基建
+# #     port_infrastructure = {
+# #         # 建设大型港口以支持远洋舰队的补给与修整，是远洋霸权的基石
+# #         sailors_recovery_speed = 0.25
+# #     }
+# #     # 理念4：导航技术
+# #     navigation_technology = {
+# #         # 星盘、海图等工具提高了远洋航行的精确度，让探险家们不再畏惧未知
+# #         movement_speed_in_fleet_modifier = 0.1
+# #     }
+# #     # 理念5：远洋贸易
+# #     oceanic_trade = {
+# #         # 开辟了连接亚洲、非洲与美洲的远洋贸易航线，重塑了世界经济格局
+# #         trade_efficiency = 0.1
+# #         placed_merchant_power = 15
+# #     }
+# #     # 理念6：海军学说
+# #     naval_doctrine = {
+# #         # 围绕远洋舰队作战与护航形成的新海军学说，成为海上强国的基础
+# #         global_naval_engagement_modifier = 0.1
+# #     }
+# #     # 理念7：制图学
+# #     cartography = {
+# #         # 精确的地图是帝国扩张的眼睛，让统治者们的雄心有了清晰的版图
+# #         envoy_travel_time = -0.2
+# #     }
+
+# #     ai_will_do = {
+# #         factor = 1
+# #         modifier = {
+# #             factor = 0
+# #             is_colonial_nation = yes
+# #         }
+# #         modifier = {
+# #             factor = 0
+# #             is_tribal = yes
+# #         }
+# #         modifier = {
+# #             factor = 0
+# #             is_subject = yes
+# #         }
+# #         modifier = {
+# #             factor = 2.0
+# #             num_of_ports = 5
+# #         }
+# #         modifier = {
+# #             factor = 2.0
+# #             num_of_ports = 10
+# #         }
+# #     }
+# # }
+
+# #######################################
+# # 6. 金属活字 (Printing Press)
+# #######################################
+# printing_press_ideas = {
+#     category = ADM
+#     trigger = {
+#         has_institution = printing_press
+#     }
+#     bonus = {
+#         free_adm_policy = 1
+#         innovativeness_gain = 0.5     # 思想启蒙与创新加速
+#     }
+
+#     # 理念1：印刷出版
+#     publishing_industry = {
+#         # 印刷术使得书籍大量普及，降低了知识成本，开启了一场信息革命
+#         idea_cost = -0.1
+#     }
+#     # 理念2：教育改革
+#     educational_reform = {
+#         # 书籍的普及推动了识字率的提升，为国家培养了更多有学识的公民
+#         technology_cost = -0.1
+#     }
+#     # 理念3：新闻与舆论
+#     news_and_opinion = {
+#         # 报纸的出现改变了信息传播方式，让公众有了参与公共事务的渠道
+#         stability_cost_modifier = -0.25
+#     }
+#     # 理念4：科学传播
+#     scientific_dissemination = {
+#         # 科学发现通过印刷品迅速传播，加速了知识积累与技术进步的循环
+#         embracement_cost = -0.1
+#     }
+#     # 理念5：官僚行政
+#     bureaucratic_administration = {
+#         # 印刷文书提高了行政效率，使得国家治理更加精细化
+#         governing_capacity_modifier = 0.1
+#     }
+#     # 理念6：文化统一
+#     cultural_unification = {
+#         # 标准化文字与印刷品促进了文化认同，塑造了共同的民族意识
+#         culture_conversion_cost = -0.25
+#     }
+#     # 理念7：宗教改革
+#     religions_reform = {
+#         # 印刷术在宗教改革中发挥了关键作用，打破了教会对《圣经》的垄断
+#         global_heretic_missionary_strength = 0.03
+#         monthly_piety = 0.1
+#         yearly_harmony = 0.5
+#         monthly_fervor_increase = 2
+#         church_power_modifier = 0.5
+#         papal_influence = 1
+#     }
+
+#     ai_will_do = {
+#         factor = 0.8
+#         modifier = {
+#             factor = 1.25
+#             innovativeness = 30
+#         }
+#         modifier = {
+#             factor = 0.5
+#             NOT = { monthly_adm = 8 }
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_diplomat
+#         }
+#     }
+# }
+
+# #######################################
+# # 7. 美洲作物 (New World)
+# #######################################
+# new_world_crops_ideas = {
+#     category = MIL
+#     trigger = {
+#         has_institution = new_world_i
+#     }
+#     bonus = {
+#         land_forcelimit_modifier = 0.33   # 新作物带来了人口增长与活力
+#     }
+
+#     # 理念1：作物交流
+#     crop_exchange = {
+#         # 新旧大陆的作物交流改变了世界饮食结构，丰富了人类的食谱
+#         global_trade_goods_size_modifier = 0.1
+#     }
+#     # 理念2：农业革命
+#     agricultural_revolution = {
+#         # 马铃薯、玉米等高产作物的引入，为旧大陆带来了生产力与人口的飞跃
+#         production_efficiency = 0.25
+#     }
+#     # 理念3：人口增长
+#     population_growth = {
+#         # 充足的食物供应支持了人口扩张，为国家提供了更多劳动力与兵源
+#         manpower_recovery_speed = 0.33
+#         global_manpower_modifier = 0.33
+#     }
+#     # 理念4：新饮食文化
+#     new_dietary_culture = {
+#         # 新作物丰富了人们的餐桌，也带来了新的文化与生活方式
+#         war_exhaustion = -0.05
+#     }
+#     # 理念5：土地开垦
+#     land_reclamation = {
+#         # 适宜新作物的土地得到开发，扩大了国家的耕种面积与粮食产量
+#         development_cost = -0.2
+#     }
+#     # 理念6：生态适应
+#     ecological_adaptation = {
+#         # 学习新环境的农作技术，让人们在原本贫瘠的土地上也能获得丰收
+#         global_allowed_num_of_buildings = 1
+#     }
+#     # 理念7：全球农业
+#     global_agriculture = {
+#         # 农业知识在全球范围内传播，促进了世界范围内的农业发展
+#         global_institution_spread = 0.1
+#     }
+
+#     ai_will_do = {
+#         factor = 5
+#         modifier = {
+#             factor = 1.25
+#             continent = north_america
+#         }
+#         modifier = {
+#             factor = 1.25
+#             continent = south_america
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_capitalist
+#         }
+#         modifier = {
+#             factor = 0.8
+#             NOT = { monthly_adm = 7 }
+#         }
+#     }
+# }
+
+# #######################################
+# # 8. 科学方法 (Renaissance)
+# #######################################
+# scientific_method_ideas = {
+#     category = ADM
+#     trigger = {
+#         has_institution = renaissance
+#     }
+#     bonus = {
+#         all_power_cost = -0.05
+#     }
+
+#     # 理念1：实验方法
+#     experimental_method = {
+#         # 系统性的实验替代了纯粹的思辨，为科学发现提供了可靠的手段
+#         embracement_cost = -0.1
+#         technology_cost = -0.1        # 科学思维推动了社会进步
+#     }
+#     # 理念2：天文学革命
+#     astronomical_revolution = {
+#         # 日心说颠覆了传统宇宙观，开启了人类对世界认知的新纪元
+#         global_institution_spread = 0.1
+#     }
+#     # 理念3：自然哲学
+#     natural_philosophy = {
+#         # 对自然规律的探索成为智识界的中心，推动了各学科的兴起
+#         idea_cost = -0.1
+#     }
+#     # 理念4：医学进步
+#     medical_advancement = {
+#         # 解剖学与外科手术的发展，提升了人类的健康水平与生存率
+#         reinforce_speed = 0.33
+#     }
+#     # 理念5：数学与物理
+#     mathematics_and_physics = {
+#         # 物理学与数学成为科学革命的基石，为技术创新提供了理论支撑
+#         military_tactics = 0.15
+#     }
+#     # 理念6：大学与学院
+#     universities_and_academies = {
+#         # 学术机构成为科学研究的中心，孕育了一代代思想家与科学家
+#         advisor_pool = 1
+#     }
+#     # 理念7：思想启蒙
+#     intellectual_enlightenment = {
+#         # 理性与批判精神深入人心，推动社会向着更加开明与进步的方向发展
+#         innovativeness_gain = 1     # 创新精神成为国家财富
+#         num_accepted_cultures = 1
+#     }
+
+#     ai_will_do = {
+#         factor = 1
+#         modifier = {
+#             factor = 1.25
+#             innovativeness = 40
+#         }
+#         modifier = {
+#             factor = 0.5
+#             NOT = { monthly_adm = 8 }
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_capitalist
+#         }
+#     }
+# }
+
+# #######################################
+# # 9. 金融系统 (Banking)
+# #######################################
+# banking_ideas = {
+#     category = DIP
+#     trigger = {
+#         has_institution = global_trade
+#     }
+#     bonus = {
+#         caravan_power = 1
+#     }
+
+#     # 理念1：银行系统
+#     banking_system = {
+#         # 现代银行为商业与贸易提供资金支持，成为经济活动的润滑剂
+#         trade_efficiency = 0.1
+#     }
+#     # 理念2：汇票与信用
+#     bills_of_exchange = {
+#         # 汇票等金融工具降低了长距离贸易的风险，促进了远洋贸易的繁荣
+#         placed_merchant_power = 10
+#         diplomatic_annexation_cost = -0.2
+#     }
+#     # 理念3：国债市场
+#     government_bonds = {
+#         # 国债为国家提供了稳定的融资渠道，为国家的扩张与建设筹集了资金
+#         interest = -0.5
+#     }
+#     # 理念4：保险业
+#     insurance_industry = {
+#         # 保险降低了商业活动的风险，为商人与船主提供了保障
+#         development_cost = -0.1
+#         production_efficiency = 0.1
+#     }
+#     # 理念5：会计制度
+#     accounting_standards = {
+#         # 复式记账法提高了财务透明度，为现代企业与国家财政管理奠定了基础
+#         build_cost = -0.1
+#         global_allowed_num_of_manufactories = 1
+#     }
+#     # 理念6：中央银行
+#     central_bank = {
+#         # 中央银行稳定了货币价值，控制了通货膨胀，是国家金融体系的基石
+#         inflation_reduction = 0.1
+#     }
+#     # 理念7：资本流动
+#     capital_mobility = {
+#         # 金融系统促进了资本在全球的流动，加速了经济全球化进程
+#         trade_steering = 0.15
+#     }
+
+#     ai_will_do = {
+#         factor = 1
+#         modifier = {
+#             factor = 2
+#             inflation = 5
+#         }
+#         modifier = {
+#             factor = 1.25
+#             personality = ai_capitalist
+#         }
+#         modifier = {
+#             factor = 0.8
+#             NOT = { monthly_dip = 7 }
+#         }
+#     }
+# }
+
+# #######################################
+# # 10. 线列步兵 (Manufactories)
+# #######################################
+# line_infantry_ideas = {
+#     category = MIL
+#     trigger = {
+#         has_institution = manufactories
+#     }
+#     bonus = {
+#         morale_damage_received = -0.1               # 纪律严明的线列步兵是国家的脊梁
+#     }
+
+#     # 理念1：操练与纪律
+#     drill_and_discipline = {
+#         # 严格的操练是线列战术的基础，将农民与平民转变为纪律严明的战士
+#         discipline = 0.05
+#     }
+#     # 理念2：燧发火枪
+#     flintlock_muskets = {
+#         # 燧发枪提升了步兵火力与射速，让线列步兵的齐射更加致命
+#         infantry_fire = 0.1
+#     }
+#     # 理念3：刺刀战术
+#     bayonet_tactics = {
+#         # 刺刀使步兵兼具远程与近战能力，步兵成为战场上的绝对主力
+#         infantry_shock = 0.1
+#     }
+#     # 理念4：标准化装备
+#     standardized_equipment = {
+#         # 统一的口径与装备简化了后勤，使得大规模军队的维持成为可能
+#         reinforce_speed = 0.33
+#     }
+#     # 理念5：线列战术
+#     line_tactics = {
+#         # 线性队列最大化火力输出，用钢铁与纪律铸成了最坚固的防线
+#         infantry_power = 0.1
+#     }
+#     # 理念6：征兵区制度
+#     cantonment_system = {
+#         # 系统化的兵员征募制度，为常备军提供了源源不断的兵源
+#         reinforce_cost_modifier = -0.25
+#     }
+#     # 理念7：职业军官团
+#     professional_officer_corps = {
+#         # 专业的军官保障了军队的指挥效率，将领成为战争的艺术家
+#         military_tactics = 0.25
+#     }
+
+#     ai_will_do = {
+#         factor = 5
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_militarist
+#         }
+#         modifier = {
+#             factor = 1.1
+#             has_global_modifier_value = {
+#                 which = discipline
+#                 value = 0.1
+#             }
+#         }
+#         modifier = {
+#             factor = 1.25
+#             monthly_mil = 7
+#         }
+#         modifier = {
+#             factor = 1.05
+#             is_great_power = yes
+#         }
+#         modifier = {
+#             factor = 1.25
+#             personality = ai_militarist
+#         }
+#         modifier = {
+#             factor = 1.5
+#             OR = {
+#                 num_of_artillery = 30
+#                 num_of_galley = 50
+#                 num_of_heavy_ship = 20
+#             }
+#         }
+#         modifier = {
+#             factor = 1.1
+#             national_focus = MIL
+#         }
+#         modifier = {
+#             factor = 1.15
+#             OR = {
+#                 has_idea_group = economic_ideas
+#                 has_idea_group = innovativeness_ideas
+#                 has_idea_group = infrastructure_ideas
+#             }
+#         }
+#         modifier = {
+#             factor = 1.25
+#             is_march = yes
+#         }
+#     }
+# }
+
+# #######################################
+# # 11. 经典力学 (Jingdian Lixue)
+# #######################################
+# classical_mechanics_ideas = {
+#     category = MIL
+#     trigger = {
+#         has_institution = jingdian_lixue
+#     }
+#     bonus = {
+#         morale_damage = 0.1
+#     }
+
+#     # 理念1：运动定律
+#     laws_of_motion = {
+#         # 牛顿三大定律确立了物理学的基础，让宇宙的运转变得可以被精确计算
+#         siege_ability = 0.2
+#     }
+#     # 理念2：微积分
+#     calculus = {
+#         # 微积分成为研究自然现象、计算变化率的通用工具，是科学革命的标志性成就
+#         idea_cost = -0.1            # 精确的科学语言改变了思考方式
+#     }
+#     # 理念3：天文观测
+#     astronomical_observations = {
+#         # 精确的天文观测为天体力学提供了数据支持，验证了新的物理理论
+#         innovativeness_gain = 0.25
+#     }
+#     # 理念4：工程学
+#     engineering = {
+#         # 力学原理被广泛应用于桥梁、建筑与机械设计，创造出前所未有的工程奇迹
+#         build_time = -0.1
+#         defensiveness = 0.33
+#     }
+#     # 理念5：弹道学
+#     ballistics = {
+#         # 对炮弹轨迹的精确计算，大幅提升了炮兵射击的精度与杀伤力
+#         artillery_power = 0.1
+#     }
+#     # 理念6：科学方法论
+#     scientific_methodology = {
+#         # 系统化的实验与验证成为知识生产的标准模式，推动了各学科的快速发展
+#         institution_spread_from_true_faith = 0.25
+#         hostile_attrition = 1
+#     }
+#     # 理念7：机械哲学
+#     mechanical_philosophy = {
+#         # 将宇宙视为一部精密的机器，这种思想影响了从物理学到社会科学的各个领域
+#         development_cost = -0.1
+#     }
+
+#     ai_will_do = {
+#         factor = 0.8
+#         modifier = {
+#             factor = 1.25
+#             innovativeness = 50
+#         }
+#         modifier = {
+#             factor = 0.5
+#             NOT = { monthly_adm = 8 }
+#         }
+#         modifier = {
+#             factor = 1.1
+#             personality = ai_capitalist
+#         }
+#     }
+# }
+
+# #######################################
+# # 12. 工业革命 (Enlightenment)
+# #######################################
+# industrial_revolution_ideas = {
+#     category = ADM
+#     trigger = {
+#         has_institution = enlightenment
+#     }
+#     bonus = {
+#         province_warscore_cost = -0.2     # 机械化生产大幅提升了产能
+#     }
+
+#     # 理念1：机械化生产
+#     mechanized_production = {
+#         # 机器开始取代手工劳动，生产力实现了前所未有的飞跃
+#         global_trade_goods_size_modifier = 0.2 # 规模化生产降低了商品成本
+#     }
+#     # 理念2：工厂制度
+#     factory_system = {
+#         # 集中化生产模式的兴起，将工人与机器组织在一起，催生了现代工业
+#         development_cost = -0.1
+#     }
+#     # 理念3：蒸汽动力
+#     steam_power = {
+#         # 蒸汽机为工业提供了前所未有的动力，将人类从自然力的束缚中解放出来
+#         build_time = -0.1
+#         build_cost = -0.1
+#     }
+#     # 理念4：城市化
+#     urbanization = {
+#         # 人口向工业中心聚集，形成了庞大的城市，改变了社会的面貌
+#         production_efficiency = 0.2
+#     }
+#     # 理念5：纺织业革命
+#     textile_revolution = {
+#         # 纺织业是工业革命的先导，动力织布机与珍妮机的应用，重塑了制造业
+#         trade_efficiency = 0.1
+#     }
+#     # 理念6：交通革新
+#     transport_innovation = {
+#         # 运河与铁路的建设改善了物流，加速了原材料与商品的流通
+#         movement_speed = 0.1
+#     }
+#     # 理念7：资本集中
+#     capital_concentration = {
+#         # 资本在工业家手中迅速集中，推动了大规模投资与工业扩张
+#         global_trade_power = 0.5
+#     }
+
+#     ai_will_do = {
+#         factor = 0.8
+#         modifier = {
+#             factor = 1.25
+#             personality = ai_capitalist
+#         }
+#         modifier = {
+#             factor = 0.8
+#             NOT = { monthly_adm = 8 }
+#         }
+#         modifier = {
+#             factor = 1.15
+#             has_idea_group = trade_ideas
+#         }
+#     }
+# }
+
+# #######################################
+# # 13. 交通革命 (Industrialization)
+# #######################################
+# transport_revolution_ideas = {
+#     category = DIP
+#     trigger = {
+#         has_institution = industrialization
+#     }
+#     bonus = {
+#         global_trade_power = 1
+#     }
+
+#     # 理念1：铁路网络
+#     railway_network = {
+#         # 铁路彻底改变了陆路运输，缩短了时空距离，塑造了新的经济版图
+#         movement_speed = 0.1
+#     }
+#     # 理念2：蒸汽轮船
+#     steamships = {
+#         # 蒸汽船使远洋运输不再依赖风向，让全球海洋成为联通的坦途
+#         ship_durability = 1
+#     }
+#     # 理念3：运河系统
+#     canal_system = {
+#         # 运河连接了内陆水系，降低了运输成本，促进了内陆地区的开发
+#         development_cost = -0.1
+#     }
+#     # 理念4：标准时间
+#     standard_time = {
+#         # 运输需求催生了精确的时间制度，协调着整个社会的运转节奏
+#         trade_efficiency = 0.1
+#         production_efficiency = 0.2
+#     }
+#     # 理念5：物流学
+#     logistics_science = {
+#         # 科学的物流管理成为军事与经济的关键，是现代国家高效运转的保障
+#         movement_speed = 0.1
+#     }
+#     # 理念6：全球通信
+#     global_communication = {
+#         # 电报与邮轮加速了信息流通，世界前所未有地紧密联系起来
+#         diplomats = 1
+#         trade_range_modifier = 1       # 交通网络使世界紧密相连
+#     }
+#     # 理念7：边疆开发
+#     frontier_development = {
+#         # 交通网络将边疆与中心紧密相连，结束了地理上的隔绝，实现了真正的统一
+#         governing_capacity_modifier = 0.5
+#     }
+
+#     ai_will_do = {
+#         factor = 0.7
+#         modifier = {
+#             factor = 1.25
+#             personality = ai_capitalist
+#         }
+#         modifier = {
+#             factor = 0.8
+#             NOT = { monthly_dip = 7 }
+#         }
+#         modifier = {
+#             factor = 1.15
+#             has_idea_group = economic_ideas
+#         }
+#     }
+# }

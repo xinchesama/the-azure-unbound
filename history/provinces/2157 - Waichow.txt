@@ -1,0 +1,16 @@
+﻿#2157 - Waichow
+owner = MNG
+controller = MNG
+culture = hakka
+religion = mahayana
+trade_goods = naval_supplies
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Waichow"
+add_core = MNG
+hre = no

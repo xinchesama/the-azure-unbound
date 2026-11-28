@@ -1,0 +1,15 @@
+﻿#2193 - Govi
+add_core = OIR
+owner = OIR
+controller = OIR
+culture = khalkha
+religion = tengri_pagan_reformed
+trade_goods = livestock
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Sainshand"
+hre = no

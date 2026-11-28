@@ -1,0 +1,9 @@
+government = tribal 
+add_government_reform = jiangjun_fu
+primary_culture = kirgiz
+government_rank = 1
+religion = mingjiao
+technology_group = nomad_group
+capital = 715
+religious_school = kongzi_school
+add_accepted_culture = uyghur

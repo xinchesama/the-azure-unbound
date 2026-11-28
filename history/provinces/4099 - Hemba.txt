@@ -1,0 +1,14 @@
+﻿#4099 - Hemba
+owner = LUB
+controller = LUB
+culture = luba
+religion = shamanism
+trade_goods = iron
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Hemba"
+add_core = LUB
+hre = no

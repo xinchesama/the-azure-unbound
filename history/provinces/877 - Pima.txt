@@ -1,0 +1,14 @@
+﻿#877 - Pima
+owner = PIM
+controller = PIM
+culture = piman
+religion = totemism
+trade_goods = salt
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Pima"
+add_core = PIM
+hre = no

@@ -1,0 +1,197 @@
+namespace = NE_china_zhili_power
+# Refactored from 817-line MTTH=1 polling event into zero-MTTH is_triggered_only
+# event with top-down else_if and no-op guard per estate.
+
+country_event = {
+	id = NE_china_zhili_power.100
+	title = NE_china_zhili_power.100.t
+	desc = NE_china_zhili_power.100.desc
+	picture = IMPALED_SOLDIERS_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_government_mechanic = china_zhili_mechanics
+	}
+
+	option = {
+		name = NE_china_zhili_power.100.a
+		if = {
+			limit = { num_of_estate_privileges = { estate = estate_church value = 7 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_church_7 } }
+				NE_clear_estate_church = yes
+				add_country_modifier = { name = NE_estate_church_7 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_church value = 6 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_church_6 } }
+				NE_clear_estate_church = yes
+				add_country_modifier = { name = NE_estate_church_6 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_church value = 5 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_church_5 } }
+				NE_clear_estate_church = yes
+				add_country_modifier = { name = NE_estate_church_5 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_church value = 4 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_church_4 } }
+				NE_clear_estate_church = yes
+				add_country_modifier = { name = NE_estate_church_4 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_church value = 3 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_church_3 } }
+				NE_clear_estate_church = yes
+				add_country_modifier = { name = NE_estate_church_3 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_church value = 2 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_church_2 } }
+				NE_clear_estate_church = yes
+				add_country_modifier = { name = NE_estate_church_2 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_church value = 1 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_church_1 } }
+				NE_clear_estate_church = yes
+				add_country_modifier = { name = NE_estate_church_1 duration = -1 }
+			}
+		}
+		else = {
+			NE_clear_estate_church = yes
+		}
+		if = {
+			limit = { num_of_estate_privileges = { estate = estate_nobles value = 7 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_nobles_7 } }
+				NE_clear_estate_nobles = yes
+				add_country_modifier = { name = NE_estate_nobles_7 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_nobles value = 6 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_nobles_6 } }
+				NE_clear_estate_nobles = yes
+				add_country_modifier = { name = NE_estate_nobles_6 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_nobles value = 5 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_nobles_5 } }
+				NE_clear_estate_nobles = yes
+				add_country_modifier = { name = NE_estate_nobles_5 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_nobles value = 4 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_nobles_4 } }
+				NE_clear_estate_nobles = yes
+				add_country_modifier = { name = NE_estate_nobles_4 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_nobles value = 3 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_nobles_3 } }
+				NE_clear_estate_nobles = yes
+				add_country_modifier = { name = NE_estate_nobles_3 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_nobles value = 2 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_nobles_2 } }
+				NE_clear_estate_nobles = yes
+				add_country_modifier = { name = NE_estate_nobles_2 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_nobles value = 1 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_nobles_1 } }
+				NE_clear_estate_nobles = yes
+				add_country_modifier = { name = NE_estate_nobles_1 duration = -1 }
+			}
+		}
+		else = {
+			NE_clear_estate_nobles = yes
+		}
+		if = {
+			limit = { num_of_estate_privileges = { estate = estate_burghers value = 7 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_burghers_7 } }
+				NE_clear_estate_burghers = yes
+				add_country_modifier = { name = NE_estate_burghers_7 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_burghers value = 6 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_burghers_6 } }
+				NE_clear_estate_burghers = yes
+				add_country_modifier = { name = NE_estate_burghers_6 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_burghers value = 5 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_burghers_5 } }
+				NE_clear_estate_burghers = yes
+				add_country_modifier = { name = NE_estate_burghers_5 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_burghers value = 4 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_burghers_4 } }
+				NE_clear_estate_burghers = yes
+				add_country_modifier = { name = NE_estate_burghers_4 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_burghers value = 3 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_burghers_3 } }
+				NE_clear_estate_burghers = yes
+				add_country_modifier = { name = NE_estate_burghers_3 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_burghers value = 2 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_burghers_2 } }
+				NE_clear_estate_burghers = yes
+				add_country_modifier = { name = NE_estate_burghers_2 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { num_of_estate_privileges = { estate = estate_burghers value = 1 } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_estate_burghers_1 } }
+				NE_clear_estate_burghers = yes
+				add_country_modifier = { name = NE_estate_burghers_1 duration = -1 }
+			}
+		}
+		else = {
+			NE_clear_estate_burghers = yes
+		}
+	}
+}

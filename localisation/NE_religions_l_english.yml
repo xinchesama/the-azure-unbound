@@ -1,0 +1,644 @@
+﻿l_english:
+
+ 
+ confucianism:0 "儒学"
+ confucianism_religion_desc:1 "儒学亦称儒家学说着重于修身治国平天下，起源于东周春秋时期，自汉朝汉武帝时期起，成为中国社会的正统思想。从孔子算起，绵延至今已有两千五百余年的历史。"
+
+ kongzi_school:0 "孔学"
+ kongzi_school_desc:0 "孔子，创儒学，有教无类,修《诗》《书》，订《礼》《乐》，序《周易》，作《春秋》。泽被后世，影响中华文明至今，至圣先师。"
+ zhuzi_school:0 "理学"
+ zhuzi_school_desc:0 "朱熹，南宋理学家，集理学大成，创立程朱理学，著《四书章句集注》，定儒学经典，影响深远，理学宗师。"
+ yangming_school:0 "心学"
+ yangming_school_desc:0 "王阳明，集心学大成，知行合一，致良知，强调内心修养与实践结合，著《传习录》《大学问》，影响深远，心学宗师。"
+ guru_school:0 "古学"
+ guru_school_desc:0 "古学是儒家思想的早期形式的近代化革命产物，或者说，中华、乃至东亚文明的另一种可能性。古学提出“古今通变”之说，主张将百家与基督教世界的变革相结合，强调变革之重要性，想要找到儒家文化通向强盛之道路。"
+ laozi_school:0 "道学"
+ laozi_school_desc:0 "老子道学是儒家思想的早期形式的近代化革命产物，或者说，中华、乃至东亚文明的另一种可能性。道学提出“古今通变”之说，主张将儒家思想与道家思想相融合，强调自由市场重要性，想要找到加快资产积累的新道路。"
+ shixue_school:0 "实学"
+ shixue_school_desc:0 "实学是王夫之、顾炎武、黄宗羲在明末社会激烈变革之际，提出的人本主义，反对君主专制，强调学以致用，倡导工商皆本与授民以田，后经刘钰刘守常扩展为经世致用与生存空间，鼓吹要对外扩张以缓解人口危机。想要找到中华文明解决内部问题的方法。"
+ faru_school:0 "法学"
+ faru_school_desc:0 "董仲舒在汉武帝元光元年提出的由天人感应、大一统和独尊儒术罢黜百家组成的主张，将神权、君权、父权、夫权融合一起形成的儒家派系，后世评为儒皮法骨。后经明末外族思想家浑台极反思明末危机发展出的以权谋为本，以民心为要，强调实用主义，不拘泥于道德规范，认为君主应随时应变，因时制宜，方能长治久安。这一浑台极基于董仲舒理论发展出的新思想便被称为法学"
+ yeru_school:0 "耶学"
+ yeru_school_desc:0 "耶学是儒家思想与基督教文明交融的近代化革新学派，亦可视作中华文明乃至东亚文明转型的一种探索。该学派主张‘天儒会通’，强调以仁爱为本、融合上帝启示与儒家伦理，倡导平等博爱与社会公义，试图为传统儒学注入普世精神与现代化活力。"
+ huiru_school:0 "回学"
+ huiru_school_desc:0 "回学是儒家文化与伊斯兰文明深度对话的产物，代表了一种文明互鉴的独特路径。其核心在于‘以儒诠经’，将伊斯兰教义与儒家仁德、忠孝观念相融合，强调天人之际的和谐与社群共治，试图构建兼具东方伦理与一神信仰的文明新范式。"
+ shiru_school:0 "释学"
+ shiru_school_desc:0 "释学是儒家心性之学与佛家禅慧思想结合的革新学派，堪称中华文明精神融合的另一种实践。该学派倡‘儒释共贯’，注重心性修养与出世智慧的平衡，主张以禅悟补益格物，以慈悲扩充仁德，寻求在世俗伦理中安顿超越性精神，为儒学开辟内在超越之路。"
+ 
+ kongzi_scholar_modifier:0 "孔学学者"
+ zhuzi_scholar_modifier:0 "理学学者"
+ yangming_scholar_modifier:0 "心学学者"
+ guru_scholar_modifier:0 "古学学者"
+ laozi_scholar_modifier:0 "道学学者"
+ shixue_scholar_modifier:0 "实学学者"
+ faru_scholar_modifier:0 "法学学者"
+ yeru_scholar_modifier:0 "耶学学者"
+ huiru_scholar_modifier:0 "回学学者"
+ shiru_scholar_modifier:0 "释学学者"
+ jingru_scholar_modifier:0 "经学学者"
+ desc_kongzi_scholar_modifier:0 "我们当前款儒学学者再开鹅湖之会。"
+ desc_zhuzi_scholar_modifier:0 "我们当前款理学学者再开鹅湖之会。"
+ desc_yangming_scholar_modifier:0 "我们当前款心学学者再开鹅湖之会。"
+ desc_guru_scholar_modifier:0 "我们当前款古学学者再开鹅湖之会。"
+ desc_laozi_scholar_modifier:0 "我们当前款道学学者再开鹅湖之会。"
+ desc_shixue_scholar_modifier:0 "我们当前款实学学者再开鹅湖之会。"
+ desc_faru_scholar_modifier:0 "我们当前款法学学者再开鹅湖之会。"
+ desc_yeru_scholar_modifier:0 "我们当前款耶学学者再开鹅湖之会。"
+ desc_huiru_scholar_modifier:0 "我们当前款回学学者再开鹅湖之会。"
+ desc_shiru_scholar_modifier:0 "我们当前款释学学者再开鹅湖之会。"
+ desc_jingru_scholar_modifier:0 "我们当前款经学学者再开鹅湖之会。"
+
+ eastern_school_events.20.t:0 "[Root.GetName]的儒学学派"
+ eastern_school_events.20.d:0 "前朝的灾难给了我们很多启示。虽然对意识如何指导社会实践有许多疑惑，但我们的统治者应该遵循其中一个具体的指导原则。"
+ eastern_school_events.20.a:0 "好的。"
+ eastern_school_events.20.b:0 "让我们遵循孔子的教诲。"
+ eastern_school_events.20.c:0 "朱子的理学才是正道。"
+ eastern_school_events.20.dd:0 "阳明先生的心学彰显了正道。"
+ eastern_school_events.20.e:0 "古儒学派最有说服力。"
+ eastern_school_events.20.f:0 "老子的道法，解释了宇宙。"
+ eastern_school_events.20.g:0 "实学是国家的未来。"
+ eastern_school_events.20.h:0 "法儒的理念才能让国家真正强大。"
+
+ 
+ icon_kongzi:0 "孔丘"
+ icon_kongzi_desc:0 "孔丘，字仲尼，尊称孔子，是儒家学派的创始人，被尊为「至圣先师」。他的“仁”与“礼”成为国家施政和个人自我修养的重要准则；“有教无类”的平民教育思想使华夏文明得以无限传承；对古代文献的系统整理，不仅寄予了自己的理想，更使得华夏民族精神具有了深广的内涵。"
+ icon_mengzi:0 "孟轲"
+ icon_mengzi_desc:0 "孟轲，字子舆，尊称孟子，是孔子思想的继承人，被尊为「亚圣」与孔子并称“孔孟”，在儒家中地位仅次于孔子。孟子的“民本”思想学说对唐宋之后的中国产生了深刻且巨大的影响，其中许多命题的哲学思辨以及伦理启示，至今仍潜移默化影响着中国乃至整个东亚。"
+ icon_xunzi:0 "荀况"
+ icon_xunzi_desc:0 "荀况，字卿，尊称荀子，是儒家学派的代表人物，先秦时代百家争鸣的集大成者，是汉代儒法合流的思想源头之一。荀子对重新整理儒家典籍有着相当显著的贡献，反对孟子的性善论，首倡性恶论。认为人的道德品质是后天形成的，是环境影响和教育的结果，因此更加注重后天教育的重要性。其言“天行有常”，不信鬼神，提出了“制天命而用之”和“人定胜天”的命题，是一位杰出的唯物主义思想家。"
+ icon_dongzhonshu:0 "董仲舒"
+ icon_dongzhonshu_desc:0 "董仲舒，西汉广川人，是儒学成为国家意识形态的关键奠基人，被尊为「儒家功勋」。其「罢黜百家，独尊儒术」之策为汉武帝所采纳，从此确立了儒学在之后两千年中国社会中的正统地位。他融合阴阳五行学说，构建了「天人感应」的宏大体系，既为中央集权的「大一统」提供了哲学依据，亦以「灾异谴告」说来约束君权。其「三纲五常」的伦理观念，深刻塑造了中国传统社会的秩序结构与道德规范。"
+ icon_zhuxi:0 "朱熹"
+ icon_zhuxi_desc:0 "朱熹，字元晦，世称晦庵先生，是宋明理学的集大成者，后世尊称「朱子」。其思想“存天理，灭人欲”：强调道德规范对欲望的约束。朱熹是唯一非孔子亲传弟子而享祀孔庙的人，位列大成殿十二哲者。其思想对元、明、清三朝影响很大，成为三朝官方哲学，影响了整个东亚儒家文化圈。"
+ icon_wangshouren:0 "王守仁"
+ icon_wangshouren_desc:0 "王守仁，字伯安，号阳明，继承并发展了陆九渊思想，是明代心学的集大成者。其学以“心”为宗，他以“心”为宇宙本体，提出“心即理”的命题，断言“心外无物，心外无事，心外无理”。倡言“知行合一”说，后专主“致良知”说，认为“良知”即“天理”，强调从内心去体察天理。其“立德”、“立功”、“立言”，皆居绝顶，是明朝第一流人物。" 
+
+ icon_tang:0 "唐太宗像"
+ desc_icon_tang:1 "按兵不动，待彼气衰，阵久卒饥，必将自退，退而击之，何往不克！"
+ icon_song:0 "宋太祖像"
+ desc_icon_song:1 "政通人和，百废具兴。乃重修岳阳楼，增其旧制，刻唐贤今人诗赋于其上。"
+ icon_ming:0 "明太祖像"
+ desc_icon_ming:1 "设立六部，分工明确，政令畅通。体察民情，励精图治，百姓安居乐业"
+ icon_yuan:0 "元太祖像"
+ desc_icon_yuan:1 "元之疆域，东极大海，西尽流沙，南越五岭，北逾阴山，幅员万里，四海宾服。"
+ icon_ri:0 "今圣像"
+ desc_icon_ri:1 "臣闻天命所归，圣德昭彰。陛下登基以来，励精图治，四海承平，百姓安居乐业。陛下仁德广被，恩泽四方，天下臣民无不感恩戴德。《尚书》云：德惟善政，政在养民。"
+
+ jingxue:0 "经学"
+ jing_xue_religion_desc:0 "经学兴起于明末，其思想核心是“实事求是”、“无证不信”，旨在去伪存真、正本清源、摒弃脱离实际，主张以史为鉴，呼吁不依赖前人的注疏，而应独立思考，回归经典本义。"
+
+ orthodox_tradition_cooldown_tt:0 "[Root.NE_tradition_cooldown_text]之后需等待5年才可进行下一次[Root.NE_tradition_cooldown_text]"
+
+ NE_tradition_cooldown_1:0 "§Y拥抱传统§!、§Y接纳革新§!或§Y特许多元§!"
+ NE_tradition_cooldown_2:0 "§Y重申正统§!"
+
+ gain_1_tradition_tt:0 "§Y正统指数§! §G+1§!"
+ lose_1_tradition_tt:0 "§Y正统指数§! §R-1§!"
+ gain_1_innovation_tt:0 "§Y前进指数§! §G+1§!"
+ lose_1_innovation_tt:0 "§Y前进指数§! §R-1§!"
+
+
+ NE_orthodox_tradition_1:0 "难承正统（§Y正统指数§!: §R1§!)"
+ NE_orthodox_tradition_2:0 "各有千秋（§Y正统指数§!: §R2§!)"
+ NE_orthodox_tradition_3:0 "实乃正统（§Y正统指数§!: 3)"
+ NE_orthodox_tradition_4:0 "正统独尊（§Y正统指数§!: §G4§!)"
+ NE_orthodox_tradition_5:0 "吾即正统（§Y正统指数§!: §G5§!)"
+
+ NE_innovation_diverse_1:0 "因循守旧（§Y前进指数§!: §R1§!)"
+ NE_innovation_diverse_2:0 "古典至理（§Y前进指数§!: §R2§!)"
+ NE_innovation_diverse_3:0 "明是求理（§Y前进指数§!: 3)"
+ NE_innovation_diverse_4:0 "革新求变（§Y前进指数§!: §G4§!)"
+ NE_innovation_diverse_5:0 "全面开放（§Y前进指数§!: §G5§!)"
+
+
+ orthodox_tradition_cooldown:0 "保守生活方式"
+ innovation_diverse_cooldown:0 "向文明学习"
+
+
+ NE_innovation_diverse_province:0 "保证当地习俗"
+
+ orthodox_institution:0 "所有自治度低于50的省份增加未接纳思潮的进程33%"
+ orthodox_province_modifier:0 "所有异教异文化的省份获得修正：保证当地习俗 持续10年"
+
+
+ orthodox_tradition_tt:0 "[Root.NE_tradition_text]"
+
+ NE_tradition_1:0 "§Y拥抱传统§!\n未成为信仰守护者必须§Y拥抱传统§!成为信仰守护者之后才可§Y重申正统§!\n每次§Y拥抱传统§!都会使§Y正统指数§! §G+1§!并使§Y前进指数§! §R-1§!\n当前§Y正统指数§!：[Root.numdertradition.GetValue]\n获得效果：\n[Root.NE_orthodox_modifiers_tradition_text]"
+ NE_tradition_2:0 "§Y重申正统§!\n成为信仰守护者之后可以§Y重申正统§!\n每次§Y重申正统§!都会使§Y正统指数§! §G+1§!并使§Y前进指数§! §R-1§!\n当前§Y正统指数§!： [Root.numdertradition.GetValue]\n获得效果：\n[Root.NE_orthodox_modifiers_tradition_text]"
+
+ innovation_diverse_tt:0 "[Root.NE_innovation_text]"
+
+ NE_innovation_1:0 "§Y接纳革新§!\n§Y接纳革新§!5年内可以进行§Y特许多元§!，5年后必须重新§Y接纳革新§!才可§Y特许多元§!\n每次§Y接纳革新§!都会使§Y前进指数§! §G+1§!并使§Y正统指数§! §R-1§!\n当前§Y前进指数§!：[Root.numderinnovation.GetValue]\n获得效果：\n[Root.NE_orthodox_modifiers_innovation_text]"
+
+ NE_innovation_2:0 "§Y特许多元§!\n§Y特许多元§!5年内可以再次§Y特许多元§!，但是5年后必须§Y接纳革新§!才可§Y特许多元§!\n每次§Y特许多元§!都会使§Y前进指数§! §G+1§!并使§Y正统指数§! §R-1§!\n当前§Y前进指数§!：[Root.numderinnovation.GetValue]\n获得效果：\n[Root.NE_orthodox_modifiers_innovation_text]"
+
+ NE_orthodox_modifiers_tradition_1:0 "「难承正统（§Y正统指数§!: §R1§!)」\n接纳思潮花费: §G-15%§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「难承正统（§Y正统指数§!: §R1§!)」\n接纳思潮花费: §G-15%§!\n「各有千秋（§Y正统指数§!: §R2§!)」\n异端容忍度: §G+1.00§!\n「实乃正统（§Y正统指数§!: 3)」\n年度圣人威仪: §G+1§!\n「正统独尊（§Y正统指数§!: §G4§!)」\n发展成本: §G-10%§!\n「吾即正统（§Y正统指数§!: §G5§!)」\n正统信仰容忍度: §G+1.00§!"
+ NE_orthodox_modifiers_tradition_2:0 "「各有千秋（§Y正统指数§!: §R2§!)」\n异端容忍度: §G+1.00§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「难承正统（§Y正统指数§!: §R1§!)」\n接纳思潮花费: §G-15%§!\n「各有千秋（§Y正统指数§!: §R2§!)」\n异端容忍度: §G+1.00§!\n「实乃正统（§Y正统指数§!: 3)」\n年度圣人威仪: §G+1§!\n「正统独尊（§Y正统指数§!: §G4§!)」\n发展成本: §G-10%§!\n「吾即正统（§Y正统指数§!: §G5§!)」\n正统信仰容忍度: §G+1.00§!"
+ NE_orthodox_modifiers_tradition_3:0 "「实乃正统（§Y正统指数§!: 3)」\n年度圣人威仪: §G+1§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「难承正统（§Y正统指数§!: §R1§!)」\n接纳思潮花费: §G-15%§!\n「各有千秋（§Y正统指数§!: §R2§!)」\n异端容忍度: §G+1.00§!\n「实乃正统（§Y正统指数§!: 3)」\n年度圣人威仪: §G+1§!\n「正统独尊（§Y正统指数§!: §G4§!)」\n发展成本: §G-10%§!\n「吾即正统（§Y正统指数§!: §G5§!)」\n正统信仰容忍度: §G+1.00§!"
+ NE_orthodox_modifiers_tradition_4:0 "「正统独尊（§Y正统指数§!: §G4§!)」\n发展成本: §G-10%§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「难承正统（§Y正统指数§!: §R1§!)」\n接纳思潮花费: §G-15%§!\n「各有千秋（§Y正统指数§!: §R2§!)」\n异端容忍度: §G+1.00§!\n「实乃正统（§Y正统指数§!: 3)」\n年度圣人威仪: §G+1§!\n「正统独尊（§Y正统指数§!: §G4§!)」\n发展成本: §G-10%§!\n「吾即正统（§Y正统指数§!: §G5§!)」\n正统信仰容忍度: §G+1.00§!"
+ NE_orthodox_modifiers_tradition_5:0 "「吾即正统（§Y正统指数§!: §G5§!)」\n正统信仰容忍度: §G+1.00§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「难承正统（§Y正统指数§!: §R1§!)」\n接纳思潮花费: §G-15%§!\n「各有千秋（§Y正统指数§!: §R2§!)」\n异端容忍度: §G+1.00§!\n「实乃正统（§Y正统指数§!: 3)」\n年度圣人威仪: §G+1§!\n「正统独尊（§Y正统指数§!: §G4§!)」\n发展成本: §G-10%§!\n「吾即正统（§Y正统指数§!: §G5§!)」\n正统信仰容忍度: §G+1.00§!"
+
+ NE_orthodox_modifiers_innovation_1:0 "「因循守旧（§Y前进指数§!: §R1§!)」\n治理成本: §G-10%§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「因循守旧（§Y前进指数§!: §R1§!)」\n治理成本: §G-10%§!\n「古典至理（§Y前进指数§!: §R2§!)」\n全国叛乱度: §G-2.00§!\n「明是求理（§Y前进指数§!: 3)」\n理念花费: §G-10%§!\n「革新求变（§Y前进指数§!: §G4§!)」\n分离主义年数: §G-10§!\n「全面开放（§Y前进指数§!: §G5§!)」\n科技花费: §G-10%§!"
+ NE_orthodox_modifiers_innovation_2:0 "「古典至理（§Y前进指数§!: §R2§!)」\n全国叛乱度: §G-2.00§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「因循守旧（§Y前进指数§!: §R1§!)」\n治理成本: §G-10%§!\n「古典至理（§Y前进指数§!: §R2§!)」\n全国叛乱度: §G-2.00§!\n「明是求理（§Y前进指数§!: 3)」\n理念花费: §G-10%§!\n「革新求变（§Y前进指数§!: §G4§!)」\n分离主义年数: §G-10§!\n「全面开放（§Y前进指数§!: §G5§!)」\n科技花费: §G-10%§!"
+ NE_orthodox_modifiers_innovation_3:0 "「明是求理（§Y前进指数§!: 3)」\n理念花费: §G-10%§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「因循守旧（§Y前进指数§!: §R1§!)」\n治理成本: §G-10%§!\n「古典至理（§Y前进指数§!: §R2§!)」\n全国叛乱度: §G-2.00§!\n「明是求理（§Y前进指数§!: 3)」\n理念花费: §G-10%§!\n「革新求变（§Y前进指数§!: §G4§!)」\n分离主义年数: §G-10§!\n「全面开放（§Y前进指数§!: §G5§!)」\n科技花费: §G-10%§!"
+ NE_orthodox_modifiers_innovation_4:0 "「革新求变（§Y前进指数§!: §G4§!)」\n分离主义年数: §G-10§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「因循守旧（§Y前进指数§!: §R1§!)」\n治理成本: §G-10%§!\n「古典至理（§Y前进指数§!: §R2§!)」\n全国叛乱度: §G-2.00§!\n「明是求理（§Y前进指数§!: 3)」\n理念花费: §G-10%§!\n「革新求变（§Y前进指数§!: §G4§!)」\n分离主义年数: §G-10§!\n「全面开放（§Y前进指数§!: §G5§!)」\n科技花费: §G-10%§!"
+ NE_orthodox_modifiers_innovation_5:0 "「全面开放（§Y前进指数§!: §G5§!)」\n科技花费: §G-10%§!\n---------------\n当我们的正统指数变化时我们会获得如下效果：\n「因循守旧（§Y前进指数§!: §R1§!)」\n治理成本: §G-10%§!\n「古典至理（§Y前进指数§!: §R2§!)」\n全国叛乱度: §G-2.00§!\n「明是求理（§Y前进指数§!: 3)」\n理念花费: §G-10%§!\n「革新求变（§Y前进指数§!: §G4§!)」\n分离主义年数: §G-10§!\n「全面开放（§Y前进指数§!: §G5§!)」\n科技花费: §G-10%§!"
+
+
+ taoism:0 "道教"
+ taoism_religion_desc:0 "道教是中国本土宗教，以“道”为最高信仰。道教在中国古代鬼神崇拜观念上，以黄、老道家思想为理论根据，承袭战国以来的神仙方术衍化形成。道教为多神崇拜，尊奉的神仙是将道教对“道”之信仰人格化体现。\n在游戏中，道教散落地分布在华夏大地的众多名山间，但总体而言，华南地区要比华北地区传播得更加广泛。道教的最终目的是通过修行得道成仙，形神俱妙，与道合真。"
+ _short:0 "道场"
+
+ taoism_wine.tt:0 "由于道教徒的戒律，设立这一道场，会使地区内的§Y酒类§!变为随机的另一种产品。同时还会使地区内被接受文化的宗教转化为道教，已为道教的省份额外增加一点基础税收"
+ taoism_fish.tt:0 "由于道教徒的戒律，设立这一道场，会使地区内的§Y鱼类§!变为随机的另一种产品。同时还会使地区内被接受文化的宗教转化为道教，已为道教的省份额外增加一点基础生产"
+ taoism_spices.tt:0 "由于道教徒的戒律，设立这一道场，会使地区内的§Y香料§!变为随机的另一种产品。同时还会使地区内被接受文化的省份的宗教转化为道教，已为道教的省份额外增加一点基础人力"
+ CE_order_adm_points.tt:0 "将获得§Y直属州中所有的省份§!的§G基础税收相等§!£icon_tax_base£的£adm£点数"
+ CE_order_dip_points.tt:0 "将获得§Y直属州中所有的省份§!的§G基础生产相等§!£production_icon£的£dip£点数"
+ CE_order_mil_points.tt:0 "将获得§Y直属州中所有的省份§!的§G基础人力相等§!£icon_manpower£的£mil£点数"
+ CE_order_lost_adm_power.tt:0 "将损失§Y直属州中所有的省份§!的§R基础税收相等§!£icon_tax_base£的£adm£点数"
+ CE_order_lost_dip_power.tt:0 "将损失§Y直属州中所有的省份§!的§R基础生产相等§!£production_icon£的£dip£点数"
+ CE_order_lost_mil_power.tt:0 "将损失§Y直属州中所有的省份§!的§R基础人力相等§!£icon_manpower£的£mil£点数"
+
+ CE_taoism_danding:0 "丹鼎派道场"
+ CE_taoism_danding_desc:0 "丹鼎派又称“金丹道教”，丹鼎派是道教中以炼金丹求仙为主的各道派的通称。丹鼎派分外丹与内丹、外丹，指用炉鼎烧炼铅汞等矿石药物，以配制可服食的长生不死的金丹，盛行于隋唐前；内丹，大体上指把人的身体当成“炉鼎”以自身的精、气为药物，用神去烧炼，为神气相交结成之物，宋元以后取代外丹，流行至今。"
+ CE_taoism_zhanyan:0 "占验派道场"
+ CE_taoism_zhanyan_desc:0 "占验派是道教中以传习占验术数为主的道派。这些占验术数有奇门遁甲、六壬课、太乙神数、六爻易占、文王课、推命术、相术、堪舆、图谶、望云、省气等，用以预言社会人事的吉凶祸福。占验派是以明辨吉凶，预测祸福，知天知人为务，除道士外，星相命卜、继承阴阳家术法。"
+ CE_taoism_fulu:0 "符箓派道场"
+ CE_taoism_fulu_desc:0 "符箓派又称符水道教，是对道教中以符咒等方术治病驱鬼为主的各道派的通称。该派创建之初的目的，就是为了“杀鬼生人”，制伏妖邪巫鬼作乱，驱邪扶正，使人类免遭邪物所害。符箓派用符箓祈禳，以消灾弭祸、治病除瘟、济生度死等为职事，与中国民间生活习俗联系较密切。"
+
+ taoism_realm_description: "[Root.taoism_defined_realm_text]"
+ taoismyi:0 "豁然忘我" 
+ taoismyi_desc:0 "这位统治者尚为凡夫俗子，为物尘所蔽，为名利所陷。通过修行进入了§Y豁然忘我§!的境界，能够安定神心增强元神。\n\n当前§O修为§!：[Root.Taoismrealm.GetValue]\n\n每100§O修为§!增加1§Y修为等级§!\n核心化一个省份：§G+10§!\n赢得一场战争：§G+1§!\n赢得一次围城：§G+1§!\n输掉一场战斗：§R-1§!\n输掉一次围城：§R-1§!"
+ taoismer:0 "醍醐灌顶"
+ taoismer_desc:0 "这位统治者修养初成辅以服用修士所制金丹。通过修行与服丹进入了§Y醍醐灌顶§!的境界，能够存养省察正心养性及克己归仁。\n\n当前§O修为§!：[Root.Taoismrealm.GetValue]\n\n每100§O修为§!增加1§Y修为等级§!\n核心化一个省份：§G+10§!\n赢得一场战争：§G+1§!\n赢得一次围城：§G+1§!\n输掉一场战斗：§R-1§!\n输掉一次围城：§R-1§!"
+ taoismsan:0 "聚火还丹"
+ taoismsan_desc:0 "这位统治者气与神合炼辅以自制金丹，身心经历了由量变到质变的过程丹基已结。通过修行与服丹进入了§Y聚火还丹§!的境界。“闭目却分明，开目极清白，珠落黄庭，乃明心见性之真功也”\n\n当前§O修为§!：[Root.Taoismrealm.GetValue]\n\n每100§O修为§!增加1§Y修为等级§!\n核心化一个省份：§G+10§!\n赢得一场战争：§G+1§!\n赢得一次围城：§G+1§!\n输掉一场战斗：§R-1§!\n输掉一次围城：§R-1§!"
+ taoismsi:0 "明心见性"
+ taoismsi_desc:0 "这位统治者进入了§Y明心见性§!的境界，能够凝神死心入定，心田开阔，智慧明净，汇通经典，体悟生前事，预知未来凶，尽握天地河。\n\n当前§O修为§!：[Root.Taoismrealm.GetValue]\n\n每100§O修为§!增加1§Y修为等级§!\n核心化一个省份：§G+10§!\n赢得一场战争：§G+1§!\n赢得一次围城：§G+1§!\n输掉一场战斗：§R-1§!\n输掉一次围城：§R-1§!"
+ taoismwu:0 "形神道合"
+ taoismwu_desc:0 "这位统治者进入了§Y形神道合§!的境界，能够忘记一切执着心，超越客体与自我，形神混合而炼，虚空粉碎，消化凡躯，凡躯化为金刚不坏之躯，化则为气，聚则成形。\n\n当前§O修为§!：[Root.Taoismrealm.GetValue]\n\n每100§O修为§!增加1§Y修为等级§!\n核心化一个省份：§G+10§!\n赢得一场战争：§G+1§!\n赢得一次围城：§G+1§!\n输掉一场战斗：§R-1§!\n输掉一次围城：§R-1§!"
+
+
+ 
+ confucian_events.100.t:0 "合流归正教信仰"
+ confucian_events.100.d:0 "归正教学者长久以来一直在古文中汲取他们认为最真实、最有益的部分，融入了自己的信仰中。在某种意义上，这也恰恰使得他们的信仰更容易被[root.GetName]的思想所吸收和同化。随着时间推移，归正教的认同问题逐渐淡化，而归正教信众可以在[root.GetAdjective]社会中到处得见，并成为我们复杂的行政体系中一个新的组成部分，而在外人看来，他们已与我们完全混同为一，并无二致。"
+
+ confucian_events.101.t:0 "合流道教信仰"
+ confucian_events.101.d:0 "我们已经将所有道教信仰融入了我们国家和民族的思想之中。"
+
+ confucian_events.102.t:0 "合流实学信仰"
+ confucian_events.102.d:0 "我们已经将所有实学信仰融入了我们国家和民族的思想之中。"
+
+ confucian_events.103.t:0 "合流儒学信仰"
+ confucian_events.103.d:0 "我们已经将所有儒学信仰融入了我们国家和民族的思想之中。"
+
+ confucian_events.104.t:0 "合流明教信仰"
+ confucian_events.104.d:0 "我们已经将所有明教信仰融入了我们国家和民族的思想之中。"
+
+ confucian_events.105.t:0 "合流腾格里信仰"
+ confucian_events.105.d:0 "我们已经将所有腾格里信仰融入了我们国家和民族的思想之中。"
+
+ confucian_events.106.t:0 "合流回教信仰"
+ confucian_events.106.d:0 "我们已经将所有回教信仰融入了我们国家和民族的思想之中。"
+
+ confucian_events.107.t:0 "合流景学信仰"
+ confucian_events.107.d:0 "我们已经将所有景学信仰融入了我们国家和民族的思想之中。"
+
+ confucian_events.100.a:0 "「服民以道德，渐民以教化。」"
+ confucian_events.101.a:0 "「服民以道德，渐民以教化。」"
+ confucian_events.102.a:0 "「服民以道德，渐民以教化。」"
+ confucian_events.103.a:0 "「服民以道德，渐民以教化。」"
+ confucian_events.104.a:0 "「服民以道德，渐民以教化。」"
+ confucian_events.105.a:0 "「服民以道德，渐民以教化。」"
+ confucian_events.106.a:0 "「服民以道德，渐民以教化。」"
+ confucian_events.107.a:0 "「服民以道德，渐民以教化。」"
+ 
+ harmonized_taoism: "融合道教信仰"
+ harmonized_jingxue: "融合经学信仰"
+ harmonized_shixue_religion: "融合实学信仰"
+ harmonized_confucianism: "融合儒学信仰"
+ harmonized_mingjiao: "融合明教信仰"
+ harmonized_tengri_pagan_reformed: "融合腾格里信仰"
+ harmonized_huijiao: "融合回教信仰"
+ harmonized_jing_xue_religion: "融合景学信仰" 
+
+
+
+ mingjiao:0 "明教"
+ mingjiao_religion_desc:0 "明教，又称摩尼教、明尊教、二尊教、末尼教、牟尼教等，是公元3世纪中叶波斯人摩尼（Mani）在拜火教的理论基础上，吸收了基督教、佛教等教义所创的一个世界性宗教。摩尼教主张善与恶的二元论，认为宇宙间充满善与恶、光明与黑暗的斗争，并且有严密的教团组织和宗教制度。明教在波斯被指为异端，摩尼本人获极刑而死，其信徒因而转向罗马东部、印度北部扩张影响，从4世纪至6世纪广泛流行于中亚以及地中海一带，武则天延载元年（公元694年），波斯人拂多诞持《二宗经》献于武则天，标志着明教在中原地区公开建寺传教。一般认为，明教主要吸收犹太教-基督教等教义而形成自己的信仰，同时也采纳了不少琐罗亚斯德教的成分，传播到东方来以后，又染上了一些佛教色彩。它的主要教义是二宗三际论，有自己的戒律和寺院体制。"
+
+ eryuan_sanji_lun:0 "二元三际"
+ datong_shehui_lun:0 "大同社会"
+ kezhi_lun:0 "万物可知"
+ shane_shenghuo_lun:0 "善恶圣火"
+
+ eryuan_sanji_lun_desc:0 "二元三际"
+ datong_shehui_lun_desc:0 "大同社会"
+ kezhi_lun_desc:0 "万物可知"
+ shane_shenghuo_lun_desc:0 "善恶圣火"
+
+ shixue_religion_aspect:0 "策略"
+ shixue_religion_aspect_LONG:0 "策略"
+
+ shixue_religion_aspect_SHORT:0 "方针"
+
+ shixue_religion_aspect_POWER_NAME:0 "传道力量"
+
+ shixue_religion:0 "实学"
+ shixue_religion_religion_desc:0 "实学是一个虚构的思想体系，以信仰的形式存在，是儒学思想与近代变革相结合的产物。\n在社会治理方面潜教主张以实践与研究，育贤能之士，以德治国，免小人当道，祸乱天下。在教义构建方面潜教采自然神论之意，谓自然之力可解可用。神力显于自然法则与宇宙运行，非直接干预人事。以科学研究与实践，人可揭自然之秘，利用自然之力，造福社会。“随近世科学进步与古贤理论复兴，识自然伟力可解，然其规模远超昔想。”实学勉信徒以科学研究，探自然规律，解实际问题，促社会进步。\n在社会实践方面潜教重教育，谓知识智慧为解世间问题之要。教徒当勤学钻研，以实践研究，增己能，为社会贡献。实学设学堂与研究所，勉信徒各领域科学研究，探未知，解实际问题。在教徒自我修行方面潜教重德行，教徒当修身养性，持谦敬之心。以自修，增道德，成社会中坚。“天地之道故平，平则万物各得其所。”实学主张教徒追内心平衡和谐，避贪欲偏执，追求人与社会共进。"
+
+ master_chen: "§Y大同学派§!"
+ chen_1: "§Y公政府§!"
+ chen_2: "§Y大道之行也，天下为公§!"
+ chen_3: "§Y适彼乐土§!"
+ master_wang_1: "§Y阳明学派§!"
+ wang_1_1: "§Y诸生自思§!"
+ wang_1_2: "§Y天理者，体认于心§!"
+ wang_1_3: "§Y知行合一§!"
+ master_huang: "§Y浙东学派§!"
+ huang_1: "§Y盈天地皆心也§!"
+ huang_2: "§Y天下为主君为客§!"
+ huang_3: "§Y工商皆本§!"
+ master_wang_2: "§Y船山学派§!"
+ wang_2_1: "§Y气一元论§!"
+ wang_2_2: "§Y平天下者，均天下而已§!"
+ wang_2_3: "§Y实名皆知§!"
+ master_gu: "§Y经朴学派§!"
+ gu_1: "§Y经世致用§!"
+ gu_2: "§Y保天下者，匹夫之贱，与有责焉§!"
+ gu_3: "§Y明道救世§!"
+ master_dai: "§Y训诂学派§!"
+ dai_1: "§Y天地之化§!"
+ dai_2: "§Y天理者，节其欲而不穷人欲也§!"
+ dai_3: "§Y实事求是§!"
+ master_liu:0 "§Y实治学派§!"
+ liu_1:0 "§Y以实治天下§!"
+ liu_2:0 "§Y众生同福§!"
+ liu_3:0 "§Y生存空间§!"
+ master_hong: "§Y救世学派§!"
+ hong_1: "§Y天下同耕§!"
+ hong_2: "§Y凡天下每岁一举，以补诸官之缺§!"
+ hong_3: "§Y徐徐尽废而归于大同§!"
+
+ NE_zhiluan_zhidao_1:0 "廉洁都察"
+ NE_zhiluan_zhidao_2:0 "明法正刑"
+ NE_zhiluan_zhidao_3:0 "选贤任能"
+ NE_tudi_gaige_1:0 "清查田亩"
+ NE_tudi_gaige_2:0 "超额归公"
+ NE_tudi_gaige_3:0 "九等公田"
+ NE_yanyi_guna_1:0 "理性践行"
+ NE_yanyi_guna_2:0 "运行通理"
+ NE_yanyi_guna_3:0 "逻辑定律"
+ NE_gede_qisuo_1:0 "各尽其责"
+ NE_gede_qisuo_2:0 "各得其所"
+ NE_gede_qisuo_3:0 "各遂其愿"
+ NE_zhengdao_dehua_1:0 "重明是非"
+ NE_zhengdao_dehua_2:0 "正道之辩"
+ NE_zhengdao_dehua_3:0 "塑正育才"
+
+ NE_zhiluan_zhidao_1_desc:0 "治乱之道，乃关乎国家兴衰、社会安危之要略。旨在通过一系列政策与举措，消除社会动荡，恢复秩序，实现民生安乐、国家昌盛。其核心在于调整社会关系，化解矛盾冲突，使政治清明、经济繁荣、文化兴盛、民心安定，构建和谐稳定之社会秩序。"
+ NE_zhiluan_zhidao_2_desc:0 "治乱之道，乃关乎国家兴衰、社会安危之要略。旨在通过一系列政策与举措，消除社会动荡，恢复秩序，实现民生安乐、国家昌盛。其核心在于调整社会关系，化解矛盾冲突，使政治清明、经济繁荣、文化兴盛、民心安定，构建和谐稳定之社会秩序。"
+ NE_zhiluan_zhidao_3_desc:0 "治乱之道，乃关乎国家兴衰、社会安危之要略。旨在通过一系列政策与举措，消除社会动荡，恢复秩序，实现民生安乐、国家昌盛。其核心在于调整社会关系，化解矛盾冲突，使政治清明、经济繁荣、文化兴盛、民心安定，构建和谐稳定之社会秩序。"
+ NE_tudi_gaige_1_desc:0 "土地改革，系对土地之占有、使用、收益等权利进行重新分配与调整之过程。其核心在于改变不合理之土地所有制，使土地归属于更能有效利用与合理分配之人或群体，以实现土地资源之优化配置，促进农业生产发展，提升农民生活水平，维护社会公平与稳定。"
+ NE_tudi_gaige_2_desc:0 "土地改革，系对土地之占有、使用、收益等权利进行重新分配与调整之过程。其核心在于改变不合理之土地所有制，使土地归属于更能有效利用与合理分配之人或群体，以实现土地资源之优化配置，促进农业生产发展，提升农民生活水平，维护社会公平与稳定。"
+ NE_tudi_gaige_3_desc:0 "土地改革，系对土地之占有、使用、收益等权利进行重新分配与调整之过程。其核心在于改变不合理之土地所有制，使土地归属于更能有效利用与合理分配之人或群体，以实现土地资源之优化配置，促进农业生产发展，提升农民生活水平，维护社会公平与稳定。"
+ NE_yanyi_guna_1_desc:0 "归纳者，乃由个别前提推导出一般结论之推理方法也。先列事实，后求其理，此自个别达于一般、探寻事物普遍特征之认知途径。其长在能彰显诸事物根本规律，揭示共性。具二功，一可概括一般情形，二能推测未来结果，然其结论常超前提范畴，故易有不完全归纳之失。\n演绎者，是从一般前提推导出个别结论之推理方式。先立假说，再行求证，此乃从一般到个别，推度判断具体事例之认知手段。其优为以定义、规律为始，步步推演，逻辑严密，结论可靠，且能尽显事物特性。然其亦有短，范围趋狭，致根本规律之效用难全展。此三段论之所以用也。\n若云归纳论证法乃从特殊至一般，那么演绎论证法即为从一般至特殊。二者于应用时并不相悖，或用归纳，或用演绎，视事而定。更多时候，二者结合运用，收效更佳。归纳为演绎之根基，演绎为归纳明方向。"
+ NE_yanyi_guna_2_desc:0 "归纳者，乃由个别前提推导出一般结论之推理方法也。先列事实，后求其理，此自个别达于一般、探寻事物普遍特征之认知途径。其长在能彰显诸事物根本规律，揭示共性。具二功，一可概括一般情形，二能推测未来结果，然其结论常超前提范畴，故易有不完全归纳之失。\n演绎者，是从一般前提推导出个别结论之推理方式。先立假说，再行求证，此乃从一般到个别，推度判断具体事例之认知手段。其优为以定义、规律为始，步步推演，逻辑严密，结论可靠，且能尽显事物特性。然其亦有短，范围趋狭，致根本规律之效用难全展。此三段论之所以用也。\n若云归纳论证法乃从特殊至一般，那么演绎论证法即为从一般至特殊。二者于应用时并不相悖，或用归纳，或用演绎，视事而定。更多时候，二者结合运用，收效更佳。归纳为演绎之根基，演绎为归纳明方向。"
+ NE_yanyi_guna_3_desc:0 "归纳者，乃由个别前提推导出一般结论之推理方法也。先列事实，后求其理，此自个别达于一般、探寻事物普遍特征之认知途径。其长在能彰显诸事物根本规律，揭示共性。具二功，一可概括一般情形，二能推测未来结果，然其结论常超前提范畴，故易有不完全归纳之失。\n演绎者，是从一般前提推导出个别结论之推理方式。先立假说，再行求证，此乃从一般到个别，推度判断具体事例之认知手段。其优为以定义、规律为始，步步推演，逻辑严密，结论可靠，且能尽显事物特性。然其亦有短，范围趋狭，致根本规律之效用难全展。此三段论之所以用也。\n若云归纳论证法乃从特殊至一般，那么演绎论证法即为从一般至特殊。二者于应用时并不相悖，或用归纳，或用演绎，视事而定。更多时候，二者结合运用，收效更佳。归纳为演绎之根基，演绎为归纳明方向。"
+ NE_gede_qisuo_1_desc:0 "于社会治理之维，“各得其所” 向为治世之鹄的。昔者，为政者欲使百姓各安其业，各乐其居，农者有其田，工者有其器，商者有其市，士者有其途。今之世，按劳分配之制大兴，此乃 “各得其所” 于经济领域之彰显。按劳分配者，谓依个人所付出劳动之数量与质量，以定其所获之报酬。人各凭己力，竭智尽能，于其职分中勤勉劳作。力强者多得，力弱者少得，使劳有所值，劳有所获。"
+ NE_gede_qisuo_2_desc:0 "于社会治理之维，“各得其所” 向为治世之鹄的。昔者，为政者欲使百姓各安其业，各乐其居，农者有其田，工者有其器，商者有其市，士者有其途。今之世，按劳分配之制大兴，此乃 “各得其所” 于经济领域之彰显。按劳分配者，谓依个人所付出劳动之数量与质量，以定其所获之报酬。人各凭己力，竭智尽能，于其职分中勤勉劳作。力强者多得，力弱者少得，使劳有所值，劳有所获。"
+ NE_gede_qisuo_3_desc:0 "于社会治理之维，“各得其所” 向为治世之鹄的。昔者，为政者欲使百姓各安其业，各乐其居，农者有其田，工者有其器，商者有其市，士者有其途。今之世，按劳分配之制大兴，此乃 “各得其所” 于经济领域之彰显。按劳分配者，谓依个人所付出劳动之数量与质量，以定其所获之报酬。人各凭己力，竭智尽能，于其职分中勤勉劳作。力强者多得，力弱者少得，使劳有所值，劳有所获。"
+ NE_zhengdao_dehua_1_desc:0 "正道德化者，以导人于正途、养德修身为鹄的之教化活动也。其义深远，关乎个人之成长、社会之治乱与国家之兴衰。\n夫正道教育，首重明善恶、辨是非。以道德伦理为基，使受教者知荣辱，晓义利，察公私之分，识正邪之异。授之经典，引以古训，教其遵循天理人伦，使言行举止皆合于正道。"
+ NE_zhengdao_dehua_2_desc:0 "正道德化者，以导人于正途、养德修身为鹄的之教化活动也。其义深远，关乎个人之成长、社会之治乱与国家之兴衰。\n夫正道教育，首重明善恶、辨是非。以道德伦理为基，使受教者知荣辱，晓义利，察公私之分，识正邪之异。授之经典，引以古训，教其遵循天理人伦，使言行举止皆合于正道。"
+ NE_zhengdao_dehua_3_desc:0 "正道德化者，以导人于正途、养德修身为鹄的之教化活动也。其义深远，关乎个人之成长、社会之治乱与国家之兴衰。\n夫正道教育，首重明善恶、辨是非。以道德伦理为基，使受教者知荣辱，晓义利，察公私之分，识正邪之异。授之经典，引以古训，教其遵循天理人伦，使言行举止皆合于正道。"
+
+ NE_aspect_zhiluan_zhidao_1:0 "§Y治乱之道§![一]"
+ NE_aspect_zhiluan_zhidao_2:0 "§O治乱之道§![二]"
+ NE_aspect_zhiluan_zhidao_3:0 "§R治乱之道§![三]"
+ NE_aspect_tudi_gaige_1:0 "§Y土地改革§![一]"
+ NE_aspect_tudi_gaige_2:0 "§O土地改革§![二]"
+ NE_aspect_tudi_gaige_3:0 "§R土地改革§![三]"
+ NE_aspect_yanyi_guna_1:0 "§Y演绎归纳§![一]"
+ NE_aspect_yanyi_guna_2:0 "§O演绎归纳§![二]"
+ NE_aspect_yanyi_guna_3:0 "§R演绎归纳§![三]"
+ NE_aspect_gede_qisuo_1:0 "§Y各得其所§![一]"
+ NE_aspect_gede_qisuo_2:0 "§O各得其所§![二]"
+ NE_aspect_gede_qisuo_3:0 "§R各得其所§![三]"
+ NE_aspect_zhengdao_dehua_1:0 "§Y正道德化§![一]"
+ NE_aspect_zhengdao_dehua_2:0 "§O正道德化§![二]"
+ NE_aspect_zhengdao_dehua_3:0 "§R正道德化§![三]"
+
+ desc_NE_aspect_zhiluan_zhidao_1:0 "治乱之道，乃关乎国家兴衰、社会安危之要略。旨在通过一系列政策与举措，消除社会动荡，恢复秩序，实现民生安乐、国家昌盛。其核心在于调整社会关系，化解矛盾冲突，使政治清明、经济繁荣、文化兴盛、民心安定，构建和谐稳定之社会秩序。"
+ desc_NE_aspect_zhiluan_zhidao_2:0 "治乱之道，乃关乎国家兴衰、社会安危之要略。旨在通过一系列政策与举措，消除社会动荡，恢复秩序，实现民生安乐、国家昌盛。其核心在于调整社会关系，化解矛盾冲突，使政治清明、经济繁荣、文化兴盛、民心安定，构建和谐稳定之社会秩序。"
+ desc_NE_aspect_zhiluan_zhidao_3:0 "治乱之道，乃关乎国家兴衰、社会安危之要略。旨在通过一系列政策与举措，消除社会动荡，恢复秩序，实现民生安乐、国家昌盛。其核心在于调整社会关系，化解矛盾冲突，使政治清明、经济繁荣、文化兴盛、民心安定，构建和谐稳定之社会秩序。"
+ desc_NE_aspect_tudi_gaige_1:0 "土地改革，系对土地之占有、使用、收益等权利进行重新分配与调整之过程。其核心在于改变不合理之土地所有制，使土地归属于更能有效利用与合理分配之人或群体，以实现土地资源之优化配置，促进农业生产发展，提升农民生活水平，维护社会公平与稳定。"
+ desc_NE_aspect_tudi_gaige_2:0 "土地改革，系对土地之占有、使用、收益等权利进行重新分配与调整之过程。其核心在于改变不合理之土地所有制，使土地归属于更能有效利用与合理分配之人或群体，以实现土地资源之优化配置，促进农业生产发展，提升农民生活水平，维护社会公平与稳定。"
+ desc_NE_aspect_tudi_gaige_3:0 "土地改革，系对土地之占有、使用、收益等权利进行重新分配与调整之过程。其核心在于改变不合理之土地所有制，使土地归属于更能有效利用与合理分配之人或群体，以实现土地资源之优化配置，促进农业生产发展，提升农民生活水平，维护社会公平与稳定。"
+ desc_NE_aspect_yanyi_guna_1:0 "归纳者，乃由个别前提推导出一般结论之推理方法也。先列事实，后求其理，此自个别达于一般、探寻事物普遍特征之认知途径。其长在能彰显诸事物根本规律，揭示共性。具二功，一可概括一般情形，二能推测未来结果，然其结论常超前提范畴，故易有不完全归纳之失。\n演绎者，是从一般前提推导出个别结论之推理方式。先立假说，再行求证，此乃从一般到个别，推度判断具体事例之认知手段。其优为以定义、规律为始，步步推演，逻辑严密，结论可靠，且能尽显事物特性。然其亦有短，范围趋狭，致根本规律之效用难全展。此三段论之所以用也。\n若云归纳论证法乃从特殊至一般，那么演绎论证法即为从一般至特殊。二者于应用时并不相悖，或用归纳，或用演绎，视事而定。更多时候，二者结合运用，收效更佳。归纳为演绎之根基，演绎为归纳明方向。"
+ desc_NE_aspect_yanyi_guna_2:0 "归纳者，乃由个别前提推导出一般结论之推理方法也。先列事实，后求其理，此自个别达于一般、探寻事物普遍特征之认知途径。其长在能彰显诸事物根本规律，揭示共性。具二功，一可概括一般情形，二能推测未来结果，然其结论常超前提范畴，故易有不完全归纳之失。\n演绎者，是从一般前提推导出个别结论之推理方式。先立假说，再行求证，此乃从一般到个别，推度判断具体事例之认知手段。其优为以定义、规律为始，步步推演，逻辑严密，结论可靠，且能尽显事物特性。然其亦有短，范围趋狭，致根本规律之效用难全展。此三段论之所以用也。\n若云归纳论证法乃从特殊至一般，那么演绎论证法即为从一般至特殊。二者于应用时并不相悖，或用归纳，或用演绎，视事而定。更多时候，二者结合运用，收效更佳。归纳为演绎之根基，演绎为归纳明方向。"
+ desc_NE_aspect_yanyi_guna_3:0 "归纳者，乃由个别前提推导出一般结论之推理方法也。先列事实，后求其理，此自个别达于一般、探寻事物普遍特征之认知途径。其长在能彰显诸事物根本规律，揭示共性。具二功，一可概括一般情形，二能推测未来结果，然其结论常超前提范畴，故易有不完全归纳之失。\n演绎者，是从一般前提推导出个别结论之推理方式。先立假说，再行求证，此乃从一般到个别，推度判断具体事例之认知手段。其优为以定义、规律为始，步步推演，逻辑严密，结论可靠，且能尽显事物特性。然其亦有短，范围趋狭，致根本规律之效用难全展。此三段论之所以用也。\n若云归纳论证法乃从特殊至一般，那么演绎论证法即为从一般至特殊。二者于应用时并不相悖，或用归纳，或用演绎，视事而定。更多时候，二者结合运用，收效更佳。归纳为演绎之根基，演绎为归纳明方向。"
+ desc_NE_aspect_gede_qisuo_1:0 "于社会治理之维，“各得其所” 向为治世之鹄的。昔者，为政者欲使百姓各安其业，各乐其居，农者有其田，工者有其器，商者有其市，士者有其途。今之世，按劳分配之制大兴，此乃 “各得其所” 于经济领域之彰显。按劳分配者，谓依个人所付出劳动之数量与质量，以定其所获之报酬。人各凭己力，竭智尽能，于其职分中勤勉劳作。力强者多得，力弱者少得，使劳有所值，劳有所获。"
+ desc_NE_aspect_gede_qisuo_2:0 "于社会治理之维，“各得其所” 向为治世之鹄的。昔者，为政者欲使百姓各安其业，各乐其居，农者有其田，工者有其器，商者有其市，士者有其途。今之世，按劳分配之制大兴，此乃 “各得其所” 于经济领域之彰显。按劳分配者，谓依个人所付出劳动之数量与质量，以定其所获之报酬。人各凭己力，竭智尽能，于其职分中勤勉劳作。力强者多得，力弱者少得，使劳有所值，劳有所获。"
+ desc_NE_aspect_gede_qisuo_3:0 "于社会治理之维，“各得其所” 向为治世之鹄的。昔者，为政者欲使百姓各安其业，各乐其居，农者有其田，工者有其器，商者有其市，士者有其途。今之世，按劳分配之制大兴，此乃 “各得其所” 于经济领域之彰显。按劳分配者，谓依个人所付出劳动之数量与质量，以定其所获之报酬。人各凭己力，竭智尽能，于其职分中勤勉劳作。力强者多得，力弱者少得，使劳有所值，劳有所获。"
+ desc_NE_aspect_zhengdao_dehua_1:0 "正道德化者，以导人于正途、养德修身为鹄的之教化活动也。其义深远，关乎个人之成长、社会之治乱与国家之兴衰。\n夫正道教育，首重明善恶、辨是非。以道德伦理为基，使受教者知荣辱，晓义利，察公私之分，识正邪之异。授之经典，引以古训，教其遵循天理人伦，使言行举止皆合于正道。"
+ desc_NE_aspect_zhengdao_dehua_2:0 "正道德化者，以导人于正途、养德修身为鹄的之教化活动也。其义深远，关乎个人之成长、社会之治乱与国家之兴衰。\n夫正道教育，首重明善恶、辨是非。以道德伦理为基，使受教者知荣辱，晓义利，察公私之分，识正邪之异。授之经典，引以古训，教其遵循天理人伦，使言行举止皆合于正道。"
+ desc_NE_aspect_zhengdao_dehua_3:0 "正道德化者，以导人于正途、养德修身为鹄的之教化活动也。其义深远，关乎个人之成长、社会之治乱与国家之兴衰。\n夫正道教育，首重明善恶、辨是非。以道德伦理为基，使受教者知荣辱，晓义利，察公私之分，识正邪之异。授之经典，引以古训，教其遵循天理人伦，使言行举止皆合于正道。"
+
+ tooltip_NE_zhiluan_zhidao_1:0 "进行「§Y廉洁都察§!」改造\n在§Y5年§!间，降低§G0.33§!§Y年度腐败§!"
+ tooltip_NE_zhiluan_zhidao_2:0 "进行「§Y明法正刑§!」改造\n在§Y10年§!间，降低§G2§!§Y叛乱§!"
+ tooltip_NE_zhiluan_zhidao_3:0 "进行「§Y选贤任能§!」改造\n在§Y20年§!间，提高§G5%§!§Y行政效率§!"
+ tooltip_NE_tudi_gaige_1:0 "进行「§Y清查田亩§!」改造\n在§Y5年§!间，提高§G10%§!§Y生产效率§!"
+ tooltip_NE_tudi_gaige_2:0 "进行「§Y超额归公§!」改造\n在§Y10年§!间，提高§G10%§!§Y商品产出修正§!"
+ tooltip_NE_tudi_gaige_3:0 "进行「§Y九等公田§!」改造\n在§Y20年§!间，提高§G0.5§!§Y商品产出§!"
+ tooltip_NE_yanyi_guna_1:0 "进行「§Y理性践行§!」改造\n在§Y5年§!间，降低§G5%§!§Y科技花费§!"
+ tooltip_NE_yanyi_guna_2:0 "进行「§Y运行通理§!」改造\n在§Y10年§!间，提高§G0.25§!§Y年度创新度§!"
+ tooltip_NE_yanyi_guna_3:0 "进行「§Y逻辑定律§!」改造\n在§Y20年§!间，降低§G5%§!§Y所有点数花费§!"
+ tooltip_NE_gede_qisuo_1:0 "进行「§Y各尽其责§!」改造\n在§Y5年§!间，降低§G10%§!§Y所受士气打击§!"
+ tooltip_NE_gede_qisuo_2:0 "进行「§Y各得其所§!」改造\n在§Y10年§!间，提高§G10%§!§Y陆军士气§!"
+ tooltip_NE_gede_qisuo_3:0 "进行「§Y各遂其愿§!」改造\n在§Y20年§!间，提高§G50%§!§Y补员速度§!"
+ tooltip_NE_zhengdao_dehua_1:0 "进行「§Y重明是非§!」改造\n在§Y5年§!间，降低§G5%§!§Y理念花费§!"
+ tooltip_NE_zhengdao_dehua_2:0 "进行「§Y正道之辩§!」改造\n在§Y10年§!间，提高§G1§!§Y月度行政点数§!"
+ tooltip_NE_zhengdao_dehua_3:0 "进行「§Y塑正育才§!」改造\n在§Y20年§!间，降低§G5%§!§Y所有点数花费§!"
+
+ 
+ wuju_kuozhao_aspect:0 "§R武举§!:勇冠三军"
+ desc_wuju_kuozhao_aspect:0 "吾辈当以勇武立身，驰骋沙场，斩将夺旗，方不负男儿之志。"
+ 
+ sishu_wujing_aspect:0 "§G明经§!:学究五经"
+ desc_sishu_wujing_aspect:0 "穷经皓首，融会贯通，欲以圣贤之道修身齐家，治国平天下。"
+ 
+ shinonggongshang_aspect:0 "§O策论§!:士农工商"
+ desc_shinonggongshang_aspect:0 "吾志在使四民安居乐业，各得其所，此乃为政者之根本。"
+
+ cangfu_yumin_aspect:0 "§O策论§!:藏富于民"  
+ desc_cangfu_yumin_aspect:0 "治国理政，当以富民为先，使民足财用，则国势自昌，不务虚名。" 
+
+ junzi_liuyi_aspect:0 "§V察举§!:君子六艺"
+ desc_junzi_liuyi_aspect:0 "必当通晓六艺，文武兼修，不成偏废之器。"
+ 
+ shengdao_zhiguo_aspect:0 "§O策论§!:圣道治国"
+ desc_shengdao_zhiguo_aspect:0 "尊圣道，正纲纪，百姓安居，天下归仁。"
+
+ wangdao_zhiguo_aspect:0 "§O策论§!:王道治国"
+ desc_wangdao_zhiguo_aspect:0 "本仁义，行德政，尊王攘夷，四方来朝。"
+
+ badao_zhiguo_aspect:0 "§O策论§!:霸道治国"
+ desc_badao_zhiguo_aspect:0 "任法术，崇功利，强兵富国，令行禁止。"
+
+ jingshi_zhiyong_aspect:0 "§O策论§!:经世致用"
+ desc_jingshi_zhiyong_aspect:0 "为学为政，必求实济于时，不为空言虚论。"
+ 
+ gulichuagnxin_aspect:0 "§O策论§!:选贤任能"
+ desc_gulichuagnxin_aspect:0 "愿以冰鉴之明，为国举才，使野无遗贤，朝无幸进。"
+ 
+ chengzhu_lixue_aspect:0 "§G明经§!:四书集注"
+ desc_chengzhu_lixue_aspect:0 "欲究天人性命之理，以圣贤之教正人心，厚风俗。"
+ 
+ gewu_zhizhi_aspect:0 "§O策论§!:格物致知"
+ desc_gewu_zhizhi_aspect:0 "格万物以求至理，致吾心之良知，此乃修身进学之要途。"
+ 
+ dizhangzi_jicheng_aspect:0 "§O策论§!:四民平等"
+ desc_dizhangzi_jicheng_aspect:0 "愿消弭贵贱之隔，使四民皆得展其才，此盛世之基也。"
+ 
+ liufang_zhidu_aspect:0 "§V察举§!:达于教化"
+ desc_liufang_zhidu_aspect:0 "以仁恕为本，化顽劣为良善，方显教化之功。"
+  
+ linzhen_yingbian_aspect:0 "§R武举§!:临阵应变" 
+ desc_linzhen_yingbian_aspect:0 "兵无常形，水无常势，临敌制宜，因机立胜，方为大将之才。" 
+
+ shenxian_shizu_aspect:0 "§R武举§!:身先士卒" 
+ desc_shenxian_shizu_aspect:0 "矢石交下，必居人前，以己之胆励三军之气，故所向必克。" 
+
+ shiru_pozhu_aspect:0 "§R武举§!:势如破竹" 
+ desc_shiru_pozhu_aspect:0 "乘胜疾击，迎刃而解，一军既破，则全军夺气，此摧枯拉朽之势。" 
+
+ jingzhon_baoguo_aspect:0 "§R武举§!:精忠报国" 
+ desc_jingzhon_baoguo_aspect:0 "赤心奉上，不顾己私，以一身系社稷之重，生死皆为社稷。" 
+
+ binggui_shenshu_aspect:0 "§R武举§!:兵贵神速" 
+ desc_binggui_shenshu_aspect:0 "疾雷不及掩耳，千里赴机若飞，先发制人则敌手不及拒。"
+
+ sunzi_bingfa_aspect:0 "§R武举§!:孙子兵法"
+ desc_sunzi_bingfa_aspect:0 "习兵家诡道，更须明忠君卫国之大义，此乃为将之本。"
+ 
+ shutongwen_aspect:0 "§O策论§!:中央集权"
+ desc_shutongwen_aspect:0 "欲效秦皇汉武，书同文，车同轨，成就天下一统之伟业。"
+ 
+ buyiyanhuozui_aspect:0 "§O策论§!:言者无罪"
+ desc_buyiyanhuozui_aspect:0 "愿开天下言路，纳逆耳忠言，虽百折而不回。"
+ 
+ huai_rou_aspect:0"§T修养§!:克己复礼"
+ desc_huai_rou_aspect:0 "每日三省吾身，克己私欲，以求复归周礼之仁。"
+ 
+ only_books_aspect:0 "§V察举§!:诗词歌赋"
+ desc_only_books_aspect:0 "虽好风雅，然更当以经世实学为本，不为雕虫之技所误。"
+ 
+ mysticism_belief_aspect:0 "§T修养§!:君子固穷"
+ desc_mysticism_belief_aspect:0 "处涸辙以犹欢，守其道而不改其乐，此真君子也。"
+ 
+ demilitarization_belief_aspect:0 "§T修养§!:以和为贵"
+ desc_demilitarization_belief_aspect:0 "愿化干戈为玉帛，修文德以来远人，致太平之世。"
+ 
+ zongjiao_kuanrong_aspect:0 "§V察举§!:天文历法"
+ desc_zongjiao_kuanrong_aspect:0 "欲究天人之际，通历法之变，上应天命，下授农时。"
+ 
+ chongwenyanwu_aspect:0 "§T修养§!:直言极谏"
+ desc_chongwenyanwu_aspect:0 "持正不阿，虽斧钺加身亦当直谏，此臣子之节也。"
+
+
+ CONFUCIANISM_ASPECTS_LONG:0 "教育理念"
+ CONFUCIANISM_ASPECTS_SHORT:0 "教育理念"
+
+
+
+ huijiao_aspect:0 "法特瓦"
+ huijiao_aspect_LONG:0 "法特瓦"
+
+ huijiao_aspect_SHORT:0 "教条"
+
+
+ huijiao:0 "回教"
+ huijiao_religion_desc: "明代回儒的回教（伊斯兰教）融合了儒家思想与伊斯兰教义，形成了具有中国特色的伊斯兰文化。回儒指精通儒学的穆斯林学者，他们以儒家经典诠释伊斯兰教义，强调忠孝仁义，并用汉语撰写伊斯兰教著作，如王岱舆的《清真指南》。他们吸收儒家伦理，以顺应儒家统治下的社会环境，同时维护伊斯兰信仰，主张“性命之学”与天道相通。这种融合促进了伊斯兰教在中国的传播，使其更适应汉文化，同时也丰富了中国思想史。"
+
+ huijiao_31_aspect:0 "忠君顺主"
+ desc_huijiao_31_aspect:0 "人但顺主、赞主、拜主、感主，而不能忠君、赞圣、孝亲、济人者，则前事亦不足为功。"
+
+ huijiao_32_aspect:0 "纲常信条"
+ desc_huijiao_32_aspect:0 "子孝臣忠，妇从仆顺，虽功课短少，终属天堂。若子不孝，臣不忠，妇不从，仆不顺，虽功课勤劳，终归地狱。"
+
+ huijiao_33_aspect:0 "修齐信条"
+ desc_huijiao_33_aspect:0 "知明德之源，而后明明德，明德明而后真知，真知而后知己，知己而后心正，心正而后意诚，意诚而后舌定，舌定而后身修，身修而后家齐，家齐而后国治。"
+
+ huijiao_21_aspect:0 "和而不同"
+ desc_huijiao_21_aspect:0 "君子和而不同，小人同而不和。物之不齐，物之情也。"
+
+ huijiao_22_aspect:0 "团结社群"
+ desc_huijiao_22_aspect:0 "不同的宗教，种族有不同的社群，团结一切可用的力量"
+
+ huijiao_23_aspect:0 "源自一体"
+ desc_huijiao_23_aspect:0 "基督，犹太，穆斯林的神都是同一个神，同根同宗"
+
+ huijiao_11_aspect:0 "屯田军制"
+ desc_huijiao_11_aspect:0 "公曰：“夫定国之术，在于强兵足食，秦人以急农兼天下；孝武以屯田定西域，此先代之良式也。”是岁，乃募民屯田许下，得谷百万斛。于是州郡例置田官。"
+
+ huijiao_12_aspect:0 "军功爵制"
+ desc_huijiao_12_aspect:0 "食有劳而禄有功，有军功者，各以率受上爵"
+
+ huijiao_13_aspect:0 "先登陷阵"
+ desc_huijiao_13_aspect:0 "“冲锋之势，有进无退；陷阵之志，有死无生"
+
+ guli_gaixin:0 "鼓励改信"
+
+ guli_gaixin_hui_title:0 "鼓励改信回教"
+ guli_gaixin_hui_desc:0 "古礼改新，以复古之名义行革新之实，使教义更合时宜。"
+
+ SYNAGOGUE_OF:0 "$COUNTRY$教堂"
+
+ CHURCH_OF:0 "$COUNTRY$学堂"
+
+
+ jing_xue_religion_aspect_POWER_NAME:0 "传道力量"
+ jing_xue_religion_aspect:0 "策略"
+ jing_xue_religion_aspect_LONG:0 "策略"
+
+ jing_xue_religion_aspect_SHORT:0 "方针"
+ 
+ jing_xue_religion:0 "景学" 
+ jing_xue_religion_religion_desc:0 "景学乃明末乱世中孕育而出的一支新思想，其根源深植于对上帝之信仰，然其形貌已与西来之天主教大相径庭。它非为纯粹之西学，亦非传统儒术之复刻，实乃二者于华夏苦难土壤中之一次深刻融合与转化。此教尊奉“上帝”为天理的创造者，视其为天道之化身、至公至义之本源，然其教义阐释与伦理规范，却处处可见儒家“仁爱”、“大同”与“修身”思想之精魄。\n教众深信，“上帝”非遥远异域之神祇，其意志正与中华古圣先贤所追求之“天道”相合。他们主张“上帝面前，众生平等”，此平等非仅灵魂之平等，更延伸至现世之社会经济地位，萌发出均田亩、废私财、通贫富之朴素共产主义雏形，旨在涤荡人间之不公，最终在地上建立“有无相恤、患难相救、夜不闭户、路不拾遗”的大同社会，亦即他们心中的“太平天国”。\n故而，景学徒不仅是虔诚的信众，更是坚定的社会改革与实践家。他们以宗教热忱为动力，以儒家理想为蓝图，矢志通过入世之行动，革除旧弊，扫荡污秽，在一片疮痍之中，为万世开太平。此教于乱世中为无数迷茫困苦之民提供了精神归宿与奋斗之方向，其力虽历经波折，然其志贯乎苍穹，其念求乎太平。"
+
+ jing_xue_religion_1_adm_aspect_1:0 "§T圣库制度§![§T一§!]"
+ jing_xue_religion_1_adm_aspect_2:0 "§M圣库制度§![§M二§!]"
+ jing_xue_religion_1_adm_aspect_3:0 "§B圣库制度§![§B三§!]"
+
+ jing_xue_religion_2_adm_aspect_1:0 "§T田亩制度§![§T一§!]"
+ jing_xue_religion_2_adm_aspect_2:0 "§M田亩制度§![§M二§!]"
+ jing_xue_religion_2_adm_aspect_3:0 "§B田亩制度§![§B三§!]"
+
+ jing_xue_religion_3_adm_aspect_1:0 "§T太平制度§![§T一§!]"
+ jing_xue_religion_3_adm_aspect_2:0 "§M太平制度§![§M二§!]"
+ jing_xue_religion_3_adm_aspect_3:0 "§B太平制度§![§B三§!]"
+
+ jing_xue_religion_1_dip_aspect_1:0 "§T纵横方略§![§T一§!]"
+ jing_xue_religion_1_dip_aspect_2:0 "§M纵横方略§![§M二§!]"
+ jing_xue_religion_1_dip_aspect_3:0 "§B纵横方略§![§B三§!]"
+
+ jing_xue_religion_2_dip_aspect_1:0 "§T共和方略§![§T一§!]"
+ jing_xue_religion_2_dip_aspect_2:0 "§M共和方略§![§M二§!]"
+ jing_xue_religion_2_dip_aspect_3:0 "§B共和方略§![§B三§!]"
+
+ jing_xue_religion_3_dip_aspect_1:0 "§T公所方略§![§T一§!]"
+ jing_xue_religion_3_dip_aspect_2:0 "§M公所方略§![§M二§!]"
+ jing_xue_religion_3_dip_aspect_3:0 "§B公所方略§![§B三§!]"
+
+ jing_xue_religion_1_mil_aspect_1:0 "§T运动战术§![§T一§!]"
+ jing_xue_religion_1_mil_aspect_2:0 "§M运动战术§![§M二§!]"
+ jing_xue_religion_1_mil_aspect_3:0 "§B运动战术§![§B三§!]"
+
+ jing_xue_religion_2_mil_aspect_1:0 "§T围点战术§![§T一§!]"
+ jing_xue_religion_2_mil_aspect_2:0 "§M围点战术§![§M二§!]"
+ jing_xue_religion_2_mil_aspect_3:0 "§B围点战术§![§B三§!]"
+
+ jing_xue_religion_3_mil_aspect_1:0 "§T优势战术§![§T一§!]"
+ jing_xue_religion_3_mil_aspect_2:0 "§M优势战术§![§M二§!]"
+ jing_xue_religion_3_mil_aspect_3:0 "§B优势战术§![§B三§!]"
+
+ desc_jing_xue_religion_1_adm_aspect_1:0 "§T圣库制度§!【§T一§!】初步推行战时供给制，财物部分归公以保障军需。"
+ desc_jing_xue_religion_1_adm_aspect_2:0 "§M圣库制度§!【§M二§!】扩大公有范围，建立分级圣库体系，统一分配军民生活物资。"
+ desc_jing_xue_religion_1_adm_aspect_3:0 "§B圣库制度§!【§B三§!】实施‘人无私财’原则，所有社会财富由圣库统筹，力求实现平均分配。"
+
+ desc_jing_xue_religion_2_adm_aspect_1:0 "§T田亩制度§!【§T一§!】颁布纲领，主张‘凡天下田，天下人同耕’，进行土地清查。"
+ desc_jing_xue_religion_2_adm_aspect_2:0 "§M田亩制度§!【§M二§!】于控制区内试行按人口分田，土地收获除口粮外皆归圣库。"
+ desc_jing_xue_religion_2_adm_aspect_3:0 "§B田亩制度§!【§B三§!】制度全面推行，旨在彻底废除土地私有，建立地上天国的经济基础。"
+
+ desc_jing_xue_religion_3_adm_aspect_1:0 "§T太平制度§!【§T一§!】颁布律法，以严苛的太平刑罚惩处叛教、渎职与劫掠行为。"
+ desc_jing_xue_religion_3_adm_aspect_2:0 "§M太平制度§!【§M二§!】完善司法体系，太平刑罚广泛应用于军事与民事领域以整肃纪律。"
+ desc_jing_xue_religion_3_adm_aspect_3:0 "§B太平制度§!【§B三§!】形成以刑律为核心的全套社会管理制度，以重典维护理想秩序。"
+
+ desc_jing_xue_religion_1_dip_aspect_1:0 "§T纵横方略§!【§T一§!】以‘护国求和’姿态接触各方，展开初步的国家之间的外交斡旋。"
+ desc_jing_xue_religion_1_dip_aspect_2:0 "§M纵横方略§!【§M二§!】灵活运用‘夷夏’与‘诸夏’概念，周旋于诸国之间以求认可。"
+ desc_jing_xue_religion_1_dip_aspect_3:0 "§B纵横方略§!【§B三§!】成熟运用外交手腕，以制衡之术谋求生存空间，力图平等参与国际事务。"
+
+ desc_jing_xue_religion_2_dip_aspect_1:0 "§T共和方略§!【§T一§!】吸纳士人，在高层议事中引入咨议成分，带有类民主代议制的组织形式雏形。"
+ desc_jing_xue_religion_2_dip_aspect_2:0 "§M共和方略§!【§M二§!】建立层级议事制度，扩大议政范围，使将领与官员能参与决策。"
+ desc_jing_xue_religion_2_dip_aspect_3:0 "§B共和方略§!【§B三§!】形成一套自下而上推举、集中商议国是的体系，实践其独特的共和理想。"
+
+ desc_jing_xue_religion_3_dip_aspect_1:0 "§T公所方略§!【§T一§!】鼓励手工业者与商人组建行会‘公所’，旨在协调生产、维护百姓利益。"
+ desc_jing_xue_religion_3_dip_aspect_2:0 "§M公所方略§!【§M二§!】授予主要行业公所自治权，使其在圣库体系下负责行业管理与社会福利。"
+ desc_jing_xue_religion_3_dip_aspect_3:0 "§B公所方略§!【§B三§!】各行业公所成为社会治理的基石，深度参与经济分配，切实维护工匠与市民利益。"
+
+ desc_jing_xue_religion_1_mil_aspect_1:0 "§T运动战术§!【§T一§!】强调部队机动性，避实击虚，在流动作战中寻找战机。"
+ desc_jing_xue_religion_1_mil_aspect_2:0 "§M运动战术§!【§M二§!】大范围迂回穿插，破坏敌军补给线，疲敝敌人而后寻歼。"
+ desc_jing_xue_religion_1_mil_aspect_3:0 "§B运动战术§!【§B三§!】将机动性视为核心战术思想，通过高超的战场机动掌握主动权。"
+
+ desc_jing_xue_religion_2_mil_aspect_1:0 "§T围点战术§!【§T一§!】围攻敌方据点，以部分兵力设伏，尝试打击前来增援之敌。"
+ desc_jing_xue_religion_2_mil_aspect_2:0 "§M围点战术§!【§M二§!】熟练运用围点打援，以坚固据点为饵，诱歼敌军有生力量。"
+ desc_jing_xue_religion_2_mil_aspect_3:0 "§B围点战术§!【§B三§!】将围点打援上升为核心战略，不以攻城为目的，而以歼敌为根本。"
+
+ desc_jing_xue_religion_3_mil_aspect_1:0 "§T优势战术§!【§T一§!】主张在关键战斗中集中兵力，以形成局部优势。"
+ desc_jing_xue_religion_3_mil_aspect_2:0 "§M优势战术§!【§M二§!】战略层面调配兵力，确保主战方向形成绝对优势，以求必胜。"
+ desc_jing_xue_religion_3_mil_aspect_3:0 "§B优势战术§!【§B三§!】‘集中兵力，各个击破’成为铁律，始终致力于在决定点形成压倒性优势。"
+
+ shixue_religion_center_of_reformation:0 "讲学中心"
+ jing_xue_religion_center_of_reformation:0 "讲学中心"
+ jingxue_center_of_reformation:0 "讲学中心"
+ confucianism_center_of_reformation:0 "讲学中心"
+
+ PATRIARCH_DESCRIPTION:1 "圣人威仪表示正教会在国内的影响力。在正统信仰省份中，高圣人威仪可降低本地叛乱度并提高新兵入伍的人数。"
+ CURRENT_PATRIARCH_AUTHORITY:0 "当前的圣人威仪"
+
+ EST_VAL_VERY_HIGH_PATRIARCH_AUTHORITY:0 "高圣人威仪: §Y$VAL$%§!"
+ EST_VAL_HIGH_PATRIARCH_AUTHORITY:0 "上升中的圣人威仪: §Y$VAL$%§!"
+ EST_VAL_LOW_PATRIARCH_AUTHORITY:0 "衰减中的圣人威仪: §Y$VAL$%§!"
+ EST_VAL_VERY_LOW_PATRIARCH_AUTHORITY:0 "低圣人威仪: §Y$VAL$%§!"
+
+ CONSECRATE_FOR_PA:1 "你可通过在一个州祝圣都主教来获得$VAL$圣人威仪。"
+
+
+ PATRIARCH_AUTHORITY_LESS_THAN:0 "圣人威仪少于百分之§Y$VAL$§W。\n"
+ PATRIARCH_AUTHORIT_AT_LEAST:0 "圣人威仪至少为百分之§Y$VAL$§W。\n"
+ ADD_PATR_AUTH:0 "$DIRECTION$$VALUE$圣人威仪"
+
+ PATRIARCH_AUTHORITY_IN_PROVINCES:0 "你的正统信仰省份："
+ FULL_PATRIARCH_AUTHORITY:0 "当圣人威仪达到最大值时，你将得到："
+ NO_PATRIARCH_AUTHORITY:0 "没有圣人威仪，你不会得到任何修正效果。"
+
+ USES_PATRIARCH_AUTHORITY:0 "$COUNTRY|Y$使用圣人威仪机制。"
+ USES_NOT_PATRIARCH_AUTHORITY:0 "$COUNTRY|Y$不使用圣人威仪机制。"
+
+ STAPAT_DO_IT:2 "你可以在总发展度达到30、所有省份皆有完整核心、文化已被接受且信奉东正教的直属州祝圣都主教。\n\n在$NAME|Y$祝圣都主教给予我国 $VAL$ 圣人威仪以及以下永久效果：\n$EFFECT$"
+
+ BYZ_consecrating_metropolitan:0 "§Y祝圣都主教§!将给予我们额外§G+2.5%§!圣人威仪。"
+
+ BYZ_every_orthodox_country_clerical_buff:0 "所有§Y东正教§!国家的§Y神职大臣§!特权将提供§G+1.0§!正统信仰容忍度。\n该特权对§Y[Root.GetName]§!额外提供§G+1.00§!§Y每年圣人威仪§!。"
+
+ BYZ_enable_privilege_support_of_dynasty:1 "为§Y教士§!解锁「§Y王朝合法化§!」阶层特权，在满足一些条件时给予下列修正：\n如果圣人威仪高于§Y33%§!，该特权将会提供：\n  正统信仰容忍度：§G+1.00§!\n  每年正统性：§G+1.00§!\n  每月自治度变化：§G-0.10§!\n  每年圣人威仪：§R-1.0§!"
+ BYZ_if_above_33_patriarch_authority:1 "如果圣人威仪高于§Y33%§!，我们会获得：\n 正统信仰容忍度：§G+1.00§!\n 每年正统性：§G+1.00§!\n 每月自治度变化：§G-0.10§!\n 每年圣人威仪：§R-1.0§!"
+
+ geo_advisor_scaling_tt:1 "§Y神学家§!与§Y审讯官§!顾问现在每一级将提供§G+0.1§!的每年圣人威仪。\n"
+
+ mechanic_selling_titles_increases_pa_yes:1 "出售头衔将增加圣人威仪§G5%§!"
+
+ FEO_UPGRADE_THEODORO_IDEAS:0 "我们的部分§Y国家理念§!将获得额外加成：\n   §Y执政官卫队§!：雇佣兵的陆军传统§G+25.0%§!\n   §Y科穆宁、巴列奥略和加夫拉斯§!：与统治者同文化顾问花费§G-20.0%§!\n   §Y罗斯贵族§!：改善关系修正§G+20.0%§!\n   §Y曼古普和卡拉米塔堡垒§!：主流文化省份发展成本§G-15.0%§!\n   §Y杜尔玛§!：直属州治理成本§G-10.0%§!\n   §Y山洞里的修道院§!：每年圣人威仪§G+0.5§!"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#  PROTESTANT_ASPECTS_POWER_NAME:0 "治国方略"
+#  ANGLICAN_ASPECTS_POWER_NAME:0 "治国方略"
+#  CONFUCIANISM_ASPECTS_POWER_NAME:0 "治国方略"
+#  CHURCH_POWER:1 "治国方略：$POWER|Y$"

@@ -1,0 +1,13 @@
+﻿#847 - Mixtec
+owner = MIX
+controller = MIX
+culture = mixtec
+religion = nahuatl
+trade_goods = grain
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Totopec"
+add_core = MIX
+hre = no

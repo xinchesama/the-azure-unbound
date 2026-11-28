@@ -1,0 +1,2 @@
+﻿#1530 - Coast of Brazil
+discovered_by = south_american

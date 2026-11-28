@@ -1,0 +1,26 @@
+government = tribal  
+add_government_reform = dahan
+government_rank = 3
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+# add_harmonized_religion = vajrayana
+# add_harmonized_religion = tengri_pagan_reformed
+primary_culture = mongol
+capital = 703
+#elector = no# 
+federation = {
+    name = "YUA_UION"
+    members = { MN8 KHA YM8 CF7 CN3 SET KRC YM2 Y10 EJN CN2 DYM TNW FYW YM3 Y19 }
+}
+
+1444.7.19 = {
+	monarch = {
+		name = "愿琿㼨班"  # Rinchinbal
+		dynasty = "?孛儿匿攱 "  # Borjigin
+		adm = 0
+		dip = 1
+		mil = 0
+		birth_date = 1326.5.1
+	}
+}

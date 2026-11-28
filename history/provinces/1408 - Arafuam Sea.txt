@@ -1,0 +1,2 @@
+﻿#1408 - Arafuam Sea
+discovered_by = aboriginal_tech

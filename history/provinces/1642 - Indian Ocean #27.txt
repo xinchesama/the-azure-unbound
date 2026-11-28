@@ -1,0 +1,2 @@
+﻿#1642 - Indian Ocean #27
+discovered_by = aboriginal_tech

@@ -1,0 +1,16 @@
+﻿#2396 - Mong Kawng
+owner = MKA
+controller = MKA
+culture = kachin
+religion = animism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Minsin"
+add_core = MKA
+hre = no

@@ -1,0 +1,2 @@
+﻿#1512 - Yucatan Channel
+discovered_by = mesoamerican

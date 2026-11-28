@@ -1,0 +1,186 @@
+﻿l_english:
+ ####ccc
+ establish_chinese_cultural_circle_on_title:0 "建立泛中华文化圈"
+ establish_chinese_cultural_circle_on_desc:0 "推行中华文化圈政策，使周边诸国沐浴王化，共尊中华。"
+ establish_chinese_cultural_circle_off_title:0 "取消建立泛中华文化圈"
+ establish_chinese_cultural_circle_off_desc:0 "废止中华文化圈政策，不再强求四夷同风。"
+ sinicized_vietnamese_title:0 "汉化越南"
+ sinicized_vietnamese_desc:0 "安南久沾王化，当推行汉化，使其风俗文字一如中土。"
+ sinicized_korean_title:0 "汉化朝鲜"
+ sinicized_korean_desc:0 "朝鲜素慕中华，当推行汉化，使其衣冠礼乐尽从华制。"
+ sinicized_tibetan_title:0 "汉化吐蕃"
+ sinicized_tibetan_desc:0 "吐蕃之地，当推行汉化，以正其风俗，归我王化。"
+ sinicized_mongol_title:0 "汉化蒙古"
+ sinicized_mongol_desc:0 "漠北诸部，当推行汉化，使游牧之民渐习耕读。"
+ sinicized_zhuang_title:0 "汉化壮"
+ sinicized_zhuang_desc:0 "壮人聚居之地，当推行汉化，使其同沐儒风。"
+ sinicized_manchu_title:0 "汉化女真"
+ sinicized_manchu_desc:0 "满洲旧部，当推行汉化，使其习汉家文字礼法。"
+ sinicized_liuqiu_title:0 "汉化琉球"
+ sinicized_liuqiu_desc:0 "琉球虽处海外，久慕中华，当推行汉化，使其尽归王化。"
+ sinicized_uyghur_title:0 "汉化维吾尔"
+ sinicized_uyghur_desc:0 "回部之地，当推行汉化，使西域之风渐染华俗。"
+ sinicized_yi_title:0 "汉化彝"
+ sinicized_yi_desc:0 "彝族之地，当推行汉化，使西南诸夷同沾教化。"
+ sinicized_bai_title:0 "汉化白"
+ sinicized_bai_desc:0 "白族之地，当推行汉化，使其风俗归于一体。"
+ sinicized_miao_title:0 "汉化苗"
+ sinicized_miao_desc:0 "苗族之地，当推行汉化，使苗疆尽入版图，同沐王化。"
+ sinicized_japanese_title:0 "汉化日本"
+ sinicized_japanese_desc:0 "日本素习汉学，当推行汉化，使其典章制度尽从华制。"
+
+ chengdai_flag:0 "王朝"
+ NE_Unification_of_china_1:0 "推进统一"
+ can_select_chinese_dyansty_flag:0 "可以选择中华王朝"
+ NE_has_choose_religion_flag:0 "已经确定思想"
+ NE_not_has_choose_religion_flag:0 "还未确定思想"
+
+
+ gaige_yingbing_fuzhi_descision_title:0 "改革府军"
+ zhaomu_samurai_descision_title:0 "建立府军"
+ gaige_yingbing_fuzhi_descision_desc:0 "改革府军"
+ zhaomu_samurai_descision_desc:0 "建立府军"
+
+
+
+ jiejuewenti_title:0 "解决江南奴变"
+ jiejuewenti_desc:0 "解决江南奴变"
+
+
+# [FIX duplicate localization key]  Consolidate_into_Chinese_dynasty_title:0 "改革制度"
+# [FIX duplicate localization key]  Consolidate_into_Chinese_dynasty_desc:0 "改革制度"
+
+ orthodox_tradition_tt_title:0 "重申正统"
+ orthodox_tradition_tt_desc:0 "重申正统"
+
+ innovation_diverse_tt_title:0 "接纳革新"
+ innovation_diverse_tt_desc:0 "接纳革新"
+
+
+ choose_religion_title:0 "选择官方信仰"
+ choose_religion_desc:0 "这将决定成为重建中华帝国之后你的官方信仰是什么"
+
+ Consolidate_into_Chinese_Dynasty_title:0 "开府立国"
+ Consolidate_into_Chinese_Dynasty_desc:0 "你的国家已经足够强大，是时候宣称自己是中华大地的一方诸侯了"
+
+ Unification_of_china_title:0 "僭越称帝者，诛"
+ Unification_of_china_desc:0 "你的国家附近有僭越称帝者，是时候让他付出代价"
+
+ duoqu_tianming_title:0 "夺取天命"
+ duoqu_tianming_desc:0 "天命在德不在势，是时候让无德之人交出他们的天命了"
+
+ yiyeburu_title:0 "以耶补儒"
+ yiyeburu_desc:0 "耶教强大的传教能力让我们反思，是不是我们有些地方做的不够好，吸取耶教的一些理念或许会让儒学迎来新的发展"
+
+ xijiaodongxin_title:0 "传播天主的恩惠"
+ xijiaodongxin_desc:0 "中国东南沿海有许多无知的羔羊受困与异教徒的压迫，让他们接受天主的洗礼或许会给我们带来一个基督的新天国"
+
+ zhiminyindu_1_title:0 "潜入印度"
+ zhiminyindu_1_desc:0 "我们该看看，流淌着蜜与黄金的印度是否如传说那般富庶"
+
+ zhiminyindu_2_title:0 "殖民印度"
+ zhiminyindu_2_desc:0 "落后却富庶的印度需要我们的指引"
+
+
+ NE_zhaomu_huoqiang_jun_descision_title:0 "招募火铳军"
+ NE_zhaomu_huoqiang_jun_descision_desc:0 "我们需要一支强大的军队"
+
+
+ change_religion_shixue_religion_title:0 "信仰大同派"
+ change_religion_shixue_religion_desc:0 "天下大同的理想是中华人民千年以来的追求，他们的思想或许是实现大同的道路"
+
+
+ gaiyuan_jianhao_title:0 "改元建号"
+ gaiyuan_jianhao_desc:0 "我们已经足够强大，是时候宣称自己是中华大地真正的天命所归了"
+
+ change_religion_taoism_title:0 "改信道教"
+ change_religion_taoism_desc:0 "“道”是宇宙万物的本源，信仰道教或许是走上长生的第一步"
+
+ NE_chubu_zhaomu_descision_title:0 "招募府军"
+ NE_chubu_zhaomu_descision_desc:0 "我们需要一支强大的军队"
+
+ NE_zhaomu_descision_title:0 "招募府军"
+ NE_zhaomu_descision_desc:0 "我们需要一支高效且强大的军队"
+
+ zhaomu_zhengzhao_bing_title:0 "招募征召兵"
+ zhaomu_zhengzhao_bing_desc:0 "国家处于战争状态时，可通过此决策紧急征召大量非常规部队，以应对兵源危机。但非游牧制国家招募征召兵会对省份产生持续一段时间的负面影响"
+
+
+ duergan_duhu_title:0  "设立奴儿干都司"
+ duergan_duhu_desc:0 "设都护于杜尔干，以镇抚西北边疆，控扼要道。"
+ zhengdong_duhu_title:0  "征东元帅府"
+ zhengdong_duhu_desc:0 "设都护于征东，以经略海东诸地，宣威海外。"
+ wusizang_duhu_title:0  "设立乌斯藏都司"
+ wusizang_duhu_desc:0 "设乌思藏都护，以绥抚藏地，护持佛法，安定边疆。"
+ wuliya_duhu_title:0  "设立乌里雅苏台"
+ wuliya_duhu_desc:0 "设乌里雅苏台都护，以控驭漠北，屏藩北疆。"
+ yili_duhu_title:0  "伊犁将军府"
+ yili_duhu_desc:0 "设伊犁都护，以镇守西域，通商互市，稳固边陲。"
+ duhu_kuozhang_title:0  "扩张都护领土"
+ duhu_kuozhang_desc:0 "扩张都护辖区，以广布王化，威震四方。"
+
+ NE_guding_jinbu_guanliao_xingzheng_title:0 "官僚行政"
+ NE_guding_jinbu_guanliao_xingzheng_desc:0 "建立专业化的官僚体系，提升国家治理能力，为后续行政改革奠定基础。"
+ 
+ NE_guding_jinbu_renkou_tongji_title:0 "人口统计"
+ NE_guding_jinbu_renkou_tongji_desc:0 "系统化的人口登记与统计制度，为征兵、征税和资源配置提供可靠依据。"
+ 
+ NE_guding_jinbu_zhijie_shuizhi_title:0 "直接税制"
+ NE_guding_jinbu_zhijie_shuizhi_desc:0 "推行直接税制，简化税收征收流程，强化中央财政控制力。"
+ 
+ NE_guding_jinbu_guoji_zhixu_title:0 "国际秩序"
+ NE_guding_jinbu_guoji_zhixu_desc:0 "确立国际法基本准则，维护地区稳定，削弱附属势力的独立倾向。"
+ 
+ NE_guding_jinbu_changzhu_dashi_title:0 "常驻大使"
+ NE_guding_jinbu_changzhu_dashi_desc:0 "派遣常驻外交代表，建立长期外交沟通渠道，提升国际影响力。"
+ 
+ NE_guding_jinbu_fali_xuancheng_title:0 "法理宣称"
+ NE_guding_jinbu_fali_xuancheng_desc:0 "基于历史与法理权利对外殖民扩张，加速海外领地的人口增长。"
+ 
+ NE_guding_jinbu_banglian_tixi_title:0 "邦联体系"
+ NE_guding_jinbu_banglian_tixi_desc:0 "构建邦联式联盟框架，降低吞并附庸国时面临的外交与行政成本。"
+ 
+ NE_guding_jinbu_huoyao_wuqi_title:0 "火药武器"
+ NE_guding_jinbu_huoyao_wuqi_desc:0 "普及火药与火器装备，显著提升步兵部队的正面火力打击能力。"
+ 
+ NE_guding_jinbu_zhuanye_paobing_title:0 "专业炮兵"
+ NE_guding_jinbu_zhuanye_paobing_desc:0 "组建独立的专业炮兵部队，大幅增强战场上火炮的摧毁效率。"
+ 
+ NE_guding_jinbu_changbei_jundui_title:0 "常备军队"
+ NE_guding_jinbu_changbei_jundui_desc:0 "维持常设职业军队，强化日常训练与纪律，提升整体作战素质。"
+ 
+ NE_guding_jinbu_yuanyang_haijun_title:0 "远洋海军"
+ NE_guding_jinbu_yuanyang_haijun_desc:0 "发展远洋舰队，增强舰炮火力与航行范围，掌控海上战略要道。"
+ 
+ NE_guding_jinbu_zanzhu_jinbu_title:0 "赞助进步"
+ NE_guding_jinbu_zanzhu_jinbu_desc:0 "资助科学、艺术与教育，促进思想传播，加速国家整体进步步伐。"
+ 
+ NE_guding_jinbu_changshe_neige_title:0 "常设内阁"
+ NE_guding_jinbu_changshe_neige_desc:0 "建立常任内阁机构，提升决策连续性与行政执行力，巩固中央权威。"
+ 
+ NE_guding_jinbu_xingzheng_gaige_title:0 "行政改革"
+ NE_guding_jinbu_xingzheng_gaige_desc:0 "推行系统性的行政改革，优化政府运作流程，提高国家行政效率。"
+ 
+ NE_guding_jinbu_ditu_huizhi_title:0 "地图绘制"
+ NE_guding_jinbu_ditu_huizhi_desc:0 "改进地图绘制技术，降低战争中的领土争取成本，并自动探索邻近殖民地区域。"
+ 
+ NE_guding_jinbu_waijiao_bumen_title:0 "外交部门"
+ NE_guding_jinbu_waijiao_bumen_desc:0 "设立专业外交机构，妥善处理国际关系，减少侵略扩张带来的外交恶名。"
+
+ NE_guding_jinbu_yinhang_xitong_title:0 "银行系统"
+ NE_guding_jinbu_yinhang_xitong_desc:0 "建立国家银行体系，降低政府借贷利息，增强财政融资能力。"
+ 
+ NE_guding_jinbu_zhi_min_jigou_title:0 "殖民机构"
+ NE_guding_jinbu_zhi_min_jigou_desc:0 "设立专门的殖民管理机构，有效安抚原住民，并允许建立边疆开拓领地。"
+ 
+ NE_guding_jinbu_biaozhun_koujing_title:0 "标准口径"
+ NE_guding_jinbu_biaozhun_koujing_desc:0 "统一武器装备标准口径，简化后勤补给，显著加快军队伤亡补充速度。"
+ 
+ NE_guding_jinbu_xianlie_bubing_title:0 "线列步兵"
+ NE_guding_jinbu_xianlie_bubing_desc:0 "推行线列战术编组，提升步兵阵列的士气与战场协调性。"
+ 
+ NE_guding_jinbu_fengfan_huopao_title:0 "风帆火炮"
+ NE_guding_jinbu_fengfan_huopao_desc:0 "改进风帆战舰的火炮系统，大幅增强海军舰队的远程打击能力。"
+ 
+ NE_guding_jinbu_quanqiu_maoyi_title:0 "全球贸易"
+ NE_guding_jinbu_quanqiu_maoyi_desc:0 "拓展全球贸易网络，增加贸易范围与派驻商人的影响力，促进经济繁荣。"

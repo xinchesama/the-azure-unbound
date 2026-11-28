@@ -1,0 +1,14 @@
+﻿#4581 - Yohualtepec
+owner = COI
+controller = COI
+culture = mixtec
+religion = nahuatl
+trade_goods = dyes
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Yohualtepec"
+add_core = COI
+hre = no

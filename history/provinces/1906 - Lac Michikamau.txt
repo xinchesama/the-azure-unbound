@@ -1,0 +1,2 @@
+﻿#1906 - Lac Michikamau
+discovered_by = north_american

@@ -1,0 +1,16 @@
+# [NE] 非 1444 年剧本，已停用（原版内容注释保留，需恢复时去掉行首 # 即可）
+# bookmark =
+# {
+# 	name = "THIRTY_YEARS_WAR_NAME"
+# 	desc = "THIRTY_YEARS_WAR_DESC"
+# 	date = 1618.5.23
+#
+# 	country = BOH
+# 	country = HAB
+# 	country = BAV
+# 	country = PAL
+# 	country = BRU
+# 	country = DAN
+# 	country = SWE
+# 	country = FRA
+# }

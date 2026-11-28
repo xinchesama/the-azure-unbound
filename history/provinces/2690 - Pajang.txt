@@ -1,0 +1,17 @@
+﻿#2690 - Pajang
+owner = MAJ
+controller = MAJ
+culture = javanese
+religion = hinduism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Kotagede"
+add_core = MAJ
+hre = no

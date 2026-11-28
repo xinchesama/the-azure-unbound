@@ -1,0 +1,14 @@
+﻿#4183 - Iwami
+owner = YMN
+controller = YMN
+culture = japanese
+religion = shinto
+trade_goods = fish
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Hamada"
+add_core = YMN
+hre = no

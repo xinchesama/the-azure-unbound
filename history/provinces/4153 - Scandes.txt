@@ -1,0 +1,3 @@
+﻿#4153 - Scandes
+discovered_by = eastern
+discovered_by = western

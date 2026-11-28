@@ -1,0 +1,101 @@
+#Country Name: Please see filename.
+
+graphical_culture = asiangfx
+
+color = { 204  184  177 }
+revolutionary_colors = { 8 14 8 }
+
+historical_idea_groups = {
+	humanist_ideas
+	trade_ideas
+	quantity_ideas
+	offensive_ideas
+	expansion_ideas
+	economic_ideas
+	defensive_ideas
+	administrative_ideas
+}
+
+historical_units = {
+	steppe_riders
+	steppe_lancers
+	steppe_mounted_raiders
+	steppe_cavalry
+	steppe_uhlans
+	steppe_raiders
+	steppe_footmen
+	steppe_musketeers
+	steppe_infantry
+	steppe_rifles
+	reformed_steppe_rifles
+}
+
+monarch_names = {
+	"巴秃剌" = 40  # 来源:原版
+	"脱欢" = 40  # 来源:原版
+	"噶尔丹 #0" = 40  # 来源:原版
+	"阿睦尔撒纳 #0" = 20  # 来源:原版
+	"额尔德尼 #0" = 20  # 来源:原版
+	"绰克图 #0" = 20  # 来源:原版
+	"达瓦 #0" = 20  # 来源:原版
+	"也先" = 20  # 来源:原版
+	"G黶hi #0" = 20
+	"拉藏 #0" = 20  # 来源:原版
+	"哈喇忽喇 #0" = 20  # 来源:原版
+	"和鄂尔勒克 #0" = 20  # 来源:原版
+	"僧格 #0" = 20  # 来源:原版
+	"策坦 #0" = 20  # 来源:原版
+	"策妄 #0" = 20  # 来源:原版
+	"昆都楞 #0" = 15  # 来源:原版
+	"罗卜藏 #0" = 15  # 来源:原版
+	"苏泰 #0" = 15  # 来源:原版
+	"绰巴萨 #0" = 15  # 来源:原版
+	"渥巴锡 #0" = 15  # 来源:原版
+	"忽都合 #0" = 10  # 来源:原版
+	"托克托 #0" = 10  # 来源:原版
+	"阿尔泰 #0" = 0  # 来源:原版
+	"B鋕i #0" = 0
+	"巴彦 #0" = 0  # 来源:原版
+	"达延 #0" = 0  # 来源:原版
+	"哈密 #0" = 0  # 来源:原版
+	"摩伦 #0" = 0  # 来源:原版
+	"斡里 #0" = 0  # 来源:原版
+	"Orl鰇 #0" = 0
+	"彻辰 #0" = 0  # 来源:原版
+	"剌迪 #0" = 0  # 来源:原版
+	"塔勒满 #0" = 0  # 来源:原版
+	"托铎 #0" = 0  # 来源:原版
+	"图门 #0" = 0  # 来源:原版
+	"秃木 #0" = 0  # 来源:原版
+	"渥巴锡 #0" = 0  # 来源:原版
+	"乌兰 #0" = 0  # 来源:原版
+	"倭和 #0" = 0  # 来源:原版
+	"耶律 #0" = 0  # 来源:原版
+	"咱雅 #0" = 0  # 来源:原版
+	"诃额仑 #0" = -1  # 来源:原版
+	"Tam黮黱 #0" = -1
+	"唆鲁禾帖尼 #0" = -1  # 来源:原版
+}
+
+leader_names = {
+	Jasray
+	Gonbat
+	Hattori
+	Olzvoi
+	Bira
+	Batmunkh
+	Ganbold
+	Saihan
+	Ochirbal
+	Davaa
+	Choros
+	Torghud
+	Khoid
+	Dorbed
+}
+
+ship_names = {
+	Bargut Buzav Kerait Naiman "D鰎vn 嘱rd"
+	Khoshut Olo Dzungar Torgut Dorbot
+	Amdo "Altan Khan" Khoshot Ol鰐s G黶hi
+}

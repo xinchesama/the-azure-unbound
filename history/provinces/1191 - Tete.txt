@@ -1,0 +1,11 @@
+﻿#1191 - Sena
+culture = lunda
+religion = shamanism
+trade_goods = ivory
+discovered_by = central_african
+discovered_by = east_african
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no
+center_of_trade = 2

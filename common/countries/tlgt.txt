@@ -1,0 +1,66 @@
+graphical_culture = asiangfx
+color = {
+  60
+  120
+  130
+}
+historical_idea_groups = {
+  administrative_ideas
+  religious_ideas
+  trade_ideas
+  quantity_ideas
+  offensive_ideas
+  expansion_ideas
+  economic_ideas
+  defensive_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+
+monarch_names = {
+    "Tiele #0" = 20
+    "Tiele #1" = 10
+}
+
+
+leader_names = {
+    "Tiele 1"
+    "Tiele 2"
+    "Tiele 3"
+    "Tiele 4"
+    "Tiele 5"
+    "Tiele 6"
+    "Tiele 7"
+    "Tiele 8"
+    "Tiele 9"
+    "Tiele 10"
+    "Tiele 11"
+    "Tiele 12"
+}
+
+
+ship_names = {
+    "Tiele Ship 1"
+    "Tiele Ship 2"
+    "Tiele Ship 3"
+    "Tiele Ship 4"
+    "Tiele Ship 5"
+    "Tiele Ship 6"
+    "Tiele Ship 7"
+    "Tiele Ship 8"
+    "Tiele Ship 9"
+    "Tiele Ship 10"
+    "Tiele Ship 11"
+    "Tiele Ship 12"
+}

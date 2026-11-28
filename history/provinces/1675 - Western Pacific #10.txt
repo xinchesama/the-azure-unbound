@@ -1,0 +1,2 @@
+﻿#1675 - Western Pacific #10
+discovered_by = polynesian_tech

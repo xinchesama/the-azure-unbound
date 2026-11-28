@@ -1,0 +1,4 @@
+﻿#5534 - 外喜马拉雅山脉
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian

@@ -1,0 +1,327 @@
+﻿l_english: 
+ has_primary_culture:0 "一等公民"
+ same_culture_group_accepted_culture:0 "二等公民"
+ has_accepted_culture:0 "三等公民"
+ desc_has_accepted_culture:0 "该文化已被接受。"
+ same_culture_group:0 "四等公民"
+ non_accepted_culture:0 "五等公民"
+
+ over_capacity_15:0 "发展压力:§R15§!"
+ over_capacity_14:0 "发展压力:§R14§!"
+ over_capacity_13:0 "发展压力:§R13§!"
+ over_capacity_12:0 "发展压力:§R12§!"
+ over_capacity_11:0 "发展压力:§R11§!"
+ over_capacity_10:0 "发展压力:§R10§!"
+ over_capacity_9:0 "发展压力:§R9§!"
+ over_capacity_8:0 "发展压力:§R8§!"
+ over_capacity_7:0 "发展压力:§R7§!"
+ over_capacity_6:0 "发展压力:§R6§!"
+ over_capacity_5:0 "发展压力:§R5§!"
+ over_capacity_4:0 "发展压力:§R4§!"
+ over_capacity_3:0 "发展压力:§R3§!"
+ over_capacity_2:0 "发展压力:§R2§!"
+ over_capacity_1:0 "发展压力:§R1§!"
+
+ auto_0:0 "统治存在0级"
+ auto_1:0 "统治存在1级"
+ auto_2:0 "统治存在2级"
+ auto_3:0 "统治存在3级"
+ auto_4:0 "统治存在4级"
+ auto_5:0 "统治存在5级"
+ auto_6:0 "统治存在6级"
+ auto_7:0 "统治存在7级"
+ auto_8:0 "统治存在8级"
+ auto_9:0 "统治存在9级"
+ auto_10:0 "统治存在10级"
+
+ proximity:0 "统治基础"
+
+ local_proximity_description:0 "统治基础:[This.local_proximity_value_text]"
+ local_proximity_tooltip:0 "统治基础:[This.local_proximity_value_text]\n本地统治基础1§R[This.local_centralize_state_cost_distance.GetValue]%§!\n本地统治基础2§R[This.local_centralize_state_cost_distance_variable.GetValue]%§!\n统治基础：相邻§Y统治基础§!最高的省份-本地§Y统治阻力§!"
+ local_proximity_value:0 "[This.local_proximity_value_text]"
+ local_proximity_title:0 "统治基础"
+ local_proximity_value_text_0:0 "§R[This.proximity.GetValue]%§!"
+ local_proximity_value_text_1:0 "§Y[This.proximity.GetValue]%§!"
+ local_proximity_value_text_2:0 "§l[This.proximity.GetValue]%§!"
+ local_proximity_value_text_3:0 "§G[This.proximity.GetValue]%§!"
+ 
+ local_alt_change_description:0 "统治阻力:[This.local_alt_change_value_text]"
+ local_alt_change_tooltip:0 "统治阻力:[This.local_alt_change_value_text]\n统治阻力基准：§Y20%§![This.local_alt_change_modifier_winter_text][This.local_alt_change_terrain_text][This.local_alt_change_modifier_tradition_culture_mountain_text]\n统治效率：[This.local_alt_change_modifier_value_text][This.local_alt_change_modifier_administrative_efficiency_text][This.local_alt_change_modifier_terrain_text][This.local_alt_change_modifier_has_port_province_trade_power_text][This.local_alt_change_modifier_province_tolerance_to_this_text][This.local_alt_change_modifier_local_friendly_movement_speed_text]\n 发展度：§G+[This.alt_province_development.GetValue]%§![This.local_alt_change_modifier_climate_text][This.local_alt_change_modifier_building_text]\n\n统治阻力：§Y统治阻力基准§!/(1+§Y统治效率§!)"
+ local_alt_change_value:0 "[This.local_alt_change_value_text]"
+ local_alt_change_title:0 "统治阻力"
+
+ local_alt_change_value_text_0:0 "§G0%§!"
+ local_alt_change_value_text_1:0 "§G[This.alt_change.GetValue]%§!"
+ local_alt_change_value_text_2:0 "§Y[This.alt_change.GetValue]%§!"
+ local_alt_change_value_text_3:0 "§l[This.alt_change.GetValue]%§!"
+ local_alt_change_value_text_4:0 "§R[This.alt_change.GetValue]%§!"
+
+
+ local_not_alt_change_value:0 "[This.local_alt_change_value_text]"
+ local_not_alt_change_title:0 "统治阻力"
+
+ local_not_alt_change_tooltip:0 "统治阻力:§G0%§!\n§Y统治基础§!来源地"
+
+ local_alt_change_modifier_winter_mild_mild:0 "\n 气候适应：§G-10%§!"
+ local_alt_change_modifier_winter_normal_normal:0 "\n 气候适应：§G-10%§!"
+ local_alt_change_modifier_winter_severe_severe:0 "\n 气候适应：§G-10%§!"
+ local_alt_change_modifier_winter_other_other:0 "\n 气候适应：§G-10%§!"
+
+ local_alt_change_modifier_winter_mild_normal:0 "\n 气候差异：§Y0%§!"
+ local_alt_change_modifier_winter_normal_mild:0 "\n 气候差异：§Y0%§!"
+ local_alt_change_modifier_winter_normal_severe:0 "\n 气候差异：§Y0%§!"
+ local_alt_change_modifier_winter_severe_normal:0 "\n 气候差异：§Y0%§!"
+ local_alt_change_modifier_winter_mild_other:0 "\n 气候差异：§Y0%§!"
+ local_alt_change_modifier_winter_other_mild:0 "\n 气候差异：§Y0%§!"
+
+
+ local_alt_change_modifier_winter_mild_severe:0 "\n 气候冲突：§R+10%§!"
+ local_alt_change_modifier_winter_severe_mild:0 "\n 气候冲突：§R+10%§!"
+ local_alt_change_modifier_winter_normal_other:0 "\n 气候冲突：§R+10%§!"
+ local_alt_change_modifier_winter_other_normal:0 "\n 气候冲突：§R+10%§!"
+ local_alt_change_modifier_winter_severe_other:0 "\n 气候严重冲突：§R+20%§!"
+ local_alt_change_modifier_winter_other_severe:0 "\n 气候严重冲突：§R+20%§!"
+
+#  local_alt_change_weak_farming:0 "\n 非定居经济：§R+20%§!"
+#  local_alt_change_weak_farming_new_0:0 "\n 超过10点发展度：§G-20%§!"
+#  local_alt_change_weak_farming_new_1:0 "\n 部落政体：§G-20%§!"
+#  local_alt_change_weak_farming_new_2:0 "\n 鞑靼影响：§G-20%§!"
+#  local_alt_change_weak_farming_new_3:0 "\n 所罗门的遗产：§G-20%§!"
+#  local_alt_change_weak_farming_new_4:0 "\n 大清一色：§G-20%§!"
+#  local_alt_change_weak_farming_new_5:0 "\n 大哉乾元：§G-20%§!"
+
+ local_alt_change_modifier_value_text_1:0 "§R[This.alt_change_modifier.GetValue]%§!"
+ local_alt_change_modifier_value_text_2:0 "§G[This.alt_change_modifier.GetValue]%§!"
+
+  local_alt_change_modifier_movement_speed_1:0 "\n 移动速度：§G+[This.alt_change_modifier_movement_speed.GetValue]%§!"
+  local_alt_change_modifier_movement_speed_2:0 "\n 移动速度：§R[This.alt_change_modifier_movement_speed.GetValue]%§!"
+  local_alt_change_modifier_administrative_efficiency_1:0 "\n 行政效率：§G+[This.alt_change_modifier_administrative_efficiency.GetValue]%§!"
+  local_alt_change_modifier_administrative_efficiency_2:0 "\n 行政效率：§R[This.alt_change_modifier_administrative_efficiency.GetValue]%§!"
+
+ local_alt_change_modifier_has_port_province_trade_power:0 "\n 沿海贸易中心贸易竞争力：§G+[This.alt_has_port_province_trade_power.GetValue]%§!"
+
+ local_alt_change_modifier_province_tolerance_to_this_0:0 "\n 本地容忍度：§G+[This.alt_province_tolerance_to_this.GetValue]%§!"
+ local_alt_change_modifier_province_tolerance_to_this_1:0 "\n 本地容忍度：§R[This.alt_province_tolerance_to_this.GetValue]%§!"
+
+ local_alt_change_modifier_local_friendly_movement_speed_0:0 "\n 本地移动速度：§G+[This.alt_local_friendly_movement_speed.GetValue]%§!"
+ local_alt_change_modifier_local_friendly_movement_speed_1:0 "\n 本地移动速度：§R[This.alt_local_friendly_movement_speed.GetValue]%§!"
+
+ #  local_alt_change_modifier_diff_1:0 "\n 发展压力：§R+[This.alt_change_diff_modifier.GetValue]%§!"
+ #  local_alt_change_modifier_diff_2:0 "\n 发展压力：§G+[This.alt_change_diff_modifier.GetValue]%§!"
+
+ local_alt_change_modifier_tradition_culture_mountain:0 "\n  山地传统：§G-10%§!"
+ local_alt_change_modifier_tradition_culture:0 "\n 文化集权传统：§G+10%§!"
+ local_alt_change_modifier_tradition_slavic_culture:0 "\n 斯拉夫人的鞑靼枷锁§G+10%§!"
+ local_alt_change_modifier_tradition_religion:0 "\n 宗教集权传统：§G+10%§!"
+
+#  local_alt_change_modifier_fort_road_9:0 "\n  9级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_8:0 "\n  8级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_grand_canal:0 "\n  大运河：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_7:0 "\n  7级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_6:0 "\n  6级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_5:0 "\n  5级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_4:0 "\n  4级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_3:0 "\n  3级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_2:0 "\n  2级道路：§G[This.alt_change_roads.GetValue]%§!"
+#  local_alt_change_modifier_fort_road_1:0 "\n  1级道路：§G[This.alt_change_roads.GetValue]%§!"
+
+ local_alt_change_modifier_terrain_text_farmlands:0 "\n 农田：§G+15%§!"
+ local_alt_change_modifier_terrain_text_grasslands:0 "\n 草原：§G+10%§!"
+ local_alt_change_modifier_terrain_text_steppe:0 "\n 大草原：§G+10%§!"
+ local_alt_change_modifier_terrain_text_drylands:0 "\n 旱地：§G+5%§!"
+
+ local_alt_change_terrain_text_glacier:0 "\n 冰川：§R+20%§!"
+ local_alt_change_terrain_text_forest:0 "\n 森林：§R+10%§!"
+ local_alt_change_terrain_text_hills:0 "\n 丘陵：§R+5%§!"
+ local_alt_change_terrain_text_woods:0 "\n 树林：§R+5%§!"
+ local_alt_change_terrain_text_mountain:0 "\n 山脉：§R+20%§!"
+ local_alt_change_terrain_text_jungle:0 "\n 丛林：§R+20%§!"
+ local_alt_change_terrain_text_marsh:0 "\n 沼泽：§R+10%§!"
+ local_alt_change_terrain_text_desert:0 "\n 沙漠：§R+10%§!"
+ local_alt_change_terrain_text_coastal_desert:0 "\n 沿海沙漠：§R+5%§!"
+ local_alt_change_terrain_text_coastline:0 "\n 海岸线：§R+5%§!"
+ local_alt_change_terrain_text_highlands:0 "\n 高地：§R+5%§!"
+ local_alt_change_modifier_climate_tropical:0 "\n 热带：§R-10%§!"
+ local_alt_change_modifier_climate_arctic:0 "\n 极地：§R-10%§!"
+
+ local_alt_change_modifier_infrastructure_5:0 "\n 基础设施5级：§G+25%§!"
+ local_alt_change_modifier_infrastructure_4:0 "\n 基础设施4级：§G+20%§!"
+ local_alt_change_modifier_infrastructure_3:0 "\n 基础设施3级：§G+15%§!"
+ local_alt_change_modifier_infrastructure_2:0 "\n 基础设施2级：§G+10%§!"
+ local_alt_change_modifier_infrastructure_1:0 "\n 基础设施1级：§G+5%§!"
+
+ local_alt_change_modifier_dock:0 "\n 码头：§G+50%§!"
+ local_alt_change_modifier_drydock:0 "\n 干船坞：§G+100%§!"
+
+  local_alt_change_modifier_blockaded:0 "\n 被封锁§R-100%§!"
+
+ local_dev_capacity_tooltip:0 "发展承载: [This.local_dev_capacity_value_text]\n发展承载基准：§Y[This.dev_capacity_value.GetValue]§![This.local_cc_regional_center_text][This.local_cc_trade_center_text][This.local_cc_capital_text][This.local_cc_neighbor_food_text][This.local_cc_goods_text]\n发展承载效率：§Y[This.dev_capacity_multiply.GetValue]%§![This.local_cc_climate_text][This.local_cc_terrain_text]\n由生产效率产生的额外发展承载：§Y[This.dev_capacity_multiply_production_efficiency_show.GetValue]%§!\n  生产效率：§G+[This.dev_capacity_multiply_production_efficiency.GetValue]%§!\n  本地生产效率：§G+[This.dev_capacity_multiply_local_production_efficiency.GetValue]%§!\n  商品产出修正：§G+[This.dev_capacity_multiply_global_trade_goods_size_modifier.GetValue]%§!\n  本地商品产出修正：§G+[This.dev_capacity_multiply_trade_goods_size_modifier.GetValue]%§!\n\n发展承载： §Y发展承载基准§!×§Y发展承载效率§!×§Y额外发展承载§!"
+ local_dev_capacity_value:0 "[This.local_dev_capacity_value_text]"
+ local_dev_capacity_title:0 "发展承载"
+ local_dev_capacity_value_text_0:0 "§R[This.dev_capacity.GetValue]§!"
+ local_dev_capacity_value_text_1:0 "§Y[This.dev_capacity.GetValue]§!"
+ local_dev_capacity_value_text_2:0 "§l[This.dev_capacity.GetValue]§!"
+ local_dev_capacity_value_text_3:0 "§G[This.dev_capacity.GetValue]§!"
+
+ local_diff_tooltip:0 "发展压力:[This.local_diff_value_text]\n\n发展压力：§Y发展度§!-§Y发展承载§!"
+ local_diff_value:0 "[This.local_diff_value_text]"
+ local_diff_title:0 "发展压力"
+ local_diff_value_text_0:0 "§R[This.diff.GetValue]§!"
+ local_diff_value_text_1:0 "§G[This.diff.GetValue]§!"
+ local_diff_value_text_2:0 "§Y0§!"
+ 
+ 
+ local_cc_trade_center_3:0 "\n 贸易中心3级：§G+3§!"
+ local_cc_trade_center_2:0 "\n 贸易中心2级：§G+2.5§!"
+ local_cc_trade_center_1:0 "\n 贸易中心1级：§G+2§!"
+
+ local_cc_regional_center_4:0 "\n 世界中心城市：§G+2§!"
+ local_cc_regional_center_3:0 "\n 大陆中心城市：§G+1.75§!"
+ local_cc_regional_center_2:0 "\n 次大陆中心城市：§G+1.5§!"
+ local_cc_regional_center_1:0 "\n 区域中心城市：§G+1.25§!"
+
+ local_cc_capital_rank_3:0 "\n 帝国首都：§G+2§!"
+ local_cc_capital_rank_2:0 "\n 王国首都：§G+1§!"
+ local_cc_capital_rank_1:0 "\n 首都等级：§G+0§!"
+ 
+ local_cc_neighbor_food_2:0 "\n 邻近产粮区：§G+2§!"
+ local_cc_neighbor_food_3:0 "\n 主导谷物生产间隔产粮区：§G+1§!"
+ local_cc_neighbor_food_1:0 "\n 邻近渔场：§G+1§!"
+ local_cc_neighbor_food_0:0 "\n 邻近牧区：§G+0.5§!" 
+
+ local_cc_goods_grain:0 "\n 谷物：§G+5§!"
+ local_cc_goods_grain_leader:0 "\n 主导谷物生产：§G+6§!"
+
+ local_cc_goods_fish:0 "\n 渔产：§G+4§!"
+ local_cc_goods_fish_leader:0 "\n 主导渔产生产：§G+5§!"
+
+ local_cc_goods_livestock:0 "\n 牲畜：§G+3§!"
+ local_cc_goods_livestock_leader:0 "\n 主导牲畜生产：§G+4§!"
+
+ local_cc_goods_silk:0 "\n 丝绸：§G+5§!"
+ local_cc_goods_silk_leader:0 "\n 主导丝绸生产：§G+6§!"
+
+ local_cc_goods_cloth:0 "\n 布匹：§G+4§!"
+ local_cc_goods_cloth_leader:0 "\n 主导布匹生产：§G+5§!"
+
+ local_cc_goods_paper:0 "\n 纸张：§G+4§!"
+ local_cc_goods_paper_leader:0 "\n 主导纸张生产：§G+5§!"
+
+ local_cc_goods_chinaware:0 "\n 瓷器：§G+4§!"
+ local_cc_goods_chinaware_leader:0 "\n 主导瓷器生产：§G+5§!"
+
+ local_cc_goods_glass:0 "\n 玻璃：§G+4§!"
+ local_cc_goods_glass_leader:0 "\n 主导玻璃生产：§G+5§!"
+
+ local_cc_goods_gems:0 "\n 宝石：§G+4§!"
+ local_cc_goods_gems_leader:0 "\n 主导宝石生产：§G+5§!"
+
+ local_cc_goods_cotton:0 "\n 棉花：§G+4§!"
+ local_cc_goods_cotton_leader:0 "\n 主导棉花生产：§G+5§!"
+
+ local_cc_goods_dyes:0 "\n 染料：§G+4§!"
+ local_cc_goods_dyes_leader:0 "\n 主导染料生产：§G+5§!"
+
+ local_cc_goods_wine:0 "\n 酒类：§G+3§!"
+ local_cc_goods_wine_leader:0 "\n 主导酒类生产：§G+4§!"
+
+ local_cc_goods_wool:0 "\n 羊毛：§G+3§!"
+ local_cc_goods_wool_leader:0 "\n 主导羊毛生产：§G+4§!"
+
+ local_cc_goods_naval_supplies:0 "\n 船具：§G+3§!"
+ local_cc_goods_naval_supplies_leader:0 "\n 主导船具生产：§G+4§!"
+
+ local_cc_goods_incense:0 "\n 熏香：§G+3§!"
+ local_cc_goods_incense_leader:0 "\n 主导熏香生产：§G+4§!"
+
+ local_cc_goods_gold:0 "\n 黄金：§G+4§!"
+ local_cc_goods_gold_leader:0 "\n 主导黄金生产：§G+5§!"
+
+ local_cc_goods_coal:0 "\n 煤矿：§G+4§!"
+ local_cc_goods_coal_leader:0 "\n 主导煤矿生产：§G+5§!"
+
+ local_cc_goods_salt:0 "\n 盐：§G+4§!"
+ local_cc_goods_salt_leader:0 "\n 主导盐生产：§G+5§!"
+
+ local_cc_goods_sugar:0 "\n 糖：§G+4§!"
+ local_cc_goods_sugar_leader:0 "\n 主导糖生产：§G+5§!"
+
+ local_cc_goods_iron:0 "\n 铁矿：§G+3§!"
+ local_cc_goods_iron_leader:0 "\n 主导铁矿生产：§G+4§!"
+
+ local_cc_goods_copper:0 "\n 铜矿：§G+3§!"
+ local_cc_goods_copper_leader:0 "\n 主导铜矿生产：§G+4§!"
+
+ local_cc_goods_coffee:0 "\n 咖啡：§G+3§!"
+ local_cc_goods_coffee_leader:0 "\n 主导咖啡生产：§G+4§!"
+
+ local_cc_goods_tea:0 "\n 茶叶：§G+3§!"
+ local_cc_goods_tea_leader:0 "\n 主导茶叶生产：§G+4§!"
+
+ local_cc_goods_spices:0 "\n 香料：§G+3§!"
+ local_cc_goods_spices_leader:0 "\n 主导香料生产：§G+4§!"
+
+ local_cc_goods_cloves:0 "\n 丁香：§G+3§!"
+ local_cc_goods_cloves_leader:0 "\n 主导丁香生产：§G+4§!"
+
+ local_cc_goods_ivory:0 "\n 象牙：§G+3§!"
+ local_cc_goods_ivory_leader:0 "\n 主导象牙生产：§G+4§!"
+
+ local_cc_goods_tobacco:0 "\n 烟草：§G+2§!"
+ local_cc_goods_tobacco_leader:0 "\n 主导烟草生产：§G+3§!"
+
+ local_cc_goods_fur:0 "\n 毛皮：§G+2§!"
+ local_cc_goods_fur_leader:0 "\n 主导毛皮生产：§G+3§!"
+
+ local_cc_goods_tropical_wood:0 "\n 热带木材：§G+2§!"
+ local_cc_goods_tropical_wood_leader:0 "\n 主导热带木材生产：§G+3§!"
+
+ local_cc_goods_slaves:0 "\n 奴隶：§G+2§!"
+ local_cc_goods_slaves_leader:0 "\n 主导奴隶生产：§G+3§!"
+
+ local_cc_goods_cocoa:0 "\n 可可：§G+2§!"
+ local_cc_goods_cocoa_leader:0 "\n 主导可可生产：§G+3§!"
+
+ local_cc_goods_none:0 "无特产"
+
+ 
+ local_cc_climate_tropical:0 "\n 气候：热带"
+ local_cc_climate_arid:0 "\n 气候：干旱"
+ local_cc_climate_arctic:0 "\n 极地气候：§R-25%§!"
+ local_cc_climate_temperate:0 "\n 温带气候：§G+25%§!"
+ 
+ local_cc_terrain_shuitian:0 "\n 水田：§G+350%§!"
+ local_cc_terrain_farmlands:0 "\n 农田：§G+300%§!"
+ local_cc_terrain_grasslands:0 "\n 草原：§G+250%§!"
+ local_cc_terrain_drylands:0 "\n 旱地：§G+200%§!"
+ local_cc_terrain_savannah:0 "\n 稀树草原：§G+200%§!"
+ local_cc_terrain_woods:0 "\n 树林：§G+200%§!"
+ local_cc_terrain_coastline:0 "\n 海岸线：§G+200%§!"
+ local_cc_terrain_steppe:0 "\n 大草原：§G+200%§!"
+ local_cc_terrain_forest:0 "\n 森林：§G+200%§!"
+ local_cc_terrain_hills:0 "\n 丘陵：§G+200%§!"
+ local_cc_terrain_jungle:0 "\n 丛林：§G+150%§!"
+ local_cc_terrain_marsh:0 "\n 沼泽：§G+150%§!"
+ local_cc_terrain_highlands:0 "\n 高地：§G+150%§!"
+ local_cc_terrain_coastal_desert:0 "\n 沿海沙漠：§G+150%§!"
+ local_cc_terrain_desert:0 "\n 沙漠：§G+125%§!"
+ local_cc_terrain_mountain:0 "\n 山地：§G+125%§!"
+ local_cc_terrain_glacier:0 "\n 冰川：§G+100%§!"
+
+
+ local_cc_infra_5:0 "\n 基础设施5级：§G+5§!"
+ local_cc_infra_4:0 "\n 基础设施4级：§G+4§!"
+ local_cc_infra_3:0 "\n 基础设施3级：§G+3§!"
+ local_cc_infra_2:0 "\n 基础设施2级：§G+2§!"
+ local_cc_infra_1:0 "\n 基础设施1级：§G+1§!"
+ local_cc_infra_0:0 "基础设施：无"
+ 
+ 
+ # ==================== 人口 tooltip（供省份详览面板引用） ====================
+ # 由 auto_dev_effect 计算的显示变量（1 位小数）驱动；1 单位 = 1k 人。
+ 
+ local_population_tooltip:0 "总人口：§Y[This.population_show.GetValue]§!（千人）\n= 下层人口 §Y[This.pop_tax_show.GetValue]§! ＋ 中层人口 §Y[This.pop_production_show.GetValue]§! ＋ 上层人口 §Y[This.pop_manpower_show.GetValue]§!\n\n开局由各类发展度换算得出，此后随月度发展独立演化。"
+ local_population_growth_tooltip:0 "人口月度净变化：§Y[This.population_growth_show.GetValue]§!（千人/月）\n\n增长 = 人口 × 基础发展人口增长率 × 发展效率\n衰减 = 人口 × 基础发展人口死亡率 × 衰减效率\n\n基础发展人口增长率：§G[This.dev_pop_growth_rate.GetValue]§!\n基础发展人口死亡率：§R[This.dev_pop_death_rate.GetValue]§!"
+ local_pop_tax_tooltip:0 "下层人口（税收）：§Y[This.pop_tax_show.GetValue]§!（千人）\n由税收发展度 §Y[This.pop_n_tax.GetValue]§! 换算：n² ＋ 3n\n（增长＝人口×[This.dev_pop_growth_rate.GetValue]×发展效率；衰减＝人口×[This.dev_pop_death_rate.GetValue]×衰减效率）\n\n下层人口（税收）驱动「税收发展度」的月度自然增减。"
+ local_pop_production_tooltip:0 "中层人口（生产）：§Y[This.pop_production_show.GetValue]§!（千人）\n由生产发展度 §Y[This.pop_n_production.GetValue]§! 换算：n(n＋1)/2\n（增长＝人口×[This.dev_pop_growth_rate.GetValue]×发展效率；衰减＝人口×[This.dev_pop_death_rate.GetValue]×衰减效率）\n\n中层人口（生产）驱动「生产发展度」的月度自然增减。"
+ local_pop_manpower_tooltip:0 "上层人口（人力）：§Y[This.pop_manpower_show.GetValue]§!（千人）\n由人力发展度 §Y[This.pop_n_manpower.GetValue]§! 换算：n²/4\n（增长＝人口×[This.dev_pop_growth_rate.GetValue]×发展效率；衰减＝人口×[This.dev_pop_death_rate.GetValue]×衰减效率）\n\n上层人口（人力）驱动「人力发展度」的月度自然增减。"

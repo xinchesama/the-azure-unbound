@@ -1,0 +1,16 @@
+﻿#1963 - Cherdyn
+owner = PRM
+controller = PRM
+culture = uralic
+religion = tengri_pagan_reformed
+trade_goods = salt
+discovered_by = eastern
+discovered_by = nomad_group
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Cherdyn"
+add_core = PRM
+hre = no
+center_of_trade = 1

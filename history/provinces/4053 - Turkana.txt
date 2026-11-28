@@ -1,0 +1,14 @@
+﻿#4053 - Turkana
+owner = KTS
+controller = KTS
+culture = hausa
+religion = sunni
+trade_goods = iron
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Birnin"
+add_core = KTS
+hre = no

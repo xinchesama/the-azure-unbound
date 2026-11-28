@@ -1,0 +1,518 @@
+degree_chinization_mechanic = { #中国化程度
+    powers = {
+        degree_chinization = {
+            gui = russian_modernization_gov_mech
+            max = 100
+            reset_on_new_ruler = yes
+            base_monthly_growth = 0
+            development_scaled_monthly_growth = 0
+            scaled_modifier = {
+                modifier = {
+                    # discipline = 0.05
+                    fire_damage = 0.1
+                    technology_cost = -0.1
+                }
+            }
+            is_good = yes
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    adm = 6
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.15
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        adm = 6
+                    }
+                    adm = 5
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.1
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        adm = 5
+                    }
+                    adm = 4
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.05
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        adm = 3
+                    }
+                    adm = 2
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.05
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        adm = 2
+                    }
+                    adm = 1
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.1
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        adm = 1
+                    }
+                    adm = 0
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.15
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    dip = 6
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.15
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        dip = 6
+                    }
+                    dip = 5
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.1
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        dip = 5
+                    }
+                    dip = 4
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.05
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        dip = 3
+                    }
+                    dip = 2
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.05
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        dip = 2
+                    }
+                    dip = 1
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.1
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        dip = 1
+                    }
+                    dip = 0
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.15
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    mil = 6
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.15
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        mil = 6
+                    }
+                    mil = 5
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.1
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        mil = 5
+                    }
+                    mil = 4
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.05
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        mil = 3
+                    }
+                    mil = 2
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.05
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        mil = 2
+                    }
+                    mil = 1
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.1
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    OR = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture_group = east_asian
+                        }
+                        primary_culture = manchu
+                        primary_culture = manchu_new
+                        has_country_flag = complete_chinization
+                        overlord = {
+                            culture_group = east_asian
+                        }
+                    }
+                    NOT = {
+                        mil = 1
+                    }
+                    mil = 0
+                }
+                modifier = {
+                    monthly_degree_chinization = -0.15
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    num_of_owned_provinces_with = {
+                        value = 1
+                        culture_group = east_asian
+                    }
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.05
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    num_of_owned_provinces_with = {
+                        value = 5
+                        culture_group = east_asian
+                    }
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.1
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    num_of_owned_provinces_with = {
+                        value = 10
+                        culture_group = east_asian
+                    }
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.15
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    num_of_owned_provinces_with = {
+                        value = 20
+                        culture_group = east_asian
+                    }
+                }
+                modifier = {
+                    monthly_degree_chinization = 0.30
+                }
+            }
+            on_max_reached = {
+                # set_government_power = { #设置<government_power_type_id>为指定的数值
+                #     mechanic_type = degree_chinization_mechanic
+                #     power_type = degree_chinization
+                #     value = 1
+                # }
+                random_owned_province = {
+                    limit = {
+                        NOT = { is_capital_of = ROOT }
+                        NOT = { religion = confucianism }
+                        NOT = { religion = jingxue }
+                        NOT = { religion = taoism }
+                        NOT = { religion = shixue_religion }
+                        NOT = { religion = mingjiao }
+                        owner = { NOT = { religion = jingxue } }
+                        owner = { NOT = { religion = taoism } }
+                        owner = { NOT = { religion = shixue_religion } }
+                    }
+                    change_religion = confucianism
+                }
+                random_capital_province = {
+                    limit = {
+                        is_capital_of = ROOT
+                        NOT = { religion = confucianism }
+                        NOT = { religion = jingxue }
+                        NOT = { religion = shixue_religion }
+                        NOT = { religion = mingjiao }
+                        NOT = { religion = taoism }
+                    }
+                    change_religion = confucianism
+                }
+                # add_mil_power = 100
+                if = {
+                    limit = {
+                        NOT = { religion = confucianism }
+                        NOT = { religion = jingxue }
+                        NOT = { religion = shixue_religion }
+                        NOT = { religion = mingjiao }
+                        NOT = { religion = taoism }
+                    }
+                    change_religion = confucianism
+                    set_ruler_religion = confucianism
+                }
+                else = {
+                    add_corruption = -2
+                }
+                # change_adm = 1
+                custom_tooltip = has_complete_chinization_tooltip_1
+                set_country_flag = complete_chinization
+            }
+        }
+    }
+}

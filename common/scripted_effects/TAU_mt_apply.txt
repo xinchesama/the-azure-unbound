@@ -1,0 +1,330 @@
+# =============================================================================
+# TAU_mt_apply.txt -- Pure-Economy Building Pack & Tax/Trade Yield Effects
+# =============================================================================
+
+# Pack real Canglong provincial buildings into compact bitmasks for Rust engine
+TAU_pack_buildings = {
+	set_variable = { which = TAU_bldg_econ value = 0 }
+	# Road (0..4)
+	if = {
+		limit = { has_building = NE_railroad }
+		change_variable = { which = TAU_bldg_econ value = 4 }
+	}
+	else_if = {
+		limit = { has_building = NE_stone_road }
+		change_variable = { which = TAU_bldg_econ value = 3 }
+	}
+	else_if = {
+		limit = { has_building = NE_wooden_road }
+		change_variable = { which = TAU_bldg_econ value = 2 }
+	}
+	else_if = {
+		limit = { has_building = NE_dirt_road }
+		change_variable = { which = TAU_bldg_econ value = 1 }
+	}
+	# Dock (+8, +16)
+	if = {
+		limit = { has_building = drydock }
+		change_variable = { which = TAU_bldg_econ value = 16 }
+	}
+	else_if = {
+		limit = { has_building = dock }
+		change_variable = { which = TAU_bldg_econ value = 8 }
+	}
+	# Shipyard (+32, +64)
+	if = {
+		limit = { has_building = grand_shipyard }
+		change_variable = { which = TAU_bldg_econ value = 64 }
+	}
+	else_if = {
+		limit = { has_building = shipyard }
+		change_variable = { which = TAU_bldg_econ value = 32 }
+	}
+	# Waterworks (independent flags: +128, +256, +512)
+	if = {
+		limit = { has_building = NE_canal }
+		change_variable = { which = TAU_bldg_econ value = 128 }
+	}
+	if = {
+		limit = { has_building = NE_shaft }
+		change_variable = { which = TAU_bldg_econ value = 256 }
+	}
+	if = {
+		limit = { has_building = NE_dam }
+		change_variable = { which = TAU_bldg_econ value = 512 }
+	}
+	# Production (+1024, +2048)
+	if = {
+		limit = { has_building = counting_house }
+		change_variable = { which = TAU_bldg_econ value = 2048 }
+	}
+	else_if = {
+		limit = { has_building = workshop }
+		change_variable = { which = TAU_bldg_econ value = 1024 }
+	}
+	# Commerce (+4096, +8192, +12288)
+	if = {
+		limit = { has_building = stock_exchange }
+		change_variable = { which = TAU_bldg_econ value = 12288 }
+	}
+	else_if = {
+		limit = { has_building = trade_depot }
+		change_variable = { which = TAU_bldg_econ value = 8192 }
+	}
+	else_if = {
+		limit = { has_building = marketplace }
+		change_variable = { which = TAU_bldg_econ value = 4096 }
+	}
+
+	set_variable = { which = TAU_bldg_civic value = 0 }
+	# Admin (+1, +2, +3)
+	if = {
+		limit = { has_building = NE_admin_3 }
+		change_variable = { which = TAU_bldg_civic value = 3 }
+	}
+	else_if = {
+		limit = { has_building = NE_admin_2 }
+		change_variable = { which = TAU_bldg_civic value = 2 }
+	}
+	else_if = {
+		limit = { has_building = NE_admin_1 }
+		change_variable = { which = TAU_bldg_civic value = 1 }
+	}
+	# Court (+4, +8, +12)
+	if = {
+		limit = { has_building = civic_centre }
+		change_variable = { which = TAU_bldg_civic value = 12 }
+	}
+	else_if = {
+		limit = { has_building = town_hall }
+		change_variable = { which = TAU_bldg_civic value = 8 }
+	}
+	else_if = {
+		limit = { has_building = courthouse }
+		change_variable = { which = TAU_bldg_civic value = 4 }
+	}
+	# Education (+16, +32, +48)
+	if = {
+		limit = { has_building = university }
+		change_variable = { which = TAU_bldg_civic value = 48 }
+	}
+	else_if = {
+		limit = { has_building = NE_secondary_school }
+		change_variable = { which = TAU_bldg_civic value = 32 }
+	}
+	else_if = {
+		limit = { has_building = NE_primary_school }
+		change_variable = { which = TAU_bldg_civic value = 16 }
+	}
+	# Health (+64, +128)
+	if = {
+		limit = { has_building = NE_hospital }
+		change_variable = { which = TAU_bldg_civic value = 128 }
+	}
+	else_if = {
+		limit = { has_building = NE_clinic }
+		change_variable = { which = TAU_bldg_civic value = 64 }
+	}
+	# Barracks (+256, +512)
+	if = {
+		limit = { has_building = training_fields }
+		change_variable = { which = TAU_bldg_civic value = 512 }
+	}
+	else_if = {
+		limit = { has_building = barracks }
+		change_variable = { which = TAU_bldg_civic value = 256 }
+	}
+	# Camp (+1024, +2048)
+	if = {
+		limit = { has_building = conscription_center }
+		change_variable = { which = TAU_bldg_civic value = 2048 }
+	}
+	else_if = {
+		limit = { has_building = regimental_camp }
+		change_variable = { which = TAU_bldg_civic value = 1024 }
+	}
+
+	# 3rd read-only building bitmask: estate tax-exempt holdings (+1..+4) & 8 manufactories (+8..+1024)
+	set_variable = { which = TAU_bldg_estate value = 0 }
+	if = {
+		limit = { has_building = NE_manor }
+		change_variable = { which = TAU_bldg_estate value = 1 }
+	}
+	if = {
+		limit = { has_building = NE_shop }
+		change_variable = { which = TAU_bldg_estate value = 2 }
+	}
+	if = {
+		limit = { has_building = NE_estate_temple }
+		change_variable = { which = TAU_bldg_estate value = 4 }
+	}
+	if = {
+		limit = { has_building = wharf }
+		change_variable = { which = TAU_bldg_estate value = 8 }
+	}
+	if = {
+		limit = { has_building = weapons }
+		change_variable = { which = TAU_bldg_estate value = 16 }
+	}
+	if = {
+		limit = { has_building = textile }
+		change_variable = { which = TAU_bldg_estate value = 32 }
+	}
+	if = {
+		limit = { has_building = plantations }
+		change_variable = { which = TAU_bldg_estate value = 64 }
+	}
+	if = {
+		limit = { has_building = tradecompany }
+		change_variable = { which = TAU_bldg_estate value = 128 }
+	}
+	if = {
+		limit = { has_building = farm_estate }
+		change_variable = { which = TAU_bldg_estate value = 256 }
+	}
+	if = {
+		limit = { has_building = mills }
+		change_variable = { which = TAU_bldg_estate value = 512 }
+	}
+	if = {
+		limit = { has_building = furnace }
+		change_variable = { which = TAU_bldg_estate value = 1024 }
+	}
+}
+
+TAU_sync_prov_buildings = {
+	TAU_pack_buildings = yes
+	log = "TAU:CMD:BLDG"
+}
+
+TAU_mt_apply_province = {
+	set_variable = { which = TAU_mt_tmp which = TAU_mt_tax_mask }
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 128 } }
+		subtract_variable = { which = TAU_mt_tmp value = 128 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_128 } } add_province_modifier = { name = TAU_mt_tax_128 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_128 }
+		remove_province_modifier = TAU_mt_tax_128
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 64 } }
+		subtract_variable = { which = TAU_mt_tmp value = 64 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_64 } } add_province_modifier = { name = TAU_mt_tax_64 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_64 }
+		remove_province_modifier = TAU_mt_tax_64
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 32 } }
+		subtract_variable = { which = TAU_mt_tmp value = 32 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_32 } } add_province_modifier = { name = TAU_mt_tax_32 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_32 }
+		remove_province_modifier = TAU_mt_tax_32
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 16 } }
+		subtract_variable = { which = TAU_mt_tmp value = 16 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_16 } } add_province_modifier = { name = TAU_mt_tax_16 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_16 }
+		remove_province_modifier = TAU_mt_tax_16
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 8 } }
+		subtract_variable = { which = TAU_mt_tmp value = 8 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_8 } } add_province_modifier = { name = TAU_mt_tax_8 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_8 }
+		remove_province_modifier = TAU_mt_tax_8
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 4 } }
+		subtract_variable = { which = TAU_mt_tmp value = 4 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_4 } } add_province_modifier = { name = TAU_mt_tax_4 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_4 }
+		remove_province_modifier = TAU_mt_tax_4
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 2 } }
+		subtract_variable = { which = TAU_mt_tmp value = 2 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_2 } } add_province_modifier = { name = TAU_mt_tax_2 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_2 }
+		remove_province_modifier = TAU_mt_tax_2
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 1 } }
+		subtract_variable = { which = TAU_mt_tmp value = 1 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_tax_1 } } add_province_modifier = { name = TAU_mt_tax_1 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_tax_1 }
+		remove_province_modifier = TAU_mt_tax_1
+	}
+	set_variable = { which = TAU_mt_tmp which = TAU_mt_trd_mask }
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 32 } }
+		subtract_variable = { which = TAU_mt_tmp value = 32 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_trd_32 } } add_province_modifier = { name = TAU_mt_trd_32 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_trd_32 }
+		remove_province_modifier = TAU_mt_trd_32
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 16 } }
+		subtract_variable = { which = TAU_mt_tmp value = 16 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_trd_16 } } add_province_modifier = { name = TAU_mt_trd_16 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_trd_16 }
+		remove_province_modifier = TAU_mt_trd_16
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 8 } }
+		subtract_variable = { which = TAU_mt_tmp value = 8 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_trd_8 } } add_province_modifier = { name = TAU_mt_trd_8 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_trd_8 }
+		remove_province_modifier = TAU_mt_trd_8
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 4 } }
+		subtract_variable = { which = TAU_mt_tmp value = 4 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_trd_4 } } add_province_modifier = { name = TAU_mt_trd_4 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_trd_4 }
+		remove_province_modifier = TAU_mt_trd_4
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 2 } }
+		subtract_variable = { which = TAU_mt_tmp value = 2 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_trd_2 } } add_province_modifier = { name = TAU_mt_trd_2 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_trd_2 }
+		remove_province_modifier = TAU_mt_trd_2
+	}
+	if = {
+		limit = { check_variable = { which = TAU_mt_tmp value = 1 } }
+		subtract_variable = { which = TAU_mt_tmp value = 1 }
+		if = { limit = { NOT = { has_province_modifier = TAU_mt_trd_1 } } add_province_modifier = { name = TAU_mt_trd_1 duration = -1 hidden = yes } }
+	}
+	else_if = {
+		limit = { has_province_modifier = TAU_mt_trd_1 }
+		remove_province_modifier = TAU_mt_trd_1
+	}
+	set_variable = { which = TAU_mt_dirty value = 0 }
+}

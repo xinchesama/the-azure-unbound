@@ -1,0 +1,14 @@
+﻿#2615 - Guamares
+owner = GAM
+controller = GAM
+culture = guamares
+religion = animism
+trade_goods = gold
+discovered_by = mesoamerican
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Pechichitane"
+add_core = GAM
+hre = no

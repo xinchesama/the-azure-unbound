@@ -1,0 +1,5 @@
+# 由 tools/gen_law_submod.py 生成，勿手改。
+law_reverted_penalty = {
+	global_unrest = 3
+	stability_cost_modifier = 0.25
+}

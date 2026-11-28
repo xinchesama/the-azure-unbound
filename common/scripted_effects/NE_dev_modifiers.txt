@@ -1,0 +1,191 @@
+# ============================================================================
+# NE_dev_modifiers.txt — 发展系统修正键读取器
+# ----------------------------------------------------------------------------
+# 键注册于 common/estates_preload/99_NE_dev_modifiers.txt（estate_special）。
+# 读取语法：modifier:<键>，返回该作用域上所有来源之和
+#           （建筑 / 省份修正 / 理念 / 政体改革 / 特权 / 事件修正 / 静态修正）。
+#
+# 2026-10-21 性能重制（方案 M2/M3）——国家级读数改两级缓存，
+# 消除「每城市省每月重复求全国 modifier 全来源和」：
+#   ① NE_dev_read_national：在 NE_dev_monthly_full（月度整跑）顶部调用一次，国家作用域内：
+#      · 13 个 years_dev_progress_*：先归零、has_estate 守卫、读取并预乘
+#        （×100 / ×−100 / ×−50 / ×−10 / ÷600 / +1），写入与省域同名的国家变量；
+#      · 11 个 NE_c_<KEY>：NE 修正键的国家半边（先归零再读）。
+#   ② NE_dev_read_one：省域半边仍 live 读（省份来源），国家半边改为
+#      set_variable = { which = NE_c_$KEY$ which = ROOT } 同名拷贝后相加。
+#   省域调用点同步把 export(who = PREV) + 预乘 换成 ROOT 同名拷贝。
+#
+# 省域变量约定（不变）：
+#   NE_dev_cap          发展上限（平值，直接加到 dev_capacity）
+#   NE_dev_cap_eff      发展上限效率（百分比，dev_capacity 乘数）
+#   NE_govern_mult      发展成本乘数 = 1 + 统治阻力 − 统治效率（下限 0.2）
+#   NE_<P>_dev_eff      三轨发展效率（百分比，乘到 dev_efficiency_up）
+#   NE_<P>_dev_gain     三轨月度提升（平值，每月直接加到 <P>_progress）
+#   NE_local_proximity  本地统治存在（平值，直接加到 proximity）
+#   （<P> = tax | production | manpower）
+#
+# 等价论证（方案 M2/M3）：who = PREV 在省域读到的就是属主国家作用域的 modifier
+#   全来源和；NE_dev_read_national 在同一作用域读同一键，来源集合完全相同 → 值相同。
+#   同一次 pulse 内脚本单线程，缓存刷新点与使用点之间无其它脚本执行，
+#   不存在「半新半旧」窗口。
+# 编码：UTF-8（无 BOM），CRLF。
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# 国家级缓存（每 pulse 每国家一次）：years_dev_progress_* 预乘值 + NE_c_<KEY>
+# ----------------------------------------------------------------------------
+NE_dev_read_national = {
+    # ---- 全球税收修正：两份预乘（省域原 ×−50 / ×−100）----
+    set_variable = { which = years_dev_progress_global_tax_modifier value = 0 }
+    export_to_variable = { which = years_dev_progress_global_tax_modifier value = modifier:global_tax_modifier }
+    multiply_variable = { which = years_dev_progress_global_tax_modifier value = -50 }
+    set_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 }
+    export_to_variable = { which = years_dev_progress_global_tax_modifier_tax value = modifier:global_tax_modifier }
+    multiply_variable = { which = years_dev_progress_global_tax_modifier_tax value = -100 }
+
+    # ---- 教士 / 市民 / 贵族：忠诚 ×100、影响力 ×−100（has_estate 守卫在国级评估，
+    #      与原 who = PREV 读取时的属主作用域一致）----
+    set_variable = { which = years_dev_progress_church_loyalty_modifier value = 0 }
+    set_variable = { which = years_dev_progress_church_influence_modifier value = 0 }
+    if = {
+        limit = { has_estate = estate_church }
+        export_to_variable = { which = years_dev_progress_church_loyalty_modifier value = modifier:church_loyalty_modifier }
+        multiply_variable = { which = years_dev_progress_church_loyalty_modifier value = 100 }
+        export_to_variable = { which = years_dev_progress_church_influence_modifier value = modifier:church_influence_modifier }
+        multiply_variable = { which = years_dev_progress_church_influence_modifier value = -100 }
+    }
+    set_variable = { which = years_dev_progress_burghers_loyalty_modifier value = 0 }
+    set_variable = { which = years_dev_progress_burghers_influence_modifier value = 0 }
+    if = {
+        limit = { has_estate = estate_burghers }
+        export_to_variable = { which = years_dev_progress_burghers_loyalty_modifier value = modifier:burghers_loyalty_modifier }
+        multiply_variable = { which = years_dev_progress_burghers_loyalty_modifier value = 100 }
+        export_to_variable = { which = years_dev_progress_burghers_influence_modifier value = modifier:burghers_influence_modifier }
+        multiply_variable = { which = years_dev_progress_burghers_influence_modifier value = -100 }
+    }
+    set_variable = { which = years_dev_progress_nobles_loyalty_modifier value = 0 }
+    set_variable = { which = years_dev_progress_nobles_influence_modifier value = 0 }
+    if = {
+        limit = { has_estate = estate_nobles }
+        export_to_variable = { which = years_dev_progress_nobles_loyalty_modifier value = modifier:nobles_loyalty_modifier }
+        multiply_variable = { which = years_dev_progress_nobles_loyalty_modifier value = 100 }
+        export_to_variable = { which = years_dev_progress_nobles_influence_modifier value = modifier:nobles_influence_modifier }
+        multiply_variable = { which = years_dev_progress_nobles_influence_modifier value = -100 }
+    }
+
+    # ---- 厌战度 ×−10 ----
+    set_variable = { which = years_dev_progress_war_exhaustion value = 0 }
+    export_to_variable = { which = years_dev_progress_war_exhaustion value = war_exhaustion }
+    multiply_variable = { which = years_dev_progress_war_exhaustion value = -10 }
+
+    # ---- 所有阶层影响力 ×−100 / 满意均衡点 ×100 ----
+    set_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 }
+    export_to_variable = { which = years_dev_progress_all_estate_influence_modifier value = modifier:all_estate_influence_modifier }
+    multiply_variable = { which = years_dev_progress_all_estate_influence_modifier value = -100 }
+    set_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 }
+    export_to_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = modifier:all_estate_loyalty_equilibrium }
+    multiply_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 100 }
+
+    # ---- 殖民地年人口增长 ÷600（省域仅在有殖民地时拷贝，条件语义不变）----
+    set_variable = { which = years_dev_progress_global_colonial_growth value = 0 }
+    export_to_variable = { which = years_dev_progress_global_colonial_growth value = modifier:global_colonial_growth }
+    divide_variable = { which = years_dev_progress_global_colonial_growth value = 600 }
+
+    # ---- 全球人力修正 / 人力恢复速度（恢复速度在此预加 +1，
+    #      省域 REDESIGN 的 change_variable +1 相应删除）----
+    set_variable = { which = years_dev_progress_global_manpower_modifier value = 0 }
+    export_to_variable = { which = years_dev_progress_global_manpower_modifier value = modifier:global_manpower_modifier }
+    set_variable = { which = years_dev_progress_manpower_recovery_speed value = 0 }
+    export_to_variable = { which = years_dev_progress_manpower_recovery_speed value = modifier:manpower_recovery_speed }
+    change_variable = { which = years_dev_progress_manpower_recovery_speed value = 1 }
+
+    # ---- NE 发展系统修正键：国家半边（先归零再读，省域经 NE_c_<KEY> 同名拷贝）----
+    set_variable = { which = NE_c_NE_dev_cap value = 0 }
+    export_to_variable = { which = NE_c_NE_dev_cap value = modifier:NE_dev_cap }
+    set_variable = { which = NE_c_NE_dev_cap_modifier value = 0 }
+    export_to_variable = { which = NE_c_NE_dev_cap_modifier value = modifier:NE_dev_cap_modifier }
+    set_variable = { which = NE_c_NE_govern_resistance value = 0 }
+    export_to_variable = { which = NE_c_NE_govern_resistance value = modifier:NE_govern_resistance }
+    set_variable = { which = NE_c_NE_govern_efficiency value = 0 }
+    export_to_variable = { which = NE_c_NE_govern_efficiency value = modifier:NE_govern_efficiency }
+    set_variable = { which = NE_c_NE_tax_dev_efficiency value = 0 }
+    export_to_variable = { which = NE_c_NE_tax_dev_efficiency value = modifier:NE_tax_dev_efficiency }
+    set_variable = { which = NE_c_NE_tax_dev_gain value = 0 }
+    export_to_variable = { which = NE_c_NE_tax_dev_gain value = modifier:NE_tax_dev_gain }
+    set_variable = { which = NE_c_NE_production_dev_efficiency value = 0 }
+    export_to_variable = { which = NE_c_NE_production_dev_efficiency value = modifier:NE_production_dev_efficiency }
+    set_variable = { which = NE_c_NE_production_dev_gain value = 0 }
+    export_to_variable = { which = NE_c_NE_production_dev_gain value = modifier:NE_production_dev_gain }
+    set_variable = { which = NE_c_NE_manpower_dev_efficiency value = 0 }
+    export_to_variable = { which = NE_c_NE_manpower_dev_efficiency value = modifier:NE_manpower_dev_efficiency }
+    set_variable = { which = NE_c_NE_manpower_dev_gain value = 0 }
+    export_to_variable = { which = NE_c_NE_manpower_dev_gain value = modifier:NE_manpower_dev_gain }
+    set_variable = { which = NE_c_NE_local_proximity value = 0 }
+    export_to_variable = { which = NE_c_NE_local_proximity value = modifier:NE_local_proximity }
+}
+
+# ----------------------------------------------------------------------------
+# 2026-10-22 A6：国家缓存按消费方拆分。
+#   原来容量线与邻近度线都调 NE_dev_read_national，各读 24 个键，但实际只用到：
+#     · calculate_dev_capacity_effect —— 只用 NE_c_NE_dev_cap / NE_c_NE_dev_cap_modifier
+#       （该效果全文 0 处引用 years_* 键，已 grep 复核）
+#     · calc_proximity                —— 只用 NE_c_NE_local_proximity
+#   现拆成三份：月度 24 键 / 容量 2 键 / 邻近度 1 键。
+#   等价性：三者读的都是同一作用域上的同一批 modifier，只是不读消费方用不到的键；
+#   省域侧仍走 NE_dev_read_one 的 ROOT 同名拷贝，取值与拆分前逐位相同。
+# ----------------------------------------------------------------------------
+NE_dev_read_national_cap = {
+    set_variable = { which = NE_c_NE_dev_cap value = 0 }
+    export_to_variable = { which = NE_c_NE_dev_cap value = modifier:NE_dev_cap }
+    set_variable = { which = NE_c_NE_dev_cap_modifier value = 0 }
+    export_to_variable = { which = NE_c_NE_dev_cap_modifier value = modifier:NE_dev_cap_modifier }
+}
+
+NE_dev_read_national_prox = {
+    set_variable = { which = NE_c_NE_local_proximity value = 0 }
+    export_to_variable = { which = NE_c_NE_local_proximity value = modifier:NE_local_proximity }
+}
+
+# 读单条键：省域半边 live（省份来源）+ 国家半边 ROOT 同名拷贝 → 目标变量。
+# $VAR$ = 目标变量名，$KEY$ = 修正键名；国家半边缓存由 NE_dev_read_national 填充。
+NE_dev_read_one = {
+    set_variable = { which = $VAR$ value = 0 }
+    export_to_variable = { which = $VAR$ value = modifier:$KEY$ }
+    set_variable = { which = NE_c_$KEY$ which = ROOT }
+    change_variable = { which = $VAR$ which = NE_c_$KEY$ }
+}
+
+# 发展上限 / 发展上限效率（在 calculate_dev_capacity_effect 的省域内调用）
+NE_dev_read_cap = {
+    NE_dev_read_one = { VAR = NE_dev_cap KEY = NE_dev_cap }
+    NE_dev_read_one = { VAR = NE_dev_cap_eff KEY = NE_dev_cap_modifier }
+}
+
+# 单轨发展效率 / 月度提升（$P$ = tax | production | manpower）
+NE_dev_read_track = {
+    NE_dev_read_one = { VAR = NE_$P$_dev_eff KEY = NE_$P$_dev_efficiency }
+    NE_dev_read_one = { VAR = NE_$P$_dev_gain KEY = NE_$P$_dev_gain }
+}
+
+# 运行时读取（在 auto_dev_effect 的省域内、三条轨道之前调用一次）
+NE_dev_read_runtime = {
+    # ---- 统治阻力 / 统治效率 → 发展成本乘数 ----
+    NE_dev_read_one = { VAR = NE_govern_res KEY = NE_govern_resistance }
+    NE_dev_read_one = { VAR = NE_govern_eff KEY = NE_govern_efficiency }
+    set_variable = { which = NE_govern_mult value = 1 }
+    change_variable = { which = NE_govern_mult which = NE_govern_res }
+    subtract_variable = { which = NE_govern_mult which = NE_govern_eff }
+    # 下限 0.2：无论阻力如何堆叠，成本不低于基础值的 20%
+    if = {
+        limit = { not = { check_variable = { which = NE_govern_mult value = 0.2 } } }
+        set_variable = { which = NE_govern_mult value = 0.2 }
+    }
+
+    # ---- 三轨发展效率 / 月度提升 ----
+    NE_dev_read_track = { P = tax }
+    NE_dev_read_track = { P = production }
+    NE_dev_read_track = { P = manpower }
+
+    # ---- 本地统治存在 ----
+    NE_dev_read_one = { VAR = NE_local_prox KEY = NE_local_proximity }
+}

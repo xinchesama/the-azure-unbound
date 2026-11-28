@@ -1,0 +1,14 @@
+﻿#4641 - Xilotepec
+owner = OTO
+controller = OTO
+culture = otomi
+religion = nahuatl
+trade_goods = grain
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Xilotepec"
+add_core = OTO
+hre = no

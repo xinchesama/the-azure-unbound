@@ -1,0 +1,15 @@
+﻿#5226 - 辽河套
+add_core = WY1
+owner = WY1
+controller = WY1
+culture = haixi
+religion = vajrayana
+trade_goods = livestock
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Shenyang"
+hre = no

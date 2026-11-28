@@ -1,0 +1,127 @@
+graphical_culture = westerngfx
+color = {
+  44
+  157
+  43
+}
+revolutionary_colors = {
+  5
+  0
+  5
+}
+historical_idea_groups = {
+  religious_ideas
+  trade_ideas
+  defensive_ideas
+  economic_ideas
+  diplomatic_ideas
+  innovativeness_ideas
+  spy_ideas
+  offensive_ideas
+}
+historical_units = {
+  western_medieval_infantry
+  western_medieval_knights
+  western_men_at_arms
+  swiss_landsknechten
+  dutch_maurician
+  austrian_tercio
+  austrian_grenzer
+  austrian_hussar
+  austrian_white_coat
+  prussian_uhlan
+  austrian_jaeger
+  mixed_order_infantry
+  open_order_cavalry
+  napoleonic_square
+  napoleonic_lancers
+}
+monarch_names = {
+  "Cornelius #0" = 0
+  "Gertrude #0" = -1
+  "Hildegard #0" = -1
+  "OØQÆY #0" = -1  # Ivonne #0
+  "áeVrS #0" = 0  # Wenzel #0
+  "XblöØe #0" = 0  # Thomas #0
+  "Øeyr·Q #0" = 0  # Stephan #0
+  "â<hôÑ∑V #0" = 0  # Sigmund #0
+  "ÅúSê+Y #0" = 0  # Rudolf #0
+  "…bêeS #0" = 0  # Raphael #0
+  "›OW #0" = 0  # Paul #0
+  "<SKQ≥RØe #0" = 0  # Nicolaus #0
+  "s|Y√WS #0" = 0  # Michael #0
+  "löÇÑöNØe #0" = 0  # Matthias #0
+  "löì^Øe #0" = 0  # Markus #0
+  "löÃëLNØe #0" = 0  # Marius #0
+  "bSaSØe #0" = 0  # Lukas #0
+  "Ôç∑VÙu^ #0" = 0  # Ludwig #0
+  "m&O(É #0" = 0  # Lorenz #0
+  "∑^ØefWN #0" = 0  # Konstantin #0
+  "aSS #0" = 0  # Karl #0
+  "¶umt+Y #0" = 0  # Joseph #0
+  "¶u?ñ^∆Y #0" = 0  # Joachim #0
+  "≈ñT^ #0" = 0  # Jakob #0
+  "OâYS #0" = 0  # Isidor #0
+  "O<h≥u(É #0" = 0  # Ignatz #0
+  "wm‡VÃë^ #0" = 0  # Heinrich #0
+  "àQmt #0" = 0  # G¸nther #0
+  "<h»T∑V #0" = 0  # Gerhard #0
+  "<heYS<h #0" = 0  # Georg #0
+  "SÅyr»p #0" = 0  # Friedrich #0
+  "êeÍèWS #0" = 0  # Ferdinand #0
+  "ÍèyrÃë^ #0" = 0  # Dietrich #0
+  "=Oi`»T∑V #0" = 0  # Bernhard #0
+  "eY‰SØeyr #0" = 10  # August #0
+  "âR∑V»pöNØe #0" = 0  # Andreas #0
+  "?ñS^˜ñ^yr #0" = 0  # Albrecht #0
+  "?ñ∑VÃëâR #0" = 0  # Adrian #0
+  "?ñSê+Y #0" = 0  # Adolf #0
+  "löKQâs|)RâR #0" = 10  # Maximiliam #0
+  "'k9h #0" = 15  # Eugen #0
+  "aSS leYYS #0" = 20  # Karl Theodor #0
+}
+leader_names = {
+  "Alfter"
+  "Allendorf"
+  "?ñØe¸f"  # Assmann
+  "Barth"
+  "çKQS"  # Becker
+  "ç(É"  # Betz
+  "Bopp"
+  "Bornschlegel"
+  "Y&OçkçS"  # Dˆrrenbecher
+  "Dude"
+  "VØeyr"  # Fust
+  "Eins"
+  "Gˆhler"
+  "Grob"
+  "»TØe"  # Haas
+  "wm∑Vç<h"  # Heidelberger
+  "Ickstadt"
+  "Lawall"
+  "Pittschaft"
+  "Àe∆Ryr"  # Schmitt
+  "3uç<h"  # Schoeneberger
+  "Storck"
+  "Volz"
+}
+ship_names = {
+  "1WÇÑ'kÖQØeyr"  # St. Theonest
+  "1W<heYS<h"  # St. Georg
+  "St. Peter"
+  "Udenm¸nster"
+  "St. Christoph"
+  "St. Lambert"
+  "1WfNl"  # St. Quintin
+  "St. Maria"
+  "1W¶u<SØe"  # St. Johannes
+  "St. Emmeran"
+  "St. Ignaz"
+  "»T9hfØeyr"  # Hagenm¸nster
+  "St. Aureus"
+  "1W<S—ys|∑VØe"  # St. Nicomedes
+  "1W?ñSÌs"  # St. Alban
+}
+army_names = {
+  "$PROVINCE$õQ"  # Armee von $PROVINCE$
+}

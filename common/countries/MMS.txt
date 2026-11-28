@@ -1,0 +1,94 @@
+# MMS - 陇川（自动补齐人名表，模板来自 CEL）
+graphical_culture = asiangfx
+color = { 21 97 16 }
+
+monarch_names = {
+	"弘𬀩 #0" = 10  # Hongwi #0  # 来源:原版
+	"他拖弥婆耶 #0" = 10  # Thadominbya #0  # 来源:原版
+	"鄂努 #0" = 10  # Nga Nu #0  # 来源:原版
+	"斯伐修寄 #0" = 10  # Swasawke #0  # 来源:原版
+	"多罗般 #0" = 10  # Tarabya #0  # 来源:原版
+	"鄂瑙山 #0" = 10  # Nga Nauk Hsan #0  # 来源:原版
+	"明恭" = 40  # Minkhaung #1  # 来源:原版
+	"梯诃都 #0" = 10  # Thihathu #0  # 来源:原版
+	"弥罗尼 #0" = 10  # Minhlange #0  # 来源:原版
+	"迦梨夷旦瑜 #0" = 10  # Kale Kyetaungnyo #0  # 来源:原版
+	"弥利乔苴 #0" = 10  # Minyekyawswa #0  # 来源:原版
+	"那罗波帝 #0" = 100  # Narapati #0  # 来源:原版
+	"梯诃都罗 #0" = 10  # Thihathura #0  # 来源:原版
+	"莽纪岁 #0" = 10  # Shwenankyawshin #0  # 来源:原版
+	"思洪发 #0" = 10  # Thohanbwa #0  # 来源:原版
+	"康孟 #0" = 10  # Hkonmaing #0  # 来源:原版
+	"无毗那罗波帝 #0" = 10  # Mobye Narapati #0  # 来源:原版
+	"绍西班杜 #0" = 10  # Sao Sit Pan Tu #0  # 来源:原版
+	"绍艾奥 #0" = 10  # Sao Ai Awn #0  # 来源:原版
+	"艾吴沙 #0" = 10  # Ai Wu Hsa #0  # 来源:原版
+	"彝康卡 #0" = 10  # Yi Hkam Hka #0  # 来源:原版
+	"绍山 #0" = 10  # Sao Hsam #0  # 来源:原版
+	"绍康木 #0" = 10  # Sao Kham Mu #0  # 来源:原版
+	"帕亚江 #0" = 10  # Hpaya Kiao #0  # 来源:原版
+	"绍孟卡 #0" = 10  # Sao Mong Hka #0  # 来源:原版
+	"绍坎道 #0" = 10  # Sao Hkam Tao #0  # 来源:原版
+	"绍孟卡 #0" = 10  # Sao Mong Hkak #0  # 来源:原版
+	"绍温 #0" = 10  # Sao On #0  # 来源:原版
+	"绍因康 #0" = 10  # Sao In Hkam #0  # 来源:原版
+	"绍奥 #0" = 10  # Sao Awk #0  # 来源:原版
+}
+
+leader_names = {
+	"阿瓦"  # Ava  # 来源:模组A
+	"貌"  # Maw  # 来源:模组A
+	"霍本"  # Hopon  # 来源:模组A
+	"直通"  # Thaton  # 来源:模组A
+	"他孟干"  # Thamaingkan  # 来源:模组A
+	"当都"  # Thaungdut  # 来源:模组A
+	"木邦"  # Theinni  # 来源:模组A
+	"昔吉"  # Thigyit  # 来源:模组A
+	"昔卜"  # Thibaw  # 来源:模组A
+	"卡勒"  # Kale  # 来源:模组A
+	"基蒂 班山"  # Kyithi Bansan  # 来源:模组A
+	"景清"  # Kyaingchaing  # 来源:模组A
+	"景甘"  # Kyaingkan  # 来源:模组A
+	"景栋"  # Kyaingtong  # 来源:模组A
+	"果敢"  # Kokang  # 来源:模组A
+	"基翁"  # Kyon  # 来源:模组A
+	"皎库"  # Kyaukku  # 来源:模组A
+	"莱卡"  # Lègya
+	"雅绍"  # Yatsauk  # 来源:模组A
+	"莱爱"  # Lwee  # 来源:模组A
+	"莱愣"  # Lwelong  # 来源:模组A
+	"莱莫"  # Lwemaw  # 来源:模组A
+	"蟒冷"  # Manglon  # 来源:模组A
+	"孟休"  # Monghsu  # 来源:模组A
+	"孟林"  # Monglin  # 来源:模组A
+	"孟里"  # Mongleam  # 来源:模组A
+	"孟峒"  # Mongtorm  # 来源:模组A
+	"莫迈"  # Maukme  # 来源:模组A
+	"邦宁"  # Bawnin  # 来源:模组A
+	"宝赞"  # Bawzaing  # 来源:模组A
+}
+
+ship_names = {
+	"萨尔温"  # Salween  # 来源:模组A
+	"东枝"  # Taunggyi  # 来源:模组A
+	"景栋"  # Kengtong  # 来源:模组A
+	"大其力"  # Tachileik  # 来源:模组A
+	"楠府"  # Nam  # 来源:模组A
+	"萨尔温"  # Thanlwin  # 来源:模组A
+	"萨尔温"  # Saluen  # 来源:模组A
+	"鲁伊"  # Lui  # 来源:模组A
+	"希姆"  # Hsim  # 来源:模组A
+	"腾"  # Teng  # 来源:模组A
+	"密埃"  # Myitnge  # 来源:模组A
+	"毗禄"  # Pilu  # 来源:模组A
+	"茵莱"  # Inle  # 来源:模组A
+	"瑞丽"  # Shweli  # 来源:模组A
+}
+
+army_names = {
+	"$PROVINCE$军"
+}
+
+fleet_names = {
+	"$PROVINCE$水师"
+}

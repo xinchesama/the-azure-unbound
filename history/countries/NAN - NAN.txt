@@ -1,0 +1,25 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+
+primary_culture = cantonese
+capital = 667
+1444.11.11 = {
+	capital = 2159
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "致远"
+		dynasty = "¿梁"
+		birth_date = 1419.1.1
+		death_date = 1444.11.13
+		adm = 0
+		dip = 1
+		mil = 4
+	}
+}

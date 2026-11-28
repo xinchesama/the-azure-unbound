@@ -1,0 +1,10 @@
+﻿#2664 - Veraguas
+culture = muisca
+religion = animism
+trade_goods = unknown
+discovered_by = mesoamerican
+discovered_by = south_american
+base_tax = 2
+base_production = 1
+base_manpower = 1
+hre = no

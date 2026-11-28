@@ -1,0 +1,17 @@
+﻿#2455 - Bizerte
+owner = TUN
+controller = TUN
+culture = tunisian
+religion = sunni
+trade_goods = grain
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = western
+discovered_by = eastern
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Bizerte"
+add_core = TUN
+hre = no

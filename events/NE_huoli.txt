@@ -1,0 +1,671 @@
+namespace = flavor_taoism_huoqiang_jun
+# Refactored from 9,450-line MTTH=1 polling event into zero-MTTH is_triggered_only
+# event with top-down else_if and no-op guard when active tier is unchanged.
+
+country_event = {
+	id = flavor_taoism_huoqiang_jun.100
+	title = flavor_taoism_huoqiang_jun.100.t
+	desc = flavor_taoism_huoqiang_jun.100.desc
+	picture = IMPALED_SOLDIERS_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		religion = taoism
+	}
+
+	option = {
+		name = flavor_taoism_huoqiang_jun.100.a
+		if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.81 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_81 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_81 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.80 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_80 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_80 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.79 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_79 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_79 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.78 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_78 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_78 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.77 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_77 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_77 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.76 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_76 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_76 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.75 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_75 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_75 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.74 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_74 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_74 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.73 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_73 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_73 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.72 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_72 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_72 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.71 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_71 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_71 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.70 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_70 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_70 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.69 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_69 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_69 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.68 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_68 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_68 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.67 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_67 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_67 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.66 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_66 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_66 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.65 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_65 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_65 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.64 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_64 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_64 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.63 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_63 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_63 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.62 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_62 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_62 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.61 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_61 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_61 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.60 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_60 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_60 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.59 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_59 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_59 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.58 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_58 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_58 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.57 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_57 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_57 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.56 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_56 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_56 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.55 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_55 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_55 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.54 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_54 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_54 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.53 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_53 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_53 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.52 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_52 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_52 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.51 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_51 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_51 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.50 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_50 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_50 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.49 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_49 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_49 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.48 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_48 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_48 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.47 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_47 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_47 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.46 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_46 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_46 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.45 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_45 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_45 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.44 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_44 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_44 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.43 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_43 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_43 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.42 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_42 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_42 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.41 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_41 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_41 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.40 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_40 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_40 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.39 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_39 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_39 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.38 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_38 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_38 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.37 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_37 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_37 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.36 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_36 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_36 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.35 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_35 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_35 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.34 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_34 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_34 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.33 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_33 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_33 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.32 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_32 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_32 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.31 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_31 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_31 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.30 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_30 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_30 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.29 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_29 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_29 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.28 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_28 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_28 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.27 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_27 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_27 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.26 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_26 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_26 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.25 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_25 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_25 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.24 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_24 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_24 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.23 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_23 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_23 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.22 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_22 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_22 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.21 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_21 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_21 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.20 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_20 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_20 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.19 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_19 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_19 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.18 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_18 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_18 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.17 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_17 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_17 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.16 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_16 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_16 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.15 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_15 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_15 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.14 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_14 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_14 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.13 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_13 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_13 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.12 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_12 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_12 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.11 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_11 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_11 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.10 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_10 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_10 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.09 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_9 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_9 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.08 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_8 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_8 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.07 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_7 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_7 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.06 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_6 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_6 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.05 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_5 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_5 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.04 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_4 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_4 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.03 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_3 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_3 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.02 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_2 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_2 duration = -1 }
+			}
+		}
+		else_if = {
+			limit = { has_global_modifier_value = { which = fire_damage value = 0.01 extra_shortcut = yes } }
+			if = {
+				limit = { NOT = { has_country_modifier = NE_dadao_chucheng_1 } }
+				NE_clear_dadao_chucheng = yes
+				add_country_modifier = { name = NE_dadao_chucheng_1 duration = -1 }
+			}
+		}
+		else = {
+			NE_clear_dadao_chucheng = yes
+		}
+	}
+}

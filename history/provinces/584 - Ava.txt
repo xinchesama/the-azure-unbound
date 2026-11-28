@@ -1,0 +1,17 @@
+﻿#584 - Kyuakse
+owner = AVA
+controller = AVA
+culture = burmese
+religion = buddhism
+trade_goods = gems
+discovered_by = chinese
+discovered_by = indian
+base_tax = 8
+base_production = 8
+base_manpower = 3
+is_city = yes
+capital = "Ava"
+add_core = AVA
+hre = no
+fort_15th = yes
+center_of_trade = 2

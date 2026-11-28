@@ -1,0 +1,16 @@
+﻿#825 - Bogota
+owner = MCA
+controller = MCA
+culture = muisca
+religion = inti
+trade_goods = gems
+discovered_by = south_american
+discovered_by = andean
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Bogot"
+add_core = MCA
+hre = no
+center_of_trade = 1

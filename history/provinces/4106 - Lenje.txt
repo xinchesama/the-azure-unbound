@@ -1,0 +1,14 @@
+﻿#4106 - Lenje
+owner = JNN
+controller = JNN
+culture = bozo
+religion = shamanism
+trade_goods = cloth
+discovered_by = sub_saharan
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Jenne"
+add_core = JNN
+hre = no

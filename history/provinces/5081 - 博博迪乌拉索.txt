@@ -1,0 +1,14 @@
+﻿#5081 - 博博迪乌拉索
+owner = KNG
+controller = KNG
+culture = dyola
+religion = shamanism
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Say"
+add_core = KNG
+hre = no

@@ -1,0 +1,14 @@
+﻿#1137 - Wagadugi
+owner = WGD
+controller = WGD
+culture = mossi
+religion = shamanism
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Wagadugu"
+add_core = WGD
+hre = no

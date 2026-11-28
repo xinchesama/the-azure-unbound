@@ -1,0 +1,17 @@
+﻿#5339 - 通化
+owner = DAI
+controller = DAI
+culture = zhuang
+religion = mahayana
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Cao"
+add_core = DAI
+hre = no

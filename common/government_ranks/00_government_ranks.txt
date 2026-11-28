@@ -1,0 +1,27 @@
+
+1 = {
+	# global_tax_modifier = 0.4
+	# development_cost_modifier = -0.25
+}
+
+2 = {
+	max_absolutism = 15
+	diplomats = 1
+	governing_capacity = 100
+	# global_autonomy = -0.025
+	num_accepted_cultures = 1
+	# global_tax_modifier = 0.45
+	# development_cost_modifier = -0.20
+}
+
+3 = {
+	max_absolutism = 20
+	governing_capacity = 200
+	# global_autonomy = -0.05
+	# max_absolutism = 5
+	free_leader_pool = 1
+	diplomats = 1
+	num_accepted_cultures = 2
+	# global_tax_modifier = 0.5
+	# development_cost_modifier = -0.15
+}

@@ -1,0 +1,15 @@
+﻿#2821 - Piwra
+owner = CHM
+controller = CHM
+culture = chimuan
+religion = inti
+trade_goods = fish
+discovered_by = south_american
+discovered_by = andean
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Piwra"
+add_core = CHM
+hre = no

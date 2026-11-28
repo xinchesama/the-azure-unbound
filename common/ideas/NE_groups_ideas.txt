@@ -1,0 +1,875 @@
+
+qincul_ideas = {
+    start = {
+        years_of_nationalism = -5
+        core_creation = -0.1
+    }
+
+    bonus = {
+        ae_impact = -0.1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        OR = {
+            primary_culture = qin
+            # primary_culture = xiyu
+            # primary_culture = qiang
+        }
+    }
+    free = yes		#will be added at load.
+
+    lao_shan_cheng_xin = {
+        land_morale = 0.1
+    }
+    fu_ken_tu_zhi = {
+        global_tax_modifier = 0.1
+    }
+    shui_li_shu_liu = {
+        build_cost = -0.1
+    }
+    tun_ken_ying_di = {
+        build_time = -0.1
+    }
+    zhu_zao_gong_fang = {
+        fire_damage = 0.1
+    }
+    kai_tuo_shang_lu = {
+        trade_efficiency = 0.1
+    }
+    guan_zhong_rui_shi = {
+        discipline = 0.05
+    }
+}
+
+xibeicul_ideas = {
+    start = {
+        discipline = 0.05
+        province_warscore_cost = -0.1
+    }
+
+    bonus = {
+        shock_damage = 0.1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        OR = {
+            primary_culture = xibei
+            # primary_culture = xiyu
+            # primary_culture = qiang
+        }
+    }
+    free = yes		#will be added at load.
+
+    rong_qiang_gu_yuan = {
+        cavalry_cost = -0.15
+        cavalry_power = 0.15
+    }
+    xiong_guan_man_dao = {
+        hostile_attrition = 1
+    }
+    bian_jun_zhen_shou = {
+        manpower_recovery_speed = 0.1
+    }
+    xi_yu_shang_lv = {
+        trade_steering = 0.1
+    }
+    jun_guo_ti_zhi = {
+        land_morale = 0.1
+    }
+    yi_zhan_ti_xi = {
+        land_maintenance_modifier = -0.1
+    }
+    jun_shu_li_min = {
+        global_manpower_modifier = 0.2
+    }
+}
+
+jincul_ideas = {
+    start = {
+        ae_impact = -0.1
+        diplomatic_annexation_cost = -0.1
+    }
+
+    bonus = {
+        leader_land_shock = 1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = jin
+    }
+    free = yes		#will be added at load.
+
+    xi_kou_shang_lu = {
+        merchants = 1
+        trade_steering = 0.2
+    }
+    zhen_guo_lin_li = {
+        diplomatic_upkeep = 1
+    }
+    ma_shi_mao_yi = {
+        improve_relation_modifier = 0.25
+    }
+    shang_tun_ce = {
+        global_trade_goods_size_modifier = 0.1
+    }
+    jin_mei= {
+        development_cost = -0.1
+    }
+    shan_xi_da_ma = {
+        shock_damage = 0.1
+    }
+    ju_gao_lin_xia = {
+        diplomatic_reputation = 1
+    }
+}
+
+yancul_ideas = {
+    start = {
+        core_creation = -0.1
+        shock_damage_received = -0.1
+    }
+
+    bonus = {
+        stability_cost_modifier = -0.2
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = chihan
+    }
+    free = yes		#will be added at load.
+
+    jun_wang_jiao_xia = {
+        diplomatic_reputation = 1
+        prestige = 1
+    }
+    ji_bei_wo_tu = {
+        development_cost = -0.1
+    }
+    ma_chang_mu_chang = {
+        cavalry_power = 0.15
+    }
+    tie_qi_jun = {
+        cavalry_flanking = 0.25
+    }
+    kang_bian_ye_hua = {
+        culture_conversion_cost = -0.1
+    }
+    bo_hai_shui_yun = {
+        global_ship_trade_power = 0.1
+    }
+    kang_kai_bei_ge = {
+        morale_damage_received = -0.1
+    }
+}
+
+luucul_ideas = {
+    start = {
+        country_military_power = 1
+        country_diplomatic_power = 1
+    }
+
+    bonus = {
+        country_admin_power = 1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        OR = {
+            primary_culture = shandong_culture
+        }
+    }
+    free = yes		#will be added at load.
+
+    yan_sheng_gong = {
+        tolerance_own = 1
+    }
+    dong_yi_gu_guo = {
+        fire_damage = 0.1
+    }
+    guan_chang_gui_ze = {
+        idea_cost = -0.1
+    }
+    ji_si_li = {
+        ae_impact = -0.1
+    }
+    guan_jun = {
+        global_attacker_dice_roll_bonus = 1
+    }
+    chong_kai_xue_gong = {
+        global_defender_dice_roll_bonus = 1
+    }
+    nei_fu_zhi_du = {
+        administrative_efficiency = 0.05
+    }
+}
+
+zhongyuan_ideas = {
+    start = {
+        development_cost = -0.1
+        build_cost = -0.15
+    }
+
+    bonus = {
+        development_cost_in_primary_culture = -0.1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = zhongyuan
+    }
+    free = yes		#will be added at load.
+
+    huang_he = {
+        global_prosperity_growth = 0.1
+    }
+    jian_cheng_ying_zhai = {
+        defensiveness = 0.25
+    }
+    zong_heng_jia = {
+        diplomats = 1
+    }
+    wei_suo_gai_ge = {
+        global_manpower_modifier = 0.25
+    }
+    xi_xin_yan_jiu = {
+        all_power_cost = -0.05
+    }
+    wen_wu_feng_liu = {
+        development_cost_modifier = -0.05
+    }
+    zhong_ren_tian_xia = {
+        global_allowed_num_of_buildings = 1
+    }
+}
+
+eecul_ideas = {
+    start = {
+        naval_morale = 0.1
+        fire_damage_received = -0.1
+    }
+
+    bonus = {
+        province_warscore_cost = -0.15
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = hubei
+    }
+    free = yes		#will be added at load.
+
+    chang_jiang = {
+        production_efficiency = 0.1
+    }
+    shui_yun_chuan_tong = {
+        global_naval_engagement_modifier = 0.1
+        ship_durability = 0.1
+    }
+    chu_guo_yuan_yuan = {
+        sunk_ship_morale_hit_recieved = -0.1
+        morale_damage_received = -0.1
+    }
+    gui_fan_guan_qia = {
+        global_tax_modifier = 0.1
+    }
+    jian_jun_ti_xi = {
+        land_morale = 0.1
+    }
+    min_bing = {
+        land_maintenance_modifier = -0.15
+    }
+    bei_wu_wen_hua = {
+        technology_cost = -0.1
+    }
+}
+
+chuancul_ideas = {
+    start = {
+        fort_maintenance_modifier = -0.2
+        defensiveness = 0.25
+    }
+
+    bonus = {
+        own_territory_dice_roll_bonus = 1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = sichuanese
+    }
+    free = yes		#will be added at load.
+
+    tian_fu_zhi_guo = {
+        garrison_size = 0.15
+        global_trade_goods_size_modifier = 0.1
+    }
+    tian_ran_ping_zhang = {
+        garrison_damage = 0.3325
+    }
+    tian_xia_wei_luan_shu_xian_luan = {
+        shock_damage_received = -0.1
+    }
+    shu_pai = {
+        ae_impact = -0.1
+    }
+    qu_xiang_jun = {
+        morale_damage_received = -0.1
+    }
+    zang_qu_hui_yi = {
+        global_trade_power = 0.1
+    }
+    shu_wen_hua = {
+        fire_damage_received = -0.1
+    }
+}
+
+wuucul_ideas = {
+    start = {
+        administrative_efficiency = 0.05
+        global_unrest = -2
+    }
+
+    bonus = {
+        core_creation = -0.1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = wu
+    }
+    free = yes		#will be added at load.
+
+    fa_xian_wai_jiu_zhou = {
+        colonists = 1
+        effect = { remove_temporary_colonist = yes }
+    }
+    duan_fa_wen_shen = {
+        governing_cost = -0.1
+    }
+    nan_zhi_li = {
+        global_trade_goods_size_modifier = 0.1
+    }
+    zhe_shang = {
+        trade_efficiency = 0.1
+    }
+    wo_guo_yong_jun = {
+        mercenary_discipline = 0.1
+    }
+    nv_zhen_da_dui = {
+        merc_maintenance_modifier = -0.1
+    }
+    gong_fang_jian_zhu = {
+        build_time = -0.2
+        development_cost = -0.1
+    }
+}
+
+chucul_ideas = {
+    start = {
+        culture_conversion_time = -0.2
+        shock_damage_received = -0.1
+    }
+
+    bonus = {
+        core_creation = -0.1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = xiang
+    }
+    free = yes		#will be added at load.
+
+    wu_zhu_xin_yang = {
+        tolerance_own = 1
+        religious_unity = 0.1
+    }
+    shan_yue_cheng_zhai = {
+        trade_efficiency = 0.1
+    }
+    jiang_fang = {
+        defensiveness = 0.2
+    }
+    xi_nan_guan_hua = {
+        culture_conversion_cost = -0.15
+    }
+    wu_lin_sheng_hui = {
+        land_morale = 0.1
+    }
+    chu_jian_chu_dao = {
+        shock_damage_received = -0.1
+    }
+    nan_wu_wen_hua = {
+        idea_cost = -0.1
+    }
+}
+
+canton_ideas = {
+    start = {
+        colony_cost_modifier = -0.2
+        global_colonial_growth = 20
+    }
+
+    bonus = {
+        may_establish_frontier = yes
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = cantonese
+    }
+    free = yes		#will be added at load.
+
+    zhang_li_huan_rao = {
+        colonists = 1
+        effect = { remove_temporary_colonist = yes }
+        hostile_attrition = 1
+    }
+    nan_yang_hai_mao = {
+        trade_efficiency = 0.1
+        may_explore = yes
+    }
+    ma_zu = {
+        colony_development_boost = 1
+    }
+    yue_yu = {
+        native_assimilation = 0.5
+    }
+    guang_zhou_tong_hu = {
+        range = 0.5
+    }
+    hai_shang_wu_bao = {
+        naval_morale = 0.1
+    }
+    tun_ken_hai_dao = {
+        native_uprising_chance = -0.5
+    }
+}
+
+min_ideas = {
+    start = {
+        fire_damage = 0.1
+        may_perform_slave_raid_on_same_religion = yes
+    }
+
+    bonus = {
+        global_naval_engagement_modifier = 0.25
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = chimin
+    }
+    free = yes		#will be added at load.
+
+    ning_bo = {
+        naval_morale = 0.1
+    }
+    fu_zhou = {
+        naval_forcelimit_modifier = 0.2
+    }
+    min_shang = {
+        sea_repair = yes
+    }
+    huo_qi_gong_fang = {
+        number_of_cannons_modifier = 0.2
+    }
+    yan_ke_jun_fa = {
+        navy_tradition = 1
+        naval_tradition_from_battle = 1
+    }
+    fu_ke_di_guo = {
+        light_ship_power = 1
+    }
+    lan_shui_hai_jun = {
+        ship_durability = 0.1
+    }
+}
+
+tusi_ideas = {
+    start = {
+        hostile_attrition = 2
+        land_morale = 0.1
+    }
+
+    bonus = {
+        governing_cost = -0.2
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        OR = {
+            primary_culture = miao
+            primary_culture = yi
+            primary_culture = zhuang
+            primary_culture = bai
+            primary_culture = zhuang_new
+            primary_culture = bai_new
+            primary_culture = yi_new
+            primary_culture = miao_new
+            primary_culture = xinan
+        }
+        NOT = {TAG = CMI}
+    }
+    free = yes		#will be added at load.
+
+    gu_miao_chuan_cheng = {
+        province_warscore_cost = -0.1
+    }
+    yin_zhi_li_qi = {
+        production_efficiency = 0.1
+    }
+    zhong_yuan_jun_wang = {
+        culture_conversion_cost = -0.1
+    }
+    shan_zhong_jian_er = {
+        land_attrition = -0.2
+    }
+    tuan_jie_tu_si = {
+        stability_cost_modifier = -0.15
+    }
+    ti_tian = {
+        development_cost = -0.1
+    }
+    long_tou_zhai = {
+        global_manpower_modifier = 0.2
+    }
+}
+
+gancul_ideas = {
+    start = {
+        global_trade_goods_size_modifier = 0.1
+        ae_impact = -0.15
+    }
+
+    bonus = {
+        global_unrest = -2
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = gan
+    }
+    free = yes		#will be added at load.
+
+    bo_yang_hu = {
+        development_cost = -0.1
+    }
+    si_xue_chang_sheng = {
+        idea_cost = -0.1
+    }
+    xin_xue_gu_di = {
+        all_power_cost = -0.05
+    }
+    jing_de_zhen = {
+        production_efficiency = 0.1
+    }
+    lin_chuan_si_meng = {
+        core_creation = -0.1
+    }
+    ge_yang_qiang = {
+        diplomatic_reputation = 1
+    }
+    yu_min_sheng_xi = {
+        years_of_nationalism = -5
+    }
+}
+
+jianghuai_ideas = {
+    start = {
+        global_supply_limit_modifier = 0.2
+        liberty_desire = -25
+    }
+
+    bonus = {
+        administrative_efficiency = 0.05
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = jianghuai
+    }
+    free = yes		#will be added at load.
+
+    zhong_fen_nan_bei = {#中分南北
+        diplomatic_reputation = 1
+        land_morale = 0.1
+    }
+    jiang_dong_cai_jun = {#江东才俊
+        monarch_admin_power = 1
+    }
+    yun_he_yao_chong = {#运河要冲
+        galley_power = 0.1
+    }
+    hui_shang = {#徽商
+        merchants = 1
+    }
+    di_qi_nan_yi = {#地气南移
+        tolerance_heathen = 1
+        province_warscore_cost = -0.1
+    }
+    si_fang_ying_hao_qi = {#四方英豪气
+        infantry_power = 0.1
+    }
+    wen_hua_da_rong_lu = {#文化大熔炉
+        num_accepted_cultures = 2
+    }
+}
+
+beijiang_ideas = { #北疆理念
+    start = {
+        cav_to_inf_ratio = 0.25
+        cavalry_cost = -0.25
+    }
+
+    bonus = {
+        may_establish_frontier = yes
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = altaic_new
+    }
+    free = yes
+
+    beijiang_1 = { #怯薛军卫
+        cavalry_power = 0.2
+    }
+    beijiang_2 = { #游牧驿站
+        global_supply_limit_modifier = 0.33
+    }
+    beijiang_3 = { #游牧式突袭
+        movement_speed = 0.1
+    }
+    beijiang_4 = { #贸易互市
+        merchants = 1
+    }
+    beijiang_5 = { #丝绸之路
+        trade_efficiency = 0.1
+    }
+    beijiang_6 = { #草原军马
+        land_attrition = -0.2
+    }
+    beijiang_7 = { #原始崇拜
+        tolerance_own = 1
+    }
+}
+
+KOR_ideas = {
+    start = {
+        build_cost = -0.1
+        land_morale = 0.1
+    }
+
+    bonus = {
+        advisor_cost = -0.1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        OR = {
+            primary_culture = korean
+            primary_culture = korean_new
+        }
+    }
+    free = yes
+
+    kor_uijeongbu = {
+        development_cost = -0.1
+        all_estate_loyalty_equilibrium = 0.05
+    }
+    metal_movable_type = {
+        adm_tech_cost_modifier = -0.05
+        innovativeness_gain = 0.5
+    }
+    choi_mu_seon_gunpower_engines = {
+        fire_damage = 0.1
+    }
+    korean_artisanery = {
+        production_efficiency = 0.1
+    }
+    hyanyak_system = {
+        infantry_power = 0.1
+    }
+    geobukseon = {
+        ship_durability = 0.1
+        naval_morale = 0.05
+        has_geobukseon = yes
+    }
+    kyujanggak = {
+        idea_cost = -0.1
+    }
+}
+
+liaodong_ideas = { #辽东理念
+    start = {
+        infantry_power = 0.15
+        cavalry_flanking = 0.25
+    }
+
+    bonus = {
+        own_territory_dice_roll_bonus = 1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        OR = {
+            # primary_culture = liao
+            primary_culture = manchu_new
+        }
+    }
+    free = yes
+
+    liaodong_1 = { #辽东驿站
+        global_supply_limit_modifier = 0.33
+    }
+    liaodong_2 = { #辽东军屯
+        global_manpower_modifier = 0.15
+    }
+    liaodong_3 = { #渔猎农耕
+        development_cost = -0.1
+    }
+    liaodong_4 = { #东北新风
+        culture_conversion_cost = -0.25
+    }
+    liaodong_5 = { #移栽新作物
+        global_trade_goods_size_modifier = 0.1
+    }
+    liaodong_6 = { #白山黑水
+        land_attrition = -0.2
+    }
+    liaodong_7 = { #家仙风俗
+        tolerance_own = 1
+    }
+}
+
+hakka_ideas = { #客家理念
+    start = {
+        land_attrition = -0.2
+        own_territory_dice_roll_bonus = 1
+    }
+
+    bonus = {
+        core_creation = -0.1
+    }
+
+    trigger = {
+        not = {
+            has_reform = celestial_empire
+        }
+        primary_culture = hakka
+    }
+    free = yes
+
+    hakka_1 = { #耕读传家
+        idea_cost = -0.1
+    }
+    hakka_2 = { #宗族社会
+        stability_cost_modifier = -0.15
+    }
+    hakka_3 = { #土楼智慧
+        defensiveness = 0.2
+    }
+    hakka_4 = { #客家商帮
+        merchants = 1
+    }
+    hakka_5 = { #迁徙传统
+        colonists = 1
+        effect = { remove_temporary_colonist = yes }
+    }
+    hakka_6 = { #客家文化
+        monthly_splendor = 2
+    }
+    hakka_7 = { #悍勇尚武
+        infantry_power = 0.1
+    }
+}
+
+# chinese_ideas = {  #中华理念
+#     start = {
+#         global_manpower_modifier = 0.2
+#         province_warscore_cost = -0.1
+#     }
+
+#     bonus = {
+#         yearly_corruption  = -0.25
+#     }
+
+#     trigger = {
+#         culture_group = east_asian #Chinese
+#         # NOT = { has_reform = chinese_dynasty }
+#         # NOT = { has_reform = chinese_warlord }
+#         # NOT = { has_reform = edge_chinese_dynasty }
+#         # tag = DRI
+#     }
+#     free = yes
+
+#     keju_examination = {
+#         administrative_efficiency = 0.05
+#     }
+#     scholar_gentry = {
+#         tolerance_own = 1
+#         core_creation = -0.1
+#     }
+#     order_of_four_occupations = {
+#         global_trade_goods_size_modifier = 0.1
+#     }
+#     nation_of_rites_and_etiquette = {
+#         all_power_cost = -0.05
+#     }
+#     firearm_training = {
+#         discipline = 0.05
+#         fire_damage = 0.1
+#     }
+#     son_of_heaven = {
+#         # imperial_mandate = 0.1
+#         ae_impact = -0.1
+#         meritocracy = 1
+#         # monthly_tm_china_mechanic_power = -0.01
+
+#     }
+#     middle_kingdom = {
+#         diplomatic_reputation = 1
+#         prestige = 1
+#     }
+# }

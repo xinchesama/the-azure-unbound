@@ -1,0 +1,14 @@
+﻿#2249 - Sibiridugu
+owner = MAL
+controller = MAL
+culture = mali
+religion = shamanism
+trade_goods = spices
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Bamako"
+add_core = MAL
+hre = no

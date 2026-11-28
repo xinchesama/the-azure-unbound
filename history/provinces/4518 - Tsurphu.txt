@@ -1,0 +1,15 @@
+﻿#4518 - Tsurphu
+add_core = TQ1
+owner = TQ1
+controller = TQ1
+culture = tibetan
+religion = taoism
+trade_goods = naval_supplies
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+hre = no

@@ -1,0 +1,67 @@
+
+country_decisions = {
+
+    dahan_descision_1 ={            
+        major = yes                           
+        potential = {
+        overlord = { has_reform = dahan }
+        NOT = { is_subject_of_type = dahan_zhuwang }
+        is_vassal = yes
+        }
+        allow = {
+        overlord = { has_reform = dahan }
+        NOT = { is_subject_of_type = dahan_zhuwang }
+        is_vassal = yes
+        }
+        effect = {
+            overlord = {
+            create_subject = {
+                subject = root
+                subject_type = dahan_zhuwang
+            }
+        }
+            
+        }
+        ai_will_do = {
+            factor = 1000
+        }
+    }
+}
+
+country_decisions = {
+    dahan_descision_2 ={            
+        major = yes                           
+        potential = {
+        not = { has_reform = dahan_zhuwang }
+        overlord = { has_reform = dahan }
+        is_subject_of_type = dahan_zhuwang
+        }
+
+        allow = {
+        not = { has_reform = dahan_zhuwang }
+        overlord = { has_reform = dahan }
+        is_subject_of_type = dahan_zhuwang
+        }
+
+        effect = {
+        if = {
+        limit = { NOT = { government = tribal } }
+        change_government = tribal
+        }
+        add_government_reform = dahan_zhuwang
+        if = {
+        limit = {
+            not = {
+                government_rank = 3
+            }
+        }
+        set_government_rank = 2
+        }
+        }
+        ai_will_do = {
+            factor = 1000
+        }
+    
+    }
+
+}

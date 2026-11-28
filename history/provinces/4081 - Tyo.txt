@@ -1,0 +1,14 @@
+﻿#4081 - Tyo
+owner = KON
+controller = KON
+culture = kongolese
+religion = shamanism
+trade_goods = spices
+discovered_by = central_african
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Okango"
+add_core = KON
+hre = no

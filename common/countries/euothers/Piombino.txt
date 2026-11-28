@@ -1,0 +1,311 @@
+#Country Name: Please see filename.
+
+graphical_culture = westerngfx
+
+color = { 135  141  85 }
+
+historical_idea_groups = {
+  administrative_ideas
+  defensive_ideas
+  trade_ideas
+  innovativeness_ideas
+  maritime_ideas
+  offensive_ideas
+  economic_ideas
+  quality_ideas
+}
+historical_units = {
+  western_medieval_infantry
+  western_medieval_knights
+  western_men_at_arms
+  italian_condotta
+  austrian_tercio
+  austrian_grenzer
+  austrian_hussar
+  austrian_white_coat
+  austrian_jaeger
+  mixed_order_infantry
+  open_order_cavalry
+  napoleonic_square
+  napoleonic_lancers
+}
+monarch_names = {
+  "‰RpgKNaS #0" = -1  # Angelica #0
+  "i?OÉb #0" = -1  # Zaira #0
+  "ôueYÉb #0" = -1  # Viola #0
+  "ôuXbÌ‘eY #0" = 0  # Vittorio #0
+  "^Xæ—Ì‘ú‹ #0" = 0  # Severino #0
+  "WÆR'k #0" = 0  # Romeo #0
+  "ÝOW #0" = 0  # Paolo #0
+  "<SÑym #0" = 0  # Niccol?#0
+  "O?YW #0" = 0  # Isidoro #0
+  "&qS¾ú‹ #0" = 0  # Giordano #0
+  "ÕlÔkeY #0" = 0  # Fabio #0
+  "·V…hyrÌ‘eY #0" = 0  # Demetrio #0
+  "·^¯efW0t #0" = 0  # Constanzo #0
+  "??b¯e‚„ú‹ #0" = 0  # Agostino #0
+  "¯eySNb ›sKNšN #0" = 5  # Sforza Maria #0
+  "Éb…mW #0" = 5  # Raniero #0
+  "eYTXôušNú‹ #0" = 5  # Ottaviano #0
+  "l?^týl'k #0" = 5  # Maurizio #0
+  "l?ðleY #0" = 5  # Matteo #0
+  "±ƒeYâlSY #0" = 5  # Leopoldo #0
+  "1g^XiO #0" = 5  # Giuseppe #0
+  "TNæt<S #0" = 5  # Giovanni #0
+  "òƒ)Râl #0›sKNšN" = 5  # Filippo #0 Maria
+  "ÃWl?ªRÃW±ƒ òƒ)R?Xb #0" = 5  # Emmanuele Filiberto #0
+  "?…QãNXb #0" = 5  # Benedetto #0
+  "eYäS¯eXb #0" = 5  # Augusto #0
+  "??¯eaS<SeY ›sKNšN #0" = 5  # Ascanio Maria #0
+  "WYSy #1" = 5  # Rodolfo #1
+  "??S?Xb #1" = 5  # Alberto #1
+  "|V—VW #0" = 10  # Pietro #0
+  "TNæt<S #0 ›sKNšN" = 10  # Giovanni #0 Maria
+  "	T‰R aSm #0" = 10  # Gian Carlo #0
+  "òƒ)Râl #0" = 10  # Filippo #0
+  "'k¨N<SeY #0" = 10  # Eugenio #0
+  "ÃWS…h¯e #0" = 10  # Ermes #0
+  "‰RN<SeY #0" = 10  # Antonio #0
+  "aSm #4" = 10  # Carlo #4
+  "ôuXbÌ‘eY ??…h·VeY #0" = 20  # Vittorio Amedeo #0
+  "|V—VW ±ƒeYâlSY #0" = 20  # Pietro Leopoldo #0
+  "ÿb4xÑN #0" = 20  # Napoleone #0
+  "l??s|)RšNú‹ #0" = 20  # Massimiliano #0
+  "	T‰R  R¯eXb…Q #0" = 20  # Gian Gastone #0
+  " R±ƒšNPO ›sKNšN #0" = 20  # Galeazzo Maria #0
+  "VgR¯eÑy #0¯eyráQú‹" = 20  # Francesco #0 Stefano
+  "šN›RqS·V^t #0" = 20  # Alessandre #0
+  "mYôuÑy #2›sKNšN" = 20  # Lodovico #2 Maria
+  "aSm #49?)RR" = 20  # Carlo #4 Felice
+  "aSm #4 ÃWl?ªRÃW±ƒ" = 20  # Carlo #4 Emmanuele
+  "mYôuÑy #2" = 40  # Lodovico #2
+  "VgR¯eÑy #0" = 60  # Francesco #0
+  "9?êWSY #0" = 60  # Ferdinando #0
+  "Ñy?«ƒ #0" = 60  # Cosimo #0
+}
+leader_names = {
+  "??®všNú‹ ê ??Ébb³u"  # Appiani d'Aragona
+  "??SZSÌ‘eY …hÉb"  # Arborio Mella
+  "ôTS?Ì‘<S"  # Barberini
+  "ôTSNb)R"  # Barzagli
+  "¦TR^<S"  # Boncompagni
+  "ZSSÖv^X"  # Borghese
+  "ZSW…heY"  # Borromeo
+  "ZS³uW‚„"  # Buonarroti
+  "ê ^¯eaS"  # di Busca
+  "ê NWnfÕlåT0t"  # di Campofregoso
+  "aSÉbÕl"  # Carafa
+  "ê aSSãN"  # di Card?  "·VS aS÷–Xb"  # del Carreto
+  "aS(?ú‹æt"  # Casanova
+  "aS¯eTX<SšN"  # Castagna
+  "aS¯eTX<SšNW"  # Castagnaro
+  "ê  RÌRS"  # di Cavour
+  "úW	T"  # Chigi
+  "Ñy†–³u"  # Colonna
+  "TRTXÌ‘<S"  # Contarini
+  "TR‚„"  # Conti
+  "ÑyS?<S"  # Corsini
+  "QYâl"  # Cybo
+  "YÌ‘šN ê GYR"  # Doria di Ciri?  "YÌ‘šN pQê"  # Doria-Landi
+  "YÌ‘šN Xoòƒ)R"  # Doria-Pamphili
+  "·V ÃW¯eyr"  # d'Este
+  "ê ÕlS…Q^X"  # di Farnese
+  "ê 9?ÉbÌ‘"  # di Ferrari
+  " RÃWTX<S ·V??NYÉb"  # Gaetani dell'Aquila
+  "KO)R±ƒ"  # Galilei
+  "uôTÑySTX"  # Gambacorta
+  "w‚„±ƒ¯eúW"  # Gentileschi
+  "1g¯e‚„<SšN<S"  # Giustiniani
+  "ˆQ(? R"  # Gonzaga
+  "<hÌ‘l?Sê"  # Grimaldi
+  "bSYôu?"  # Ludovisi
+  "l?Éb¯e®v³u"  # Malaspina
+  "·V ?,rGY"  # de' Medici
+  "…hSP?"  # Melzi
+  "™„ðl9?SyrW"  # Montefeltro
+  "eYS?<S"  # Orsini
+  "ê ^ÃW(?³u"  # di Paesana
+  "^±ƒeYm	T ™„9?ÉbXb"  # Paleologi Montferrato
+  "^ÉbôuGY<S"  # Pallavicini
+  "^Ébê?"  # Paradisi
+  "|V—VœGY"  # Petrucci
+  "Õkb"  # Pico
+  "®v<SšNðl)R"  # Pignatelli
+  "¾Éb W(?"  # dalla Rosa
+  "·VÉb Wæ—÷–"  # della Rovere
+  "ê (?bSPO"  # di Saluzzo
+  "ê (?OO"  # di Savoia
+  "¯eS·VÉb‚„"  # Sfondrati
+  "¯eySNb"  # Sforza
+  "¯e®vú‹Éb"  # Spinola
+  "·VÉb Xb÷–"  # della Torre
+  "·VÉb LNôTSê<S"  # della Ubaldini
+  "ôuÑy"  # Vico
+  "ôu¯eTR‚„"  # Visconti
+}
+ship_names = {
+  "0Nv?ÌRÕˆ"  # Abbodanza e Ricchezza
+  "RY?šN·VÌ‘šN"  # Adria in Pace
+  "šNl??sYbëX"  # Amazzone Guerriera
+  "‰RZ ›s)RšN"  # Anna Maria
+  "R QÄ–p?"  # Aquila Incoronata
+  "Ñ‘Õ–"  # Aquila Reale
+  "ÇRp?"  # Aquila Valeria
+  "Þ˜p?"  # Aquila Volante
+  "ú‹šN¹e?"  # Arca di No?
+  "±ƒk?KNQR"  # Arma di Lech
+  "ÿbššKNQR"  # Arma di Nassau
+  "'Ys?"  # Barza Grande
+  "ky1Ww›s<hKNTX"  # Beata Margherita
+  "?KN„víp±šNºN"  # Bella Genovese
+  "o??"  # Buon Consiglio
+  "E?ŸS"  # Campo d'Oche
+  "ôTSôTÌ‘b×e0?"  # Capitana Barbarigo
+  "Ð³l×e0?"  # Capitana Canale
+  "wmN×e0?"  # Capitana dei Mari
+  "Ye—R×e0?  # Capitana di Sua Santit?  "fop×e0?  # Capitana Lanterna
+  "Ä‰éw„vaS)R"  # Carli Regolati
+  "m—g„vaSmlQ5r"  # Carlo Duca di Lorena
+  "‰Rpgm‘šëX"  # Cavalier Angelo
+  "NW0WšNwml?"  # Cavallo Marino di Candia
+  "wml?"  # Cavallo Marino
+  "Ñ‘?"  # Cervo d'Oro
+  "Z<S¯eúWcw"  # Cristo di Venezia
+  "OlKNf??"  # Cocha Granda di Comun
+  "Ñ‘K?"  # Colomba d'Oro
+  "íp±šNFU9?"  # Commerce di Genova
+  "Ñ‘r?‹s Q"  # Corona d'Or
+  "Z<SXbS?"  # Corriera Veneta
+  "ZW?bëX"  # Costanza Guerriera
+  "NW0WšNúWcw"  # Cristo di Candia
+  "ÑyZRúWcw"  # Cristo di Corf?  "ôu)RšNYuúWcw"  # Cristo Resuscitato di Veglia
+  "Z<S¯eYuúWcw"  # Cristo Resuscitato di Venezia
+  "YuúWcw"  # Cristo Risorto
+  "Ñ‘r?ASWR"  # Croce d'Oro
+  "¢ur?ASWR"  # Croce Rossa
+  "m?l?sYÎ"  # Dama a Cavallo
+  "'YkS Lk)RšN"  # David Golia
+  "1W6rN1W	NN"  # Dio Padre e Santa Trinit?
+  "sYëXNbl?"  # Donna con il Cavallo Armata
+  "Þ˜™Ÿ"  # Drago Volante
+  "m—glQ5r"  # Duca di Lorena
+  "ÌSwmZ?"  # Due Delfini
+  "ÌSîr"  # Due Leoni
+  "ÌSKb"  # Due Mani
+  "Ñy†–	?^¯O"  # Elettore di Colonia
+  "'Yk?ÉbKQÒR¯e"  # Ercole Grande
+  "Sk?ÉbKQÒR¯e"  # Ercole Piccolo
+  "Üw)Rk?ÉbKQÒR¯e"  # Ercole Vittorioso
+  "Tlb"  # Fama Volante
+  "NbÑ‘0t¯eI`¡r"  # Fattor del Zante
+  "b—eáOõV"  # Fede Guerriera
+  "Ñ‘r?·UÉl"  # Fontana d'Oro
+  "‹YÐbëX"  # Fortuna Guerriera
+  "x^ÐÅ–T"  # Fortunato Jacob
+  "TRTXÌ‘<SáT2?0?"  # Fregata Contarini
+  "1Wl?ïS'Y^9?"  # Galeone di San Marco
+  "RO'Y^9?"  # Galeone Grande
+  "¾|ô'Y^9?"  # Galeone Piccolo
+  "lQO'Y^9?"  # Galeone Pubblico
+  "ôTSÔkhh^9?"  # Galera Balbi
+  ",gZShh^9?"  # Galera Bembo
+  "?+Yghh^9?"  # Galera Civran
+  "êYhh^9?"  # Galera Diedo
+  "Y³uhh^9?"  # Galera Dona
+  "<hÌ‘Ðchh^9?"  # Galera Gritti
+  "l?<hú‹hh^9?"  # Galera Magno
+  "^Sl?hh^9?"  # Galera Palma
+  "^œTXhh^9?"  # Galera Paruta
+  "(?<h±ƒYhh^9?"  # Galera Sagredo
+  "0tpQPOhh^9?"  # Galera Soranzo
+  "Ñ‘0?>S"  # Giglio d'Oro
+  "÷–^y1g‡^yr"  # Giove Fulminante
+  "Z<SXbc?w"  # Gloria Veneta
+  "'Y*YPR"  # Gran Delfino
+  "šN†SqS'Y'Y^"  # Grande Alessandro
+  "NTR?"  # Haute Combe
+  "NDQV"  # I Sette Fratelli
+  "	N‹s"  # I Tre Re
+  ")YzzKNIQ"  # Illuminazione Celeste
+  "1WÍkàeŸSj"  # Immacolata Concezione
+  "OŽƒ?Éb ›s)RšN"  # Isabella Maria
+  "+YºN"  # La Donna
+  "R QÄ–îr"  # Leon Coronato
+  "Ñ‘îr"  # Leon d'Oro
+  "•Qîr"  # Leon Incoronato
+  "Ñžîr"  # Leon Negro
+  "NW0WšNÄ–îr"  # Leone di Candia
+  "ÑyiOSÄ–îr"  # Leone di Capodistria
+  "îrNäQ"  # Leone e Fenice
+  "—VÜwÄ–îr"  # Leone Trionfante
+  "¢uÎ‘TQ"  # Lepre Rossa
+  "T?‰R YS"  # Lucien Charles
+  "1WÍkN)YO"  # Madonna degli Angeli
+  "æÆRqS1WÍk"  # Madonna dei Carmine
+  "GYù1WÍk"  # Madonna dei Miracoli
+  "Næ‚1WÍk"  # Madonna dei Sette Dolori
+  "«spt1WÍkN1WY…h<SÑy"  # Madonna del Rosario e San Domenico
+  "«spt1WÍk"  # Madonna del Rosario
+  "›Q°h“^1WÍk"  # Madonna dell'Arsenal
+  "ai`1WÍk"  # Madonna delle Grazie
+  "‰R·^1WÍk"  # Madonna delle Salute
+  "a??íV1WÍk"  # Madonna delle Vigne
+  "m÷–Xb1WÍkN1WÝOW"  # Madonna di Loreto e San Paolo
+  "m÷–Xb1WÍk"  # Madonna di Loreto
+  "wmm1WÍk"  # Madonna di Marina
+  "YÌ‘šN¯O5r"  # Marchese Doria
+  "›sKNšN yrŒ…Žƒ"  # Maria Teresa
+  "JSg"  # Mezza Luna
+  "Ñ‘?"  # Monton d'Oro
+  "1WÍk"  # Nostra Donna
+  "«spt1WÍk"  # Nostra Signora del Rosario
+  "ïbQe1WÍk"  # Nostra Signora del Soccorso
+  "a??íV1WÍk"  # Nostra Signora delle Vigne
+  "Z<S¯e1WÍk"  # Nostra Signora di Venezia
+  "NbÑ‘0t¯e1WÍk"  # Nostra Signora di Zanti
+  "1WÍk"  # Nostra Signora
+  "°eaS^Éb"  # Nuova Caparra
+  "‰RR0NÕˆ"  # Pace e Abbondanza
+  "8lR`1W6r"  # Padre Eterno
+  "¾ôu·V àViOÌ‘šN±ƒKN×e0?"  # Padrone di Davide Imperiale
+  "Ñ‘WRTXN¬r"  # Piramide con Cane
+  "Ñy†–²N‹s"  # Principe di Colonia
+  "'YlQIN"  # Principessa Grande
+  "SlQIN"  # Principessa Piccola
+  "HQåwåN)RšN"  # Profeta Elia
+  "HQåw’dÍk3w"  # Profeta Samuel
+  "??ÐcÉb‹s"  # Re Attila
+  "'YkS‹s"  # Re David
+  "QeNIN"  # Redentor del Mondo
+  "wmNsY‹s"  # Regina del Mar
+  "Ñ‘ QsY‹s"  # Regina Incoronata
+  "OŽƒ?ÉbsY‹s"  # Regina Isabella
+  "Ñ‘9?þ”"  # Rizzo d'Oro
+  "‹v«spt"  # Rosa Blanca
+  "«ƒR<S<h«spt"  # Rosa Moceniga
+  "5?n?NÒ‡Ç†"  # Ruota con Serpente
+  "^y1WTwßv"  # Sacra Lega
+  "šN=OÉbUKNmy.s"  # Sacrificio d'Abramo
+  "1W??Sæ—^X"  # San Alvise
+  "1W‰R·VÌ‘šN"  # San Andrea
+  "1W‰RXb<SeY ??ôTðl"  # San Antonio Abate
+  "^Yæt„v1W‰RN<S"  # San Antonio di Padova
+  "1W‰RN<SeY"  # San Antonio
+  "1WôTSXbm…heY"  # San Bartolomeo
+  "1WZS³u‡eþVÉb"  # San Bonaventura
+  "1W^&O"  # San Brun
+  "1W	V„y œc??"  # San Carlo Borrome
+  "1WaSm"  # San Carlo
+  "1WKQÌ‘¯eXbiOW"  # San Cristoforo
+  "1W·V…hyrÌ‘eY"  # San Demetrio
+  "1WY…h<SÑy"  # San Domenico
+  "1W9?êWSY"  # San Ferdinando
+  "1Wòƒ)Râl"  # San Filippo
+  "ÝOW„v1W¹eNmT"  # San Francesco di Paola
+  "1W R^Ì‘ÃW±ƒ"  # San Gabriele
+  "1W RÃWTXú‹"  # San Gaetano
+  "1Ww³uW"  # San Gennaro
+  "1W>?Ñy«ƒ"  # San Giacomo
+  "1Wå‚??úWÆY"  # San Gioacchino
+  "1WTN»l"  # San Giorgio
+}

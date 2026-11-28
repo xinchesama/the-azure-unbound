@@ -1,0 +1,110 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = taoism
+religious_school = laozi_school
+# add_harmonized_religion = mahayana 
+# add_harmonized_religion = taoism
+
+primary_culture = qin
+capital = 689
+set_variable = {
+    which = Taoismrealm
+    value = 50
+}
+update_taoism_realm = yes
+
+# 1385.1.1 = {
+# 	capital = 689
+# 	monarch = {
+# 		name = "柏"
+# 		dynasty = "¿朱"
+# 		birth_date = 1371.9.12
+# 		death_date = 1399.5.18
+# 		adm = 5
+# 		dip = 3
+# 		mil = 4
+# 		leader = {
+#             name = "朱柏"
+#             type = general
+#             fire = 2
+#             shock = 5
+#             manuever = 3
+#             siege = 0
+# 			personality = inspirational_leader_general_personality
+#         }
+# 	}
+# }
+# 1399.5.18 = { capital = 671 }
+ 1444.11.11 = {
+	capital = 689
+	add_government_reform = chinese_warlord
+	# add_army_tradition = 25
+	monarch = {
+		name = "卜文"
+		dynasty = "¿曹"
+		birth_date = 1415.1.1
+		death_date = 1444.11.13
+		adm = 2
+		dip = 2
+		mil = 4
+	}
+	queen = {
+		name = "香梅"
+		dynasty = "¿廖"
+		birth_date = 1412.5.20
+		death_date = 1444.11.13
+		female = yes
+		adm = 4
+		dip = 4
+		mil = 1
+	}
+	heir = {
+		name = "坤"  
+		monarch_name = "坤"  
+		dynasty = "¿曹"  
+		birth_date = 1432.1.1
+		death_date = 1444.11.13
+		claim = 95
+		adm = 4
+		dip = 3
+		mil = 4
+	}
+	
+}
+# 1444.11.13 = {
+# 	capital = 671
+# #	add_government_reform = fanwang_guo_reform
+# }
+# 1644.3.19 = {
+# 	add_government_reform = chinese_warlord
+# #	add_government_reform = fanzhen_warlord_government
+# #	add_government_reform = officers_in_charge_rep
+# 	monarch = {
+# 		name = "腾蛟"
+# 		dynasty = "¿何"
+# 		birth_date = 1592.1.1
+# 		death_date = 1649.1.8
+# 		adm = 2
+# 		dip = 3
+# 		mil = 1
+# 	}
+# 	# set_estate_privilege = cestate_officier_training
+# #	add_country_modifier = {
+# #		name = "junfa_regime_of_china"
+# #		duration = -1
+# #	}
+# }
+# 1645.4.1 = {
+# 	leader = {
+# 		name = "马进忠"  
+# 		type = general
+# 		fire = 3
+# 		shock = 3
+# 		manuever = 5
+# 		siege = 0
+# 		personality = goal_oriented_personality
+# 		death_date = 1649.1.8 #投靠孙可望
+# 	}
+# }
+

@@ -1,0 +1,17 @@
+﻿#261 - Halicz
+owner = POL
+controller = POL
+culture = ruthenian
+religion = orthodox
+trade_goods = grain
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Halicz"
+add_core = POL
+hre = no

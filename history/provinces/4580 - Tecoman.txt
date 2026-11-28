@@ -1,0 +1,14 @@
+﻿#4580 - Tecoman
+owner = CLM
+controller = CLM
+culture = tecos
+religion = nahuatl
+trade_goods = fish
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Tecoman"
+add_core = CLM
+hre = no

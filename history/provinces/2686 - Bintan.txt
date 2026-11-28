@@ -1,0 +1,17 @@
+﻿#2686 - Bintan
+owner = MLC
+controller = MLC
+culture = malayan
+religion = sunni
+trade_goods = naval_supplies
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Tanjungpinaung"
+add_core = MLC
+hre = no

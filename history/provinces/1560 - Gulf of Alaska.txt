@@ -1,0 +1,2 @@
+﻿#1560 - Gulf of Alaska
+discovered_by = north_american

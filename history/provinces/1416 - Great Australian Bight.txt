@@ -1,0 +1,2 @@
+﻿#1416 - Great Australian Bight
+discovered_by = aboriginal_tech

@@ -1,0 +1,2 @@
+﻿#1650 - Lake Tangayika
+discovered_by = central_african

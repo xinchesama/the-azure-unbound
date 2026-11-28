@@ -1,0 +1,14 @@
+﻿#4062 - Basoga
+owner = BSG
+controller = BSG
+culture = masaba
+religion = shamanism
+trade_goods = fish
+discovered_by = central_african
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Bukaleeba"
+add_core = BSG
+hre = no

@@ -1,0 +1,16 @@
+﻿#1248 - Maldives
+owner = DGL
+controller = DGL
+culture = malayalam
+religion = sunni
+trade_goods = gems
+discovered_by = indian
+discovered_by = muslim
+discovered_by = east_african
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Mal"
+add_core = DGL
+hre = no

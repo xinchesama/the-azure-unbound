@@ -1,0 +1,15 @@
+﻿#5249 - 陕州
+owner = MNG
+controller = MNG
+culture = zhongyuan
+religion = taoism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Luoyang"
+add_core = MNG
+hre = no

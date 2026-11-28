@@ -1,0 +1,6 @@
+﻿#1100 - Mahe
+trade_goods = unknown
+base_tax = 2
+base_production = 2
+base_manpower = 2
+hre = no

@@ -1,0 +1,15 @@
+﻿#5187 - 飞驒
+owner = TKI
+controller = TKI
+culture = togoku
+religion = shinto
+trade_goods = paper
+discovered_by = chinese
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Inabayama"
+add_core = TKI
+hre = no
+fort_15th = yes

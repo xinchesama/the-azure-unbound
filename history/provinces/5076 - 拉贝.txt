@@ -1,0 +1,14 @@
+﻿#5076 - 拉贝
+owner = MAL
+controller = MAL
+culture = soninke
+religion = shamanism
+trade_goods = livestock
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Bambuk"
+add_core = MAL
+hre = no

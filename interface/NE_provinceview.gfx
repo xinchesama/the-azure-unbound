@@ -1,0 +1,7 @@
+spriteTypes = {
+    #临近度背景
+	spriteType = {
+        name = "local_proximity_desc"
+        texturefile = "gfx//interface//custom_gui//local_proximity_bg.dds"    
+    }
+}

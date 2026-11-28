@@ -1,0 +1,14 @@
+﻿#2253 - Gwiriko
+owner = KNG
+controller = KNG
+culture = dyola
+religion = shamanism
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Say"
+add_core = KNG
+hre = no

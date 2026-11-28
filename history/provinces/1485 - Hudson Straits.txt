@@ -1,0 +1,2 @@
+﻿#1485 - Hudson Straits
+discovered_by = north_american

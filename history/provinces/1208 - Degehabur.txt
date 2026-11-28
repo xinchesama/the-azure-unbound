@@ -1,0 +1,17 @@
+﻿#1208 - Haud
+owner = ADA
+controller = ADA
+culture = somali
+religion = sunni
+trade_goods = livestock
+discovered_by = east_african
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Degehabur"
+add_core = ADA
+hre = no

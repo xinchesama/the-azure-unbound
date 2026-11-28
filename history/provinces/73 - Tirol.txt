@@ -1,0 +1,21 @@
+﻿#73 - Tirol
+owner = HAB
+controller = HAB
+culture = austrian
+religion = catholic
+trade_goods = gold
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Innsbruck"
+add_core = HAB
+hre = yes
+add_permanent_province_modifier = {
+		name = "hab_schwaz_mine"
+		duration = -1
+	}

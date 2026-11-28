@@ -1,0 +1,15 @@
+﻿#4988 - 瓦尔米耶拉
+owner = LIV
+controller = LIV
+culture = latvian
+religion = catholic
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Fellin"
+add_core = LIV
+hre = no

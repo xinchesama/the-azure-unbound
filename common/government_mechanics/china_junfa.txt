@@ -1,0 +1,222 @@
+china_junfa_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 8
+	available = {
+        
+		has_dlc = "Domination"
+	}
+	powers = {
+		china_junfa_power = {
+			gui = end_time_gov_mech
+			max = 100	#Monarchy direction
+            default = 75
+            reset_on_new_ruler = yes
+			base_monthly_growth = -0.3
+			scaled_modifier = {
+				modifier = {
+					discipline = 0.05
+                    global_manpower_modifier = 0.1
+				}
+			}
+			# on_max_reached = {
+			# 	# set_government_power = { #设置<government_power_type_id>为指定的数值
+            #     #     mechanic_type = china_junfa_mechanic
+            #     #     power_type = china_junfa_power
+            #     #     value = 50
+            #     # }
+            #     if = {
+            #         limit = {
+            #             is_subject = no
+            #         }
+            #         # every_neighbor_province = {
+            #         #     limit = {
+            #         #         superregion = china_superregion
+            #         #         NOT = { is_claim = root}
+            #         #     }
+            #         #     add_permanent_claim = ROOT
+            #         # }
+            #         country_event = { id = chinese_unification.1 }
+            #     }
+            # }
+		}
+	}
+	interactions = {
+		yigu_zuoqi = {
+			gui = NE_china_junfa_gui
+			cost_type = china_junfa_power
+			center = no
+			cooldown_years = 5
+			trigger = {
+				# is_bankrupt = no
+				mil_power = 100
+			}
+			effect = {
+                if = {
+                    limit = { 
+                        not = {
+                            has_government_power = {
+                                mechanic_type = china_junfa_mechanic
+                                power_type = china_junfa_power
+                                value = 75
+                            }
+                        }
+                    }
+				    add_government_power = { 
+					    mechanic_type = china_junfa_mechanic
+					    power_type = china_junfa_power
+					    value = 25
+			     	}
+                }
+                else_if = {
+                    limit = {
+                        has_government_power = {
+                            mechanic_type = china_junfa_mechanic
+                            power_type = china_junfa_power
+                            value = 75
+                        }
+                    }
+                    add_government_power = {
+                        mechanic_type = china_junfa_mechanic
+                        power_type = china_junfa_power
+                        value = 10
+                    }
+                }
+                if = {
+                    limit = {
+                        not = { has_country_modifier = NE_yigu_zuoqi_1 }
+                        not = { has_country_modifier = NE_yigu_zuoqi_2 }
+                        not = { has_country_modifier = NE_yigu_zuoqi_3 }
+                        not = { has_country_modifier = NE_yigu_zuoqi_4 }
+                    }
+                    add_country_modifier = {
+                        name = NE_yigu_zuoqi_1
+                        duration = 3650
+                    }
+                    add_manpower = 15
+                    add_mil_power = -100
+                }
+                else_if = {
+                    limit = {
+                        not = { has_country_modifier = NE_yigu_zuoqi_2 }
+                        not = { has_country_modifier = NE_yigu_zuoqi_3 }
+                        not = { has_country_modifier = NE_yigu_zuoqi_4 }
+                        has_country_modifier = NE_yigu_zuoqi_1
+                    }
+                    add_country_modifier = {
+                        name = NE_yigu_zuoqi_2
+                        duration = 3650
+                    }
+                    add_manpower = 10
+                    add_mil_power = -75
+                }
+                else_if = {
+                    limit = {
+                        not = { has_country_modifier = NE_yigu_zuoqi_1 }
+                        has_country_modifier = NE_yigu_zuoqi_2
+                        not = { has_country_modifier = NE_yigu_zuoqi_3 }
+                        not = { has_country_modifier = NE_yigu_zuoqi_4 }
+                    }
+                    add_country_modifier = {
+                        name = NE_yigu_zuoqi_3
+                        duration = 3650
+                    }
+                    add_manpower = 5
+                    add_mil_power = -50
+                }
+                else_if = {
+                    limit = {
+                        not = { has_country_modifier = NE_yigu_zuoqi_1 }
+                        not = { has_country_modifier = NE_yigu_zuoqi_2 }
+                        has_country_modifier = NE_yigu_zuoqi_3
+                        not = { has_country_modifier = NE_yigu_zuoqi_4 }
+                    }
+                    add_country_modifier = {
+                        name = NE_yigu_zuoqi_4
+                        duration = 3650
+                    }
+                    add_manpower = 2.5
+                    add_mil_power = -25
+                }
+			}
+			ai_chance = {
+				factor = 0.25
+				modifier = {
+					factor = 2
+					is_at_war = yes
+				}
+				modifier = {
+					factor = 0.01
+					is_at_war = no
+				}
+				modifier = {
+					factor = 2
+					not = { manpower_percentage = 0.10 }
+				}
+                modifier = {
+                    factor = 2
+                    war_score = -25
+                    not = { war_score = 0 }
+                }
+                modifier = {
+                    factor = 4
+                    war_score = -50
+                    not = { war_score = -25 }
+                }
+                modifier = {
+                    factor = 6
+                    not = { war_score = -50 }
+                }
+                modifier = {
+                    factor = 1.25
+                    mil_power = 800
+                }
+                modifier = {
+                    factor = 0.5
+                    mil_power = 600
+                    not = { mil_power = 800 }
+                }
+				modifier = {
+					factor = 0.1
+                    mil_power = 200
+					not = { mil_power = 600 }
+				}
+				modifier = {
+					factor = 0.1
+					not = { mil_power = 200 }
+				}
+				modifier = {
+					factor = 0.75
+					has_country_modifier = NE_yigu_zuoqi_1
+				}
+				modifier = {
+					factor = 0.5
+					has_country_modifier = NE_yigu_zuoqi_2
+				}
+				modifier = {
+					factor = 0.25
+					has_country_modifier = NE_yigu_zuoqi_3
+				}
+				modifier = {
+					factor = 0.01
+					any_neighbor_country = {
+	                    tech_difference = 1
+                    }
+				}
+				modifier = {
+					factor = 0
+					any_neighbor_country = {
+	                    tech_difference = 2
+                    }
+				}
+				modifier = {
+					factor = 0.1
+					has_government_power = {
+						mechanic_type = china_junfa_mechanic
+						power_type = china_junfa_power
+						value = 75
+					}
+				}
+			}
+		}
+	}
+}

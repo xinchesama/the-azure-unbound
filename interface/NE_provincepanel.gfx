@@ -1,0 +1,25 @@
+spriteTypes = {
+    # ===== 省份详览 v5（分件）=====
+    # 每件独立注册；某件重做不影响其它件。
+    spriteType = { name = "GFX_NE_province_panel_cloth" texturefile = "gfx//interface//custom_gui//NE_province_panel_cloth.dds" loadType = "INGAME" }
+    spriteType = { name = "GFX_NE_province_panel_band"  texturefile = "gfx//interface//custom_gui//NE_province_panel_band.dds"  loadType = "INGAME" }
+    spriteType = { name = "GFX_NE_province_panel_rule"  texturefile = "gfx//interface//custom_gui//NE_province_panel_rule.dds"  loadType = "INGAME" }
+    spriteType = { name = "GFX_NE_province_panel_well"  texturefile = "gfx//interface//custom_gui//NE_province_panel_well.dds"  loadType = "INGAME" }
+    # spriteType = { name = "GFX_NE_province_cloak"       texturefile = "gfx//interface//custom_gui//NE_province_cloak.dds"       loadType = "INGAME" }
+
+    # 开关按钮（2 帧：常态 / 面板打开时高亮）
+    # 贴图**基于 vanilla build_interface_building_tab.dds 改造**：
+    # 帧几何（alpha 轮廓 / 金边位置）与建筑按钮逐像素同源 → 两枚按钮严格对齐（需求 1）。
+    spriteType = {
+        name = "GFX_NE_province_panel_tab"
+        texturefile = "gfx//interface//custom_gui//NE_province_panel_tab.dds"
+        noOfFrames = 2
+        effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+    }
+
+    # 人口阶级图标（需求 10）
+    spriteType = { name = "GFX_NE_pop_total" texturefile = "gfx//interface//custom_gui//NE_pop_total.dds" }
+    spriteType = { name = "GFX_NE_pop_tax"   texturefile = "gfx//interface//custom_gui//NE_pop_tax.dds" }
+    spriteType = { name = "GFX_NE_pop_prod"  texturefile = "gfx//interface//custom_gui//NE_pop_prod.dds" }
+    spriteType = { name = "GFX_NE_pop_man"   texturefile = "gfx//interface//custom_gui//NE_pop_man.dds" }
+}

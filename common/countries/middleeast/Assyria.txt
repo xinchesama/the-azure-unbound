@@ -1,0 +1,130 @@
+graphical_culture = easterngfx
+color = {
+  102
+  87
+  79
+}
+revolutionary_colors = {
+  1
+  0
+  4
+}
+historical_idea_groups = {
+  defensive_ideas
+  offensive_ideas
+  trade_ideas
+  spy_ideas
+  diplomatic_ideas
+  economic_ideas
+  religious_ideas
+  quantity_ideas
+}
+historical_units = {
+  eastern_medieval_infantry
+  eastern_knights
+  slavic_stradioti
+  eastern_militia
+  muscovite_musketeer
+  muscovite_caracolle
+  muscovite_soldaty
+  muscovite_cossack
+  russian_petrine
+  russian_lancer
+  russian_green_coat
+  russian_cuirassier
+  eastern_skirmisher
+  eastern_uhlan
+  eastern_carabinier
+  russian_mass
+}
+monarch_names = {
+      "O<h³uîO¯e #0" = 20  # Ignatius
+      "¦uð #0" = 20  # John
+      "<hÌ‘Øš)RLN¯e #0" = 20  # Gregorius
+      "Ðcid*Y #0" = 20  # Timothy
+      "9N<SS #0" = 20  # Daniel
+      "‰™„ #0" = 20  # Simon
+      "(„¾ #0" = 20  # Sadha
+      "?–^W—ÆY #0" = 20  # Abrohom
+      "OšNN<S¯e #0" = 20  # Iyawannis
+      "Éb(„ï #0" = 20  # Lazarus
+      "úWÌ‘S #0" = 20  # Cyril
+      "'k¯eTXîO¯e #0" = 20  # Eustathius
+      "lšTX #0" = 20  # Matta
+      "Å–T^ #0" = 20  # Jacob
+      "ÃWÌ‘šN¯e #0" = 20  # Elias
+      "‰VÒR¯e #0" = 20  # Severus
+      "O(„KQ #0" = 20  # Ishaq
+      "úWS	T¯e #0" = 20  # Jirjis
+      "KQÌ‘¯eXbVœ¯e #0" = 20  # Christophorus
+      "(„Ì‘ôT #0" = 20  # Saliba
+      "lšSKQ #0" = 20  # Malke
+      "KQ÷–s|¯e #0" = 20  # Qlemis
+      "Är¯eÑyœ¯e #0" = 20  # Discorus
+      "id(„ #0" = 20  # Mosa
+      "Ï‚±ƒüf #0" = 20  # Sulayman
+      "¦umt+Y #0" = 20  # Joseph
+      "4beY<SîO¯e #0" = 20  # Dionysus
+      "šNÖN±îO¯e #0" = 20  # Athanasius
+      "WS #0" = 20  # Behnam
+      "þV›s #0" = 20  # Tuma
+      "ÈT³u #0" = 20  # Hana
+      "™l›s #0" = 20  # Shamma
+      "›s)RšN #0" = -5  # Maria
+      "yrŒ…Žƒ #0" = -1  # Theresa
+      "‰Z #0" = -5  # Thea
+      "±ƒÉb #0" = -5  # Leilah
+      "ôuY)RšN #0" = -1  # Victoria
+      "ôTêšN #0" = -5  # Badia
+      "ÖN›s #0" = -5  # Tamar
+		"‰RZ #0" = -1  # Ana #0
+		"›sKNšNÆY #0" = -1  # Mariam #0
+}
+leader_names = {
+      "O<h³uîO¯e"  # Ignatius
+      "¦uð"  # John
+      "<hÌ‘Øš)RLN¯e"  # Gregorius
+      "Ðcid*Y"  # Timothy
+      "9N<SS"  # Daniel
+      "‰™„"  # Simon
+      "(„¾"  # Sadha
+      "?–^W—ÆY"  # Abrohom
+      "OšNN<S¯e"  # Iyawannis
+      "Éb(„ï"  # Lazarus
+      "úWÌ‘S"  # Cyril
+      "'k¯eTXîO¯e"  # Eustathius
+      "lšTX"  # Matta
+      "Å–T^"  # Jacob
+      "ÃWÌ‘šN¯e"  # Elias
+      "‰VÒR¯e"  # Severus
+      "O(„KQ"  # Ishaq
+      "úWS	T¯e"  # Jirjis
+      "KQÌ‘¯eXbVœ¯e"  # Christophorus
+      "(„Ì‘ôT"  # Saliba
+      "lšSKQ"  # Malke
+      "KQ÷–s|¯e"  # Qlemis
+      "Är¯eÑyœ¯e"  # Discorus
+      "id(„"  # Mosa
+      "Ï‚±ƒüf"  # Sulayman
+      "¦umt+Y"  # Joseph
+      "4beY<SîO¯e"  # Dionysus
+      "šNÖN±îO¯e"  # Athanasius
+      "WS"  # Behnam
+      "þV›s"  # Tuma
+      "ÈT³u"  # Hana
+      "™l›s"  # Shamma
+}
+ship_names = {
+  "(„S!"  # Sargon
+  "›±kÌ‘^" # Sennacherib
+  "?–(„SÈTN"  # Esarhaddon
+  "OÌ‘ôT?–¾·V"  # Eribaadad
+  "?–ÑmSLNôTÌ‘yr"  # Ashurubalit
+  "i`)RS<SÉbÌ‘"  # Enlilnirari
+  "?–Ì‘KQ‰vO)R"  # Arikdenili
+  "<S<S®V"  # Neneveh
+  "šNðS"  # Assur
+  "<SÆYœ·V"  # Nimrud
+  "jgS‚œÑ‘"  # Dursharrukin
+  "ÈTpQ"  # Harran
+}

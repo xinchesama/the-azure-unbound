@@ -1,0 +1,16 @@
+﻿#1840 - Guilin
+owner = MNG
+controller = MNG
+culture = zhuang
+religion = mahayana
+trade_goods = silk
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 6
+base_production = 6
+base_manpower = 4
+center_of_trade = 1
+is_city = yes
+capital = "Guilin"
+add_core = MNG
+hre = no

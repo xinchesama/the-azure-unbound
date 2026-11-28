@@ -1,0 +1,14 @@
+﻿#1145 - Nupe
+owner = NUP
+controller = NUP
+culture = nupe
+religion = shamanism
+trade_goods = coffee
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Nupe"
+add_core = NUP
+hre = no

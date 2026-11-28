@@ -1,0 +1,2 @@
+﻿#1662 - Lake Michigan
+discovered_by = north_american

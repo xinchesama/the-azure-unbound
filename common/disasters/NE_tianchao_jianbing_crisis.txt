@@ -1,0 +1,409 @@
+NE_wangchao_moqi = {#王朝末期
+    potential = {
+        has_government_mechanic = tianchao_mechanic
+    }
+
+    can_start = {
+        # has_any_disaster = no
+		# has_country_modifier = NE_wangchao_moqi
+		not = {
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+	    }
+	    # not = { imperial_mandate = 50 }
+    }
+
+    can_stop = {
+        # has_any_disaster = yes
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    progress = {
+        modifier = {
+            factor = 1
+            has_country_modifier = NE_wangchao_moqi
+        }
+        modifier = {
+            factor = -1
+            imperial_mandate = 80
+            not = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { imperial_mandate = 50 }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { imperial_mandate = 40 }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { imperial_mandate = 30 }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { imperial_mandate = 20 }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { imperial_mandate = 10 }
+        }
+        modifier = {
+            factor = 0.1
+            num_of_loans = 1
+        }
+        modifier = {
+            factor = 0.1
+            num_of_loans = 5
+        }
+        modifier = {
+            factor = 0.1
+            num_of_loans = 10
+        }
+    }
+
+    can_end = {
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    modifier = {
+        imperial_mandate = -0.5
+		land_morale = -0.1
+		global_unrest = 2
+    }
+
+    on_start = ming_crisis.1
+    on_end = ming_crisis.7
+
+    on_monthly = {
+        events = {
+            # mch_missions.5 # Koxinga flees to Taiwan
+            ming_crisis.3 # Li Zicheng's Rebellion and the Shun Dynasty
+            ming_crisis.4 # Autonomy for Yunnan province
+            ming_crisis.5 # Losing Control in the South
+        }
+        random_events = {
+            4000 = 0
+            100 = ming_crisis.6 # Rebellion
+            100 = ming_crisis.11
+        }
+    }
+}
+
+
+NE_shibing_naoxiang = {#士兵闹响
+    potential = {
+        has_government_mechanic = tianchao_mechanic
+    }
+
+    can_start = {
+        # has_any_disaster = no
+        not = {
+            has_government_power = {
+                mechanic_type = tianchao_mechanic
+                power_type = NE_tianchao_jianbing_power
+                value = 0
+            }
+        }
+        # not = { imperial_mandate = 50 }
+    }
+
+    can_stop = {
+        # has_any_disaster = yes
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    progress = {
+        modifier = {
+            factor = 1
+            has_country_modifier = NE_shibing_naoxiang
+        }
+        modifier = {
+            factor = -1
+            land_maintenance = 0.95
+            not = { war_exhaustion = 1 }
+        }
+        modifier = {
+            factor = 0.1
+            not = { land_maintenance = 0.95 }
+        }
+        modifier = {
+            factor = 0.1
+            not = { land_maintenance = 0.65 }
+        }
+        modifier = {
+            factor = 0.1
+            not = { land_maintenance = 0.35 }
+        }
+        modifier = {
+            factor = 0.1
+            not = { land_maintenance = 0.05 }
+        }
+        modifier = {
+            factor = 0.1
+            war_exhaustion = 1
+        }
+        modifier = {
+            factor = 0.1
+            war_exhaustion = 5
+        }
+        modifier = {
+            factor = 0.1
+            war_exhaustion = 10
+        }
+        modifier = {
+            factor = 0.1
+            war_exhaustion = 15
+        }
+    }
+
+    can_end = {
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    modifier = {
+        land_morale = -0.1
+		land_maintenance_modifier = 0.5
+		global_unrest = 2
+    }
+
+    on_start = ming_crisis.1
+    on_end = ming_crisis.7
+
+    on_monthly = {
+        events = {
+            # mch_missions.5 # Koxinga flees to Taiwan
+            ming_crisis.3 # Li Zicheng's Rebellion and the Shun Dynasty
+            ming_crisis.4 # Autonomy for Yunnan province
+            ming_crisis.5 # Losing Control in the South
+        }
+        random_events = {
+            4000 = 0
+            100 = ming_crisis.6 # Rebellion
+            100 = ming_crisis.11
+        }
+    }
+}
+
+
+NE_junfa_zili = {#军阀自立
+    potential = {
+        has_government_mechanic = tianchao_mechanic
+    }
+
+    can_start = {
+        # has_any_disaster = no
+        not = {
+            has_government_power = {
+                mechanic_type = tianchao_mechanic
+                power_type = NE_tianchao_jianbing_power
+                value = 0
+            }
+        }
+        # not = { imperial_mandate = 50 }
+    }
+
+    can_stop = {
+        # has_any_disaster = yes
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    progress = {
+        modifier = {
+            factor = 1
+            has_country_modifier = NE_junfa_zili
+        }
+        modifier = {
+            factor = -1
+            not = { army_tradition = 50 }
+            not = { num_of_generals_with_traits = 1 }
+        }
+        modifier = {
+            factor = 0.1
+            army_tradition = 90
+        }
+        modifier = {
+            factor = 0.1
+            army_tradition = 80
+        }
+        modifier = {
+            factor = 0.1
+            army_tradition = 70
+        }
+        modifier = {
+            factor = 0.1
+            army_tradition = 60
+        }
+        modifier = {
+            factor = 0.1
+            army_tradition = 50
+        }
+        modifier = {
+            factor = 0.1
+            num_of_generals_with_traits = 1
+        }
+        modifier = {
+            factor = 0.1
+            num_of_generals_with_traits = 3
+        }
+        modifier = {
+            factor = 0.1
+            num_of_generals_with_traits = 5
+        }
+    }
+
+    can_end = {
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    modifier = {
+        land_morale = -0.1
+		min_autonomy = 10
+        global_unrest = 2
+    }
+
+    on_start = ming_crisis.1
+    on_end = ming_crisis.7
+
+    on_monthly = {
+        events = {
+            # mch_missions.5 # Koxinga flees to Taiwan
+            ming_crisis.3 # Li Zicheng's Rebellion and the Shun Dynasty
+            ming_crisis.4 # Autonomy for Yunnan province
+            ming_crisis.5 # Losing Control in the South
+        }
+        random_events = {
+            4000 = 0
+            100 = ming_crisis.6 # Rebellion
+            100 = ming_crisis.11
+        }
+    }
+}
+NE_minzhong_buman = {#民众不满
+    potential = {
+        has_government_mechanic = tianchao_mechanic
+    }
+
+    can_start = {
+        # has_any_disaster = no
+        not = {
+            has_government_power = {
+                mechanic_type = tianchao_mechanic
+                power_type = NE_tianchao_jianbing_power
+                value = 0
+            }
+        }
+        # not = { imperial_mandate = 50 }
+    }
+
+    can_stop = {
+        # has_any_disaster = yes
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    progress = {
+        modifier = {
+            factor = 1
+            has_country_modifier = NE_minzhong_buman
+        }
+        modifier = {
+            factor = -1
+            not = { num_of_rebel_controlled_provinces = 1 }
+            not = { corruption = 10 }
+        }
+        modifier = {
+            factor = 0.1
+            corruption = 10
+        }
+        modifier = {
+            factor = 0.1
+            corruption = 30
+        }
+        modifier = {
+            factor = 0.1
+            corruption = 50
+        }
+        modifier = {
+            factor = 0.1
+            corruption = 70
+        }
+        modifier = {
+            factor = 0.1
+            num_of_rebel_controlled_provinces = 1
+        }
+        modifier = {
+            factor = 0.1
+            num_of_rebel_controlled_provinces = 5
+        }
+        modifier = {
+            factor = 0.1
+            num_of_rebel_controlled_provinces = 10
+        }
+        modifier = {
+            factor = 0.1
+            num_of_rebel_controlled_provinces = 20
+        }
+    }
+
+    can_end = {
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 0
+        }
+    }
+
+    modifier = {
+        land_morale = -0.1
+        global_unrest = 2
+        global_trade_goods_size_modifier = -0.25
+    }
+
+    on_start = ming_crisis.1
+    on_end = ming_crisis.7
+
+    on_monthly = {
+        events = {
+            # mch_missions.5 # Koxinga flees to Taiwan
+            ming_crisis.3 # Li Zicheng's Rebellion and the Shun Dynasty
+            ming_crisis.4 # Autonomy for Yunnan province
+            ming_crisis.5 # Losing Control in the South
+        }
+        random_events = {
+            4000 = 0
+            100 = ming_crisis.6 # Rebellion
+            100 = ming_crisis.11
+        }
+    }
+}

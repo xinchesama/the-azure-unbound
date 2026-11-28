@@ -1,0 +1,14 @@
+﻿#1071 - Tara
+add_core = SIB
+owner = SIB
+controller = SIB
+culture = siberian
+religion = sunni
+trade_goods = fur
+discovered_by = nomad_group
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Tara"
+hre = no

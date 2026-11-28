@@ -1,0 +1,14 @@
+﻿#2288 - Yao
+owner = YAO
+controller = YAO
+culture = bilala
+religion = sunni
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Yao"
+add_core = YAO
+hre = no

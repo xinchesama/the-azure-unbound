@@ -1,0 +1,493 @@
+# 由 tools/gen_law_submod.py 生成，勿手改。
+# 开局按文化给君主制国家预设 20 层律令（ADR-0041）。
+# 与原版 00_on_actions.txt 的 on_startup 合并，不覆盖。
+# on_action 里直接写效果语句，不要再包 effect = { }（引擎会报 unexpected）。
+on_startup = {
+	every_country = {
+		limit = { government = monarchy }
+		if = {
+			limit = {
+				primary_culture = manchu_new
+			}
+			add_government_reform = law_econ_tax_normal
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_local_hereditary
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_confederate
+			add_government_reform = law_admin_center_autocratic
+			add_government_reform = law_military_recruit_periodic
+			add_government_reform = law_military_structure_fubing
+			add_government_reform = law_naval_no_navy
+			add_government_reform = law_legal_system_code
+			add_government_reform = law_succession_elective
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_licensed
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_mandate
+			add_government_reform = law_culture_assimilation
+			add_government_reform = law_religion_policy_tolerant
+			add_government_reform = law_religion_clergy_laissez
+			add_government_reform = law_econ_currency_barter
+			add_government_reform = law_admin_census_periodic
+			add_government_reform = law_intl_trade_sea_ban
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					primary_culture = korean_new
+					culture_group = korean_g
+				}
+			}
+			add_government_reform = law_econ_tax_two_tax
+			add_government_reform = law_econ_land_tenancy
+			add_government_reform = law_admin_origin_examined
+			add_government_reform = law_admin_size_clerks
+			add_government_reform = law_admin_local_commandery
+			add_government_reform = law_admin_center_autocratic
+			add_government_reform = law_military_recruit_periodic
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_coastal_defense
+			add_government_reform = law_legal_system_code
+			add_government_reform = law_succession_primogeniture
+			add_government_reform = law_estate_gentry_gentry
+			add_government_reform = law_estate_merchant_licensed
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_mandate
+			add_government_reform = law_culture_state_orthodoxy
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_state_rites
+			add_government_reform = law_econ_currency_barter
+			add_government_reform = law_admin_census_periodic
+			add_government_reform = law_intl_trade_sea_ban
+			add_government_reform = law_intl_subject_tribute
+		}
+		else_if = {
+			limit = {
+				OR = {
+					primary_culture = japanese_new
+					culture_group = japanese_g
+				}
+			}
+			add_government_reform = law_econ_tax_two_tax
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_local_hereditary
+			add_government_reform = law_admin_size_clerks
+			add_government_reform = law_admin_local_feudal
+			add_government_reform = law_admin_center_shared
+			add_government_reform = law_military_recruit_periodic
+			add_government_reform = law_military_structure_fubing
+			add_government_reform = law_naval_privateering
+			add_government_reform = law_legal_system_code
+			add_government_reform = law_succession_primogeniture
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_free
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_state_orthodoxy
+			add_government_reform = law_religion_policy_syncretic
+			add_government_reform = law_religion_clergy_state_rites
+			add_government_reform = law_econ_currency_barter
+			add_government_reform = law_admin_census_periodic
+			add_government_reform = law_intl_trade_sea_ban
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				culture_group = east_asian
+			}
+			add_government_reform = law_econ_tax_two_tax
+			add_government_reform = law_econ_land_tenancy
+			add_government_reform = law_admin_origin_examined
+			add_government_reform = law_admin_size_clerks
+			add_government_reform = law_admin_local_commandery
+			add_government_reform = law_admin_center_autocratic
+			add_government_reform = law_military_recruit_periodic
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_coastal_defense
+			add_government_reform = law_legal_system_code
+			add_government_reform = law_succession_primogeniture
+			add_government_reform = law_estate_gentry_gentry
+			add_government_reform = law_estate_merchant_licensed
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_mandate
+			add_government_reform = law_culture_state_orthodoxy
+			add_government_reform = law_religion_policy_syncretic
+			add_government_reform = law_religion_clergy_state_rites
+			add_government_reform = law_econ_currency_silver
+			add_government_reform = law_admin_census_periodic
+			add_government_reform = law_intl_trade_sea_ban
+			add_government_reform = law_intl_subject_tribute
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = germanic
+					culture_group = scandinavian
+					culture_group = finno_ugric
+				}
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_feudal
+			add_government_reform = law_admin_center_shared
+			add_government_reform = law_military_recruit_mercenary
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_ocean_fleet
+			add_government_reform = law_legal_system_customary
+			add_government_reform = law_succession_primogeniture
+			add_government_reform = law_estate_gentry_gentry
+			add_government_reform = law_estate_merchant_guild
+			add_government_reform = general_estates_reform
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_assimilation
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_church_autonomy
+			add_government_reform = law_econ_currency_convert
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				culture_group = french
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_feudal
+			add_government_reform = law_admin_center_autocratic
+			add_government_reform = law_military_recruit_mercenary
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_ocean_fleet
+			add_government_reform = law_legal_system_statute
+			add_government_reform = law_succession_salic
+			add_government_reform = law_estate_gentry_gentry
+			add_government_reform = law_estate_merchant_guild
+			add_government_reform = general_estates_reform
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_assimilation
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_church_autonomy
+			add_government_reform = law_econ_currency_convert
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = british
+					culture_group = gaelic
+				}
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_feudal
+			add_government_reform = law_admin_center_shared
+			add_government_reform = law_military_recruit_mercenary
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_sea_power
+			add_government_reform = law_legal_system_precedent
+			add_government_reform = law_succession_primogeniture
+			add_government_reform = law_estate_gentry_gentry
+			add_government_reform = law_estate_merchant_free
+			add_government_reform = parliamentary_reform
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_assimilation
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_church_autonomy
+			add_government_reform = law_econ_currency_convert
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = latin
+					culture_group = iberian
+					culture_group = carpathian
+					culture_group = south_slavic
+				}
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_feudal
+			add_government_reform = law_admin_center_shared
+			add_government_reform = law_military_recruit_mercenary
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_ocean_fleet
+			add_government_reform = law_legal_system_statute
+			add_government_reform = law_succession_partible
+			add_government_reform = law_estate_gentry_gentry
+			add_government_reform = law_estate_merchant_free
+			add_government_reform = general_estates_reform
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_open_adoption
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_church_autonomy
+			add_government_reform = law_econ_currency_silver
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = east_slavic
+					culture_group = west_slavic
+					culture_group = baltic
+				}
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_feudal
+			add_government_reform = law_admin_center_shared
+			add_government_reform = law_military_recruit_mercenary
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_no_navy
+			add_government_reform = law_legal_system_religious
+			add_government_reform = law_succession_partible
+			add_government_reform = law_estate_gentry_gentry
+			add_government_reform = law_estate_merchant_guild
+			add_government_reform = general_estates_reform
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_state_orthodoxy
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_church_autonomy
+			add_government_reform = law_econ_currency_convert
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = byzantine
+					culture_group = caucasian
+				}
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_manor
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_clerks
+			add_government_reform = law_admin_local_province
+			add_government_reform = law_admin_center_autocratic
+			add_government_reform = law_military_recruit_periodic
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_no_navy
+			add_government_reform = law_legal_system_statute
+			add_government_reform = law_succession_primogeniture
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_guild
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_pluralistic
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_church_autonomy
+			add_government_reform = law_econ_currency_silver
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = turko_semitic
+					culture_group = iranian
+					culture_group = maghrebi
+				}
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_tenancy
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_clerks
+			add_government_reform = law_admin_local_province
+			add_government_reform = law_admin_center_autocratic
+			add_government_reform = law_military_recruit_periodic
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_privateering
+			add_government_reform = law_legal_system_religious
+			add_government_reform = law_succession_seniority
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_guild
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_pluralistic
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_ulema_body
+			add_government_reform = law_econ_currency_silver
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_tribute
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = eastern_aryan
+					culture_group = western_aryan
+					culture_group = dravidian
+					culture_group = hindusthani
+				}
+			}
+			add_government_reform = law_econ_tax_farming
+			add_government_reform = law_econ_land_tenancy
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_clerks
+			add_government_reform = law_admin_local_province
+			add_government_reform = law_admin_center_shared
+			add_government_reform = law_military_recruit_periodic
+			add_government_reform = law_military_structure_standing
+			add_government_reform = law_naval_coastal_defense
+			add_government_reform = law_legal_system_religious
+			add_government_reform = law_succession_partible
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_guild
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_pluralistic
+			add_government_reform = law_religion_policy_syncretic
+			add_government_reform = law_religion_clergy_caste_priesthood
+			add_government_reform = law_econ_currency_silver
+			add_government_reform = law_admin_census_local
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_tribute
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = malay
+					culture_group = thai_group
+					culture_group = southeastasian_group
+					culture_group = burman
+				}
+			}
+			add_government_reform = law_econ_tax_light
+			add_government_reform = law_econ_land_tenancy
+			add_government_reform = law_admin_origin_local_hereditary
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_adaptive
+			add_government_reform = law_admin_center_devolved
+			add_government_reform = law_military_recruit_militia
+			add_government_reform = law_military_structure_fubing
+			add_government_reform = law_naval_privateering
+			add_government_reform = law_legal_system_customary
+			add_government_reform = law_succession_elective
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_free
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_pluralistic
+			add_government_reform = law_religion_policy_syncretic
+			add_government_reform = law_religion_clergy_state_rites
+			add_government_reform = law_econ_currency_barter
+			add_government_reform = law_admin_census_none
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_tribute
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = altaic
+					culture_group = tibetan_group
+				}
+			}
+			add_government_reform = law_econ_tax_herd_tribute
+			add_government_reform = law_econ_land_pasture_common
+			add_government_reform = law_admin_origin_local_hereditary
+			add_government_reform = law_admin_size_none
+			add_government_reform = law_admin_local_confederate
+			add_government_reform = law_admin_center_devolved
+			add_government_reform = law_military_recruit_levy_en_masse
+			add_government_reform = law_military_structure_fubing
+			add_government_reform = law_naval_no_navy
+			add_government_reform = law_legal_system_customary
+			add_government_reform = law_succession_seniority
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_free
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_mandate
+			add_government_reform = law_culture_pluralistic
+			add_government_reform = law_religion_policy_tolerant
+			add_government_reform = law_religion_clergy_laissez
+			add_government_reform = law_econ_currency_barter
+			add_government_reform = law_admin_census_none
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = african
+					culture_group = mande
+					culture_group = sahelian
+					culture_group = cushitic
+					culture_group = lost_cultures_group
+				}
+			}
+			add_government_reform = law_econ_tax_donation
+			add_government_reform = law_econ_land_tribal_commons
+			add_government_reform = law_admin_origin_local_hereditary
+			add_government_reform = law_admin_size_none
+			add_government_reform = law_admin_local_confederate
+			add_government_reform = law_admin_center_devolved
+			add_government_reform = law_military_recruit_militia
+			add_government_reform = law_military_structure_fubing
+			add_government_reform = law_naval_no_navy
+			add_government_reform = law_legal_system_customary
+			add_government_reform = law_succession_elective
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_free
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_hereditary_right
+			add_government_reform = law_culture_pluralistic
+			add_government_reform = law_religion_policy_syncretic
+			add_government_reform = law_religion_clergy_laissez
+			add_government_reform = law_econ_currency_barter
+			add_government_reform = law_admin_census_none
+			add_government_reform = free_trade_reform
+			add_government_reform = law_intl_subject_loose
+		}
+		else_if = {
+			limit = {
+				OR = {
+					culture_group = andean_group
+					culture_group = central_american
+					culture_group = aridoamerican
+				}
+			}
+			add_government_reform = law_econ_tax_donation
+			add_government_reform = law_econ_land_communal_plots
+			add_government_reform = law_admin_origin_noble_appoint
+			add_government_reform = law_admin_size_household
+			add_government_reform = law_admin_local_adaptive
+			add_government_reform = law_admin_center_autocratic
+			add_government_reform = law_military_recruit_militia
+			add_government_reform = law_military_structure_fubing
+			add_government_reform = law_naval_no_navy
+			add_government_reform = law_legal_system_customary
+			add_government_reform = law_succession_partible
+			add_government_reform = law_estate_gentry_clan
+			add_government_reform = law_estate_merchant_licensed
+			add_government_reform = law_assembly_court_council
+			add_government_reform = law_legitimacy_divine
+			add_government_reform = law_culture_state_orthodoxy
+			add_government_reform = law_religion_policy_exclusive
+			add_government_reform = law_religion_clergy_state_rites
+			add_government_reform = law_econ_currency_barter
+			add_government_reform = law_admin_census_periodic
+			add_government_reform = law_intl_trade_sea_ban
+			add_government_reform = law_intl_subject_tribute
+		}
+	}
+}

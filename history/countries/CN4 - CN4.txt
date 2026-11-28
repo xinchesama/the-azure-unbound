@@ -1,0 +1,36 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+# religion = confucianism
+# religious_school = zhuzi_school
+# add_harmonized_religion = mahayana
+# add_harmonized_religion = taoism
+primary_culture = chimin
+capital = 666
+
+religion = shixue_religion
+religious_school = shixue_school
+
+
+1444.7.11 = {
+    monarch = {
+        name = "볃明"
+        dynasty = "Â¿ꛃy"
+        death_date = 1559.1.1 #清
+        adm = 6
+        dip = 0
+        mil = 1
+        leader = {
+            name = "ꛃy볃明"
+            type = general
+            fire = 3
+            shock = 1
+            manuever = 3
+            siege = 4
+            personality = glory_seeker_personality
+        }
+    }
+    #clear_scripted_personalities = yes
+    #add_ruler_personality = martial_educator_personality
+}

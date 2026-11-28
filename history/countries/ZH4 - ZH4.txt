@@ -1,0 +1,120 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = shandong_culture
+capital = 691
+
+1444.11.11 = {
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "秉吾"
+		dynasty = "¿张"
+		birth_date = 1421.1.1
+        death_date = 1444.11.13
+		adm = 2
+		dip = 1
+		mil = 4
+		leader = { 
+			name = "张秉吾"
+			type = general
+			fire = 3
+			shock = 4
+			manuever = 4
+			siege = 0
+			personality = cruel_tactician_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = drunkard_personality #放荡不羁
+	#add_ruler_personality = bold_fighter_personality #勇士
+	#add_ruler_personality = cruel_personality #残暴
+}
+# 1444.11.13 = {
+# 	capital = 682
+# 	add_government_reform = chinese_warlord
+# }
+# 1630.1.1 = {
+# 	#capital = 5267
+# 	primary_culture = xibei
+# 	#add_government_reform = CE_uprising_army
+# 	monarch = {
+# 		name = "献忠"
+# 		dynasty = "¿张"
+# 		birth_date = 1606.9.18
+#         death_date = 1647.1.2
+# 		adm = 1
+# 		dip = 1
+# 		mil = 4
+# 		leader = { 
+# 			name = "张献忠"
+# 			type = general
+# 			fire = 2
+# 			shock = 4
+# 			manuever = 6
+# 			siege = 1
+# 			personality = goal_oriented_personality
+# 		}
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = bold_fighter_personality #勇士
+# 	#add_ruler_personality = cruel_personality #残暴
+# 	set_ruler_flag = is_zhangxianzhong_flag
+# 	leader = {
+#         name = "白文选"  #Bai wenxuan
+#         type = general
+#         fire = 4
+#         shock = 4
+#         manuever = 4
+#         siege = 1
+# 		personality = hardy_warrior_personality
+# 		birth_date = 1615.1.1
+#         death_date = 1674.1.1
+#     }
+# 	leader = {
+#         name = "窦名望"  
+#         type = general
+#         fire = 3
+#         shock = 5
+#         manuever = 5
+#         siege = 1
+# 		personality = hardy_warrior_personality
+#         death_date = 1659.2.21 #磨盘山伏击吴三桂，战死
+#     }
+# 	leader = {
+#         name = "刘国能"  
+#         type = general
+#         fire = 4
+#         shock = 3
+#         manuever = 4
+#         siege = 0
+# 		personality = inspirational_leader_general_personality
+#         death_date = 1641.1.1
+#     }
+# # 	set_government_power = { 
+# # 		mechanic_type = CE_people_army_struggle_mechanic
+# # 		power_type = CE_people_army_mechanic_struggle_power
+# # 		value = 100
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "qiyi_regime_of_china"
+# # 		duration = -1
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "CE_flexible_warfare"
+# # 		duration = -1 
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "CE_chijio_doctors_modifer"
+# # 		duration = 7300
+# # 	}
+# # 	add_country_modifier = {
+# # 		name = "ce_yigu_zuoqi"
+# # 		duration = 1825
+# # 	}
+# # }
+# }

@@ -1,0 +1,15 @@
+﻿#4935 - Oahu
+owner = OAH
+controller = OAH
+culture = polynesian
+religion = animism
+trade_goods = cloth
+discovered_by = polynesian_tech
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Honolulu"
+add_core = OAH
+hre = no
+center_of_trade = 1

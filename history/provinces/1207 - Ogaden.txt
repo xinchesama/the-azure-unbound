@@ -1,0 +1,14 @@
+﻿#1207 - Ogaden
+owner = OGD
+controller = OGD
+culture = somali
+religion = sunni
+trade_goods = incense
+discovered_by = east_african
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Bale"
+add_core = OGD
+hre = no

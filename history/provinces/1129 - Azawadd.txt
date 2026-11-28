@@ -1,0 +1,14 @@
+﻿#1129 - Azawadd
+owner = TMB
+controller = TMB
+culture = tuareg
+religion = sunni
+trade_goods = salt
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Arawan"
+add_core = TMB
+hre = no

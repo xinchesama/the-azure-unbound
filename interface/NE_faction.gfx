@@ -1,0 +1,15 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_faction_hf_monarchists"
+        texturefile = "gfx/interface/factions/hf_monarchists.dds"
+    }
+    spriteType = {
+        name = "GFX_faction_hf_advancement"
+        texturefile = "gfx/interface/factions/hf_advancement.dds"
+    }
+    spriteType = {
+        name = "GFX_faction_hf_conservative"
+        texturefile = "gfx/interface/factions/hf_conservative.dds"
+    }
+}

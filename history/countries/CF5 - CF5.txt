@@ -1,0 +1,28 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = miao
+capital = 5341
+
+1444.11.11 = {
+	primary_culture = jin
+	add_government_reform = chinese_warlord
+    monarch = {
+		name = "兴国"
+		dynasty = "¿江"
+		birth_date = 1400.1.1
+		death_date = 1444.11.13
+		adm = 4
+		dip = 3
+		mil = 2
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = scholar_personality #学者
+	#add_ruler_personality = charismatic_negotiator_personality #能言善辩
+	#add_ruler_personality = reformist_personality #改革家
+}

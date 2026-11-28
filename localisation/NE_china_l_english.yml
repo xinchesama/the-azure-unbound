@@ -1,0 +1,155 @@
+﻿l_english:
+ kanhe_certificate_decision_title: "勘合符契"
+ kanhe_certificate_decision_emperor: "天朝改革：勘合符契"
+ kanhe_certificate_decision_desc: "勘合贸易是指明代外国来华进行朝贡贸易的一种称呼，也称“贡舶贸易”。明初实行海禁后，只允许外国与明朝廷进行有时间、地点规定的朝贡贸易。"
+ kanhe_certificate_decision_member: "天朝改革：勘合符契"
+ 
+ establish_gaituguiliu_decision_title: "改土归流"
+ establish_gaituguiliu_decision_emperor: "天朝改革：改土归流"
+ establish_gaituguiliu_decision_desc: "改土归流又称土司改流、废土改流，是指朝廷废除原来统治少数民族的土司，派任流官。始于明代初期的永乐年间。"
+ establish_gaituguiliu_decision_member: "天朝改革：改土归流"
+ 
+ new_world_discovery_decision_title: "扬帆西洋"
+ new_world_discovery_decision_emperor: "天朝改革：扬帆西洋"
+ new_world_discovery_decision_desc: "下西洋是指中国在明代早期十五世纪年间的连续的大规模远洋航海，跨越了东亚地区、印度次大陆、阿拉伯半岛、以及东非各地，被认为是当时世界上规模最大的远洋航海项目。"
+ new_world_discovery_decision_member: "天朝改革：扬帆西洋"
+ 
+ establish_silver_standard_decision_title: "稳固银本"
+ establish_silver_standard_decision_emperor: "天朝改革：稳固银本"
+ establish_silver_standard_decision_desc: "银本位是金融货币制度，是以某一固定重量的银币或银块作为经济单位标准的。明英宗正统元年（西元1436年），国家颁布官方命令，税收一律以银缴纳，如此就等于开放民众使用金银。"
+ establish_silver_standard_decision_member: "天朝改革：稳固银本"
+ 
+ prohibit_human_sacrifice_title: "废除人殉"
+ prohibit_human_sacrifice_emperor: "天朝改革：废除人殉"
+ prohibit_human_sacrifice_desc: "人殉，又称生殉或活殉，是以活人陪葬，以继续服务死者亡魂，保证死者亡魂的冥福，是古代丧葬常有的习俗。1464年正月，明英宗命令废除活人殉葬。"
+ prohibit_human_sacrifice_member: "天朝改革：废除人殉"
+ 
+ reform_the_military_branch_decision_title: "勋臣团营"
+ reform_the_military_branch_decision_emperor: "天朝改革：勋臣团营"
+ reform_the_military_branch_decision_desc: "天顺八年(1464)，明宪宗即位，选拔三大营中的精锐十二万，成立十二营。由十二位侯爷掌军，各部都由勋臣做提督或都指挥来辅佐，由内臣做监军。其军士称为选锋。"
+ reform_the_military_branch_decision_member: "天朝改革：勋臣团营"
+ 
+ promote_bureaucratic_faction_decision_title: "§O崇文抑武§!"
+ promote_bureaucratic_faction_decision_emperor: "天朝改革：§O崇文抑武§!"
+ promote_bureaucratic_faction_decision_desc: "重文抑武，或重文轻武，通过提拔文官及抑制武将，以达到中央集权的目的。"
+ promote_bureaucratic_faction_decision_member: "天朝改革：§O崇文抑武§!"
+ 
+ promote_military_faction_decision_title: "§O崇武抑文§!"
+ promote_military_faction_decision_emperor: "天朝改革：§O崇武抑文§!"
+ promote_military_faction_decision_desc: "重武抑文，或重武轻文，通过让出地方的部分军政权力，驻守全国，安境保民的目的。"
+ promote_military_faction_decision_member: "天朝改革：§O崇文抑武§!"
+ 
+ promote_eunuch_faction_decision_title: "§O内臣监军§!"
+ promote_eunuch_faction_decision_emperor: "天朝改革：§O内臣监军§!"
+ promote_eunuch_faction_decision_desc: "委派宦官担任监军，职权为“监视刑赏，奏察违谬”，唐代监军制度完备，主要原因在于府兵制的瓦解朝廷无法有效控制地方军队，必须使用监军制度。明代后最甚。"
+ promote_eunuch_faction_decision_member: "天朝改革：§O内臣监军§!"
+ 
+ update_fish_scale_book_decision_title: "匠户改革"
+ update_fish_scale_book_decision_emperor: "天朝改革：匠户改革"
+ update_fish_scale_book_decision_desc: "所有的轮班匠都要用银子来代替劳役，而且还不能私自行动，这种代役银被称为“匠班银”。"
+ update_fish_scale_book_decision_member: "天朝改革：匠户改革"
+ 
+ new_keju_formats_decision_title: "§Y整肃科举§!"
+ new_keju_formats_decision_emperor: "天朝改革：§Y整肃科举§!"
+ new_keju_formats_decision_desc: "对科举内容进行革新。"
+ new_keju_formats_decision_member: "天朝改革：§Y整肃科举§!"
+ 
+ foreign_diplomat_etiquette_decision_title: "§Y巩固科举§!"
+ foreign_diplomat_etiquette_decision_emperor: "天朝改革：§Y巩固科举§!"
+ foreign_diplomat_etiquette_decision_desc: "对科举内容进行限制。"
+ foreign_diplomat_etiquette_decision_member: "天朝改革：§Y巩固科举§!"
+ 
+ seaban_decision_title: "§T开海新政§!"
+ seaban_decision_emperor: "天朝改革：§T开海新政§!"
+ seaban_decision_desc: "私人的海外贸易获得了合法的地位，东南沿海的海外贸易再次迅速兴起。"
+ seaban_decision_member: "天朝改革：§T开海新政§!"
+ 
+ isolation_decision_title: "§T闭关锁国§!"
+ isolation_decision_emperor: "天朝改革：§T闭关锁国§!"
+ isolation_decision_desc: "闭关自守，不与外界接触的一种国家政策，是典型的孤立主义。严格限制对外经济、文化、科学等方面的交流。"
+ isolation_decision_member: "天朝改革：§T闭关锁国§!"
+ 
+ tributary_embassies_decision_title: "商舶贸易法"
+ tributary_embassies_decision_emperor: "天朝改革：商舶贸易法"
+ tributary_embassies_decision_desc: "随着新的贸易国策，随之管理海上贸易的制度需要进一步完善。"
+ tributary_embassies_decision_member: "天朝改革：商舶贸易法"
+ 
+ codify_single_whip_law_decision_title: "条鞭赋役"
+ codify_single_whip_law_decision_emperor: "天朝改革：条鞭赋役"
+ codify_single_whip_law_decision_desc: "“一条鞭法”是明代嘉靖时期确立的赋税及徭役制度，一条鞭法放弃征收实物与劳力，按比例分摊到田地和人丁上，各种田赋、徭役、杂税一律合并计算，征收银两。"
+ codify_single_whip_law_decision_member: "天朝改革：条鞭赋役"
+ 
+ reform_land_tax_decision_title: "摊丁入亩"
+ reform_land_tax_decision_emperor: "天朝改革：摊丁入亩"
+ reform_land_tax_decision_desc: "摊丁入亩，又称地丁合一，是把丁役银(即人头税)合并在田赋银(即土地税)中一起征收的一种赋税制度。 "
+ reform_land_tax_decision_member: "天朝改革：摊丁入亩"
+ 
+ study_foreign_ship_designs_decision_title: "西学东渐"
+ study_foreign_ship_designs_decision_emperor: "天朝改革：西学东渐"
+ study_foreign_ship_designs_decision_desc: "是指从明朝后期到近代的西方学术思想向中国传播的历史过程。其虽然亦可以泛指自上古以来一直到当代的各种西方事物传入中国。 "
+ study_foreign_ship_designs_decision_member: "天朝改革：西学东渐"
+ 
+ reign_in_estates_decision_title: "禁锢朋党"
+ reign_in_estates_decision_emperor: "天朝改革：禁锢朋党"
+ reign_in_estates_decision_desc: "打击阉党、党争乱政，维护朝堂势力平衡。"
+ reign_in_estates_decision_member: "天朝改革：禁锢朋党"
+ 
+ princes_reform_decision_title: "宗室改制"
+ princes_reform_decision_emperor: "天朝改革：宗室改制"
+ princes_reform_decision_desc: "对各种宗室、勋贵等头衔的贵族制度进行改进，决定降袭、世袭罔替与否。"
+ princes_reform_decision_member: "天朝改革：宗室改制"
+ 
+ reform_civil_registration_decision_title: "§T族群歧视§!"
+ reform_civil_registration_decision_emperor: "天朝改革：§T族群歧视§!"
+ reform_civil_registration_decision_desc: "对政治主体民族拥有绝对的地位，要么排挤或者教化周边异族。"
+ reform_civil_registration_decision_member: "天朝改革：§T族群歧视§!"
+ 
+ unity_of_chinese_decision_title: "§T华族大同§!"
+ unity_of_chinese_decision_emperor: "天朝改革：§T华族大同§!"
+ unity_of_chinese_decision_desc: "包容和识别中国各族群体，构建一个合适的广泛认同。"
+ unity_of_chinese_decision_member: "天朝改革：§T华族大同§!"
+ 
+ modernize_the_banners_decision_title: "军机直属"
+ modernize_the_banners_decision_emperor: "天朝改革：军机直属"
+ modernize_the_banners_decision_desc: "军机处主要是为了通过削弱其他议政团体，直接发送皇帝命令并执行，以强化专制皇权。"
+ modernize_the_banners_decision_member: "天朝改革：军机直属"
+ 
+ military_governors_decision_title: "驻防都统"
+ military_governors_decision_emperor: "天朝改革：驻防都统"
+ military_governors_decision_desc: "指派流动将军或官员驻守边境或者自治羁縻，对外藩保持绝对影响力。"
+ military_governors_decision_member: "天朝改革：驻防都统"
+ 
+ royal_house_use_tribute_decision_title: "外交衙门"
+ royal_house_use_tribute_decision_emperor: "天朝改革：外交衙门"
+ royal_house_use_tribute_decision_desc: "建立新的外交机构来处理新的外交事务，取缔以往不承认其他国家与中国平等的关系，因此是以对待外藩（以朝贡相关事务为主）和处理商务事务的态度。"
+ royal_house_use_tribute_decision_member: "天朝改革：外交衙门"
+ 
+ vassalize_tributaries_decision_title: "帝国外藩"
+ vassalize_tributaries_decision_emperor: "天朝改革：帝国外藩"
+ vassalize_tributaries_decision_desc: "诸多藩属国承认天朝的权威，尊奉天朝为其宗主。尽管大多数蛮夷仍然不辨礼义，但有些属国勉力倾慕王化。擢升那些最得我们赏识的藩属，令其内附，是皇帝应尽的职分。"
+ vassalize_tributaries_decision_member: "天朝改革：帝国外藩"
+ 
+ unifed_trade_market_decision_title: "统一亚洲市场"
+ unifed_trade_market_decision_emperor: "天朝改革：统一亚洲市场"
+
+ unifed_trade_market_decision_member: "天朝改革：统一亚洲市场"
+ 
+ centralizing_top_government_decision_title: "责任内阁"
+ centralizing_top_government_decision_emperor: "天朝改革：责任内阁"
+ centralizing_top_government_decision_desc: "由于内阁制政府具有对议会全权负责的特征，故又称议会内阁制。 责任内阁制以议会（国会）为权力核心，行政系统受议会的节制，行政权与立法权合一，政府（内阁）则对议会负责。"
+ centralizing_top_government_decision_member: "天朝改革：责任内阁"
+ 
+ inclusive_monarchy_decision_title: "§O民治共和§!"
+ inclusive_monarchy_decision_emperor: "天朝改革：§O民治共和§!"
+ inclusive_monarchy_decision_desc: "普天之下，莫非王土；率土之滨，莫非王臣。因此，我们必须效法天意的宽怀圣道，从而创造一个包容的社会，待民以尊严与同情。"
+ inclusive_monarchy_decision_member: "天朝改革：§O民治共和§!"
+ 
+ zhonghua_empire_decision_title: "§O皇帝万世§!"
+ zhonghua_empire_decision_emperor: "天朝改革：§O皇帝万世§!"
+ zhonghua_empire_decision_desc: "四海归心，万邦来朝。朕当承中华正统，建号中华帝国，以昭天下。"
+ zhonghua_empire_decision_member: "天朝改革：§O皇帝万世§!"
+ 
+ theocracy_empire_decision_title: "§O受命天帝§!"
+ theocracy_empire_decision_emperor: "天朝改革：§O受命天帝§!"
+ theocracy_empire_decision_desc: "神道设教，以德配天。当立神权帝国，使天下共遵天命。"
+ theocracy_empire_decision_member: "天朝改革：§O受命天帝§!"

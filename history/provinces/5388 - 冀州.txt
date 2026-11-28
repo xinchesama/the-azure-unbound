@@ -1,0 +1,15 @@
+﻿#5388 - 冀州
+owner = MNG
+controller = MNG
+culture = ji
+religion = confucianism
+trade_goods = paper
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Zhending"
+add_core = MNG
+hre = no

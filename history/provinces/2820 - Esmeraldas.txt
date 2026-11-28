@@ -1,0 +1,15 @@
+﻿#2820 - Esmeraldas
+owner = QTO
+controller = QTO
+culture = cara
+religion = inti
+trade_goods = fish
+discovered_by = south_american
+discovered_by = andean
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Esmeraldas"
+add_core = QTO
+hre = no

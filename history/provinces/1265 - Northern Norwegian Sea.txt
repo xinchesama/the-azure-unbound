@@ -1,0 +1,3 @@
+﻿#1265 - Northern Norwegian Sea
+discovered_by = western
+discovered_by = eastern

@@ -1,0 +1,7 @@
+﻿government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = nomad_group
+primary_culture = manchu
+religion = confucianism
+capital = 5128

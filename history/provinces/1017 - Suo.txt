@@ -1,0 +1,15 @@
+﻿#1017 - Suo
+owner = OUC
+controller = OUC
+culture = japanese
+religion = shinto
+trade_goods = silk
+discovered_by = chinese
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Yamaguchi"
+add_core = OUC
+hre = no
+center_of_trade = 1

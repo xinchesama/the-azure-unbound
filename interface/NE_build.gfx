@@ -1,0 +1,108 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_civic_centre"
+		texturefile = "gfx//interface//buildings//build_civic_centre.dds"
+		loadType = "INGAME"
+	}
+	# ================= 道路建筑 =================
+	spriteType = {
+		name = "GFX_NE_dirt_road"
+		texturefile = "gfx//interface//buildings//build_dirt_road.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_wooden_road"
+		texturefile = "gfx//interface//buildings//build_wooden_road.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_stone_road"
+		texturefile = "gfx//interface//buildings//build_stone_road.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_railroad"
+		texturefile = "gfx//interface//buildings//build_railroad.dds"
+		loadType = "INGAME"
+	}
+
+	# ================= 教育建筑 =================
+	spriteType = {
+		name = "GFX_NE_primary_school"
+		texturefile = "gfx//interface//buildings//build_primary_school.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_secondary_school"
+		texturefile = "gfx//interface//buildings//build_secondary_school.dds"
+		loadType = "INGAME"
+	}
+	# spriteType = {
+	# 	name = "GFX_NE_college"
+	# 	texturefile = "gfx//interface//buildings//asian_academy.dds"
+	# 	loadType = "INGAME"
+	# }
+
+	# ================= 水利建筑 =================
+	spriteType = {
+		name = "GFX_NE_canal"
+		texturefile = "gfx//interface//buildings//polders.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_dam"
+		texturefile = "gfx//interface//buildings//build_dam.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_shaft"
+		texturefile = "gfx//interface//buildings//build_shaft.dds"
+		loadType = "INGAME"
+	}
+
+	# ================= 医疗建筑 =================
+	spriteType = {
+		name = "GFX_NE_clinic"
+		texturefile = "gfx//interface//buildings//clinic.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_hospital"
+		texturefile = "gfx//interface//buildings//hospital.dds"
+		loadType = "INGAME"
+	}
+
+	# ================= 阶层建筑 =================
+	spriteType = {
+		name = "GFX_NE_manor"
+		texturefile = "gfx//interface//buildings//build_manor.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_shop"
+		texturefile = "gfx//interface//buildings//build_shop.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_estate_temple"
+		texturefile = "gfx//interface//buildings//build_estate_temple.dds"
+		loadType = "INGAME"
+	}
+
+	# ================= 官僚建筑 =================
+	spriteType = {
+		name = "GFX_NE_admin_1"
+		texturefile = "gfx//interface//buildings//NE_admin_1.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_admin_2"
+		texturefile = "gfx//interface//buildings//NE_admin_2.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_NE_admin_3"
+		texturefile = "gfx//interface//buildings//NE_admin_3.dds"
+		loadType = "INGAME"
+	}
+}

@@ -1,0 +1,14 @@
+﻿#4193 - Oshima
+owner = AKT
+controller = AKT
+culture = togoku
+religion = shinto
+trade_goods = fish
+base_tax = 2
+base_production = 2
+base_manpower = 2
+center_of_trade = 1
+is_city = yes
+capital = "Katsuyama"
+add_core = AKT
+hre = no

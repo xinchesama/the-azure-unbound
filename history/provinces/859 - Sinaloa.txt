@@ -1,0 +1,9 @@
+﻿#859 - Sinaloa
+culture = piman
+religion = totemism
+trade_goods = unknown
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no

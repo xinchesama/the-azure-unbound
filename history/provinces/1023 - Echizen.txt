@@ -1,0 +1,14 @@
+﻿#1023 - Echizen
+owner = SBA
+controller = SBA
+culture = japanese
+religion = shinto
+trade_goods = paper
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Takefu"
+add_core = SBA
+hre = no

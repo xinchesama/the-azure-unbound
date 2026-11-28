@@ -1,0 +1,15 @@
+﻿#862 - Yaqui
+owner = YAQ
+controller = YAQ
+culture = piman
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+discovered_by = mesoamerican
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Yaqui"
+add_core = YAQ
+hre = no

@@ -1,0 +1,14 @@
+﻿#2638 - Xoconochco
+owner = ZAP
+controller = ZAP
+culture = zapotek
+religion = nahuatl
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Xoconochco"
+add_core = ZAP
+hre = no

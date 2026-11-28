@@ -1,0 +1,33 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+primary_culture = wu
+capital = 684	#Hangzhou
+
+1444.11.12 = {
+    # government_rank = 2
+    # add_government_reform = zhanguo_zhuhou
+    # add_government_reform = explorist_princes_wuu
+    monarch = {
+        name = "缇歆"
+        dynasty = "Å¼菅Â"
+        birth_date = 1422.5.12
+        death_date = 1444.11.13
+        adm = 6
+        dip = 6
+        mil = 4
+    }
+    add_ruler_personality = fierce_negotiator_personality
+    queen = {
+        country_of_origin = WUU
+        name = "婉华"
+        dynasty = "Å¼쉐"
+        female = yes
+        birth_date = 1419.3.15
+        death_date = 1460.5.22
+        adm = 4
+        dip = 3
+        mil = 4
+    }
+}

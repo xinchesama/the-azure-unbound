@@ -1,0 +1,16 @@
+﻿#2748 - Jianchang
+add_core = CHZ
+owner = CHZ
+controller = CHZ
+culture = yi
+religion = animism
+trade_goods = gold
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Jianchang"
+hre = no

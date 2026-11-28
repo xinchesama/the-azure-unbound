@@ -1,0 +1,10 @@
+﻿#2616 - Seri
+culture = piman
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+discovered_by = mesoamerican
+base_tax = 1
+base_production = 1
+base_manpower = 1
+hre = no

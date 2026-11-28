@@ -1,0 +1,16 @@
+﻿#5235 - 沂州
+owner = MNG
+controller = MNG
+culture = zhongyuan
+religion = confucianism
+trade_goods = copper
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 1
+center_of_trade = 1
+is_city = yes
+capital = "Yanzhou"
+add_core = MNG
+hre = no

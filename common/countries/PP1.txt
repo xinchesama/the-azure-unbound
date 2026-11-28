@@ -1,0 +1,95 @@
+# PP1 - 帕尔帕（自动补齐人名表，模板来自 PB1）
+graphical_culture = asiangfx
+color = { 0 205 238 }
+
+monarch_names = {
+	"游 #0" = -5  #
+	"庄静 #0" = -5  # Zhuangjing #0  # 来源:原版
+	"和孝 #0" = -5  # Hexiao #0  # 来源:原版
+	"和嘉 #0" = -5  # Hejia #0  # 来源:原版
+	"和静 #0" = -5  # Hejing #0  # 来源:原版
+	"阿卜哈 #0" = -5  # Abha
+	"阿卜哈 #0" = -5  # Abuha
+	"阿赤卜鲁 #0" = -5  # Acïburu
+	"阿于马 #0" = -5  # Aihuma
+	"阿懒 #0" = -5  # Alan
+	"阿里虎 #0" = -5  # Alihu
+	"安班剌 #0" = -5  # Ambala
+	"谙班 #0" = -5  # Amban
+	"按春 #0" = -5  # Ancun
+	"阿捏 #0" = -5  # Ania
+	"伯羊 #0" = -5  # Baiyang
+	"比亚河 #0" = -5  # Bia  # 来源:原版
+	"必喇 #0" = -5  # Bira  # 来源:原版
+	"卜罗厄林 #0" = -5  # Boroæri
+	"卜楚秃吉 #0" = -5  # Buctunggi
+	"卜古 #0" = -5  # Bugu
+	"背也昧 #0" = -5  # Buiyemei
+	"卜勒黑 #0" = -5  # Bulæhei
+	"卜勒其 #0" = -5  # Buræki
+	"卡喀 #0" = -5  # Caca  # 来源:原版
+	"失赤黑 #0" = -5  # Cïcïhei
+	"达胡末 #0" = -5  # Dahumo
+	"答剌 #0" = -5  # Dala
+	"敌本 #0" = -5  # Diben
+	"的儿哈剌 #0" = -5  # Dirgara
+}
+
+leader_names = {
+	"阿穆喇"  # Amura  # 来源:原版
+	"阿颜觉罗"  # Ayan gioro  # 来源:原版
+	"阿苏礼"  # Asuri  # 来源:原版
+	"阿哈觉罗"  # Aha gioro  # 来源:原版
+	"阿克占"  # Akjan  # 来源:原版
+	"爱新"  # Aisin  # 来源:原版
+	"孛儿只斤"  # Borjigin  # 来源:原版
+	"巴耀特"  # Bayot  # 来源:原版
+	"巴雅喇"  # Bayara  # 来源:原版
+	"博赫礼"  # Boheri  # 来源:原版
+	"博"  # Be  # 来源:原版
+	"布济尔根"  # Bugirgen  # 来源:原版
+	"博苏特"  # Besut  # 来源:原版
+	"毕禄"  # Biru  # 来源:原版
+	"布雅齐"  # Buyaci  # 来源:原版
+	"博和哩"  # Bohori  # 来源:原版
+	"布赛"  # Busai  # 来源:原版
+	"布尔查"  # Bulca  # 来源:原版
+	"布萨"  # Busa  # 来源:原版
+	"布希"  # Buhi  # 来源:原版
+	"必喇"  # Bira  # 来源:原版
+	"博提斯"  # Botis  # 来源:原版
+	"博尔济克"  # Borjik  # 来源:原版
+	"拜格"  # Baige  # 来源:原版
+	"伯苏"  # Besu  # 来源:原版
+	"巴哩"  # Bari  # 来源:原版
+	"查喇拉"  # Carala  # 来源:原版
+	"察克钦"  # Cakcin  # 来源:原版
+	"查佳"  # Cygiya  # 来源:原版
+	"彻穆衮"  # Cemgun  # 来源:原版
+}
+
+ship_names = {
+	"爱新觉罗"  # Aisin Gioro  # 来源:原版
+	"钮祜禄"  # Niuhuru  # 来源:原版
+	"叶赫那拉"  # Yehenala  # 来源:原版
+	"赫舍里"  # Heseri  # 来源:原版
+	"乌雅"  # Uya  # 来源:原版
+	"万琉哈"  # Waliuha  # 来源:原版
+	"章佳"  # Janggiya  # 来源:原版
+	"瓜尔佳"  # Guwalgiya  # 来源:原版
+	"佟佳"  # Tunggiya  # 来源:原版
+	"马佳"  # Magiya  # 来源:原版
+	"波多"  # Hata  # 来源:原版
+	"乌拉"  # Ula  # 来源:原版
+	"辉发"  # Huifa  # 来源:原版
+	"海西"  # Haixi  # 来源:原版
+}
+
+army_names = {
+	"$PROVINCE$甲喇"  # $PROVINCE$ Jalan  # 来源:原版
+	"$PROVINCE$签军"  #
+}
+
+fleet_names = {
+	"$PROVINCE$水师"
+}

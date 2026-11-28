@@ -1,0 +1,2 @@
+﻿#1475 - Icelandic Sea
+discovered_by = western

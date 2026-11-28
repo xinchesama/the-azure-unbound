@@ -1,0 +1,10 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+government_rank = 1
+religion = mingjiao
+religious_school = kongzi_school
+secondary_religion = vajrayana
+primary_culture = uyghur
+capital = 5210 #Chimgi-Tura
+
+#OIR #YM1

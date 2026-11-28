@@ -1,0 +1,17 @@
+﻿#140 - Bosnia
+owner = BOS
+controller = BOS
+culture = bosnian
+religion = orthodox
+trade_goods = salt
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Doboj"
+add_core = BOS
+hre = no

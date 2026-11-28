@@ -1,0 +1,104 @@
+#Country Name: Please see filename.
+
+graphical_culture = westerngfx
+
+color = { 230  160  20 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	trade_ideas
+	religious_ideas
+	diplomatic_ideas
+	economic_ideas
+	innovativeness_ideas
+	spy_ideas
+}
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	swiss_landsknechten
+	dutch_maurician
+	french_caracolle
+	anglofrench_line
+	french_dragoon
+	french_bluecoat
+	french_cuirassier
+	french_impulse
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+monarch_names = {
+	"Ferran #0" = 10
+	"Alvar Pérez #0" = 10
+	"Alfons #0" = 10
+	"Joan #0" = 10
+	"Carles #0" = 10
+	"Pere #0" = 10
+	"Sanç #0" = 10
+	"Jaume #0" = 10
+	"Enric #0" = 10
+	"Martí #0" = 10
+	"Andreu #0" = 10
+	"Antoni #0" = 10
+	"Arnau #0" = 10
+	"Ausiàs #0" = 10
+	"Bartomeu #0" = 10
+	"Bernat #0" = 1
+	"Cèsar #0" = 1
+	"Domènec #0" = 1
+	"Felip #0" = 1
+	"Francesc #0" = 1
+	"Frederic #0" = 1
+	"Gaspar #0" = 1
+	"Gil #0" = 1
+	"Gonçal #0" = 1
+	"Guillem #0" = 1
+	"Hug #0" = 1
+	"Ignasi #0" = 1
+	"Ildefons #0" = 1
+	"Jeroni #0" = 1
+	"Jordi #0" = 1
+	"Josep #0" = 1
+	"Llorenç #0" = 1
+	"Lluís #0" = 1
+	"Pere Lluís #0" = 1
+	"Ponç #0" = 1
+	"Ramon #0" = 1
+	"Roderic #0" = 1
+	"Simeó #0" = 1
+	"Tomàs #0" = 1
+	"Dídac #0" = 1
+	"García #0" = 1
+	
+	"Alejandra #0" = -1
+	"Candela #0" = -1
+	"Estrella #0" = -1
+}
+
+leader_names = {
+	"de Alagón" Amic d'Aragó Arbués d'Àustria "de Ayerbe" "d'Azagra"
+	Balaguer Barceló "de Belchite" Berguedà Bielsa "de Borja" "de Cabrera" Cajal Colom
+	Domènec d'Empúries "Fernández de Hijar" Ferrer "Folc de Cardona" Franco
+	Galindo "Gil de Biedma" Gisbert "de Guimerà" "de Gotor" "de Gurrea" d'Ixer Loaisa "de Luna"
+	Martorell "de Montcada" Monteagudo Muntaner Oliva Ordovás d'Ors Peña "Pérez de Coloma" Piquer
+	"de Requesens" "de la Riba" Ripoll "de Ripperdá" "de Valencia" "de Mallorca"
+	Sastre d'Urgell Vallès Veldrán Vilamarí Villarroya "de Zaporta" 
+}
+
+ship_names = {
+	"Blanca Aurora" "Sant Jacob" Flama Lleona Falcó "La Bonaventura" "Sant Antoni" 
+	"Sant Miquel" "Sant Bernat" "Sant Francesc" "Santa Ágata" "Santa Eulàlia" 
+	"Sant Gabriel" "Sant Climent" "Sant Jordi" "La Reial" Trinitat "Santa Creu" 
+	"Santa Maria" "Santa Caterina" "Sant Joan Evangelista" "Santa Bàrbara" 
+	"Sant Pere de Roma" "La Gasela" "Santa Magdalena" "Sant Víctor" Magnana 
+	"Santa Ventura" "Santa Coloma" "Sant Ambrós" "La Garsa"  
+}
+
+army_names = {
+	"Terç de $PROVINCE$"
+}

@@ -1,0 +1,15 @@
+﻿#4080 - Soyo
+owner = KON
+controller = KON
+culture = kongolese
+religion = shamanism
+trade_goods = slaves
+discovered_by = central_african
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Soyo"
+add_core = KON
+hre = no

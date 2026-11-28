@@ -1,0 +1,14 @@
+﻿#4936 - Kauai
+owner = KAA
+controller = KAA
+culture = polynesian
+religion = animism
+trade_goods = fish
+discovered_by = polynesian_tech
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Tapaa"
+add_core = KAA
+hre = no

@@ -1,0 +1,16 @@
+﻿#5376 - 龙安
+add_core = LZ1
+owner = LZ1
+controller = LZ1
+culture = qiang
+religion = confucianism
+trade_goods = naval_supplies
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Songqu"
+hre = no
+fort_15th = yes

@@ -1,0 +1,99 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+# religion = confucianism 
+# religious_school = zhuzi_school
+# add_harmonized_religion = mahayana 
+# add_harmonized_religion = taoism
+religion = taoism
+religious_school = laozi_school
+primary_culture = bai
+capital = 5344
+set_variable = {
+    which = Taoismrealm
+    value = 200
+}
+update_taoism_realm = yes
+
+1444.11.11 = {
+	#add_government_reform = chinese_warlord
+	monarch = {
+		name = "练"
+		dynasty = "¿沈"
+		birth_date = 1425.1.1
+		death_date = 1444.11.13
+		adm = 4
+		dip = 6
+		mil = 4
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = secretive_personality
+	#add_ruler_personality = calm_personality
+	#add_ruler_personality = careful_personality
+}
+1444.11.13 = {
+	capital = 726
+	#add_government_reform = chinese_warlord
+}
+1584.1.1 = {
+	capital = 2178
+	primary_culture = jin
+	government_rank = 2
+#	add_government_reform = fanwang_guo_reform
+	monarch = {
+		name = "遵橓"
+		dynasty = "¿朱"
+		death_date = 1633.1.1
+		adm = 1
+		dip = 2
+		mil = 0
+	}
+	#clear_scripted_personalities = yes
+	# add_country_modifier = {
+	# 	name = "zhuhou_regime_of_china"
+	# 	duration = -1
+	# }
+}
+1585.1.1 = {
+	heir = {
+		name = "效镛"
+		monarch_name = "效镛"
+		dynasty = "¿朱"
+		death_date = 1639.1.1
+		claim = 90
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+}
+1633.1.1 = { #实为1636年袭封
+	monarch = {
+		name = "效镛"
+		dynasty = "¿朱"
+		death_date = 1639.1.1
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	heir = {
+		name = "迥洪"
+		monarch_name = "迥洪"
+		dynasty = "¿朱"
+		death_date = 1644.1.1 #卒年不可考
+		claim = 90
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+}
+1639.1.1 = { 
+	monarch = {
+		name = "迥洪"
+		dynasty = "¿朱"
+		death_date = 1644.1.1 #卒年不可考
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+}

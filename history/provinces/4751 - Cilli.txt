@@ -1,0 +1,17 @@
+﻿#4751 - Cilli
+owner = HAB
+controller = HAB
+culture = slovene
+religion = catholic
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Laibach"
+add_core = HAB
+hre = yes

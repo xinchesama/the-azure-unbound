@@ -1,0 +1,17 @@
+﻿#4407 - Ruhunu
+discovered_by = ottoman
+discovered_by = chinese
+discovered_by = indian
+discovered_by = east_african
+owner = CEY
+controller = CEY
+culture = sinhala
+religion = buddhism
+trade_goods = gems
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Devinuvara"
+add_core = CEY
+hre = no

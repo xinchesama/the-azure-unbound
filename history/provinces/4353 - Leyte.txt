@@ -1,0 +1,15 @@
+﻿#4353 - Leyte
+add_core = TAG
+owner = TAG
+controller = TAG
+culture = chahar
+religion = vajrayana
+trade_goods = wool
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Josutu"
+hre = no

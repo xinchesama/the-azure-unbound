@@ -1,0 +1,608 @@
+namespace = yongzhen_shoutu
+
+country_event = {
+    id = yongzhen_shoutu.1
+    title = yongzhen_shoutu.1.t
+    desc = yongzhen_shoutu.1.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = "yongzhen_shoutu.1.a"#为国戍边
+        ai_chance = {
+            factor = 10
+            modifier = {
+                factor = 10
+                from = {
+                    military_strength = {
+                        who = root
+                        value = 1
+                    }
+                }
+            }
+            modifier = {
+                factor = 5
+                has_opinion = {
+                    who = from
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 5
+                has_opinion = {
+                    who = from
+                    value = 5
+                }
+            }
+            modifier = {
+                factor = 5
+                has_opinion = {
+                    who = from
+                    value = 100
+                }
+            }
+        }
+        china_superregion = {
+            remove_claim = root
+        }
+        china_superregion = {
+            # [FIX invalid effect, covered by remove_core] remove_territorial_core = root
+        }
+        china_superregion = {
+            remove_core = root
+        }
+        add_country_modifier = {
+            name = NE_weiguo_shubian#为国戍边
+            duration = -1
+        }
+        from = {
+            country_event = {
+                id = yongzhen_shoutu.2
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = mongolia_region }
+            }
+            mongolia_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = xiyu_region }
+            }
+            xiyu_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = manchuria_region }
+            }
+            manchuria_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = inner_mongolia_region }
+            }
+            inner_mongolia_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = korea_region }
+            }
+            korea_region = {
+                add_claim = root
+            }
+        }
+        # if = {
+        #     limit = {
+        #         capital_scope = { region = liaoning_region }
+        #     }
+        #     liaoning_region = {
+        #         add_claim = root
+        #     }
+        # }
+        # if = {
+        #     limit = {
+        #         capital_scope = { region = yunnan_region }
+        #     }
+        #     yunnan_region = {
+        #         add_claim = root
+        #     }
+        # }
+        if = {
+            limit = {
+                capital_scope = { region = burma_region }
+            }
+            burma_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = malaya_region }
+            }
+            malaya_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = moluccas_region }
+            }
+            moluccas_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = indonesia_region }
+            }
+            indonesia_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = indo_china_region }
+            }
+            indo_china_region = {
+                add_claim = root
+            }
+        }
+        # if = {
+        #     limit = {
+        #         capital_scope = { region = annan_region }
+        #     }
+        #     annan_region = {
+        #         add_claim = root
+        #     }
+        # }
+        if = {
+            limit = {
+                capital_scope = { region = lvsong_region }
+            }
+            lvsong_region = {
+                add_claim = root
+            }
+        }
+        if = {
+            limit = {
+                capital_scope = { region = japan_region }
+            }
+            japan_region = {
+                add_claim = root
+            }
+        }
+        # if = {
+        #     limit = {
+        #         capital_scope = { region = south_japan_region }
+        #     }
+        #     south_japan_region = {
+        #         add_claim = root
+        #     }
+        # }
+        # if = {
+        #     limit = {
+        #         capital_scope = { region = liuqiu_region }
+        #     }
+        #     liuqiu_region = {
+        #         add_claim = root
+        #     }
+        # }
+        if = {
+            limit = {
+                capital_scope = {
+                    OR = {
+                        area = sakhalin_area
+                        area = hokkaido_area
+                    }
+                }
+            }
+            every_province = {
+                limit = {
+                    OR = {
+                        area = sakhalin_area
+                        area = hokkaido_area
+                    }
+                }
+                add_claim = root
+            }
+        }
+    }
+    option = {
+        name = "yongzhen_shoutu.1.b"#难承大任
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 10
+                reverse_has_opinion = {
+                    who = from
+                    value = 100
+                }
+            }
+        }
+        add_country_modifier = {
+            name = NE_nancheng_daren#难承大任
+            duration = -1
+        }
+    }
+    option = {
+        name = "yongzhen_shoutu.1.c"#天子，兵强马壮者为之
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 10
+                military_strength = {
+                    who = FROM
+                    value = 1
+                }
+            }
+        }
+        add_country_modifier = {
+            name = NE_bingqiang_mazhuang#天子，兵强马壮者为之
+            duration = 3650
+        }
+        declare_war_with_cb = {
+            who = from
+            casus_belli = cb_annex
+        }
+    }
+}
+
+
+country_event = {
+    id = yongzhen_shoutu.2
+    title = yongzhen_shoutu.2.t
+    desc = yongzhen_shoutu.2.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = "yongzhen_shoutu.2.a"#册封镇守
+        ai_chance = {
+            factor = 10
+            modifier = {
+                factor = 5
+                has_opinion = {
+                    who = from
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 5
+                has_opinion = {
+                    who = from
+                    value = 5
+                }
+            }
+            modifier = {
+                factor = 5
+                has_opinion = {
+                    who = from
+                    value = 100
+                }
+            }
+        }
+        create_subject = {
+            subject = FROM
+            subject_type = duhu
+        }
+		from = {
+			every_owned_province = {
+				limit = {
+					superregion = china_superregion
+				}
+				cede_province = root
+				add_core = root
+			}
+		}
+        if = {
+            limit = {
+                from = { capital_scope = { region = mongolia_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = mongolia_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            mongolia_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = xiyu_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = xiyu_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            xiyu_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = manchuria_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = manchuria_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            manchuria_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = inner_mongolia_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = inner_mongolia_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            inner_mongolia_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = korea_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = korea_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            korea_region = {
+                add_territorial_core  = from
+            }
+        }
+        # if = {
+        #     limit = {
+        #         from = { capital_scope = { region = liaoning_region } }
+        #     }
+        #     every_owned_province = {
+        #         limit = {
+        #             region = liaoning_region
+        #         }
+        #         add_core = from
+        #         cede_province = from
+        #     }
+        #     liaoning_region = {
+        #         add_territorial_core  = from
+        #     }
+        # }
+        # if = {
+        #     limit = {
+        #         from = { capital_scope = { region = yunnan_region } }
+        #     }
+        #     every_owned_province = {
+        #         limit = {
+        #             region = yunnan_region
+        #         }
+        #         add_core = from
+        #         cede_province = from
+        #     }
+        #     yunnan_region = {
+        #         add_territorial_core  = from
+        #     }
+        # }
+        if = {
+            limit = {
+                from = { capital_scope = { region = burma_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = burma_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            burma_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = malaya_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = malaya_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            malaya_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = moluccas_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = moluccas_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            moluccas_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = indonesia_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = indonesia_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            indonesia_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = indo_china_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = indo_china_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            indo_china_region = {
+                add_territorial_core  = from
+            }
+        }
+        # if = {
+        #     limit = {
+        #         from = { capital_scope = { region = annan_region } }
+        #     }
+        #     every_owned_province = {
+        #         limit = {
+        #             region = annan_region
+        #         }
+        #         add_core = from
+        #         cede_province = from
+        #     }
+        #     annan_region = {
+        #         add_territorial_core  = from
+        #     }
+        # }
+        if = {
+            limit = {
+                from = { capital_scope = { region = lvsong_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = lvsong_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            lvsong_region = {
+                add_territorial_core  = from
+            }
+        }
+        if = {
+            limit = {
+                from = { capital_scope = { region = japan_region } }
+            }
+            every_owned_province = {
+                limit = {
+                    region = japan_region
+                }
+                add_core = from
+                cede_province = from
+            }
+            japan_region = {
+                add_territorial_core  = from
+            }
+        }
+        # if = {
+        #     limit = {
+        #         from = { capital_scope = { region = south_japan_region } }
+        #     }
+        #     every_owned_province = {
+        #         limit = {
+        #             region = south_japan_region
+        #         }
+        #         add_core = from
+        #         cede_province = from
+        #     }
+        #     south_japan_region = {
+        #         add_territorial_core  = from
+        #     }
+        # }
+        # if = {
+        #     limit = {
+        #         from = { capital_scope = { region = liuqiu_region } }
+        #     }
+        #     every_owned_province = {
+        #         limit = {
+        #             region = liuqiu_region
+        #         }
+        #         add_core = from
+        #         cede_province = from
+        #     }
+        #     liuqiu_region = {
+        #         add_territorial_core  = from
+        #     }
+        # }
+        if = {
+            limit = {
+                from = {
+                    capital_scope = {
+                        OR = {
+                            area = sakhalin_area
+                            area = hokkaido_area
+                        }
+                    }
+                }
+            }
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        area = sakhalin_area
+                        area = hokkaido_area
+                    }
+                }
+                add_core = from
+                cede_province = from
+            }
+            every_province = {
+                limit = {
+                    OR = {
+                        area = sakhalin_area
+                        area = hokkaido_area
+                    }
+                }
+                add_territorial_core  = from
+            }
+        }
+    }
+    option = {
+        name = "yongzhen_shoutu.2.b"#另选
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 5
+                reverse_has_opinion = {
+                    who = from
+                    value = 100
+                }
+            }
+        }
+    }
+}

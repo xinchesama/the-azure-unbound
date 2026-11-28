@@ -1,0 +1,14 @@
+﻿#4105 - Kusu
+owner = LUB
+controller = LUB
+culture = luba
+religion = shamanism
+trade_goods = livestock
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Kusu"
+add_core = LUB
+hre = no

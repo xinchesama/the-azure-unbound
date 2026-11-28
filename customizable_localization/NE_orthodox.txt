@@ -1,0 +1,204 @@
+defined_text = {
+    name = NE_tradition_text
+    random = no
+
+    text = {
+        localisation_key = NE_tradition_1
+        trigger = {
+            is_defender_of_faith = no
+        }
+    }
+
+    text = {
+        localisation_key = NE_tradition_2
+        trigger = {
+            is_defender_of_faith = yes
+        }
+    }
+}
+defined_text = {
+    name = NE_tradition_cooldown_text
+    random = no
+
+    text = {
+        localisation_key = NE_tradition_cooldown_1
+        trigger = {
+            is_defender_of_faith = no
+        }
+    }
+
+    text = {
+        localisation_key = NE_tradition_cooldown_2
+        trigger = {
+            is_defender_of_faith = yes
+        }
+    }
+}
+defined_text = {
+    name = NE_innovation_text
+    random = no
+
+    text = {
+        localisation_key = NE_innovation_1
+        trigger = {
+            not = { has_country_modifier = innovation_diverse_cooldown }
+        }
+    }
+
+    text = {
+        localisation_key = NE_innovation_2
+        trigger = {
+            has_country_modifier = innovation_diverse_cooldown
+        }
+    }
+}
+
+
+defined_text = {
+    name = NE_orthodox_modifiers_tradition_text
+    random = no
+
+    text = {
+        localisation_key = NE_orthodox_modifiers_tradition_1
+        trigger = {
+        not = {
+            check_variable = {
+                which = numdertradition
+                value = 2
+            }
+        }
+        check_variable = {
+            which = numdertradition
+            value = 1
+        }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_tradition_2
+        trigger = {
+        not = {
+            check_variable = {
+                which = numdertradition
+                value = 3
+            }
+        }
+        check_variable = {
+            which = numdertradition
+            value = 2
+        }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_tradition_3
+        trigger = {
+        not = {
+            check_variable = {
+                which = numdertradition
+                value = 4
+            }
+        }
+        check_variable = {
+            which = numdertradition
+            value = 3
+        }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_tradition_4
+        trigger = {
+        not = {
+            check_variable = {
+                which = numdertradition
+                value = 5
+            }
+        }
+        check_variable = {
+            which = numdertradition
+            value = 4
+        }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_tradition_5
+        trigger = {
+        check_variable = {
+            which = numdertradition
+            value = 5
+        }
+        }
+    }
+}
+defined_text = {
+    name = NE_orthodox_modifiers_innovation_text
+    random = no
+
+    text = {
+        localisation_key = NE_orthodox_modifiers_innovation_1
+        trigger = {
+            not = {
+                check_variable = {
+                    which = numderinnovation
+                    value = 2
+                }
+            }
+            check_variable = {
+                which = numderinnovation
+                value = 1
+            }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_innovation_2
+        trigger = {
+            not = {
+                check_variable = {
+                    which = numderinnovation
+                    value = 3
+                }
+            }
+            check_variable = {
+                which = numderinnovation
+                value = 2
+            }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_innovation_3
+        trigger = {
+            not = {
+                check_variable = {
+                    which = numderinnovation
+                    value = 4
+                }
+            }
+            check_variable = {
+                which = numderinnovation
+                value = 3
+            }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_innovation_4
+        trigger = {
+            not = {
+                check_variable = {
+                    which = numderinnovation
+                    value = 5
+                }
+            }
+            check_variable = {
+                which = numderinnovation
+                value = 4
+            }
+        }
+    }
+    text = {
+        localisation_key = NE_orthodox_modifiers_innovation_5
+        trigger = {
+            check_variable = {
+                which = numderinnovation
+                value = 5
+            }
+        }
+    }
+}

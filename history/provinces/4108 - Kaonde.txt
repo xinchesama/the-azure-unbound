@@ -1,0 +1,14 @@
+﻿#4108 - Kaonde
+owner = MAL
+controller = MAL
+culture = dyola
+religion = shamanism
+trade_goods = dyes
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Tingrela"
+add_core = MAL
+hre = no

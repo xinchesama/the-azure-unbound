@@ -1,0 +1,59 @@
+# =============================================================================
+# TAU_mt_modifiers.txt -- Pure-Economy Binary-Weighted Provincial Yield Modifiers
+# =============================================================================
+
+TAU_mt_tax_1 = {
+	tax_income = 0.50
+}
+
+TAU_mt_tax_2 = {
+	tax_income = 1.00
+}
+
+TAU_mt_tax_4 = {
+	tax_income = 2.00
+}
+
+TAU_mt_tax_8 = {
+	tax_income = 4.00
+}
+
+TAU_mt_tax_16 = {
+	tax_income = 8.00
+}
+
+TAU_mt_tax_32 = {
+	tax_income = 16.00
+}
+
+TAU_mt_tax_64 = {
+	tax_income = 32.00
+}
+
+TAU_mt_tax_128 = {
+	tax_income = 64.00
+}
+
+TAU_mt_trd_1 = {
+	trade_value = 0.50
+}
+
+TAU_mt_trd_2 = {
+	trade_value = 1.00
+}
+
+TAU_mt_trd_4 = {
+	trade_value = 2.00
+}
+
+TAU_mt_trd_8 = {
+	trade_value = 4.00
+}
+
+TAU_mt_trd_16 = {
+	trade_value = 8.00
+}
+
+TAU_mt_trd_32 = {
+	trade_value = 16.00
+}

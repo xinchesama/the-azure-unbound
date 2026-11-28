@@ -1,0 +1,17 @@
+﻿#4550 - Castellon
+owner = ARA
+controller = ARA
+culture = catalan
+religion = catholic
+trade_goods = grain
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Castellon"
+add_core = ARA
+hre = no

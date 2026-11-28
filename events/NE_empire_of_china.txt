@@ -1,0 +1,134 @@
+namespace = empire_of_china
+
+country_event = {
+    id = empire_of_china.1
+    title = "empire_of_china.1.t"
+    desc = "empire_of_china.1.d"
+    picture = REFORM_eventPicture
+
+    # fire_only_once = yes
+    is_triggered_only = yes
+    # immediate = {
+    #         set_emperor_of_china = ROOT      #接收者开启天命系统，确立中国皇帝地位
+    #         dismantle_empire_of_china = no  #此条必要，移除则无法启用中华帝国系统
+    #         china_superregion = {
+    #             add_core = ROOT
+    #         }
+    #         # add_casus_belli = {
+    #         #     target = KOR
+    #         #     type = cb_vassalize_mission
+    #         #     month = -1
+    #         # }
+    #         add_government_reform = celestial_empire
+    # }
+    option = {
+        name = "empire_of_china.1.a"#选择儒学
+        ai_chance = {
+            factor = 10
+            modifier = {
+                factor = 100
+                religion = confucianism
+            }
+        }
+        # add_country_modifier = {
+        #     name = NE_religion_confucianism
+        #     duration = -1
+        # }
+        set_emperor_of_china = ROOT      #接收者开启天命系统，确立中国皇帝地位
+        dismantle_empire_of_china = no  #此条必要，移除则无法启用中华帝国系统
+        china_superregion = {
+            add_core = ROOT
+        }
+        swap_non_generic_missions = yes
+        add_government_reform = celestial_empire
+        change_religion = confucianism
+    }
+    option = {
+        name = "empire_of_china.1.b"#选择大同派
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                religion = shixue_religion
+            }
+        }
+        # add_country_modifier = {
+        #     name = NE_religion_shixue_religion
+        #     duration = -1
+        # }
+        set_emperor_of_china = ROOT      #接收者开启天命系统，确立中国皇帝地位
+        dismantle_empire_of_china = no  #此条必要，移除则无法启用中华帝国系统
+        china_superregion = {
+            add_core = ROOT
+        }
+        swap_non_generic_missions = yes
+        add_government_reform = celestial_empire
+        change_religion = shixue_religion
+    }
+    option = {
+        name = "empire_of_china.1.c"#选择道教
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                religion = taoism
+            }
+        }
+        # add_country_modifier = {
+        #     name = NE_religion_taoism
+        #     duration = -1
+        # }
+        set_emperor_of_china = ROOT      #接收者开启天命系统，确立中国皇帝地位
+        dismantle_empire_of_china = no  #此条必要，移除则无法启用中华帝国系统
+        china_superregion = {
+            add_core = ROOT
+        }
+        swap_non_generic_missions = yes
+        add_government_reform = celestial_empire
+        change_religion = taoism
+    }
+    option = {
+        name = "empire_of_china.1.e"#选择经学派
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                religion = jingxue
+            }
+        }
+        # add_country_modifier = {
+        #     name = NE_religion_jingxue
+        #     duration = -1
+        # }
+        set_emperor_of_china = ROOT      #接收者开启天命系统，确立中国皇帝地位
+        dismantle_empire_of_china = no  #此条必要，移除则无法启用中华帝国系统
+        china_superregion = {
+            add_core = ROOT
+        }
+        swap_non_generic_missions = yes
+        add_government_reform = celestial_empire
+        change_religion = jingxue
+    }
+    option = {
+        name = "empire_of_china.1.f"#选择太平派
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                religion = jing_xue_religion
+            }
+        }
+        # add_country_modifier = {
+        #     name = NE_religion_jing_xue_religion
+        #     duration = -1
+        # }
+        set_emperor_of_china = ROOT      #接收者开启天命系统，确立中国皇帝地位
+        dismantle_empire_of_china = no  #此条必要，移除则无法启用中华帝国系统
+        china_superregion = {
+            add_core = ROOT
+        }
+        swap_non_generic_missions = yes
+        add_government_reform = celestial_empire
+        change_religion = jing_xue_religion
+    }
+}

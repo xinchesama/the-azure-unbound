@@ -1,0 +1,26 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_disaster_NE_wangchao_moqi"#王朝末期
+        texturefile = "gfx//interface//disasters//NE_wangchao_moqi.dds"
+        noOfFrames = 3
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_disaster_NE_shibing_naoxiang"#士兵闹响
+        texturefile = "gfx//interface//disasters//NE_shibing_naoxiang.dds"
+        noOfFrames = 3
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_disaster_NE_junfa_zili"#军阀自立
+        texturefile = "gfx//interface//disasters//NE_junfa_zili.dds"
+        noOfFrames = 3
+        loadType = "INGAME"
+    }
+    spriteType = {
+        name = "GFX_disaster_NE_minzhong_buman"#民众不满
+        texturefile = "gfx//interface//disasters//NE_minzhong_buman.dds"
+        noOfFrames = 3
+        loadType = "INGAME"
+    }
+}

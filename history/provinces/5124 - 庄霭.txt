@@ -1,0 +1,15 @@
+﻿#5124 - 庄霭
+add_core = HEZ
+owner = HEZ
+controller = HEZ
+culture = hezhen
+religion = shamanism
+trade_goods = fish
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Ulch"
+hre = no

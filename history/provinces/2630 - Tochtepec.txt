@@ -1,0 +1,14 @@
+﻿#2630 - Tochtepec
+owner = YOK
+controller = YOK
+culture = chontales
+religion = mesoamerican_religion
+trade_goods = fish
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Tochtepec"
+add_core = YOK
+hre = no

@@ -1,0 +1,14 @@
+﻿#4902 - Makandwewin
+owner = ASI
+controller = ASI
+culture = nakota
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Bungi"
+add_core = ASI
+hre = no

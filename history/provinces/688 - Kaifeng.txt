@@ -1,0 +1,16 @@
+﻿#688 - Kaifeng
+owner = MNG
+controller = MNG
+culture = zhongyuan
+religion = confucianism
+trade_goods = chinaware
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 11
+base_production = 10
+base_manpower = 6
+center_of_trade = 2
+is_city = yes
+capital = "Kaifeng"
+add_core = MNG
+hre = no

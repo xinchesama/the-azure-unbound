@@ -1,0 +1,14 @@
+﻿#4640 - Tecpatitlan
+owner = TON
+controller = TON
+culture = tepic
+religion = nahuatl
+trade_goods = wool
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Tonala"
+add_core = TON
+hre = no

@@ -1,0 +1,18 @@
+﻿#2644 - Cholula
+owner = TLX
+controller = TLX
+culture = aztek
+religion = nahuatl
+trade_goods = sugar
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Cholula"
+add_core = TLX
+hre = no
+add_permanent_province_modifier = {
+	name = cholula_temples
+	duration = -1
+}

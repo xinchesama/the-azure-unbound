@@ -1,0 +1,1364 @@
+civic_centre = {
+    cost = 200
+    time = 12
+
+    make_obsolete = town_hall
+
+    build_trigger = {
+        is_state = yes
+    }
+    keep_trigger = {
+        is_state = yes
+    }
+    modifier = {
+        local_state_maintenance_modifier = 2
+        local_autonomy = -0.4
+        local_governing_cost = -0.75
+        allowed_num_of_buildings = 1
+    }
+
+    on_built = {
+        add_development_from_upgrading_or_building = {
+            building = civic_centre
+            obsolete_building = town_hall
+            type = tax
+            value = 2
+            upgrade_value = 1
+        }
+        if = {
+            limit = {
+                FROM = { has_country_flag = fra_courthouse_bonus_flag }
+                NOT = { has_province_modifier = fra_improved_court_houses_modifier }
+            }
+            add_province_modifier = {
+                name = fra_improved_court_houses_modifier
+                duration = -1
+            }
+        }
+        TAU_sync_prov_buildings = yes
+    }
+    on_destroyed = {
+        remove_development_from_building = {
+            building = civic_centre
+            type = tax
+            value = 2
+        }
+        remove_province_modifier = fra_improved_court_houses_modifier
+        TAU_sync_prov_buildings = yes
+    }
+    on_obsolete = {
+        TAU_sync_prov_buildings = yes
+    }
+
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            has_building = town_hall
+        }
+        modifier = {
+            factor = 1.25
+            local_autonomy = 30
+        }
+        modifier = {
+            factor = 1.5
+            local_autonomy = 60
+        }
+        modifier = {
+            factor = 2
+            local_autonomy = 80
+        }
+
+        modifier = {
+            factor = 1.25
+            FROM = { num_of_territories = 10 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { num_of_territories = 20 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { num_of_territories = 30 }
+        }
+        modifier = {
+            factor = 3
+            FROM = { num_of_territories = 50 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { governing_capacity_percentage = 0.8 }
+        }
+        modifier = {
+            factor = 4
+            FROM = { governing_capacity_percentage = 1 }
+        }
+        modifier = {
+            factor = 4
+            FROM = { governing_capacity_percentage = 1.1 }
+        }
+        modifier = {
+            factor = 8
+            FROM = { governing_capacity_percentage = 1.3 }
+        }
+        modifier = {
+            factor = 8
+            FROM = { governing_capacity_percentage = 1.5 }
+        }
+        modifier = {
+            factor = 8
+            FROM = { governing_capacity_percentage = 1.6 }
+        }
+        modifier = {
+            factor = 8
+            FROM = { governing_capacity_percentage = 1.7 }
+        }
+        modifier = {
+            factor = 8
+            FROM = { governing_capacity_percentage = 1.8 }
+        }
+        modifier = {
+            factor = 8
+            FROM = { governing_capacity_percentage = 1.9 }
+        }
+        modifier = {
+            factor = 8
+            FROM = { governing_capacity_percentage = 2 }
+        }
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.25
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0.1
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.25
+            development = 20
+        }
+        modifier = {
+            factor = 1.25
+            development = 30
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { NOT = { treasury = 500 } }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 600 }
+        }
+        #Provinces in the Capital Area don't need a courthouse
+        modifier = {
+            factor = 0
+            area_for_scope_province = {
+                is_capital_of = FROM
+            }
+        }
+    }
+}
+
+# 土路
+NE_dirt_road = {
+    cost = 100
+    time = 12
+    build_trigger = {
+        or = {
+            is_capital = yes
+            any_neighbor_province = {
+                has_building = NE_dirt_road
+                # OR = {
+                #     has_building = NE_dirt_road
+                #     has_building = NE_wooden_road
+                #     has_building = NE_stone_road
+                #     has_building = NE_railroad
+                # }
+            }
+        }
+    }
+    modifier = {
+        allowed_num_of_buildings = 1
+        local_hostile_movement_speed = 0.25
+        local_friendly_movement_speed = 0.25
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.5
+            development = 20
+        }
+        modifier = {
+            factor = 2
+            development = 30
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 200 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 500 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1000 }
+        }
+    }
+}
+
+# 木路
+NE_wooden_road = {
+    cost = 200
+    time = 24
+    make_obsolete = NE_dirt_road
+
+    build_trigger = {
+        or = {
+            is_capital = yes
+            any_neighbor_province = {
+                has_building = NE_wooden_road
+            }
+        }
+    }
+    modifier = {
+        allowed_num_of_buildings = 1
+        local_hostile_movement_speed = 0.50
+        local_friendly_movement_speed = 0.50
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 已有土路时，强烈倾向升级
+        modifier = {
+            factor = 3
+            has_building = NE_dirt_road
+        }
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.5
+            development = 20
+        }
+        modifier = {
+            factor = 2
+            development = 30
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 400 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 800 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1500 }
+        }
+    }
+}
+
+# 石路
+NE_stone_road = {
+    cost = 400
+    time = 36
+    make_obsolete = NE_wooden_road
+    build_trigger = {
+        or = {
+            is_capital = yes
+            any_neighbor_province = {
+                has_building = NE_stone_road
+            }
+        }
+    }
+    modifier = {
+        allowed_num_of_buildings = 1
+        local_hostile_movement_speed = 1
+        local_friendly_movement_speed = 1
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 已有木路时，强烈倾向升级
+        modifier = {
+            factor = 4
+            has_building = NE_wooden_road
+        }
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.5
+            development = 20
+        }
+        modifier = {
+            factor = 2
+            development = 30
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 600 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 1200 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 2000 }
+        }
+    }
+}
+
+# 铁路
+NE_railroad = {
+    cost = 800
+    time = 48
+    make_obsolete = NE_stone_road
+    build_trigger = {
+        from = { has_institution = industrialization }
+        or = {
+            is_capital = yes
+            any_neighbor_province = {
+                has_building = NE_railroad
+            }
+        }
+    }
+    modifier = {
+        allowed_num_of_buildings = 1
+        local_hostile_movement_speed = 2
+        local_friendly_movement_speed = 2
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 已有石路时，强烈倾向升级
+        modifier = {
+            factor = 5
+            has_building = NE_stone_road
+        }
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 20
+        }
+        modifier = {
+            factor = 1.5
+            development = 30
+        }
+        modifier = {
+            factor = 2
+            development = 40
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 1000 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 2000 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 3000 }
+        }
+    }
+}
+
+# 小学
+NE_primary_school = {
+    cost = 100
+    time = 12
+    build_trigger = { }
+    modifier = {
+        local_development_cost = -0.05
+        allowed_num_of_buildings = 1
+        local_institution_spread = 0.25
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.5
+            development = 20
+        }
+        modifier = {
+            factor = 2
+            development = 30
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 200 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 500 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1000 }
+        }
+    }
+}
+
+# 中学
+NE_secondary_school = {
+    cost = 200
+    time = 24
+    make_obsolete = NE_primary_school
+    # build_trigger = {
+    #     has_building = NE_primary_school
+    # }
+    modifier = {
+        local_development_cost = -0.1
+        allowed_num_of_buildings = 1
+        local_institution_spread = 0.5
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 已有小学时，强烈倾向升级为中学
+        modifier = {
+            factor = 3
+            has_building = NE_primary_school
+        }
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 15
+        }
+        modifier = {
+            factor = 1.5
+            development = 25
+        }
+        modifier = {
+            factor = 2
+            development = 35
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 400 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 800 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1500 }
+        }
+    }
+}
+
+
+university = {
+    cost = 400
+    time = 36
+    build_trigger = {
+        has_building = NE_secondary_school
+    }
+    make_obsolete = NE_secondary_school
+    modifier = {
+        local_development_cost = -0.20
+        allowed_num_of_buildings = 1
+        local_institution_spread = 1
+    }
+
+    on_built = {
+        add_development_from_building = {
+            building = university
+            type = tax
+            value = 2
+        }
+        TAU_sync_prov_buildings = yes
+    }
+    on_destroyed = {
+        remove_development_from_building = {
+            building = university
+            type = tax
+            value = 2
+        }
+        TAU_sync_prov_buildings = yes
+    }
+    on_obsolete = {
+        TAU_sync_prov_buildings = yes
+    }
+
+    ai_will_do = {
+        # Hard coded AI sees no value in this above the 0.01 ducats base. Let's multiply that
+        factor = 12 # Base of 0.01 ducats per MONTH
+        modifier = {
+            factor = 10
+            development = 16
+        }
+        modifier = {
+            factor = 1.4
+            development = 21
+        }
+        modifier = {
+            factor = 1.4
+            development = 26
+        }
+        modifier = {
+            factor = 1.4
+            development = 30
+        }
+        modifier = {
+            factor = 0
+            is_state = no
+        }
+        modifier = {
+            factor = 2
+            is_capital = yes
+        }
+        modifier = {
+            factor = 0.5
+            OR = {
+                has_climate = tropical
+                has_climate = arid
+            }
+        }
+        modifier = {
+            factor = 0.2
+            has_climate = arctic
+        }
+        modifier = {
+            factor = 1.2
+            OR = {
+                has_terrain = grasslands
+                has_terrain = drylands
+            }
+        }
+        modifier = {
+            factor = 1.3
+            has_terrain = farmlands
+        }
+        modifier = {
+            factor = 2
+            is_year = 1690 # Enlightenment spawns in 1700
+            not = {
+                owner = {
+                    has_institution = enlightenment
+                }
+            }
+            not = {
+                provincial_institution_progress = {
+                    which = enlightenment
+                    value = 20
+                }
+            }
+        }
+    }
+}
+# 大学
+# NE_college = {
+#     cost = 400
+#     time = 36
+#     build_trigger = {
+#         has_building = NE_secondary_school
+#     }
+#     modifier = {
+#         # local_technology_cost = -0.1
+#     }
+#     on_built = { }
+#     on_destroyed = { }
+#     on_obsolete = { }
+#     on_construction_started = { }
+#     on_construction_canceled = { }
+#     ai_will_do = { factor = 1.5 }
+# }
+
+# 水渠
+NE_canal = {
+    cost = 150
+    time = 18
+    build_trigger = { }
+    modifier = {
+        allowed_num_of_buildings = 1
+        trade_goods_size_modifier = 0.10
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = { factor = 1.5 }
+}
+
+# 堤坝
+NE_dam = {
+    cost = 250
+    time = 24
+    build_trigger = { }
+    modifier = {
+		allowed_num_of_buildings = 1
+		local_prosperity_growth = 0.1
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = { factor = 1.5 }
+}
+
+# 竖井
+NE_shaft = {
+    cost = 150
+    time = 18
+    build_trigger = { }
+    modifier = {
+        allowed_num_of_buildings = 1
+        local_development_cost = -0.1
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = { factor = 1.5 }
+}
+# 诊所
+NE_clinic = {
+    cost = 50
+    time = 6
+    build_trigger = { }
+    modifier = {
+        local_monthly_devastation = -0.05
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 当地荒废度越高，越倾向建造
+        modifier = {
+            factor = 2
+            devastation = 10
+        }
+        modifier = {
+            factor = 3
+            devastation = 25
+        }
+        modifier = {
+            factor = 5
+            devastation = 50
+        }
+
+        # 当地发展度越高，越值得建造
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.5
+            development = 20
+        }
+        modifier = {
+            factor = 2
+            development = 30
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 200 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 500 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1000 }
+        }
+    }
+}
+
+# 医院
+NE_hospital = {
+    cost = 200
+    time = 24
+    make_obsolete = NE_clinic
+    build_trigger = {
+        has_building = NE_clinic
+    }
+    modifier = {
+        local_monthly_devastation = -0.2
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 1.5
+
+        # 已有诊所时，强烈倾向升级为医院
+        modifier = {
+            factor = 5
+            has_building = NE_clinic
+        }
+
+        # 当地荒废度越高，越倾向升级
+        modifier = {
+            factor = 2
+            devastation = 10
+        }
+        modifier = {
+            factor = 3
+            devastation = 25
+        }
+        modifier = {
+            factor = 6
+            devastation = 50
+        }
+
+        # 当地发展度越高，越值得升级
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.5
+            development = 20
+        }
+        modifier = {
+            factor = 2
+            development = 30
+        }
+
+        # 国家财政越好，越可能升级
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 400 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 800 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1500 }
+        }
+    }
+}
+# 庄园
+NE_manor = {
+    cost = 200
+    time = 24
+    build_trigger = { }
+    modifier = {
+        local_manpower_modifier = -0.5
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = { factor = 1.5 }
+}
+
+# 店铺
+NE_shop = {
+    cost = 200
+    time = 24
+    build_trigger = { }
+    modifier = {
+        trade_value_modifier = -0.25
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = { factor = 1.5 }
+}
+
+# 寺庙 (为避免与原版 build_temple 冲突，命名为 estate_temple)
+NE_estate_temple = {
+    cost = 200
+    time = 24
+    build_trigger = { }
+    modifier = {
+        local_tax_modifier = -0.5
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = { factor = 1.5 }
+}
+# 1级行政部门
+NE_admin_1 = {
+    cost = 250
+    time = 12
+
+    build_trigger = {
+        from = { absolutism = 10 }
+        NOT = {
+            is_capital_of = FROM
+            area_for_scope_province = {
+                owner = {
+                    tag = ROOT
+                }
+                OR = {
+                    has_building = NE_admin_1
+                    has_construction = NE_admin_1
+                }
+            }
+        }
+    }
+
+    keep_trigger = {
+        NOT = {
+            area_for_scope_province = {
+                NOT = { province_id = root }
+                owner = {
+                    tag = ROOT
+                }
+                OR = {
+                    has_building = NE_admin_1
+                    has_construction = NE_admin_1
+                }
+            }
+        }
+    }
+    modifier = {
+        local_autonomy = -0.05
+        governing_capacity = 25
+        local_centralize_state_cost = -0.20
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 5
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 10
+        }
+        modifier = {
+            factor = 1.5
+            development = 20
+        }
+        modifier = {
+            factor = 2
+            development = 30
+        }
+
+        # 当地自治度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            local_autonomy = 20
+        }
+        modifier = {
+            factor = 1.5
+            local_autonomy = 40
+        }
+        modifier = {
+            factor = 2
+            local_autonomy = 60
+        }
+
+        # 行政容量比例越高，越可能建造
+        modifier = {
+            factor = 2
+            FROM = { governing_capacity_percentage = 0.8 }
+        }
+        modifier = {
+            factor = 3
+            FROM = { governing_capacity_percentage = 1.0 }
+        }
+        modifier = {
+            factor = 5
+            FROM = { governing_capacity_percentage = 1.1 }
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 200 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 500 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1000 }
+        }
+    }
+}
+
+# 2级行政部门
+NE_admin_2 = {
+    cost = 500
+    time = 24
+    make_obsolete = NE_admin_1
+    build_trigger = {
+        from = { absolutism = 30 }
+        NOT = {
+            is_capital_of = FROM
+            region_for_scope_province = {
+                owner = {
+                    tag = ROOT
+                }
+                OR = {
+                    has_building = NE_admin_2
+                    has_construction = NE_admin_2
+                }
+            }
+        }
+    }
+
+    keep_trigger = {
+        NOT = {
+            region_for_scope_province = {
+                NOT = { province_id = root }
+                owner = {
+                    tag = ROOT
+                }
+                OR = {
+                    has_building = NE_admin_2
+                    has_construction = NE_admin_2
+                }
+            }
+        }
+    }
+    modifier = {
+        local_autonomy = -0.10
+        governing_capacity = 50
+        local_centralize_state_cost = -0.40
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 5
+
+        # 已有1级行政部门时，更倾向升级
+        modifier = {
+            factor = 3
+            has_building = NE_admin_1
+        }
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 15
+        }
+        modifier = {
+            factor = 1.5
+            development = 25
+        }
+        modifier = {
+            factor = 2
+            development = 35
+        }
+
+        # 当地自治度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            local_autonomy = 25
+        }
+        modifier = {
+            factor = 1.5
+            local_autonomy = 50
+        }
+        modifier = {
+            factor = 2
+            local_autonomy = 70
+        }
+
+        # 行政容量比例越高，越可能建造
+        modifier = {
+            factor = 2
+            FROM = { governing_capacity_percentage = 0.8 }
+        }
+        modifier = {
+            factor = 3
+            FROM = { governing_capacity_percentage = 1.0 }
+        }
+        modifier = {
+            factor = 5
+            FROM = { governing_capacity_percentage = 1.1 }
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 400 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 800 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 1500 }
+        }
+    }
+}
+
+# 3级行政部门
+NE_admin_3 = {
+    cost = 1000
+    time = 48
+    make_obsolete = NE_admin_2
+    one_per_country = yes
+    build_trigger = {
+        NOT = {
+            region_for_scope_province = {
+                is_capital_of = FROM
+            }
+        }
+        FROM = {
+            absolutism = 50
+        }
+    }
+
+    keep_trigger = {
+        NOT = {
+            region_for_scope_province = {
+                is_capital_of = FROM
+            }
+        }
+    }
+    modifier = {
+        local_autonomy = -0.2
+        governing_capacity = 100
+        local_centralize_state_cost = -0.60
+    }
+    on_built = { TAU_sync_prov_buildings = yes }
+    on_destroyed = { TAU_sync_prov_buildings = yes }
+    on_obsolete = { TAU_sync_prov_buildings = yes }
+    on_construction_started = { }
+    on_construction_canceled = { }
+    ai_will_do = {
+        factor = 5
+
+        # 已有2级行政部门时，更倾向升级
+        modifier = {
+            factor = 4
+            has_building = NE_admin_2
+        }
+
+        # 当地发展度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            development = 20
+        }
+        modifier = {
+            factor = 1.5
+            development = 30
+        }
+        modifier = {
+            factor = 2
+            development = 40
+        }
+
+        # 当地自治度越高，越可能建造
+        modifier = {
+            factor = 1.25
+            local_autonomy = 30
+        }
+        modifier = {
+            factor = 1.5
+            local_autonomy = 60
+        }
+        modifier = {
+            factor = 2
+            local_autonomy = 80
+        }
+
+        # 行政容量比例越高，越可能建造
+        modifier = {
+            factor = 2
+            FROM = { governing_capacity_percentage = 0.9 }
+        }
+        modifier = {
+            factor = 3
+            FROM = { governing_capacity_percentage = 1.0 }
+        }
+        modifier = {
+            factor = 5
+            FROM = { governing_capacity_percentage = 1.1 }
+        }
+
+        # 国家财政越好，越可能建造
+        modifier = {
+            factor = 0.75
+            FROM = { num_of_loans = 1 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { num_of_loans = 2 }
+        }
+        modifier = {
+            factor = 0
+            FROM = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            FROM = { is_in_deficit = yes }
+        }
+        modifier = {
+            factor = 1.25
+            FROM = { treasury = 800 }
+        }
+        modifier = {
+            factor = 1.5
+            FROM = { treasury = 1500 }
+        }
+        modifier = {
+            factor = 2
+            FROM = { treasury = 3000 }
+        }
+    }
+}

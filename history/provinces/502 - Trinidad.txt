@@ -1,0 +1,9 @@
+﻿#502 - Trinidad
+culture = carib
+religion = animism
+trade_goods = unknown
+discovered_by = south_american
+base_tax = 4
+base_production = 4
+base_manpower = 3
+hre = no

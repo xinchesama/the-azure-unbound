@@ -1,0 +1,391 @@
+country_decisions = {
+
+    manchu_nation_1 = {
+        major = yes
+        potential = {
+            normal_or_historical_nations = yes
+            was_never_end_game_tag_trigger = yes
+            NOT = { has_country_flag = formed_manchu_flag }
+            # OR = {
+            #     ai = no
+            #     is_playing_custom_nation = no
+            # }
+            # OR = {
+            #     is_free_or_tributary_trigger = yes
+            #     ai = no
+            # }
+            NOT = { exists = MCH }
+            culture_group = evenks
+        }
+        provinces_to_highlight = {
+            OR = {
+                OR = {
+                    province_id = 730		#Girin
+                    province_id = 2108		#Huncun
+                }
+                AND = {
+                    OR = {
+                        culture = manchu
+                        culture = manchu_new
+                    }
+                    ROOT = {
+                        NOT = {
+                            num_of_owned_provinces_with = {
+                                value = 20
+                                OR = {
+                                    culture = manchu
+                                    culture = manchu_new
+                                }
+                                owned_by = ROOT
+                            }
+                        }
+                        owns_core_province = 730
+                        owns_core_province = 2108
+                    }
+                }
+            }
+            OR = {
+                NOT = { owned_by = ROOT }
+                NOT = { is_core = ROOT }
+            }
+        }
+        allow = {
+            is_free_or_tributary_trigger = yes
+            is_at_war = no
+            owns_core_province = 2108		#Huncun
+            owns_core_province = 730		#Girin
+            730 = {							#Girin
+                is_state = yes
+            }
+            or = {
+                has_country_flag = complete_chinization
+                num_of_owned_provinces_with = {
+                    is_core = ROOT
+                    or = {
+                        culture_group = evenks
+                        religion = liaoning
+                    }
+                    value = 20
+                }
+            }
+        }
+        effect = {
+            add_prestige = 25
+            change_tag = MCH
+            on_change_tag_effect = yes
+            swap_non_generic_missions = yes
+            if = {
+                limit = {
+                    government_rank = 1
+                }
+                set_government_rank = 2
+            }
+            change_primary_culture = manchu
+            set_ruler_culture = manchu
+            if = {
+                limit = {
+                    has_heir = yes
+                }
+                set_heir_culture = manchu
+            }
+            if = {
+                limit = {
+                    has_consort = yes
+                }
+                set_consort_culture = manchu
+            }
+            hidden_effect = {
+                every_owned_province = {
+                    limit = {
+                        or = {
+                            culture_group = evenks
+                            religion = liaoning
+                        }
+                    }
+                    change_culture = manchu
+                }
+                every_country = {
+                    limit = {
+                        primary_culture = manchu
+                        primary_culture = korean
+                        primary_culture = nivkh
+                        primary_culture = jianzhou
+                        primary_culture = donghai
+                        primary_culture = haixi
+                        primary_culture = evenk
+                    }
+                    change_primary_culture = manchu
+                    set_ruler_culture = manchu
+                    if = {
+                        limit = {
+                            has_heir = yes
+                        }
+                        set_heir_culture = manchu
+                    }
+                    if = {
+                        limit = {
+                            has_consort = yes
+                        }
+                        set_consort_culture = manchu
+                    }
+                    if = {
+                        limit = {
+                            is_subject = no
+                            has_opinion = {
+                                who = ROOT
+                                value = 10
+                            }
+                        }
+                        create_vassal = root
+                    }
+                }
+                if = {
+                    limit = {
+                        KOR = {
+                            exists = yes
+                            is_subject = yes
+                            NOT = { is_subject_of = ROOT }
+                        }
+                    }
+                    KOR = {
+                        country_event = {
+                            id = flavor_kor.13
+                            days = 20
+                        }
+                    }
+                }
+            }
+            custom_tooltip = manchu_culture_tt
+            730 = {
+                move_capital_effect = yes
+            }
+            manchuria_region = {
+                limit = {
+                    NOT = { is_core = ROOT }
+                    is_city = yes
+                }
+                add_core = MCH
+            }
+            set_country_flag = formed_manchu_flag
+            # if = {
+            #     limit = {
+            #         has_reform = steppe_horde
+            #     }
+                change_government = monarchy
+                #set_legacy_government = chinese_dynasty
+            # }
+            if = {
+                limit = {
+                    NOT = {
+                        has_reform = edge_chinese_dynasty
+                    }
+                }
+                add_government_reform = edge_chinese_dynasty
+            }
+            if = {
+                limit = {
+                    has_custom_ideas = no
+                    NOT = { has_idea_group = MCH_ideas }
+                }
+                country_event = { id = ideagroups.1 } #Swap Ideas
+            }
+        }
+        ai_will_do = {
+            factor = 1
+            modifier = {
+                factor = 0
+                NOT = { owns_core_province = 2108 }
+                NOT = { owns_core_province = 730 }
+            }
+        }
+        ai_importance = 1000
+    }
+
+    form_manchu_dynasty = {   #成立大清
+        major = yes
+        potential = {
+            tag = MCH
+            was_never_end_game_tag_trigger = yes
+            normal_or_historical_nations = yes
+            OR = {
+                ai = no
+                is_playing_custom_nation = no
+            }
+            OR = {
+                is_free_or_tributary_trigger = yes
+                ai = no
+            }
+            NOT = { exists = QNG }
+            NOT = { has_country_flag = manchu_dynasty_formed }
+
+            OR = {
+                ai = no
+                AND = {
+                    ai = yes
+                    num_of_cities = 8
+                }
+            }
+        }
+        allow = {
+            num_of_owned_provinces_with = {
+                value = 35
+                is_core = ROOT
+                OR{
+                    superregion = china_superregion
+                    region = manchuria_region   #满洲地区
+                }
+            }
+            total_development = 300
+            is_at_war = no
+            is_free_or_tributary_trigger = yes
+            NOT = {
+                has_ruler_modifier = tribal_succession_crisis
+            }
+        }
+        effect = {
+            set_country_flag = manchu_dynasty_formed
+            # set_country_flag = can_select_chinese_dyansty_flag
+            if = {
+                limit = {
+                    owns = 1816
+                }
+                1816 = {
+                    add_base_tax = 2
+                    add_base_production = 2
+                    add_base_manpower = 2
+                    move_capital_effect = yes
+                    change_culture = ROOT
+                    add_core = QNG
+                }
+            }
+            change_tag = QNG
+            on_change_tag_effect = yes
+            restore_country_name = yes
+            swap_non_generic_missions = yes
+            if = {
+                limit = {
+                    NOT = { government_rank = 3 }
+                }
+                set_government_rank = 3
+            }
+
+            china_superregion = {
+                limit = {
+                    NOT = { owned_by = ROOT }
+                }
+                add_permanent_claim = QNG
+            }
+            add_country_modifier = {
+                name = "centralization_modifier"
+                duration = 3650
+            }
+            if = {
+                limit = {
+                    technology_group = nomad_group
+                }
+                change_technology_group = chinese
+                change_unit_type = chinese
+            }
+            if = {
+                limit = {
+                    NOT = { religion = confucianism }
+                }
+                change_religion = confucianism
+                add_harmonized_religion = tengri_pagan_reformed
+            }
+            # if = {
+            #     limit = {
+            #         has_reform = steppe_horde
+            #     }
+                change_government = monarchy
+                #set_legacy_government = chinese_dynasty
+            # }
+            if = {
+                limit = {
+                    NOT = {
+                        has_reform = edge_chinese_dynasty
+                    }
+                }
+                add_government_reform = edge_chinese_dynasty
+            }
+            if = {
+                limit = { has_custom_ideas = no }
+                country_event = { id = ideagroups.1 } #Swap Ideas
+            }
+            # [FIX] 原效果已按用户决定去除：east_mongolia_region 在万方区域体系中不存在
+            # （热河/哲里木/布特哈 area 均无），无法等价映射
+            # every_province = {
+            #     limit = { region = east_mongolia_region }
+            #     add_permanent_claim = QNG
+            # }
+            add_casus_belli = {
+                target = KOR
+                type = cb_vassalize_mission
+                # [FIX invalid key] month = -1
+            }
+            add_prestige = 100
+            set_meritocracy = 50
+
+            change_primary_culture = manchu_new
+            set_ruler_culture = manchu_new
+            if = {
+                limit = {
+                    has_heir = yes
+                }
+                set_heir_culture = manchu_new
+            }
+            if = {
+                limit = {
+                    has_consort = yes
+                }
+                set_consort_culture = manchu_new
+            }
+            hidden_effect = {
+                every_province = {
+                    limit = {
+                        culture_group = evenks
+                    }
+                    change_culture = manchu_new
+                }
+                every_country = {
+                    limit = {
+                        primary_culture = manchu
+                        primary_culture = korean
+                        primary_culture = nivkh
+                        primary_culture = jianzhou
+                        primary_culture = donghai
+                        primary_culture = haixi
+                        primary_culture = evenk
+                    }
+                    change_primary_culture = manchu_new
+                    set_ruler_culture = manchu_new
+                    if = {
+                        limit = {
+                            has_heir = yes
+                        }
+                        set_heir_culture = manchu_new
+                    }
+                    if = {
+                        limit = {
+                            has_consort = yes
+                        }
+                        set_consort_culture = manchu_new
+                    }
+                    if = {
+                        limit = {
+                            is_subject = no
+                            has_opinion = {
+                                who = ROOT
+                                value = 10
+                            }
+                        }
+                        create_vassal = root
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 400
+        }
+    }
+} #End of country decisions

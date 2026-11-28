@@ -1,0 +1,14 @@
+﻿#969 - Pocumtuk
+owner = MAH
+controller = MAH
+culture = mahican
+religion = totemism
+trade_goods = naval_supplies
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Pocumtuk"
+add_core = MAH
+hre = no

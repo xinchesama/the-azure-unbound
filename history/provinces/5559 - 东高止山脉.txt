@@ -1,0 +1,4 @@
+﻿discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+#5559 - 东高止山脉

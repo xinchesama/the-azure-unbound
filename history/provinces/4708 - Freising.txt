@@ -1,0 +1,45 @@
+﻿owner = ---
+controller = ---
+capital = "弗赖辛" 	# Freising
+is_city = no
+culture = bavarian
+religion = catholic
+hre = yes
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = grain 	# Weihenstephaner beer
+add_core = LBV
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+#Last of the Landshuter Wittelsbachs dies, Bavaria reunited
+1503.12.1 = {
+  owner = ---
+  controller = ---
+  add_core = BAV
+}
+1704.8.13 = {
+  controller = ---
+  owner = ---
+} 	#  Bavaria is conquered by the Emperor, is however 10 years later restored for the balance of power
+1714.9.7 = {
+  controller = ---
+  owner = ---
+}
+1742.2.1 = {
+  controller = ---
+} 	#  Austrian troops take Munich and Bavaria
+1745.1.1 = {
+  controller = ---
+} 	#  Against Peace and their vote in the Emperor election Bavaria is returned to the Wittelsbachs
+1777.1.1 = {
+  unrest = 3
+} 	#  Bavarian line of the Wittlelsbach family dies out and is replaced by the Pwesternate branch of the family. The people in Munich hate the new duke.
+1779.1.1 = {
+  unrest = 0
+}
+1806.7.12 = {
+  hre = no
+} 	#  The Holy Roman Empire is dissolved

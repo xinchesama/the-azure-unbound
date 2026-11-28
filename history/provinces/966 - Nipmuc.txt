@@ -1,0 +1,14 @@
+﻿#966 - Connecticut
+owner = WAM
+controller = WAM
+culture = massachusset
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Nipmuc"
+add_core = WAM
+hre = no

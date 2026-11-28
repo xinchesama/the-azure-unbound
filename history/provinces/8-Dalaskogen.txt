@@ -1,0 +1,15 @@
+﻿#8 - Dalaskogen
+owner = SWE
+controller = SWE
+culture = swedish
+religion = catholic
+trade_goods = copper
+discovered_by = eastern
+discovered_by = western
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Mora"
+add_core = SWE
+hre = no

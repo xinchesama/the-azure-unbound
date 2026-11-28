@@ -1,0 +1,14 @@
+﻿#2628 - Tepeacac
+owner = TEO
+controller = TEO
+culture = aztek
+religion = nahuatl
+trade_goods = grain
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Tepeacac"
+add_core = TEO
+hre = no

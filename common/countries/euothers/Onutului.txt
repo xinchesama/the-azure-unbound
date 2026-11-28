@@ -1,0 +1,79 @@
+#Country Name: Please see filename.
+
+graphical_culture = easterngfx
+
+color = { 245 118 128 }
+
+historical_idea_groups = {
+	defensive_ideas
+	expansion_ideas
+	religious_ideas
+	offensive_ideas
+	naval_ideas
+	spy_ideas
+	economic_ideas
+	quality_ideas
+}
+
+historical_units = {
+	bardiche_infantry
+	druzhina_cavalry
+	slavic_stradioti
+	eastern_militia
+	muscovite_musketeer
+	muscovite_caracolle
+	muscovite_soldaty
+	muscovite_cossack
+	russian_petrine
+	russian_lancer
+	russian_green_coat
+	russian_cuirassier
+	eastern_skirmisher
+	eastern_uhlan
+	eastern_carabinier
+	russian_mass
+}
+
+leader_names = {
+	Apraksin
+	Bagration Bibikoff Bodisco Boruffsin
+	Golitzin Gediminai
+	Kaibula Kamenski Kolzoff
+	Mensjikov Mustislavski
+	Paletskij
+	Rajevski
+	Schuvalov Sjeremetjev Sjtjenjatvev
+	Tiesenhusen
+	Vasiljevitj
+}
+
+monarch_names = {
+	"Vasiliy #0" = 5
+	"Yuriy #0" = 5
+	"Andrei #0" = 10
+	"Aleksandr #0" = 5
+	"Vladimir-Ivan #0" = 5
+	"Vladimir #0" = 10
+	"Vsevolod #0" = 10
+	"Igor #0" = 5
+	"Rostislav #0" = 5
+	"Yaroslav #0" = 10
+	"Yaropolk #0" = 5
+	"Davyd #0" = 5
+	"Mstislav #0" = 10
+	"Roman #0" = 5
+	"Izyaslav #0" = 5
+	"Svyatoslav #0" = 5
+	"Svyatopolk #0" = 5
+	
+	"Agafya #0" = -1
+	"Svetlana #0" = -1
+	"Yuliya #0" = -1
+}
+
+ship_names = {
+	"Dmitri Donskoi" "Vasiliy I"
+	Rurik "Ivan Kalita" Moscha Volga Schorna Coluna
+	Cortiza Mosnisk Olescho Piersek Troitzkoy Wolok
+	Klin Iausa
+}

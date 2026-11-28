@@ -1,0 +1,14 @@
+﻿#1154 - Zazzau
+owner = ZZZ
+controller = ZZZ
+culture = hausa
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Turunku"
+add_core = ZZZ
+hre = no

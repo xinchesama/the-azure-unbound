@@ -1,0 +1,17 @@
+﻿#2 - ?sterg?tland
+owner = SWE
+controller = SWE
+culture = swedish
+religion = catholic
+trade_goods = grain
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Link"
+add_core = SWE
+hre = no

@@ -1,0 +1,14 @@
+﻿#851 - Tarasco
+owner = TLA
+controller = TLA
+culture = tlapanec
+religion = nahuatl
+trade_goods = fish
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Tarasco"
+add_core = TLA
+hre = no

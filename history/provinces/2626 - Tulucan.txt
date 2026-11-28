@@ -1,0 +1,14 @@
+﻿#2626 - Tulucan
+owner = MAT
+controller = MAT
+culture = matlatzinca
+religion = nahuatl
+trade_goods = gold
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Matlatzinca"
+add_core = MAT
+hre = no

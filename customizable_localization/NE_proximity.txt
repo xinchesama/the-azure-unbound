@@ -1,0 +1,866 @@
+defined_text = {	#
+    name = local_proximity_value_text
+    random = no
+    text = {
+        localisation_key = local_proximity_value_text_3
+        trigger = {
+            check_variable = {
+                which = proximity
+                value = 75
+            }
+        }
+    }
+    text = {
+        localisation_key = local_proximity_value_text_2
+        trigger = {
+            check_variable = {
+                which = proximity
+                value = 50
+            }
+        }
+    }
+    text = {
+        localisation_key = local_proximity_value_text_1
+        trigger = {
+            check_variable = {
+                which = proximity
+                value = 25
+            }
+        }
+    }
+    text = {
+        localisation_key = local_proximity_value_text_0
+        trigger = {
+            check_variable = {
+                which = proximity
+                value = 0
+            }
+        }
+    }
+}
+defined_text = {	# 冬季气候对比（首都 vs 本地）
+    name = local_alt_change_modifier_winter_text
+    random = no
+
+    # 首都 = mild_winter_group
+    text = {
+        localisation_key = local_alt_change_modifier_winter_mild_mild
+        trigger = {
+            owner = { capital_scope = { province_group = mild_winter_group } }
+            province_group = mild_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_mild_normal
+        trigger = {
+            owner = { capital_scope = { province_group = mild_winter_group } }
+            province_group = normal_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_mild_severe
+        trigger = {
+            owner = { capital_scope = { province_group = mild_winter_group } }
+            province_group = severe_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_mild_other
+        trigger = {
+            owner = { capital_scope = { province_group = mild_winter_group } }
+            not = { province_group = mild_winter_group }
+            not = { province_group = normal_winter_group }
+            not = { province_group = severe_winter_group }
+        }
+    }
+
+    # 首都 = normal_winter_group
+    text = {
+        localisation_key = local_alt_change_modifier_winter_normal_mild
+        trigger = {
+            owner = { capital_scope = { province_group = normal_winter_group } }
+            province_group = mild_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_normal_normal
+        trigger = {
+            owner = { capital_scope = { province_group = normal_winter_group } }
+            province_group = normal_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_normal_severe
+        trigger = {
+            owner = { capital_scope = { province_group = normal_winter_group } }
+            province_group = severe_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_normal_other
+        trigger = {
+            owner = { capital_scope = { province_group = normal_winter_group } }
+            not = { province_group = mild_winter_group }
+            not = { province_group = normal_winter_group }
+            not = { province_group = severe_winter_group }
+        }
+    }
+
+    # 首都 = severe_winter_group
+    text = {
+        localisation_key = local_alt_change_modifier_winter_severe_mild
+        trigger = {
+            owner = { capital_scope = { province_group = severe_winter_group } }
+            province_group = mild_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_severe_normal
+        trigger = {
+            owner = { capital_scope = { province_group = severe_winter_group } }
+            province_group = normal_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_severe_severe
+        trigger = {
+            owner = { capital_scope = { province_group = severe_winter_group } }
+            province_group = severe_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_severe_other
+        trigger = {
+            owner = { capital_scope = { province_group = severe_winter_group } }
+            not = { province_group = mild_winter_group }
+            not = { province_group = normal_winter_group }
+            not = { province_group = severe_winter_group }
+        }
+    }
+
+    # 首都 = other（不属于三组）
+    text = {
+        localisation_key = local_alt_change_modifier_winter_other_mild
+        trigger = {
+            owner = {
+                capital_scope = {
+                    not = { province_group = mild_winter_group }
+                    not = { province_group = normal_winter_group }
+                    not = { province_group = severe_winter_group }
+                }
+            }
+            province_group = mild_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_other_normal
+        trigger = {
+            owner = {
+                capital_scope = {
+                    not = { province_group = mild_winter_group }
+                    not = { province_group = normal_winter_group }
+                    not = { province_group = severe_winter_group }
+                }
+            }
+            province_group = normal_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_other_severe
+        trigger = {
+            owner = {
+                capital_scope = {
+                    not = { province_group = mild_winter_group }
+                    not = { province_group = normal_winter_group }
+                    not = { province_group = severe_winter_group }
+                }
+            }
+            province_group = severe_winter_group
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_winter_other_other
+        trigger = {
+            owner = {
+                capital_scope = {
+                    not = { province_group = mild_winter_group }
+                    not = { province_group = normal_winter_group }
+                    not = { province_group = severe_winter_group }
+                }
+            }
+            not = { province_group = mild_winter_group }
+            not = { province_group = normal_winter_group }
+            not = { province_group = severe_winter_group }
+        }
+    }
+}
+defined_text = {	#
+    name = local_alt_change_value_text
+    random = no
+    text = {
+        localisation_key = local_alt_change_value_text_4
+        trigger = {
+            check_variable = {
+                which = alt_change
+                value = 30
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_value_text_3
+        trigger = {
+            check_variable = {
+                which = alt_change
+                value = 20
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_value_text_2
+        trigger = {
+            check_variable = {
+                which = alt_change
+                value = 10
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_value_text_1
+        trigger = {
+            check_variable = {
+                which = alt_change
+                value = 0.01
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_value_text_0
+    }
+}
+
+# defined_text = {	#
+#     name = local_alt_change_value_decs_text
+#     random = no
+#     text = {
+#         localisation_key = local_alt_change_value_decs_text_1
+#         trigger = {
+#             check_variable = {
+#                 which = alt_change
+#                 value = 0.01
+#             }
+#         }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_value_decs_text_0
+#     }
+# }
+# defined_text = {	#
+#     name = local_alt_change_value_1_text
+#     random = no
+#     text = {
+#         localisation_key = local_alt_change_value_1_text_1
+#         trigger = {
+#                 check_variable = {
+#                     which = alt_change
+#                     value = 0.01
+#                 }
+#         }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_value_1_text_0
+#     }
+# }
+# defined_text = {	#发展脆弱
+#     name = local_alt_change_weak_farming_text
+#     random = no
+#     text = {
+#         localisation_key = local_alt_change_weak_farming
+#         trigger = {
+#             has_province_flag = weak_farming_tradition
+#         }
+#     }
+# }
+# defined_text = {
+#     name = local_alt_change_weak_farming_new_text
+#     random = no
+#     text = {#部落政体
+#         localisation_key = local_alt_change_weak_farming_new_1
+#         trigger = {#
+#             has_province_flag = weak_farming_tradition
+#             owner = {
+#                 is_tribal = yes
+#             }
+#         }
+#     }
+#     text = {#超过10点发展度
+#         localisation_key = local_alt_change_weak_farming_new_0
+#         trigger = {
+#             has_province_flag = weak_farming_tradition
+#             development = 10
+#         }
+#     }
+#     text = {#鞑靼枷锁的遗产
+#         localisation_key = local_alt_change_weak_farming_new_2
+#         trigger = {#
+#             has_province_flag = weak_farming_tradition
+#             owner = {
+#                 culture_group = east_slavic
+#             }
+#         }
+#     }
+#     text = {#所罗门的遗产
+#         localisation_key = local_alt_change_weak_farming_new_3
+#         trigger = {#
+#             has_province_flag = weak_farming_tradition
+#             owner = {
+#                 culture_group = cushitic#
+#             }
+#         }
+#     }
+#     text = {#大清一色
+#         localisation_key = local_alt_change_weak_farming_new_4
+#         trigger = {#
+#             has_province_flag = weak_farming_tradition
+#             owner = {
+#                 tag = QNG
+#             }
+#         }
+#     }
+#     text = {#大哉乾元
+#         localisation_key = local_alt_change_weak_farming_new_5
+#         trigger = {#
+#             has_province_flag = weak_farming_tradition
+#             owner = {
+#                 tag = YUA
+#             }
+#         }
+#     }
+# }
+
+defined_text = {	#
+    name = local_alt_change_modifier_value_text
+    random = no
+    text = {
+        localisation_key = local_alt_change_modifier_value_text_1
+        trigger = {
+            not = {
+                check_variable = {
+                    which = alt_change_modifier
+                    value = 0
+                }
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_value_text_2
+        trigger = {
+            check_variable = {
+                which = alt_change_modifier
+                value = 0
+            }
+        }
+    }
+}
+# defined_text = {	#移动速度
+#     name = local_alt_change_modifier_movement_speed_text
+#     random = no
+#     # 移动速度
+#     text = {
+#         localisation_key = local_alt_change_modifier_movement_speed_1
+#         trigger = {
+#             check_variable = {
+#                 which = alt_change_modifier_movement_speed
+#                 value = 0
+#             }
+#         }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_movement_speed_2
+#         trigger = {
+#         }
+#     }
+# }
+defined_text = {	#行政效率
+    name = local_alt_change_modifier_administrative_efficiency_text
+    random = no
+    # 行政效率
+    text = {
+        localisation_key = local_alt_change_modifier_administrative_efficiency_1
+        trigger = {
+            check_variable = {
+                which = alt_change_modifier_administrative_efficiency
+                value = 0
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_administrative_efficiency_2
+        trigger = {
+        }
+    }
+}
+defined_text = {	#沿海贸易中心省份贸易竞争力
+    name = local_alt_change_modifier_has_port_province_trade_power_text
+    random = no
+    # 沿海贸易中心省份贸易竞争力
+    text = {
+        localisation_key = local_alt_change_modifier_has_port_province_trade_power
+        trigger = {
+                has_port = yes
+                province_has_center_of_trade_of_level = 1
+        }
+    }
+}
+
+defined_text = {	#本地移动速度
+    name = local_alt_change_modifier_local_friendly_movement_speed_text
+    random = no
+    text = {
+        localisation_key = local_alt_change_modifier_local_friendly_movement_speed_0
+        trigger = {
+            check_variable = {
+                which = alt_local_friendly_movement_speed_modifier
+                value = 0
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_local_friendly_movement_speed_1
+        trigger = {
+            not = {
+                check_variable = {
+                    which = alt_local_friendly_movement_speed_modifier
+                    value = 0
+                }
+            }
+        }
+    }
+}
+defined_text = {	#本地容忍度
+    name = local_alt_change_modifier_province_tolerance_to_this_text
+    random = no
+    text = {
+        localisation_key = local_alt_change_modifier_province_tolerance_to_this_0
+        trigger = {
+            tolerance_to_this = 0
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_province_tolerance_to_this_1
+        trigger = {
+            not = { tolerance_to_this = 0 }
+        }
+    }
+}
+# defined_text = {	#省份叛乱度
+#     name = local_alt_change_modifier_province_unrest_text
+#     random = no
+#     text = {
+#         localisation_key = local_alt_change_modifier_province_unrest
+#         trigger = {
+#             unrest = 0
+#         }
+#     }
+# }
+defined_text = {	#地形
+    name = local_alt_change_modifier_terrain_text
+    random = no
+    text = {
+        localisation_key = local_alt_change_modifier_terrain_text_farmlands
+        trigger = {
+            has_terrain = farmlands
+        }
+    }
+    # text = {
+    #     localisation_key = local_alt_change_modifier_terrain_text_shuitian
+    #     trigger = {
+    #         has_terrain = shuitian
+    #     }
+    # }
+    text = {
+        localisation_key = local_alt_change_modifier_terrain_text_grasslands
+        trigger = {
+            has_terrain = grasslands
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_terrain_text_steppe
+        trigger = {
+            has_terrain = steppe
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_terrain_text_drylands
+        trigger = {
+            has_terrain = drylands
+        }
+    }
+}
+defined_text = {	#地形
+    name = local_alt_change_terrain_text
+    random = no
+    text = {
+        localisation_key = local_alt_change_terrain_text_glacier
+        trigger = {
+            has_terrain = glacier
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_forest
+        trigger = {
+            has_terrain = forest
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_hills
+        trigger = {
+            has_terrain = hills
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_woods
+        trigger = {
+            has_terrain = woods
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_mountain
+        trigger = {
+            has_terrain = mountain
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_jungle
+        trigger = {
+            has_terrain = jungle
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_marsh
+        trigger = {
+            has_terrain = marsh
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_desert
+        trigger = {
+            has_terrain = desert
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_coastal_desert
+        trigger = {
+            has_terrain = coastal_desert
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_coastline
+        trigger = {
+            has_terrain = coastline
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_terrain_text_highlands
+        trigger = {
+            has_terrain = highlands
+        }
+    }
+}
+
+defined_text = {	#
+    name = local_alt_change_modifier_diff
+    random = no
+    # 发展压力
+    text = {
+        localisation_key = local_alt_change_modifier_diff_1
+        trigger = {
+            check_variable = {
+                which = alt_change_diff_modifier
+                value = 10
+            }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_diff_2
+        trigger = {
+        }
+    }
+}
+defined_text = {	#
+    name = local_alt_change_modifier_tradition_culture_mountain_text
+    random = no
+    # 集权传统 - 文化
+    text = {
+        localisation_key = local_alt_change_modifier_tradition_culture_mountain
+        trigger = {
+            owner = {
+                or = {
+                    culture_group = iranian
+                    culture_group = tibetan_group
+                    culture_group = andean_group
+                    culture_group = caucasian
+                    culture = austrian
+                    culture = swiss
+                }
+            }
+            has_terrain = mountain
+        }
+    }
+}
+# defined_text = {	#
+#     name = local_alt_change_modifier_tradition_culture_text
+#     random = no
+#     # 集权传统 - 文化
+#     text = {
+#         localisation_key = local_alt_change_modifier_tradition_culture
+#         trigger = {
+#             owner = {
+#                 or = {
+#                     culture_group = iranian
+#                     culture_group = east_asian
+#                     culture_group = byzantine
+#                 }
+#             }
+#         }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_tradition_slavic_culture
+#         trigger = {
+#             owner = {
+#                 or = {
+#                     culture_group = east_slavic
+#                     culture_group = slavic
+#                 }
+#             }
+#         }
+#     }
+# }
+# defined_text = {	#
+#     name = local_alt_change_modifier_tradition_religion_text
+#     random = no
+#     # 集权传统 - 宗教
+#     text = {
+#         localisation_key = local_alt_change_modifier_tradition_religion
+#         trigger = {
+#             owner = {
+#                 or = {
+#                     religion_group = muslim
+#                     religion = orthodox
+#                     religion = confucianism
+#                 }
+#             }
+#         }
+#     }
+# }
+
+# defined_text = {	#
+#     name = local_alt_change_modifier_fort_road_text
+#     random = no# 道路 - 9级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_9
+#         trigger = {
+#             has_building = roads_9
+#         }
+#     }
+#     # 大运河
+#     text = {
+#         localisation_key = local_alt_change_modifier_grand_canal
+#         trigger = {
+#             controlled_by = owner
+#             has_province_modifier = grand_canal_trade_port
+#         }
+#     }
+#     # 道路 - 8级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_8
+#         trigger = {
+#             has_building = roads_8
+#         }
+#     }
+#     # 道路 - 7级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_7
+#         trigger = {
+#             has_building = roads_7
+#         }
+#     }
+#     # 道路 - 6级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_6
+#         trigger = {
+#             has_building = roads_6
+#         }
+#     }
+#     # 道路 - 5级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_5
+#         trigger = {
+#             has_building = roads_5
+#         }
+#     }
+#     # 道路 - 4级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_4
+#         trigger = {
+#             has_building = roads_4
+#         }
+#     }
+#     # 道路 - 3级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_3
+#         trigger = {
+#             has_building = roads_3
+#         }
+#     }
+#     # 道路 - 2级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_2
+#         trigger = {
+#             has_building = roads_2
+#         }
+#     }
+#     # 道路 - 1级
+#     text = {
+#         localisation_key = local_alt_change_modifier_fort_road_1
+#         trigger = {
+#             has_building = roads_1
+#         }
+#     }
+# }
+
+defined_text = {	#
+    name = local_alt_change_modifier_climate_text
+    random = no
+    ##### 气候 #####
+    text = {
+        localisation_key = local_alt_change_modifier_climate_tropical
+        trigger = { has_climate = tropical }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_climate_arctic
+        trigger = { has_climate = arctic }
+    }
+}
+
+# defined_text = {	#
+#     name = local_alt_change_modifier_infrastructure_text
+#     random = no
+#     ##### 基础设施 #####
+#     text = {
+#         localisation_key = local_alt_change_modifier_infrastructure_5
+#         trigger = { num_of_times_expanded_infrastructure = 5 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_infrastructure_4
+#         trigger = { num_of_times_expanded_infrastructure = 4 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_infrastructure_3
+#         trigger = { num_of_times_expanded_infrastructure = 3 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_infrastructure_2
+#         trigger = { num_of_times_expanded_infrastructure = 2 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_infrastructure_1
+#         trigger = { num_of_times_expanded_infrastructure = 1 }
+#     }
+# }
+
+# defined_text = {	#
+#     name = local_alt_change_modifier_trade_center_text
+#     random = no
+#     ##### 贸易中心（需临海） #####
+#     text = {
+#         localisation_key = local_alt_change_modifier_trade_center_3
+#         trigger = {
+#             province_has_center_of_trade_of_level = 3
+#             event_target:lowest_distance_province = { is_sea = yes }
+#         }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_trade_center_2
+#         trigger = {
+#             province_has_center_of_trade_of_level = 2
+#             event_target:lowest_distance_province = { is_sea = yes }
+#         }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_trade_center_1
+#         trigger = {
+#             province_has_center_of_trade_of_level = 1
+#             event_target:lowest_distance_province = { is_sea = yes }
+#         }
+#     }
+# }
+
+defined_text = {	#
+    name = local_alt_change_modifier_building_text
+    random = no
+    ##### 码头与干船坞 #####
+    text = {
+        localisation_key = local_alt_change_modifier_dock
+        trigger = {
+            has_building = dock
+            event_target:lowest_distance_province = { is_sea = yes }
+        }
+    }
+    text = {
+        localisation_key = local_alt_change_modifier_drydock
+        trigger = {
+            has_building = drydock
+            event_target:lowest_distance_province = { is_sea = yes }
+        }
+    }
+}
+
+defined_text = {	#被封锁
+    name = local_alt_change_modifier_blockaded_text
+    random = no
+    text = {
+        localisation_key = local_alt_change_modifier_blockaded
+        trigger = {
+            is_blockaded = yes
+        }
+    }
+}
+# defined_text = {	#被占领
+#     name = local_alt_change_modifier_controller_text
+#     random = no
+#     text = {
+#         localisation_key = local_alt_change_modifier_controller
+#         trigger = {
+#         not = {
+#             owner = {
+#                 controlled_by = PREV
+#             }
+#         }
+#         }
+#     }
+# }
+# defined_text = {	#
+#     name = local_alt_change_modifier_development_text
+#     random = no
+#     ##### 发展度 #####
+#     text = {
+#         localisation_key = local_alt_change_modifier_development_50
+#         trigger = { development = 50 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_development_40
+#         trigger = { development = 40 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_development_30
+#         trigger = { development = 30 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_development_20
+#         trigger = { development = 20 }
+#     }
+#     text = {
+#         localisation_key = local_alt_change_modifier_development_10
+#         trigger = { development = 10 }
+#     }
+# }

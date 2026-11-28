@@ -1,0 +1,16 @@
+﻿#4209 - Maralbexi
+add_core = DGH
+owner = DGH
+controller = DGH
+culture = dughlat
+religion = sunni
+trade_goods = wool
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Maralbexi"
+hre = no

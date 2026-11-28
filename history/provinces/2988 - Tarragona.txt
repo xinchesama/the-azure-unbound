@@ -1,0 +1,21 @@
+﻿#2988 - Tarragona
+owner = ARA
+controller = ARA
+culture = catalan
+religion = catholic
+trade_goods = wine
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Taragona"
+add_core = ARA
+hre = no
+add_permanent_province_modifier = {
+	name = ebro_estuary_modifier
+	duration = -1
+}

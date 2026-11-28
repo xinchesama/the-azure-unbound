@@ -1,0 +1,15 @@
+﻿#2274 - Agades
+owner = AIR
+controller = AIR
+culture = tuareg
+religion = sunni
+trade_goods = iron
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Asod"
+add_core = AIR
+hre = no
+fort_15th = yes

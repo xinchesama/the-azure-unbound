@@ -1,0 +1,14 @@
+﻿#2284 - Manga
+owner = YAO
+controller = YAO
+culture = kanuri
+religion = sunni
+trade_goods = paper
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Ngala"
+add_core = YAO
+hre = no

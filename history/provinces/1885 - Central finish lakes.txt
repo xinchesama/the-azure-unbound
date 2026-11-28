@@ -1,0 +1,3 @@
+﻿#1885 - Central finish lakes
+discovered_by = western
+discovered_by = eastern

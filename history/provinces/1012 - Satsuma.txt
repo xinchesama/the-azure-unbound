@@ -1,0 +1,14 @@
+﻿#1012 - Satsuma
+owner = SMZ
+controller = SMZ
+culture = kyushuan
+religion = shinto
+trade_goods = tea
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Kagoshima"
+add_core = SMZ
+hre = no

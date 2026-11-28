@@ -1,0 +1,20 @@
+﻿#1878 - Aachen
+owner = AAC
+controller = AAC
+culture = hessian
+religion = catholic
+trade_goods = grain
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 6
+base_production = 6
+base_manpower = 3
+is_city = yes
+capital = "Aachen"
+add_core = AAC
+hre = yes
+latent_trade_goods = {
+	coal
+}

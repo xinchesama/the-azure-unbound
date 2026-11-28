@@ -1,0 +1,2 @@
+﻿#4928 - Allegheny Front
+discovered_by = north_american

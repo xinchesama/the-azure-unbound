@@ -1,0 +1,14 @@
+﻿#367 - The Azores
+owner = POR
+controller = POR
+culture = portugese
+religion = catholic
+trade_goods = fish
+discovered_by = western
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "The"
+add_core = POR
+hre = no

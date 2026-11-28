@@ -1,0 +1,65 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = bai
+capital = 2167
+
+1429.1.1 = {
+	government_rank = 1
+	monarch = {
+		name = "瞻墡"
+		dynasty = "¿朱"
+		birth_date = 1406.4.4
+		death_date = 1478.2.18
+		adm = 4
+		dip = 4
+		mil = 2
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = well_advised_personality
+	#add_ruler_personality = well_connected_personality
+	#add_ruler_personality = careful_personality
+	heir = {
+		name = "祁镛" 
+		monarch_name = "祁镛"
+		dynasty = "¿朱"
+		birth_date = 1429.1.1
+		death_date = 1488.1.1
+		claim = 90
+		adm = 1
+		dip = 2
+		mil = 1
+	}
+}
+1601.1.1 = { 
+#	add_government_reform = fanwang_guo_reform
+	monarch = {
+		name = "翊铭"
+		dynasty = "¿朱"
+		birth_date = 1574.1.1
+		death_date = 1641.1.1
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+	heir = {
+		name = "常澄"
+		monarch_name = "常澄"
+		dynasty = "¿朱"
+		death_date = 1662.1.1 #卒年不可考
+		claim = 90
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	#clear_scripted_personalities = yes
+	# add_country_modifier = {
+	# 	name = "zhuhou_regime_of_china"
+	# 	duration = -1
+	# }
+}

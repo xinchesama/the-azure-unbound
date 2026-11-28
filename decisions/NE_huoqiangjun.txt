@@ -1,0 +1,39 @@
+
+country_decisions = {
+
+    NE_zhaomu_huoqiang_jun_descision ={           
+        major = yes                         
+        potential = {                    
+            ai = yes
+            religion = taoism
+        }
+        allow = {        
+            or = {
+            has_personal_deity = taoismyi
+            has_personal_deity = taoismer
+            has_personal_deity = taoismsan
+            has_personal_deity = taoismsi
+            has_personal_deity = taoismwu
+            }                        
+            manpower = 1
+            treasury = 10
+            years_of_income = 0.1
+            manpower_percentage = 0.50
+            NOT = { army_size_percentage = 1 }
+            NOT = { musketeer_percentage = 0.5 }
+        }
+        effect = {               
+            add_government_power = {
+                mechanic_type = taoism_daode_mechanic
+                power_type = taoism_daode_power
+                value = 0.01
+            }
+            add_treasury = -5
+            add_manpower = -1
+            musketeer_infantry = capital_scope
+        }
+        ai_will_do = {
+            factor = 400
+        }
+    }
+}

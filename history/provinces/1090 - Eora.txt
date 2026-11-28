@@ -1,0 +1,15 @@
+﻿#1090 - Eora
+owner = GMI
+controller = GMI
+culture = gamilaraay
+religion = dreamtime
+trade_goods = unknown
+discovered_by = aboriginal_tech
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Barunggam"
+add_core = GMI
+hre = no
+center_of_trade = 1

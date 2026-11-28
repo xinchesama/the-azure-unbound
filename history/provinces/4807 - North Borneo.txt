@@ -1,0 +1,2 @@
+﻿#4807 - North Borneo
+discovered_by = chinese

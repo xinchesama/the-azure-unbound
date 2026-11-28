@@ -1,0 +1,17 @@
+﻿#5211 - 博尔塔拉
+owner = CHG
+controller = CHG
+culture = ili
+religion = sunni
+trade_goods = silk
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Ili"
+add_core = CHG
+hre = no

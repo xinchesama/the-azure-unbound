@@ -1,0 +1,114 @@
+namespace = NE_rebellion_building
+
+province_event = { # 民变据点
+    id = NE_rebellion_building.1
+    title = "NE_rebellion_building.1.t"
+    desc = "NE_rebellion_building.1.d"
+    picture = JURAJ_JANOSIK_eventPicture
+    major = no
+    is_triggered_only = no
+    fire_only_once = no
+    mean_time_to_happen = { months = 3 }
+
+    immediate = {
+        # hidden_effect = {
+            # if = {
+            #     limit = {
+            #         check_variable = {
+            #             which = proximity
+            #             value = 50
+            #         }
+            #     }
+            #     add_province_modifier = {
+            #         name = "NE_rebellion_building_0"
+            #         duration = -1
+            #     }
+            # }
+            # if = {
+            #     limit = {
+            #         not = {
+            #             check_variable = {
+            #                 which = proximity
+            #                 value = 50
+            #             }
+            #         }
+            #     }
+            # }
+            if = {
+                limit = {
+                    NOT = {
+                        has_building = fort_15th
+                        has_building = fort_16th
+                        has_building = fort_17th
+                        has_building = fort_18th
+                    }
+                }
+                add_building = fort_15th
+                set_province_flag = NE_rebellion_building_fort_15th_flag
+            }
+            add_province_modifier = {
+                name = NE_rebellion_building_modifier
+                duration = -1
+            }
+            every_neighbor_province = { set_province_flag = NE_rebellion_building_flag }
+        # }
+    }
+
+    trigger = {
+        controlled_by = REB
+        NOT = { has_province_flag = NE_rebellion_building_flag }
+        NOT = { has_province_flag = NE_rebellion_building_fort_15th_flag }
+        NOT = {
+            has_building = fort_15th
+            has_building = fort_16th
+            has_building = fort_17th
+            has_building = fort_18th
+        }
+        not = {
+            check_variable = {
+                which = proximity
+                value = 50
+            }
+        }
+        # OR = {
+        #     has_terrain = mountain
+        #     has_terrain = highlands
+        #     has_terrain = woods
+        #     has_terrain = hills
+        # }
+    }
+
+    option = {
+        name = "NE_rebellion_building.1.1"
+    }
+}
+
+province_event = { # 民变据点被攻陷
+    id = NE_rebellion_building.2
+    title = "NE_rebellion_building.2.t"
+    desc = "NE_rebellion_building.2.d"
+    picture = JURAJ_JANOSIK_eventPicture
+    major = no
+    is_triggered_only = no
+    fire_only_once = no
+    mean_time_to_happen = { months = 1 }
+
+    trigger = {
+        has_province_modifier = NE_rebellion_building_modifier
+        NOT = {	controlled_by = REB }
+    }
+
+    option = {
+        name = "NE_rebellion_building.2.1"
+        remove_province_modifier = NE_rebellion_building_modifier
+        every_neighbor_province = { clr_province_flag = NE_rebellion_building_flag }
+        if = {
+            limit = {
+                has_building = fort_15th
+                has_province_flag = NE_rebellion_building_fort_15th_flag
+            }
+            remove_building = fort_15th
+            clr_province_flag = NE_rebellion_building_fort_15th_flag
+        }
+    }
+}

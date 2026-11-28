@@ -1,0 +1,41 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_zhuazhua_zhuangding"
+		texturefile = "gfx//interface//government_mechanics/tusi/GFX_zhuazhua_zhuangding.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_wenxian_lianxi"
+		texturefile = "gfx//interface//government_mechanics/tusi/GFX_wenxian_lianxi.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_zhaozhao_tianming"
+		texturefile = "gfx//interface//government_mechanics/tusi/GFX_zhaozhao_tianming.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	progressbartype = {
+		name = "GFX_tusi_bar"
+		color = { 1.0 0.0 0.0 }
+		colortwo = { 1.0 1.0 1.0 }
+		textureFile1 = "gfx/interface/government_mechanics/tusi/tusi_ability_progress_bar.dds"
+		textureFile2 = "gfx/interface/government_mechanics/tusi/tusi_ability_progress_bar_empty.dds"
+		size = { x = 196 y = 15 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+	
+	spriteType = {
+		name = "GFX_tusi_frame"
+		texturefile = "gfx/interface/government_mechanics/tusi/tusi_ability_frame.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+}

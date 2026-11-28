@@ -1,0 +1,2 @@
+﻿#1440 - Sanriku Coast
+discovered_by = chinese

@@ -1,0 +1,2 @@
+﻿#1663 - Lake Superior
+discovered_by = north_american

@@ -1,0 +1,14 @@
+﻿#1136 - Gurma
+owner = GUR
+controller = GUR
+culture = mossi
+religion = shamanism
+trade_goods = ivory
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Bilanga"
+add_core = GUR
+hre = no

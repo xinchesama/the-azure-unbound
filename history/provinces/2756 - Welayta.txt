@@ -1,0 +1,15 @@
+﻿#2756 - Welayta
+owner = WLY
+controller = WLY
+culture = sidamo
+religion = shamanism
+trade_goods = coffee
+discovered_by = east_african
+discovered_by = muslim
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Bonga"
+add_core = WLY
+hre = no

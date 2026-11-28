@@ -1,0 +1,2 @@
+﻿#1806 - Weagamow
+discovered_by = north_american

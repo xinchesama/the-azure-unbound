@@ -1,0 +1,82 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = zhuang
+capital = 2164
+
+1444.11.11 = {
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "劭"
+		dynasty = "¿何"
+		birth_date = 1420.1.1
+		death_date = 1444.11.13
+		adm = 0
+		dip = 3
+		mil = 3
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = peasant_revolt_leader_personality #小民的庇护者
+	#add_ruler_personality = inspiring_leader_personality #激励者
+	#add_ruler_personality = strict_personality #严厉
+}
+1444.11.13 = {
+	add_government_reform = chinese_warlord
+}
+1630.3.28 = {
+	capital = 691
+	government_rank = 2
+#	add_government_reform = fanwang_guo_reform
+	monarch = {
+		name = "由枢"
+		dynasty = "¿朱"
+		death_date = 1642.1.1 #1639年，朱由枢被清军俘获，于1642病逝于塞外
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	#clear_scripted_personalities = yes
+	# add_country_modifier = {
+	# 	name = "zhuhou_regime_of_china"
+	# 	duration = -1
+	# }
+}
+1639.1.1 = { #实为1640年袭封
+	monarch = {
+		name = "由栎"
+		dynasty = "¿朱"
+		death_date = 1646.1.1
+		adm = 0
+		dip = 2
+		mil = 0
+	}
+}
+1644.1.1 = {
+	# remove_country_modifier = zhuhou_regime_of_china
+	#capital = 5224
+	government_rank = 1
+	add_government_reform = chinese_warlord
+#	add_government_reform = fanzhen_warlord_government
+#	add_government_reform = officers_in_charge_rep
+	monarch = {
+		name = "继鼎"
+		dynasty = "¿赵"
+		death_date = 1644.10.3
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = silver_tongue_personality
+	#add_ruler_personality = fierce_negotiator_personality
+	#add_ruler_personality = intricate_web_weaver_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}

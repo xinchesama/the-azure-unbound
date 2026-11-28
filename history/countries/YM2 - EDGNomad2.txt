@@ -1,0 +1,9 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+government_rank = 1
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+primary_culture = mongol
+capital = 2114 #Chimgi-Tura
+#YM2

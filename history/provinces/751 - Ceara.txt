@@ -1,0 +1,15 @@
+﻿#751 - Ceara
+owner = PTG
+controller = PTG
+culture = tupinamba
+religion = animism
+trade_goods = sugar
+discovered_by = south_american
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Ceara"
+add_core = PTG
+hre = no
+center_of_trade = 1

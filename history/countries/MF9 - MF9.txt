@@ -1,0 +1,23 @@
+government = tribal
+add_government_reform = tusi
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = yi
+capital = 674
+
+1402.6.6 = {
+    religion = confucianism
+    monarch = {
+        name = "鿂Â"
+        dynasty = "Å¼卫"
+        adm = 4
+        dip = 4
+        mil = 4
+        birth_date = 1402.6.6
+        death_date = 1452.6.7
+    }
+}
+

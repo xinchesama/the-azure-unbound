@@ -1,0 +1,16 @@
+﻿#273 - Letgallen
+owner = LIV
+controller = LIV
+culture = latvian
+religion = catholic
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "D"
+add_core = LIV
+hre = no
+fort_15th = yes

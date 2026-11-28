@@ -1,0 +1,7 @@
+﻿government = tribal
+add_government_reform = steppe_horde
+primary_culture = saris
+religion = vajrayana
+technology_group = nomad_group
+government_rank = 1
+capital = 706

@@ -1,0 +1,17 @@
+﻿#102 - Nice
+owner = SAV
+controller = SAV
+culture = ligurian
+religion = catholic
+trade_goods = fish
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Nice"
+add_core = SAV
+hre = yes

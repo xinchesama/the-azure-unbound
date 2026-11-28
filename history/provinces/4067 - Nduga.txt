@@ -1,0 +1,14 @@
+﻿#4067 - Nduga
+owner = RWA
+controller = RWA
+culture = rwandan
+religion = shamanism
+trade_goods = iron
+discovered_by = central_african
+base_tax = 7
+base_production = 7
+base_manpower = 3
+is_city = yes
+capital = "Nduga"
+add_core = RWA
+hre = no

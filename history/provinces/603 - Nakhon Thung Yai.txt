@@ -1,0 +1,17 @@
+﻿#603 - Rayong
+owner = AYU
+controller = AYU
+culture = central_thai
+religion = buddhism
+trade_goods = gems
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Nakhon"
+add_core = AYU
+hre = no

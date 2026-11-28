@@ -1,0 +1,14 @@
+﻿#899 - Osage
+owner = OSA
+controller = OSA
+culture = yoron
+religion = totemism
+trade_goods = grain
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Pahatsi"
+add_core = OSA
+hre = no

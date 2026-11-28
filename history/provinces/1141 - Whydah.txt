@@ -1,0 +1,9 @@
+﻿#1141 - Whydah
+culture = fon
+religion = shamanism
+trade_goods = unknown
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+hre = no

@@ -1,0 +1,15 @@
+﻿#4189 - Sagami
+owner = ASK
+controller = ASK
+culture = togoku
+religion = shinto
+trade_goods = iron
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Kamakura"
+add_core = ASK
+hre = no
+fort_15th = yes

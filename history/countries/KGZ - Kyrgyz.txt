@@ -1,0 +1,16 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+government_rank = 1
+primary_culture = kirgiz
+religion = tengri_pagan_reformed
+technology_group = nomad_group
+capital = 1065
+
+1444.11.11 = {
+	monarch = {
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}

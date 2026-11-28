@@ -1,0 +1,17 @@
+﻿#528 - Hadoti
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+discovered_by = nomad_group
+owner = HAD
+controller = HAD
+culture = rajput
+religion = hinduism
+trade_goods = cotton
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Kota"
+add_core = HAD
+hre = no

@@ -1,0 +1,429 @@
+tusi_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 5
+    available = {
+        # capital_scope = { superregion = dajiuzhou_superregion }
+        # not = { capital_scope = { superregion = china_superregion } }
+        NOT = {
+            OR = {
+            TAG = DXN
+            TAG = DYE
+            TAG = DRI
+            }
+        }
+    }
+
+    powers = {
+        tusi_power = {
+            gui = NE_tusi_power_gui
+            show_before_interactions = yes
+            max = 100
+            min = -100
+            base_monthly_growth = -0.1
+            monarch_power = MIL
+            reset_on_new_ruler = yes
+            scaled_modifier = {
+                trigger = {
+                    OR = {
+                        tag = MCH
+                        tag = QNG
+                        tag = MJZ
+                    }
+                    # has_government_power = {
+                    #     mechanic_type = tusi_mechanic
+                    #     power_type = tusi_power
+                    #     value = 0
+                    # }
+                }
+                modifier = {
+                    land_forcelimit_modifier = 0.50
+                    global_manpower_modifier = 0.5
+                    land_maintenance_modifier = -0.5
+                    reinforce_speed = 0.5
+                    global_tax_modifier = 0.5
+                    # discipline = 0.05
+                }
+                start_value = 0
+                end_value = 100
+            }
+            reverse_scaled_modifier = {
+                trigger = {
+                    OR = {
+                        tag = MCH
+                        tag = QNG
+                        tag = MJZ
+                    }
+                    # NOT = {
+                    #     has_government_power = {
+                    #         mechanic_type = tusi_mechanic
+                    #         power_type = tusi_power
+                    #         value = 0
+                    #     }
+                    # }
+                }
+                modifier = {
+                    yearly_corruption = 1
+                    global_unrest = 5
+                    max_absolutism = 50
+                    global_institution_spread = -1
+                    recover_army_morale_speed = -0.75
+
+                }
+                start_value = -100
+                end_value = 0
+            }
+            scaled_modifier = {
+                trigger = {
+                    not = { tag = QNG }
+                    not = { tag = MCH }
+                    not = { tag = MJZ }
+                    # has_government_power = {
+                    #     mechanic_type = tusi_mechanic
+                    #     power_type = tusi_power
+                    #     value = 0
+                    # }
+                }
+                modifier = {
+                    land_forcelimit_modifier = 0.5
+                    manpower_in_true_faith_provinces = 0.5
+                    # global_regiment_cost = -0.5
+                    # global_unrest = -3
+                }
+                start_value = 0
+                end_value = 100
+            }
+            reverse_scaled_modifier = {
+                trigger = {
+                    not = { tag = QNG }
+                    not = { tag = MCH }
+                    not = { tag = MJZ }
+                    # NOT = {
+                    #     has_government_power = {
+                    #         mechanic_type = tusi_mechanic
+                    #         power_type = tusi_power
+                    #         value = 0
+                    #     }
+                    # }
+                }
+                modifier = {
+                    # land_forcelimit_modifier = -0.33
+                    # global_regiment_cost = 0.33
+                    global_manpower_modifier = -0.33
+                    global_unrest = 5
+                }
+                start_value = -100
+                end_value = 0
+            }
+            # range_modifier = {
+            #     trigger = {
+            #         has_country_flag = complete_chinization
+            #     }
+            #     modifier = {
+            #         monthly_degree_chinization = 0.1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         not = { stability = -3 }
+            #     }
+            #     modifier = {
+            #         monthly_degree_chinization = -0.5
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         not = { stability = -2}
+            #     }
+            #     modifier = {
+            #         monthly_degree_chinization = -0.3
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         not = { stability = -1 }
+            #     }
+            #     modifier = {
+            #         monthly_degree_chinization = -0.1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         stability = 1
+            #     }
+            #     modifier = {
+            #         monthly_degree_chinization = 0.1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         stability = 2
+            #     }
+            #     modifier = {
+            #         monthly_degree_chinization = 0.2
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         stability = 3
+            #     }
+            #     modifier = {
+            #         monthly_degree_chinization = 0.3
+            #     }
+            # }
+        }
+    }
+
+    interactions = {
+        settle_veterans = {
+            gui = NE_tusi_gui
+            icon = GFX_zhaozhao_tianming
+            trigger = {
+            }
+            effect = {
+                if = {
+                    limit = {
+                        tag = QNG
+                    }
+                    every_neighbor_province = {
+                        limit = {
+                                not = { is_core = root }
+                            OR = {
+                                superregion = damo_superregion
+                                superregion = china_superregion
+                            }
+                        }
+                        add_territorial_core  = root
+                    }
+                    add_corruption = 2.5
+                }
+                if = {
+                    limit = {
+                        OR = {
+                            tag = MCH
+                            tag = MJZ
+                        }
+                    }
+                    every_neighbor_province = {
+                        limit = {
+                                not = { is_core = root }
+                            superregion = damo_superregion
+                        }
+                        add_territorial_core  = root
+                    }
+                    add_corruption = 2
+                }
+                if = {
+                    limit = {
+                        not = { tag = QNG }
+                        not = { tag = MCH }
+                        not = { tag = MJZ }
+                    }
+                    random_neighbor_province = {
+                        limit = {
+                        not = { is_core = root }
+                            superregion = china_superregion
+                        }
+                        add_territorial_core  = root
+                    }
+                }
+                add_government_power = {
+                    mechanic_type = tusi_mechanic
+                    power_type = tusi_power
+                    value = 5
+                }
+                # add_estate_loyalty = {
+                #     estate = estate_nobles
+                #     loyalty = 5
+                #     short = yes
+                # }
+            }
+            cooldown_years = 20
+            ai_chance = {
+                factor = 1
+                # modifier = {
+                #     # factor = 0
+                #     # not = {
+                #     #     has_government_power = {
+                #     #         mechanic_type = tusi_mechanic
+                #     #         power_type = tusi_power
+                #     #         value = 50
+                #     #     }
+                #     # }
+                # }
+            }
+        }
+        promote_legionary_training = {
+            gui = NE_tusi_gui
+            icon = GFX_wenxian_lianxi
+            trigger = {
+                # is_at_war = no
+                # not = {
+                #     has_country_modifier = NE_wancheng_wenxian_modifier
+                # }
+                mil_power = 100
+            }
+            effect = {
+                # if = {
+                #     limit = { has_country_flag = complete_chinization }
+                #     add_army_tradition = 10
+                #     add_army_professionalism = 0.05
+                #     create_general = { tradition = 80 add_fire = 2 culture = shandong_culture }
+                # }
+                # else = {
+                #     add_army_tradition = 5
+                #     add_army_professionalism = 0.01
+                # }
+                # add_estate_loyalty = {
+                #     estate = estate_church
+                #     loyalty = -5
+                #     short = yes
+                # }
+                add_mil_power = -100
+                add_government_power = {
+                    mechanic_type = tusi_mechanic
+                    power_type = tusi_power
+                    value = -25
+                }
+                # if = {
+                #     limit = {
+                #         ai = yes
+                #     }
+                add_country_modifier = {
+                    name = NE_wancheng_wenxian_modifier
+                    duration = 3650
+                }
+                # }
+            }
+            cooldown_years = 20
+            ai_chance = {
+                factor = 1
+                modifier = {
+                    factor = 0
+                    not = {
+                        has_government_power = {
+                            mechanic_type = tusi_mechanic
+                            power_type = tusi_power
+                            value = 50
+                        }
+                    }
+                }
+            }
+        }
+        conscript_roman_citizens = {
+            gui = NE_tusi_gui
+            icon = GFX_zhuazhua_zhuangding
+            trigger = {
+                # is_at_war = yes
+            }
+            effect = {
+                # used_tusi_mechanic = yes
+                # if = {
+                #     limit = { has_country_flag = complete_chinization }
+                #     add_years_of_owned_provinces_manpower = {
+                #         years = 3
+                #         trigger = {
+                #             OR = {
+                #                 culture_group = east_asian
+                #                 culture_group = altaic
+                #             }
+                #         }
+                #     }
+                #     add_meritocracy = -10
+                #     add_stability = -1
+                # # }
+                # else = {
+                add_years_of_owned_provinces_manpower = {
+                    years = 3
+                    trigger = {
+                        has_owner_accepted_culture = yes
+                    }
+                }
+                # }
+                hidden_effect = {
+                every_core_province = {
+                    limit = {
+                        has_owner_accepted_culture = yes
+                    }
+                    add_unrest = 2
+                }
+                }
+                random_core_province = {
+                    limit = {
+                        has_owner_accepted_culture = yes
+                    }
+                    create_revolt = 1
+                }
+                # add_estate_loyalty = {
+                #     estate = estate_burghers
+                #     loyalty = -5
+                #     short = yes
+                # }
+                add_government_power = {
+                    mechanic_type = tusi_mechanic
+                    power_type = tusi_power
+                    value = -50
+                }
+                # add_government_power = {
+                #     mechanic_type = degree_chinization_mechanic
+                #     power_type = degree_chinization
+                #     value = -10
+                # }
+            }
+            cooldown_years = 20
+            ai_chance = {
+                factor = 1
+                modifier = {
+                    factor = 0
+                    manpower_percentage = 0.75
+                }
+                modifier = {
+                    factor = 0.1
+                    is_at_war = no
+                }
+                modifier = {
+                    factor = 200
+                    NOT = { manpower_percentage = 0.10 }
+                }
+                modifier = {
+                    factor = 0.00001
+                    not = {
+                        has_government_power = {
+                            mechanic_type = tusi_mechanic
+                            power_type = tusi_power
+                            value = 50
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 0.001
+                    not = {
+                        has_government_power = {
+                            mechanic_type = tusi_mechanic
+                            power_type = tusi_power
+                            value = 70
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 0.01
+                    not = {
+                        has_government_power = {
+                            mechanic_type = tusi_mechanic
+                            power_type = tusi_power
+                            value = 90
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 10
+                    is_in_important_war = yes
+                    has_government_power = {
+                        mechanic_type = tusi_mechanic
+                        power_type = tusi_power
+                        value = 95
+                    }
+                }
+            }
+        }
+    }
+}

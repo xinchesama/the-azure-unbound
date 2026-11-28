@@ -1,0 +1,15 @@
+﻿#4853 - Bidjara
+add_core = HMI
+owner = HMI
+controller = HMI
+culture = uyghur
+religion = vajrayana
+trade_goods = grain
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Hami"
+hre = no

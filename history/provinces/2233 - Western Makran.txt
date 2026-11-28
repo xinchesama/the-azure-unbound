@@ -1,0 +1,19 @@
+﻿#2233 - Western Makran
+owner = BAL
+controller = BAL
+culture = baluchi
+religion = sunni
+trade_goods = fish
+discovered_by = east_african
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = nomad_group
+discovered_by = chinese
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Chabahar"
+add_core = BAL
+hre = no

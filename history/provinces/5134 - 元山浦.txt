@@ -1,0 +1,14 @@
+﻿#5134 - 元山浦
+owner = KOR
+controller = KOR
+culture = kwanbuk
+religion = confucianism
+trade_goods = wine
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+add_core = KOR
+hre = no

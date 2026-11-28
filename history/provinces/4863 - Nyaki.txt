@@ -1,0 +1,4 @@
+﻿#4863 - Nyaki
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian

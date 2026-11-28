@@ -1,0 +1,278 @@
+dahan_dread = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 18
+
+    powers = {
+        dahan_dread_power = {
+            reset_on_new_ruler = no
+            monarch_power = DIP
+            max = 100
+            min = -100
+            # base_monthly_growth = -0.5
+            default = 0
+            scaled_modifier = {
+                # trigger = {
+                #     has_government_power = {
+                #         mechanic_type = dahan_dread
+                #         power_type = dahan_dread_power
+                #         value = 0
+                #     }
+                # }
+                modifier = {
+                    # reduced_liberty_desire = 10
+                    cavalry_power = 0.5
+                    cavalry_cost = -0.25
+                    # land_morale = 0.1
+                    monthly_dahan_dread_power = -0.5
+                    # vassal_income = 0.5
+                    # global_manpower_modifier = 0.5
+
+                    # loot_amount = 0.25
+                    # vassal_forcelimit_bonus = 0.25
+                    # vassal_income = 0.25
+                    # vassal_manpower_bonus = 0.25
+                    # reduced_liberty_desire = 10
+                    # ae_impact = 0.50
+                    # accept_vassalization_reasons = 50
+                    # monthly_favor_modifier = 0.5
+                }
+                start_value = 0
+                end_value = 100
+            }
+            # reverse_scaled_modifier = {
+            #     modifier = {
+            #         global_manpower_modifier = -1
+            #         relation_with_same_culture_group = -50
+            #         diplomatic_reputation = -1
+            #         global_unrest = 2
+            #     }
+            #     start_value = -100
+            #     end_value = 0
+            # }
+            on_max_reached = {
+                if = {
+                    limit = {
+                    has_country_modifier = NE_jiazi_gongbian#甲子宫变
+                }
+                remove_country_modifier = NE_jiazi_gongbian#甲子宫变
+                }
+                # random_neighbor_province = {
+                #     limit = {
+                #         owner = {
+                #             is_subject_of = root
+                #         }
+                #         is_capital = no
+                #         or = {
+                #             region = mongolia_region
+                #             region = menggu_region
+                #         }
+                #     }
+                #     add_province_modifier = {
+                #         name = NE_bei_xuanzhon#被选中
+                #         duration = -1
+                #     }
+                # }
+                # random_subject_country = {
+                #     limit = {
+                #         num_of_owned_provinces_with = {
+                #             value = 1
+                #             is_capital = no
+                #             has_province_modifier = NE_bei_xuanzhon
+                #             or = {
+                #                 region = mongolia_region
+                #                 region = menggu_region
+                #             }
+                #         }
+                #         not = { liberty_desire = 50 }
+                #     }
+                # }
+                # random_province = {
+                #     limit = {
+                #         owner = {
+                #             is_subject_of = root
+                #         }
+                #         has_province_modifier = NE_bei_xuanzhon
+                #         or = {
+                #             region = mongolia_region
+                #             region = menggu_region
+                #         }
+                #     }
+                #     cede_province = root
+                # }
+            }
+        }
+    }
+
+    interactions = {
+        dahan_government_interactions_reduce_dread = {
+            gui = EDG_TIM_dread_gui
+            cost_type = dahan_dread_power
+            center = no
+            trigger = {
+                # any_neighbor_province = {
+                #                 is_capital = no
+                #         owner = {
+                #         not = { has_country_modifier = NE_qiangpao_jingong_modifier }
+                #             is_subject_of = root
+                #             num_of_owned_provinces_with = {
+                #                 value = 1
+                #                 is_capital = no
+                #                 not = { has_province_modifier = NE_bei_xuanzhon }
+                #                 or = {
+                #                     region = mongolia_region
+                #                     region = menggu_region
+                #                 }
+                #             }
+                #             not = { liberty_desire = 50 }
+                #         }
+                #         or = {
+                #             region = mongolia_region
+                #             region = menggu_region
+                #         }
+                #  }
+                # any_subject_country = { 
+                # not = { has_country_modifier = NE_qiangpao_jingong_modifier }
+                #     num_of_owned_provinces_with = {
+                #         value = 1
+                #         is_capital = no
+                #         # has_province_modifier = NE_bei_xuanzhon
+                #         or = {
+                #             region = mongolia_region
+                #             region = menggu_region
+                #         } 
+                #     }
+                #         not = { liberty_desire = 50 }
+                # }
+            }
+            effect = {
+				custom_tooltip = dahan_government_interactions_reduce_dread_tooltip_1
+                add_government_power = {
+                    mechanic_type = dahan_dread
+                    power_type = dahan_dread_power
+                    value = 10
+                }
+                add_yearly_manpower = -0.5
+                add_country_modifier = {
+                    name = NE_qiangpao_jingong_modifier#强迫进贡
+                    duration = 365
+                    # hidden = yes
+                }
+                # every_neighbor_province = {
+                #     limit = {
+                #         owner = {
+                #             is_subject_of = root
+                #         }
+                #                 or = {
+                #                     region = mongolia_region
+                #                     region = menggu_region
+                #                 }
+                #     }
+                #             cede_province = root
+                #         }
+        #         if = {
+        #             limit = {
+        #                 any_neighbor_province = {
+        #                     has_province_modifier = NE_bei_xuanzhon
+        #                 }
+        #         }
+        #         random_subject_country = {
+        #             limit = {
+        #                 not = { has_country_modifier = NE_qiangpao_jingong_modifier }
+        #                 any_owned_province = {
+        #                     has_province_modifier = NE_bei_xuanzhon
+        #                 }
+        #                 not = { liberty_desire = 50 }
+        #             }
+        #             add_country_modifier = {
+        #                 name = NE_qiangpao_jingong_modifier#强迫进贡
+        #                 duration = 7300
+        #             }
+        #             add_country_modifier = {
+        #                 name = NE_bei_qiangpao_jingong_modifier
+        #                 duration = 7300
+        #             }
+        #     }
+        #     random_province = {
+        #         limit = {
+        #             owner = {
+        #                 is_subject_of = root
+        #             }
+        #             owner = {
+        #                 has_country_modifier = NE_qiangpao_jingong_modifier
+        #             }
+        #             has_province_modifier = NE_bei_xuanzhon
+        #             or = {
+        #                 region = mongolia_region
+        #                 region = menggu_region
+        #             }
+        #         }
+        #         cede_province = root
+        #     }
+        # }
+        # else = {
+        #     every_neighbor_province = {
+        #         limit = {
+        #             not = { has_province_modifier = NE_bei_xuanzhon }
+        #             is_capital = no
+        #             owner = {
+        #                 not = { has_country_modifier = NE_qiangpao_jingong_modifier }
+        #             }
+        #             owner = {
+        #                 is_subject_of = root
+        #             }
+        #             owner = {
+        #                 not = { liberty_desire = 50 }
+        #             }
+        #             or = {
+        #                 region = mongolia_region
+        #                 region = menggu_region
+        #             }
+        #         }
+        #         add_province_modifier = {
+        #             name = NE_bei_xuanzhon#被选中
+        #             duration = 3650
+        #         }
+        #     }
+        # }
+            }
+            cooldown_years = 5
+            ai_chance = {
+                factor = 0.02
+                modifier = {
+                    factor = 0
+                    not = { 
+                    has_government_power = {
+                        mechanic_type = dahan_dread
+                        power_type = dahan_dread_power
+                        value = 50
+                    }
+                }
+                }
+                modifier = {
+                    factor = 2
+                        has_government_power = {
+                            mechanic_type = dahan_dread
+                            power_type = dahan_dread_power
+                            value = 50
+                        }
+                }
+                modifier = {
+                    factor = 5
+                    has_government_power = {
+                        mechanic_type = dahan_dread
+                        power_type = dahan_dread_power
+                        value = 75
+                    }
+                }
+                modifier = {
+                    factor = 5
+                    has_government_power = {
+                        mechanic_type = dahan_dread
+                        power_type = dahan_dread_power
+                        value = 90
+                    }
+                }
+            }
+        }
+    }
+}

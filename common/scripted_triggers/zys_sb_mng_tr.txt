@@ -1,0 +1,49 @@
+# has_sb_heir_tr = {
+# 	OR = {
+# 		has_sb_heir_zhanji = yes
+# 		has_sb_heir_ahbez = yes
+# 		has_sb_heir_bo = yes
+# 		has_sb_heir_hongwi = yes
+# 		has_sb_heir_an = yes
+# 		has_zys_ce_heir_an = yes
+# 		has_zys_heir_you = yes
+# 	}
+# }
+# has_sb_heir_zhanji = {
+# 	has_heir = "»wúW"
+# }
+# has_sb_heir_ahbez = {
+# 	has_heir = "?–ÑôT?QêS"
+# }
+# has_sb_heir_bo = {
+# 	has_heir = "bo"
+# }
+# has_zys_ce_heir_an = {
+# 	has_heir = "an"
+# }
+# has_sb_heir_an = {
+# 	has_heir = "PØüİ"
+# }
+# has_sb_heir_hongwi = {
+# 	has_heir = "VpØ)Ü"
+# }
+# has_zys_heir_you = {
+# 	has_female_heir = yes
+# 	has_heir = "8n"
+# }
+# has_bug_heir_you = {
+# 	has_heir = "new_heir"
+# }
+# mng_no_zhu_dyn_tr = {
+# 	NOT = { dynasty = "¿1g" }
+# 	NOT = { dynasty = "1g" }
+# }
+
+# zys_axjl_ruler_tr = {
+#     OR = {
+#         dynasty = "¿1r°eÉ‰W" 
+#         dynasty = "¿1r°eÉ‰W " 
+#         dynasty = "1r°eÉ‰W" 
+#         dynasty = "1r°eÉ‰W " 
+# 	}
+# }

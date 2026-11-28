@@ -1,0 +1,2 @@
+﻿#1529 - Amazonas Gulf
+discovered_by = south_american

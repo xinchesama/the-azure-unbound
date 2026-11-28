@@ -1,0 +1,31 @@
+spriteTypes = {
+	#### All of these is related to "game/common/government_mechanics"
+
+	### zhuwangS ###
+	spriteType = {
+		name = "GFX_zhuwang_mechanic_bg"
+		texturefile = "gfx/interface/government_mechanics/zhuwang_interactions/zhuwang_mechanic_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_zhuwang_adm"
+		texturefile = "gfx//interface//government_mechanics/zhuwang_interactions/zhuwang_adm.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_zhuwang_dip"
+		texturefile = "gfx//interface//government_mechanics/zhuwang_interactions/zhuwang_dip.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_zhuwang_mil"
+		texturefile = "gfx//interface//government_mechanics/zhuwang_interactions/zhuwang_mil.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+}
+	

@@ -1,0 +1,17 @@
+﻿#2762 - Damot
+owner = DAM
+controller = DAM
+culture = amhara
+religion = coptic
+trade_goods = gold
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+discovered_by = east_african
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Nekemte"
+add_core = DAM
+hre = no

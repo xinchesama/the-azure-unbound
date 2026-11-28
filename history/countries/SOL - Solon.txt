@@ -1,0 +1,18 @@
+﻿government = tribal
+add_government_reform = tusi
+technology_group = chinese
+primary_culture = evenk
+religion = tengri_pagan_reformed
+capital = 4218
+government_rank = 1
+
+1444.11.11 = {
+	monarch = {
+		name = "原住民议会"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}
+

@@ -1,0 +1,558 @@
+namespace = monsoon_events
+
+# Severe monsoon causes damage
+country_event = {#极端雨季
+    id = monsoon_events.1
+    title = monsoon_events.1.t
+    desc = monsoon_events.1.d
+	picture = 19_Monsoon_eventPicture
+	goto = severe_monsoon_province
+	
+    trigger = {
+		any_owned_province = {
+			has_monsoon = severe_monsoon
+			# development = 15
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = failed_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = good_monsoon_modifier
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = company_drought
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = plum_rains
+			}
+		}
+    }
+
+    immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					has_monsoon = severe_monsoon
+				}
+				save_event_target_as = severe_monsoon_province
+			}
+		}
+    }
+	
+	mean_time_to_happen = {
+		months = 180
+	}
+
+    option = { # Relief effort    
+        name = monsoon_events.1.a
+        ai_chance = {
+            factor = 25
+			modifier = {
+				factor = 0
+				NOT = { years_of_income = 0.5 }
+			}
+        }
+		add_years_of_income = -0.1
+    }
+    option = { # What a tragedy
+        name = monsoon_events.1.b
+        ai_chance = {
+            factor = 25
+        }
+		event_target:severe_monsoon_province = {
+			area = {
+				limit = {
+					owned_by = ROOT
+				}
+				add_devastation = 10
+			}
+		}
+    }
+}
+
+# Monsoon fails. Drought.
+country_event = {#雨季未如期而至
+    id = monsoon_events.2
+    title = monsoon_events.2.t
+    desc = monsoon_events.2.d
+	picture = 20_Monsoon_eventPicture
+	goto = monsoon_failure_province
+	
+    trigger = {
+		any_owned_province = {
+			OR = {
+				has_monsoon = severe_monsoon
+				has_monsoon = normal_monsoon
+				has_monsoon = mild_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = failed_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = good_monsoon_modifier
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = company_drought
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = plum_rains
+			}
+		}
+    }
+
+    immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					OR = {
+						has_monsoon = severe_monsoon
+						has_monsoon = normal_monsoon
+						has_monsoon = mild_monsoon
+					}
+				}
+				save_event_target_as = monsoon_failure_province
+			}
+		}
+    }
+	
+	mean_time_to_happen = {
+		months = 180
+	}
+
+    option = {
+        name = monsoon_events.2.a
+		event_target:monsoon_failure_province = {
+			area = {
+				limit = {
+					owned_by = ROOT
+				}
+				add_province_modifier = {
+					name = "failed_monsoon"
+					duration = 1825
+				}
+			}
+		}
+    }
+}
+
+# Monsoon rains bring fertility
+country_event = {#丰收
+    id = monsoon_events.3
+    title = monsoon_events.3.t
+    desc = monsoon_events.3.d
+	picture = 19_Monsoon_eventPicture
+	goto = good_monsoon_province
+   
+    trigger = {
+		any_owned_province = {
+			OR = {
+				has_monsoon = severe_monsoon
+				has_monsoon = normal_monsoon
+				has_monsoon = mild_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = failed_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = good_monsoon_modifier
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = company_drought
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = plum_rains
+			}
+		}
+    }
+
+    immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					OR = {
+						has_monsoon = severe_monsoon
+						has_monsoon = normal_monsoon
+						has_monsoon = mild_monsoon
+					}
+				}
+				save_event_target_as = good_monsoon_province
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 90
+	}
+
+    option = {      
+        name = EXCELLENT
+		event_target:good_monsoon_province = {
+			area = {
+				limit = {
+					owned_by = ROOT
+				}
+				add_province_modifier = {
+					name = "good_monsoon_modifier"
+					duration = 1825
+				}
+			}
+		}
+    }
+}
+
+# Famine caused by Trade Company policy
+country_event = {#饥荒
+    id = monsoon_events.4
+    title = monsoon_events.4.t
+    desc = monsoon_events.4.d
+	picture = 20_Monsoon_eventPicture
+	goto = company_drought_province
+    
+    trigger = {
+		any_owned_province = {
+			is_owned_by_trade_company = yes
+			OR = {
+				has_monsoon = severe_monsoon
+				has_monsoon = normal_monsoon
+				has_monsoon = mild_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = failed_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = good_monsoon_modifier
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = company_drought
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = plum_rains
+			}
+		}
+    }
+
+    immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					is_owned_by_trade_company = yes
+					OR = {
+						has_monsoon = severe_monsoon
+						has_monsoon = normal_monsoon
+						has_monsoon = mild_monsoon
+					}
+				}
+				save_event_target_as = company_drought_province
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 180
+	}
+
+    option = {      
+        name = monsoon_events.4.a
+        ai_chance = {
+            factor = 25
+        }
+		event_target:company_drought_province = {
+			area = {
+				limit = {
+					owned_by = ROOT
+					is_owned_by_trade_company = yes
+				}
+				add_devastation = 20
+				add_province_modifier = {
+					name = company_drought
+					duration = 1825
+				}
+			}
+		}
+    }
+}
+
+# Plum Rains
+country_event = {#梅雨
+    id = monsoon_events.5
+    title = monsoon_events.5.t
+    desc = monsoon_events.5.d
+	picture = 19_Monsoon_eventPicture
+	goto = plum_rains_province
+    
+    trigger = {
+		any_owned_province = {
+			OR = {
+				has_monsoon = severe_monsoon
+				has_monsoon = normal_monsoon
+				has_monsoon = mild_monsoon
+			}
+			OR = {
+				region = south_china_region
+				region = japan_region
+				region = korea_region
+			}
+			OR = {
+				trade_goods = grain
+				trade_goods = wine
+				trade_goods = tea
+				trade_goods = spices
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = failed_monsoon
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = good_monsoon_modifier
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = company_drought
+			}
+		}
+		NOT = {
+			any_owned_province = {
+				has_province_modifier = plum_rains
+			}
+		}
+    }
+
+    immediate = {
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					OR = {
+						has_monsoon = severe_monsoon
+						has_monsoon = normal_monsoon
+						has_monsoon = mild_monsoon
+					}
+					OR = {
+						region = south_china_region
+						region = japan_region
+						region = korea_region
+					}
+					OR = {
+						trade_goods = grain
+						trade_goods = wine
+						trade_goods = tea
+						trade_goods = spices
+					}
+				}
+				save_event_target_as = plum_rains_province
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 180
+	}
+
+    option = {      
+        name = EXCELLENT
+		custom_tooltip = plum_rain_tooltip
+		hidden_effect = {
+			event_target:plum_rains_province = {
+				area = {
+					limit = {
+						owned_by = ROOT
+						OR = {
+							trade_goods = grain
+							trade_goods = wine
+							trade_goods = tea
+							trade_goods = spices
+						}
+					}
+					add_province_modifier = {
+						name = plum_rains
+						duration = 1825
+					}
+				}
+			}
+		}
+    }
+}
+
+
+
+# province_event = {#霍乱
+#     id = disease_and_decay.1
+#     title = "disease_and_decay.1.t"
+#     desc = "disease_and_decay.1.d"
+#     picture = HORDE_ON_HORSEBACK_eventPicture
+#     hidden = yes
+
+#     trigger = {
+#         garrison = 1000
+#         has_siege = yes
+#         development = 20
+#         owner = { NOT = { has_country_flag = recieved_cholera_event } }
+#     }
+
+#     mean_time_to_happen = {
+#         months = 3
+#     }
+
+#    option = {
+#         name = disease_and_decay.1.a
+#         save_event_target_as = disease_and_decay_cholera_province
+#         owner = {save_event_target_as = disease_and_decay_cholera_province_owner}
+#         random_country = {
+#             limit = {
+#                 ROOT = { sieged_by = PREV }
+#             }
+#             save_event_target_as = disease_and_decay_cholera_besieger
+#             country_event = {
+#                 id = disease_and_decay.2
+#                 days = 1
+#             }
+#         }
+#     }
+# }
+
+
+# country_event = {
+#     id = disease_and_decay.2
+#     title = "disease_and_decay.2.t"
+#     desc = "disease_and_decay.2.d"
+#     picture = SIEGE_eventPicture
+#     is_triggered_only = yes
+
+#     trigger = {
+#         NOT = { has_country_flag = had_cholera_event }
+#     }
+
+#     # Choose to spread disease
+#     option = {
+#         name = disease_and_decay.2.a
+#         ai_chance = { factor = 50 }
+#         goto = disease_and_decay_cholera_province
+#         set_country_flag = had_cholera_event
+#         event_target:disease_and_decay_cholera_province_owner = {
+#             country_event = {
+#                 id = disease_and_decay.3
+#                 days = 5
+#             }
+#             hidden_effect = {
+#                 country_event = {
+#                     id = disease_and_decay_FLGCLR.2
+#                     days = 14400
+#                 }
+#             }
+#             set_country_flag = recieved_cholera_event
+#         }
+#         event_target:disease_and_decay_cholera_besieger = {
+#             hidden_effect = {
+#                 country_event = {
+#                     id = disease_and_decay_FLGCLR.1
+#                     days = 10800
+#                 }
+#             }
+#         }
+#     }
+
+#     # Choose not to spread disease
+#     option = {
+#         name = disease_and_decay.2.b
+#         ai_chance = { factor = 50 }
+#         set_country_flag = had_cholera_event
+#         add_prestige = 5
+#         event_target:disease_and_decay_cholera_province_owner = {
+#             hidden_effect = {
+#                 country_event = {
+#                     id = disease_and_decay_FLGCLR.2
+#                     days = 7200
+#                 }
+#             }
+#             set_country_flag = recieved_cholera_event
+#         }
+#         event_target:disease_and_decay_cholera_besieger = {
+#             hidden_effect = {
+#                 country_event = {
+#                     id = disease_and_decay_FLGCLR.1
+#                     days = 5400
+#                 }
+#             }
+#         }
+#     }
+# }
+
+
+# province_event = {#殖民天花
+#     id = disease_and_decay.48
+#     title = "disease_and_decay.48.t"
+#     desc = "disease_and_decay.48.d"
+#     picture = PLAGUE_eventPicture
+
+#     trigger = {
+#         or = {
+#             and = {
+#                 owner = {
+#                     OR = {
+#                         technology_group = north_american
+#                         technology_group = mesoamerican
+#                         technology_group = south_american
+#                         technology_group = andean
+#                         technology_group = aboriginal_tech
+#                     }
+
+#                 }
+#                 any_neighbor_province = { owner = { technology_group = western } }
+#             }
+#             any_neighbor_province = { has_province_flag = disease_and_decay_safe_from_native_smallpox }
+#         }
+#         not = { has_province_flag = disease_and_decay_safe_from_native_smallpox }
+#     }
+
+#     mean_time_to_happen = {
+#         months = 180
+#     }
+
+
+#     # Smallpox spreads
+
+#     option = {
+#         name = disease_and_decay.48.a
+#         ai_chance = { factor = 100 }
+#         add_country_modifier = {
+#             name = disease_and_decay_native_smallpox
+#             duration = 3650
+#         }
+#         set_country_flag = disease_and_decay_safe_from_native_smallpox
+#     }
+
+# }

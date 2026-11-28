@@ -1,0 +1,15 @@
+﻿#4693 - Keriya
+add_core = TUP
+owner = TUP
+controller = TUP
+culture = uyghur
+religion = vajrayana
+trade_goods = wool
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Keriya"
+hre = no

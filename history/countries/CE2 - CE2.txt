@@ -1,0 +1,43 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+capital = 735
+primary_culture = korean_new
+
+1438.1.23 = {
+	# capital = 1829
+	primary_culture = korean_new
+	monarch = {
+		name = "子隆"
+		dynasty = "¿金"
+		death_date = 1468.7.1
+		adm = 1
+		dip = 1
+		mil = 2
+		leader = {
+			name = "金子隆"  
+			type = general
+			fire = 2
+			shock = 2
+			manuever = 2
+			siege = 1
+			personality = hardy_warrior_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = tactical_genius_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}
+# 1368.7.1 = {
+# 	capital = 2113
+# 	primary_culture = liao
+# 	# remove_country_modifier = junfa_regime_of_china
+# }

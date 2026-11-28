@@ -1,0 +1,14 @@
+﻿#4578 - Tzapotzingo
+owner = XAL
+controller = XAL
+culture = tepic
+religion = nahuatl
+trade_goods = wool
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Tzapotzingo"
+add_core = XAL
+hre = no

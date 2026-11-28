@@ -1,0 +1,14 @@
+﻿#5185 - 远江
+owner = TKG
+controller = TKG
+culture = togoku
+religion = shinto
+trade_goods = grain
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Okazaki"
+add_core = TKG
+hre = no

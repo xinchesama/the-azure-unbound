@@ -1,0 +1,11 @@
+﻿#2856 - Highveld
+culture = nguni
+religion = shamanism
+trade_goods = unknown
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no
+latent_trade_goods = {
+	coal
+}

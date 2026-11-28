@@ -1,0 +1,2154 @@
+# [T-0147] 2026-11-05 删除 L4 修正链段（方案书 §1.3）
+# ============================================================================
+# 本文件是 canglongweifu/common/scripted_effects/NE_development.txt 的**副本**（整文件覆盖）。
+# 项目规则（2026-11-02 用户裁定）：**主模组的游戏文件一律不许直接改**。要改就整份复制到这里，
+#   在本文件里改；同名同路径在加载顺序靠后的 submod 里会整文件替换原文件。
+# 源文件 sha256（复制时的原样）：e7a2aa543e12a7053480ec807d95a86acd559fd08995268bc68924cc842eac2e
+# verify_p1a.py 有一条断言：源文件哈希必须仍等于上面这个值，否则说明有人动了原 mod。
+#
+# 相对源文件的改动（ADR-0090 / 0091，2026-11-02 第十七轮）：
+#   1  NE_dev_monthly_progress 重写：出生率恒定（随 SoL ±10%）、死亡率看空腹（饱和），
+#      新增 $C$ / $TOP$ / $SOLT$ / $W$ 四个参数；删除「NE_food_mult 乘增长侧」这条通道
+#   2  外部改发展度不再 pop = F(dev) 重锚，改为按 F 的差额平移人口
+#   3  pop < 0.01 的持续重锚改为「每轨只做一次」的旧档兜底
+#   4  便宜路径的人口地板 0.01 → 0.1（否则 AI 省连续 11 个月不受地板保护）
+#   5  NE_dev_monthly_full 省域顶部新增人口参数读取（NE_pop_birth_rate 等，带同值兜底默认）
+#   6  **移除增长效率 / 衰减效率 / 统治乘数**（2026-11-02 用户裁定）：人口增减只与生产相关，
+#      出生不乘 dev_efficiency_up，死亡与外流不乘 dev_efficiency_down / NE_govern_mult
+#   7  **移除参军与殖民地外流**（2026-11-02 用户裁定）：Δ 只剩「出生 − 死亡」，src_other_* 恒 0
+# ============================================================================
+# ============================================================================
+# NE_development.txt  —  发展系统（自动发展 / 发展承载力 / 最大城市）
+# ----------------------------------------------------------------------------
+# 【自动发展】NE_population_init / auto_dev_effect_startup / calculate_development_cost / auto_dev_effect
+#     人口驱动模型（严格反解）：人口是唯一状态。开局由各轨发展度换算人口（NE_population_init），此后
+#     月度净变化 Δ = 人口 × 出生率 − 人口 × 死亡率 + 附加外流（殖民地 + 参军，均为负）；
+#       出生率 = 0.30%/月 × (1 + 0.10 × SoL 相对目标的偏离，钳 ±10%)
+#       死亡率 = 0.25%/月 × (1 + 3 × 空腹² × 阶层权重)，上限 25%/年
+#     **不乘任何发展效率/统治乘数**（2026-11-02 用户裁定：人口增减只与生产相关）。
+#     Δ 只累加到人口；发展度每月由人口反解：dev = F⁻¹(pop)（F 见 NE_dev_F_*）。
+#     外部改发展度 → 人口按 F 的**差额**平移（不是重锚到 F(dev)）。
+# 【发展承载力】dev_capacity_modifier_effect / calculate_dev_capacity_effect
+#     计算每省发展承载力上限，与当前发展度比较后施加 over_capacity_* 惩罚。
+# 【最大城市】calculate_largest_city 及四个分级 worker
+#     自贸易区 → 超级区域 → 大洲 → 世界逐级评选最大城市并施加 largest_city_* 修正。
+# 作用域：均以「国家」为 ROOT，内部以 every_owned_province 进入省域；
+#         years_* / *_progress / dev_capacity / amuont_* / pop_* / population 等变量存于省域。
+# 命名：沿用 mod 既有变量名（含 amuont / mothly / modifer 等历史拼写），
+#       因被其它文件引用，一律不重命名。
+# 编码：UTF-8（无 BOM），CRLF。
+# ============================================================================
+
+# ============================================================================
+#  公共子效果（内联抽取，供本文件及跨文件调用）
+# ============================================================================
+
+# 教士 / 市民 / 贵族三大阶层的忠诚度与影响力修正（省域作用域调用）。
+# 原为 6 段 owner.has_estate 守卫 + who = PREV 国家级 modifier 读取 + 预乘；
+# 现由国家缓存 NE_dev_read_national 在国级作用域预读预乘（has_estate 守卫同步在国级
+# 评估），省域仅需 ROOT 同名拷贝（方案 M2）。
+NE_dev_estate_progress_modifiers = {
+    set_variable = { which = years_dev_progress_church_loyalty_modifier which = ROOT }
+    set_variable = { which = years_dev_progress_church_influence_modifier which = ROOT }
+    set_variable = { which = years_dev_progress_burghers_loyalty_modifier which = ROOT }
+    set_variable = { which = years_dev_progress_burghers_influence_modifier which = ROOT }
+    set_variable = { which = years_dev_progress_nobles_loyalty_modifier which = ROOT }
+    set_variable = { which = years_dev_progress_nobles_influence_modifier which = ROOT }
+}
+
+# 月度人口-发展脉冲（税收 / 生产 / 人力三类通用，结构完全一致）。
+#   $P$    = tax | production | manpower
+#   $C$    = lower | middle | upper（对应的阶层后缀，读 NE_ec_sol_* / NE_ec_sat_food_*）
+#   $TOP$  = 该阶层顶端粮食目标 0.85 / 1.00 / 1.00
+#   $SOLT$ = 该阶层预期 SoL 5.365 / 7.375 / 9.355（= TIER_TOP 派生）
+#   $W$    = 该阶层饥荒权重 1.0 / 0.5 / 0.2
+#   （原 $MP$「本地人力」参数已随参军项删除，2026-11-02；调用点不要再传，否则 metascript 报 missing args）
+#
+# 【人口驱动模型 · 严格反解】（ADR-0090 / 0091，2026-11-02 第十七轮重写）
+#   出生率 = G × (1 + sens × clamp((SoL_阶层 − SOL_TARGET_阶层)/span, ±1))  G = 0.30%/月
+#            sens / span 由 submod 写 NE_pop_sens / NE_pop_span（G-032：4.0 / 0.1）
+#   空腹   = max(0, TOP − sat_food_阶层)                                    有 EC 信号时才算
+#   死亡率 = D × (1 + K × 空腹² × 权重)     D = 0.25%/月，K = 3，上限 25%/年
+#   Δ     = 人口 × 出生率 − 人口 × 死亡率        ← 没有第三项（2026-11-02 用户裁定）
+#           **不乘发展效率 / 衰减效率 / 统治乘数**，**不含参军与殖民地外流**
+#   人口 ← max(0.1, 人口 + Δ)；发展度由 NE_dev_apply_progress 反解 dev = F⁻¹(人口)。
+#
+#   · G / D 默认 3.0 / 2.5（‰/月），可被生产 submod 经 NE_pop_birth_rate / NE_pop_death_rate 覆盖。
+#   · **G-012 精度约定**：脚本变量只有 3 位小数，0.0025 会存成 0.002、0.0027–0.0033 会全被抹成 0.003。
+#     所以出生率/死亡率一律按 **‰/月** 计算（×1000），乘完人口再 ÷1000 回到人口单位；
+#     面板读 NE_pop_br_* / NE_pop_dr_* 时按 ‰ 显示（3.0‰ = 0.3%/月）。
+#   · 粮食**只走死亡侧**。旧口径把 NE_food_mult 乘在增长率上，0.1–3 的乘数等于把 3 倍粮食差异
+#     放大成 30 倍增长率差异——那是 ±80%/+316% 的成因，2026-11-02 已拆除。
+#   · src_other_*（原参军 + 殖民地外流）恒为 0，变量保留只为面板 tooltip 与旧档兼容。
+#   · dev_efficiency_up / dev_efficiency_down / NE_govern_mult 仍照常计算，
+#     但**只用于面板 tooltip**，不进入人口公式。
+NE_dev_monthly_progress = {
+    # [Q3] 衰减效率 dev_efficiency_down 已提到 NE_dev_monthly_full 省域顶部只算一次（见该效果），此处不再重复。
+
+    # ---- 发展效率（沿用现有增长侧：进度基数归一 + 繁荣度）----
+    set_variable = { which = dev_efficiency_up value = 0 }
+    change_variable = { which = dev_efficiency_up which = years_$P$_progress }#发展效率基数(≈100+各类加成)
+    divide_variable = { which = dev_efficiency_up value = 100 }
+    # [REMOVED] 繁荣度不再参与人口增长（按用户要求移除）
+    if = {
+        limit = {
+            not = {
+                check_variable = {
+                    which = dev_efficiency_up
+                    value = 0
+                }
+            }
+        }
+        set_variable = { which = dev_efficiency_up value = 0 }#发展效率不为负
+    }
+
+    # ---- NE: 本轨发展效率修正（NE_<P>_dev_efficiency，百分比）----
+    # 由 NE_dev_read_runtime 预先读入 NE_$P$_dev_eff；未读取时跳过。
+    # [FIX] has_variable 非合法触发器，变量由 read_runtime/迁移保证存在（[M5] 恒真包装已拆除）
+    set_variable = { which = dev_efficiency_mult value = 1 }
+    change_variable = { which = dev_efficiency_mult which = NE_$P$_dev_eff }
+    if = {
+        limit = { not = { check_variable = { which = dev_efficiency_mult value = 0 } } }
+        set_variable = { which = dev_efficiency_mult value = 0 }
+    }
+    multiply_variable = { which = dev_efficiency_up which = dev_efficiency_mult }
+    # [A8] tooltip 因子：本轨发展效率（= 进度基数/100 × NE 效率修正）
+    set_variable = { which = dbg_eff_up_$P$ which = dev_efficiency_up }
+
+    # ---- 出生侧（ADR-0091 / G-032）：恒定出生率 × (1 + sens × clamp((SoL − SOL_TARGET)/span, ±1)) ----
+    # 出生率不随粮食走。近代早期粗出生率常年 35–40‰（自然生育率），人口波动主要来自死亡；
+    # 把粮食乘在出生侧会让余粮变成 +27%/年——旧口径 ±316% 的上沿就是这条通道。
+    # 非 EC 域（无 NE_ec_in_dom 标记）按中性 SoL = 目标值处理，不因缺信号而打折。
+    # G-032：`which =` 取的是**变量名**。旧写法把 $SOLT$ 字面量直接塞进 subtract_variable 的
+    # 第二个 which，减法静默空转，SoL 项恒为 0 ⇒ 出生率面积在 3.300（1448 档 75.3% 省）。
+    # 先把目标 SoL 落到 NE_pop_solt，再按变量名相减。
+    set_variable = { which = NE_pop_solt value = $SOLT$ }
+    set_variable = { which = NE_pop_birth which = NE_pop_solt }
+    if = {
+        limit = { check_variable = { which = NE_ec_in_dom value = 0.5 } }
+        set_variable = { which = NE_pop_birth which = NE_ec_sol_$C$ }
+    }
+    subtract_variable = { which = NE_pop_birth which = NE_pop_solt }
+    # 钳制必须作用在归一量 Δ/span 上（先乘 sens 会把阈值从 1 变成 sens），所以这里先除后乘。
+    # A12「先乘后除」的溢出前提不适用：|Δ/span| ≤ ~5，3 位定点不丢有效位。
+    divide_variable = { which = NE_pop_birth which = NE_pop_span }
+    if = {
+        limit = { check_variable = { which = NE_pop_birth value = 1 } }
+        set_variable = { which = NE_pop_birth value = 1 }
+    }
+    else_if = {
+        limit = { not = { check_variable = { which = NE_pop_birth value = -1 } } }
+        set_variable = { which = NE_pop_birth value = -1 }
+    }
+    multiply_variable = { which = NE_pop_birth which = NE_pop_sens }
+    change_variable = { which = NE_pop_birth value = 1 }
+    multiply_variable = { which = NE_pop_birth which = NE_pop_g }#× 基线出生率（NE_pop_g 是 ‰/月，3.0）
+    # 2026-11-02：把出生率/死亡率/空腹存成独立变量，供面板 tooltip 逐项显示（不隐藏中间数据）。
+    # G-012：出生率单位是 ‰/月（3.0 = 0.3%/月），面板显示时再换算。
+    set_variable = { which = NE_pop_br_$P$ which = NE_pop_birth }
+
+    set_variable = { which = years_$P$_progress_up which = NE_pop_birth }
+    multiply_variable = { which = years_$P$_progress_up which = pop_$P$ }#× 对应人口
+    # G-012：出生率是 ‰/月，乘积先算大数再 ÷1000，避免在 0.001 的定点上丢有效位
+    divide_variable = { which = years_$P$_progress_up value = 1000 }
+    # 2026-11-02 用户裁定：**移除增长效率**。人口增减只与生产相关，不再乘 dev_efficiency_up。
+    # 旧口径乘它，等于让「治理/繁荣度」把 3 倍差异放大成 3 倍的出生率差异，省际人口变化被治理项主导。
+    # ADR-0091：NE_food_mult 不再进入人口。粮食的作用路径只剩一条——空腹 → 死亡。
+    # [A7] 面板显示用：本轨「自然增长」分量
+    set_variable = { which = src_growth_$P$ which = years_$P$_progress_up }
+
+    # ---- 死亡侧（ADR-0091）：基线 × (1 + K × 空腹² × 阶层权重)，上限 25%/年 ----
+    # 权重乘在「饥荒加项」上而不是全部死亡上：否则 TOP=0.85 的下层在全面饥荒里
+    # 反而死得比上层少（空腹 0.85 < 1.00），方向就反了。
+    # 非 EC 域没有 sat_food 信号 → 空腹 = 0 → 只吃基线死亡，不会因缺信号被误判成饥荒。
+    set_variable = { which = NE_pop_hunger value = 0 }
+    if = {
+        limit = { check_variable = { which = NE_ec_in_dom value = 0.5 } }
+        set_variable = { which = NE_pop_hunger value = $TOP$ }
+        subtract_variable = { which = NE_pop_hunger which = NE_ec_sat_food_$C$ }
+        if = {
+            limit = { not = { check_variable = { which = NE_pop_hunger value = 0 } } }
+            set_variable = { which = NE_pop_hunger value = 0 }
+        }
+    }
+    set_variable = { which = NE_pop_hsq which = NE_pop_hunger }
+    multiply_variable = { which = NE_pop_hsq which = NE_pop_hunger }#空腹²
+    multiply_variable = { which = NE_pop_hsq which = NE_pop_k }#× K
+    multiply_variable = { which = NE_pop_hsq value = $W$ }#× 阶层权重
+    change_variable = { which = NE_pop_hsq value = 1 }
+    multiply_variable = { which = NE_pop_hsq which = NE_pop_d }#× 基线死亡率（NE_pop_d 是 ‰/月，2.5）
+    if = {
+        limit = { check_variable = { which = NE_pop_hsq value = 20.833 } }
+        set_variable = { which = NE_pop_hsq value = 20.833 }#25%/年上限（‰/月）
+    }
+    set_variable = { which = NE_pop_dr_$P$ which = NE_pop_hsq }#存一份给面板（‰/月，G-012）
+    set_variable = { which = NE_pop_hg_$P$ which = NE_pop_hunger }#存一份给面板
+
+    set_variable = { which = src_death_$P$ which = NE_pop_hsq }
+    multiply_variable = { which = src_death_$P$ which = pop_$P$ }#× 对应人口
+    # G-012：死亡率是 ‰/月，乘积先算大数再 ÷1000
+    divide_variable = { which = src_death_$P$ value = 1000 }
+    # 2026-11-02 用户裁定：**移除衰减效率与统治乘数**。死亡只由空腹决定。
+    # 旧口径乘 dev_efficiency_down（实测高达 6.1×），零饥饿的省也会 −13%/年——历史上那些
+    # −80% 的尾巴主要是它，不是饥荒。上限 25%/年现在作用在最终死亡率上，位置才对。
+    multiply_variable = { which = src_death_$P$ value = -1 }#死亡为负向
+
+    # 2026-11-02 用户裁定：**移除参军与殖民地外流**。人口增减只与生产相关。
+    # 参军的根子是「人口结构」和「军队人力」共用 pop_manpower 一个变量——EU4 的人力本就是
+    # 独立资源，再从人口里抽一遍是双重计数；旧口径出生 12%/年时被掩盖，改成 3.66%/年之后
+    # 它把整条人力轨抽干（实测上层中位 −85.2%）。
+    # 变量 src_other_$P$ 保留并置 0：面板 tooltip 还读它，置 0 比删变量安全（旧档也有这个键）。
+    set_variable = { which = src_other_$P$ value = 0 }
+    # [A8] tooltip 因子：衰减效率 / 统治乘数（三轨共用同一对值，仍按轨保存便于 tooltip 直接读）
+    set_variable = { which = dbg_eff_down_$P$ which = dev_efficiency_down }
+    set_variable = { which = dbg_gov_$P$ which = NE_govern_mult }
+
+    set_variable = { which = years_$P$_progress_down which = src_death_$P$ }
+    change_variable = { which = years_$P$_progress_down which = src_other_$P$ }
+
+    # ---- 净变化 Δ = 增长 + 衰减 ----
+    set_variable = { which = mothly_$P$_progress_show value = 0 }
+    change_variable = { which = mothly_$P$_progress_show which = years_$P$_progress_down }
+    change_variable = { which = mothly_$P$_progress_show which = years_$P$_progress_up }
+
+    # ---- 只累加到人口：人口是唯一状态，发展度随后由人口反解 ----
+    change_variable = { which = pop_$P$ which = mothly_$P$_progress_show }
+
+    # ---- NE: 月度提升（NE_<P>_dev_gain，平值）→ 直接加人口 ----
+    # 原为只加进度不加人口（会破坏「发展度 = 人口反函数」），现改为加人口。
+    # [FIX] has_variable 非合法触发器，变量由 read_runtime/迁移保证存在（[M5] 恒真包装已拆除）
+    change_variable = { which = pop_$P$ which = NE_$P$_dev_gain }
+    change_variable = { which = mothly_$P$_progress_show which = NE_$P$_dev_gain }
+    # G-016：本年变化 = 月度净变化逐月累加（年度脉冲在 NE_ec_accumulate 里清零）
+    # G-023：目标是**阶层**变量（$C$=lower/middle/upper），不是 $P$=tax/production/manpower
+    change_variable = { which = NE_ec_dpop_$C$ which = mothly_$P$_progress_show }
+    change_variable = { which = NE_ec_dpop_total which = mothly_$P$_progress_show }
+    # [A7] 面板显示用：本轨「修正加成」分量（NE_<P>_dev_gain 平值）
+    set_variable = { which = src_bonus_$P$ which = NE_$P$_dev_gain }
+
+    # ---- 人口地板（ADR-0091）：0.1 千/轨 ----
+    # 经济系统可以让一个省只剩三百人，但不会让它消失；灭亡是地图与战争的事。
+    # 用「减完再看符号」而不是直接和常量比，是为了让地板值可被生产 submod 覆盖（NE_pop_fmin）。
+    set_variable = { which = NE_pop_chk which = pop_$P$ }
+    subtract_variable = { which = NE_pop_chk which = NE_pop_fmin }
+    if = {
+        limit = { not = { check_variable = { which = NE_pop_chk value = 0 } } }
+        set_variable = { which = pop_$P$ which = NE_pop_fmin }
+    }
+}
+
+# ============================================================================
+#  人口↔发展度换算函数 F（依据《发展人口表》）
+#    n = dev_now（当前该轨基础发展度）
+#    F_tax(n)        = n² + 3n
+#    F_production(n) = n(n+1)/2
+#    F_manpower(n)   = n²/4
+#  结果写入 dev_F，供反解与重锚使用。
+# ============================================================================
+NE_dev_F_tax = {
+    set_variable = { which = dev_F which = dev_now }
+    multiply_variable = { which = dev_F which = dev_now }
+    change_variable = { which = dev_F which = dev_now }
+    change_variable = { which = dev_F which = dev_now }
+    change_variable = { which = dev_F which = dev_now }
+}
+NE_dev_F_production = {
+    set_variable = { which = dev_F which = dev_now }
+    change_variable = { which = dev_F value = 1 }
+    multiply_variable = { which = dev_F which = dev_now }
+    divide_variable = { which = dev_F value = 2 }
+}
+NE_dev_F_manpower = {
+    set_variable = { which = dev_F which = dev_now }
+    multiply_variable = { which = dev_F which = dev_now }
+    divide_variable = { which = dev_F value = 4 }
+}
+# 依「人口 → 发展度」反解本省对应发展度（税收 / 生产 / 人力三段通用）。
+#   $P$ = tax | production | manpower   人口与进度变量前缀
+#   成本变量前缀：adm / production / manpower（税收段用 adm）——已随进度系统删除
+#   $T$ = adm | dip | mil               on_development_effect 类型
+#   每级人口增量 = M×n + K（表「每级需提升」列，取 D=n+1）——已随进度系统删除
+#   $F$ = 该轨的 F 函数效果名（NE_dev_F_tax / NE_dev_F_production / NE_dev_F_manpower）
+# 机制：人口是唯一状态；progress = 人口 − F(发展度)；progress ≥ 增量 → +1，< 0 → −1（下限 2）。
+#       外部（事件/决议/手动按钮）改动发展度时，下次 tick 把人口**按 F 的差额平移**（ADR-0091），
+#       而不是重锚到 F(新发展度)——重锚会让玩家点一下发展度就把人口回路打回原点。
+NE_dev_apply_progress = {
+    # ---- 0. 外部发展度改动检测：与上次 tick 记录比对 ----
+    # [FIX] has_variable 非合法触发器，变量由 read_runtime/迁移保证存在（[M5] 恒真包装已拆除）
+    set_variable = { which = NE_sync_diff value = 0 }
+    change_variable = { which = NE_sync_diff which = amuont_base_$P$ }
+    subtract_variable = { which = NE_sync_diff which = last_base_$P$ }
+    if = {
+        limit = {
+            OR = {
+                check_variable = { which = NE_sync_diff value = 0.5 }
+                not = { check_variable = { which = NE_sync_diff value = -0.5 } }
+            }
+        }
+        # 外部加/减了发展度 → 人口**按 F 的差额平移**（ADR-0091）
+        # 旧写法 `pop = F(dev)` 是重锚：玩家点一下发展度就把人口打回基线，整条人口回路归零。
+        # 差额平移方向正确——投资吸引人口，战乱摧毁发展度则人口外流——且不重置存量。
+        set_variable = { which = dev_now which = amuont_base_$P$ }
+        $F$ = yes
+        set_variable = { which = NE_pop_fnew which = dev_F }#F(新dev)
+        set_variable = { which = dev_now which = last_base_$P$ }
+        $F$ = yes
+        set_variable = { which = NE_pop_fold which = dev_F }#F(旧dev)
+        change_variable = { which = pop_$P$ which = NE_pop_fnew }
+        subtract_variable = { which = pop_$P$ which = NE_pop_fold }
+    }
+
+    # ---- 1. 反解：dev = F⁻¹(人口)，同月内完全跟随（上限 100 级仅作死循环保护）----
+    set_variable = { which = NE_sync_loop value = 0 }
+    while = {
+        limit = { not = { check_variable = { which = NE_sync_loop value = 100 } } }
+        change_variable = { which = NE_sync_loop value = 1 }
+        export_to_variable = { which = dev_now value = base_$P$ }#当前实际发展度
+        # [c] 直接用「人口 ≥ F(发展度+1)」判定升级（原成本表已随进度系统删除）
+        $F$ = yes#dev_F = F(n)，n 已由循环顶部 export 到 dev_now
+        # [A8] value = 只接受数字；传变量名会被当成 0 → NE_dev_F_n 恒为 0，
+        #      导致下面 else_if 的 NOT(pop ≥ NE_dev_F_n) 恒假、降级分支永不执行
+        #      （存档实测 2935 省 NE_dev_F_n 全为 0，发展度只涨不跌）。改用 which = 复制变量。
+        set_variable = { which = NE_dev_F_n which = dev_F }#F(n)
+        # [A8] tooltip 因子：本轨「当前发展度对应的人口阈值」F(n)
+        set_variable = { which = dbg_F_$P$ which = dev_F }
+        change_variable = { which = dev_now value = 1 }#临时 n+1 供 F 函数读取（[R1修复] add_variable 不是合法效果，error.log 12 条 Unknown effect type 的来源）
+        $F$ = yes#dev_F 现为 F(n+1)
+        # dev_now 下一轮顶部会重新 export，无需恢复
+        if = {
+            # 人口 ≥ F(n+1) → 升级
+            limit = { check_variable = { which = pop_$P$ which = dev_F } }
+            add_base_$P$ = 1
+            on_development_effect = { type = $T$ }
+        }
+        else_if = {
+            # 人口 < F(n) → 降级（保留原下探守卫 base_$P$ = 2，行为不变）
+            limit = {
+                not = { check_variable = { which = pop_$P$ which = NE_dev_F_n } }
+                base_$P$ = 2
+            }
+            add_base_$P$ = -1
+        }
+        else = {
+            set_variable = { which = NE_sync_loop value = 100 }#无变化，退出
+        }
+    }
+
+    # ---- 2. 记录本次结束后的发展度，供下次外部改动检测 ----
+    export_to_variable = { which = last_base_$P$ value = base_$P$ }
+}
+
+# 开局人口初始化：由各轨发展度换算当前人口（1 单位 = 1k）。
+#   税收人口 = n² + 3n        （n = 税收发展度 base_tax）
+#   生产人口 = n(n+1)/2       （n = 生产发展度 base_production）
+#   人力人口 = n²/4           （n = 人力发展度 base_manpower）
+#   总人口   = 三者之和
+# 依据：发展人口表——税收/生产/人力三列分别为 n²+3n、n(n+1)/2、n²/4。
+# 仅在首次调用（无 has_population_init 省旗）时执行一次。
+NE_population_init = {
+    # 原生 MT 引擎激活时彻底停用 F(dev) 平方换算，直接由 Rust 写入 1444 独立 6 阶级人口；无 DLL 时安全回退。
+    if = {
+        limit = { NOT = { 1 = { check_variable = { which = TAU_native_active value = 1 } } } }
+        # 读取各轨发展度
+        export_to_variable = { which = pop_n_tax value = base_tax }
+        export_to_variable = { which = pop_n_production value = base_production }
+        export_to_variable = { which = pop_n_manpower value = base_manpower }
+
+        # 税收人口 = n² + 3n
+        set_variable = { which = pop_tax value = 0 }
+        change_variable = { which = pop_tax which = pop_n_tax }#n
+        set_variable = { which = pop_tmp which = pop_n_tax }
+        multiply_variable = { which = pop_tmp which = pop_n_tax }#n²
+        change_variable = { which = pop_tax which = pop_tmp }#n + n²
+        change_variable = { which = pop_tax which = pop_n_tax }#n² + 2n
+        change_variable = { which = pop_tax which = pop_n_tax }#n² + 3n
+
+        # 生产人口 = n(n+1)/2
+        set_variable = { which = pop_production value = 0 }
+        change_variable = { which = pop_production which = pop_n_production }
+        change_variable = { which = pop_production value = 1 }#n+1
+        multiply_variable = { which = pop_production which = pop_n_production }#n(n+1)
+        divide_variable = { which = pop_production value = 2 }
+
+        # 人力人口 = n²/4
+        set_variable = { which = pop_manpower value = 0 }
+        change_variable = { which = pop_manpower which = pop_n_manpower }
+        multiply_variable = { which = pop_manpower which = pop_n_manpower }#n²
+        divide_variable = { which = pop_manpower value = 4 }
+
+        # 总人口
+        set_variable = { which = population value = 0 }
+        change_variable = { which = population which = pop_tax }
+        change_variable = { which = population which = pop_production }
+        change_variable = { which = population which = pop_manpower }
+
+        # 2026-11-02 面板重置：出生率/死亡率/空腹的默认值（G-012：率值单位是 ‰/月）。
+        set_variable = { which = NE_pop_br_tax value = 3.0 }
+        set_variable = { which = NE_pop_br_production value = 3.0 }
+        set_variable = { which = NE_pop_br_manpower value = 3.0 }
+        set_variable = { which = NE_pop_dr_tax value = 2.5 }
+        set_variable = { which = NE_pop_dr_production value = 2.5 }
+        set_variable = { which = NE_pop_dr_manpower value = 2.5 }
+        set_variable = { which = NE_pop_hg_tax value = 0 }
+        set_variable = { which = NE_pop_hg_production value = 0 }
+        set_variable = { which = NE_pop_hg_manpower value = 0 }
+    }
+}
+
+# 人口显示值汇总（供省份窗口 [This.xxx.GetValue] 显示）。
+#   · 总人口 = 税收人口 + 生产人口 + 人力人口
+#   · 各 *_show 取整到 1 位小数
+#   · population_growth_show 缺省为 0，由 auto_dev_effect 在月度脉冲后覆盖为真实净变化
+NE_population_display = {
+    set_variable = { which = population value = 0 }
+    change_variable = { which = population which = pop_tax }
+    change_variable = { which = population which = pop_production }
+    change_variable = { which = population which = pop_manpower }
+
+    set_variable = { which = population_show which = population }
+    one_decimal = { var = population_show }
+    set_variable = { which = pop_tax_show which = pop_tax }
+    one_decimal = { var = pop_tax_show }
+    set_variable = { which = pop_production_show which = pop_production }
+    one_decimal = { var = pop_production_show }
+    set_variable = { which = pop_manpower_show which = pop_manpower }
+    one_decimal = { var = pop_manpower_show }
+
+    # 三层发展度占比（供省份界面 ♥ 显示；ADR-0008）
+    # 分母 = 三层发展度之和（税收 n + 生产 n + 人力 n），三行加起来正好 100%。
+    # check_variable 是「≥」不是「==」：value = 1 表示"分母至少 1"，用来避免除零。
+    set_variable = { which = dev_total_share which = pop_n_tax }
+    change_variable = { which = dev_total_share which = pop_n_production }
+    change_variable = { which = dev_total_share which = pop_n_manpower }
+    if = {
+        limit = { check_variable = { which = dev_total_share value = 1 } }
+        set_variable = { which = dev_share_tax which = pop_n_tax }
+        divide_variable = { which = dev_share_tax which = dev_total_share }
+        multiply_variable = { which = dev_share_tax value = 100 }
+        one_decimal = { var = dev_share_tax }
+        set_variable = { which = dev_share_production which = pop_n_production }
+        divide_variable = { which = dev_share_production which = dev_total_share }
+        multiply_variable = { which = dev_share_production value = 100 }
+        one_decimal = { var = dev_share_production }
+        set_variable = { which = dev_share_manpower which = pop_n_manpower }
+        divide_variable = { which = dev_share_manpower which = dev_total_share }
+        multiply_variable = { which = dev_share_manpower value = 100 }
+        one_decimal = { var = dev_share_manpower }
+    }
+
+    # [FIX] has_variable is not a valid trigger; set_variable overwrites anyway
+    set_variable = { which = population_growth_show value = 0 }
+}
+
+# ============================================================================
+#  自动发展（Auto-Development）
+# ============================================================================
+
+auto_dev_effect_startup = {
+    every_owned_province = {
+
+        if = {
+            limit = {
+                not = {
+                    has_province_flag = has_check_province_flag
+                }
+            }
+            set_province_flag = has_check_province_flag
+        }
+
+        limit = {
+            is_city = yes
+        }
+
+        # 开局人口初始化（仅首次）并生成显示值，使省份窗口开局即可展示人口
+        if = {
+            limit = { not = { has_province_flag = has_population_init } }
+            NE_population_init = yes
+            set_province_flag = has_population_init
+        }
+        NE_population_display = yes
+
+        set_variable = { which = base_development_cost_auto_dev value = 0 }
+        set_variable = { which = local_development_cost_auto_dev value = 0 }
+        set_variable = { which = development_cost_auto_dev value = 0 }
+        set_variable = { which = all_power_cost_auto_dev value = 0 }
+        set_variable = { which = development_cost_in_primary_culture_auto_dev value = 0 }
+        set_variable = { which = total_development_auto_dev value = 0 }
+        set_variable = { which = local_development_cost_modifier_auto_dev value = 0 }
+        set_variable = { which = development_cost_modifier_auto_dev value = 0 }
+        set_variable = { which = shown_development_cost value = 0 }
+
+        set_variable = { which = years_tax_progress value = 0 }
+        set_variable = { which = years_production_progress value = 0 }
+        set_variable = { which = years_manpower_progress value = 0 }
+        set_variable = { which = years_tax_progress_building value = 0 }
+        set_variable = { which = years_dev_progress_proximity value = 0 }
+        set_variable = { which = years_dev_progress_tolerance_to_this value = 0 }
+        set_variable = { which = years_production_progress_building value = 0 }
+        set_variable = { which = years_production_progress_province_trade_power value = 0 }
+        set_variable = { which = years_manpower_progress_building value = 0 }
+        set_variable = { which = years_dev_progress_global_tax_modifier value = 0 }
+        set_variable = { which = years_dev_progress_production_efficiency value = 0 }
+        set_variable = { which = years_dev_progress_trade_efficiency value = 0 }
+        set_variable = { which = years_dev_progress_global_manpower_modifier value = 0 }
+        set_variable = { which = years_dev_progress_manpower_recovery_speed value = 0 }
+        set_variable = { which = years_dev_progress_local_manpower value = 0 }
+        set_variable = { which = years_dev_progress_local_manpower_modifier value = 0 }
+        set_variable = { which = years_dev_progress_church_loyalty_modifier value = 0 }
+        set_variable = { which = years_dev_progress_burghers_loyalty_modifier value = 0 }
+        set_variable = { which = years_dev_progress_nobles_loyalty_modifier value = 0 }
+        set_variable = { which = years_dev_progress_church_influence_modifier value = 0 }
+        set_variable = { which = years_dev_progress_burghers_influence_modifier value = 0 }
+        set_variable = { which = years_dev_progress_nobles_influence_modifier value = 0 }
+        set_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 }
+        set_variable = { which = years_dev_progress_war_exhaustion value = 0 }
+        set_variable = { which = years_dev_progress_global_colonial_growth value = 0 }
+    }
+    auto_dev_effect = yes
+}
+
+calculate_development_cost = {
+    every_owned_province = {
+        limit = {
+            is_city = yes
+        }
+        # [FIX] 旗标只给城市：非城市省不显示面板/工具提示，避免变量缺失刷 GetValue 报错
+        if = {
+            limit = {
+                not = {
+                    has_province_flag = has_check_province_flag
+                }
+            }
+            set_province_flag = has_check_province_flag
+        }
+        set_variable = {		#Sets variable for base development cost
+            which = base_development_cost_auto_dev
+            value = 50
+        }
+        export_to_variable = {		#Gets the development cost modifier
+            which = local_development_cost_auto_dev#本地发展成本
+            value = modifier:local_development_cost
+        }
+        export_to_variable = {		#Gets the development cost modifier
+            which = development_cost_auto_dev#发展成本
+            value = modifier:development_cost
+            who = PREV
+        }
+        export_to_variable = {		#Gets the development cost modifier
+            which = all_power_cost_auto_dev#所有点数花费
+            value = modifier:all_power_cost
+            who = PREV
+        }
+        change_variable = {			#Adds 1 to the modifier
+            which = local_development_cost_auto_dev
+            which = development_cost_auto_dev
+        }
+        change_variable = {			#Adds 1 to the modifier
+            which = local_development_cost_auto_dev
+            which = all_power_cost_auto_dev
+        }
+        change_variable = {			#Adds 1 to the modifier
+            which = local_development_cost_auto_dev
+            value = 1
+        }
+        if = {
+            limit = {
+                has_owner_culture = yes
+            }
+            export_to_variable = {
+                which = development_cost_in_primary_culture_auto_dev#主流文化发展成本
+                value = modifier:development_cost_in_primary_culture
+                who = PREV
+            }
+            change_variable = {			#Adds 1 to the modifier
+                which = local_development_cost_auto_dev
+                which = development_cost_in_primary_culture_auto_dev
+            }
+        }
+        if = {
+            limit = {
+                is_capital = yes
+                owner = {   #This needs to scope to the owner of the province not the nation in charge
+                    total_development = 1000
+                }
+            }
+            change_variable = {			#Adds 1 to the modifier
+                which = local_development_cost_auto_dev#首都本地发展成本
+                value = -0.5
+            }
+        }
+        else_if = {
+            limit = {
+                is_capital = yes
+            }
+            export_to_variable = {		#Gets the 'development cost modifier' modifier
+                which = total_development_auto_dev
+                value = total_development
+                who = owner		#This needs to scope to the owner of the province not the nation in charge
+            }
+            divide_variable = {		#Applies the 'development cost modifier' modifier
+                which = total_development_auto_dev
+                value = -2000
+            }
+            change_variable = {			#Adds 1 to the modifier
+                which = local_development_cost_auto_dev#首都本地发展成本
+                which = total_development_auto_dev
+            }
+        }
+        export_to_variable = {		#Gets the 'development cost modifier' modifier
+            which = local_development_cost_modifier_auto_dev#本地发展成本修正
+            value = modifier:local_development_cost_modifier
+        }
+        export_to_variable = {		#Gets the 'development cost modifier' modifier
+            which = development_cost_modifier_auto_dev#发展成本修正
+            value = modifier:development_cost_modifier
+            who = PREV
+        }
+
+        change_variable = {			#Adds 1 to the modifier
+            which = local_development_cost_modifier_auto_dev
+            which = development_cost_modifier_auto_dev
+        }
+        change_variable = {			#Adds 1 to the modifier
+            which = local_development_cost_modifier_auto_dev
+            value = 1
+        }
+
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = local_development_cost_auto_dev
+                        value = 0.05
+                    }
+                }
+            }
+            set_variable = { which = local_development_cost_auto_dev value = 0.05 }#自然衰减率
+        }
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = local_development_cost_modifier_auto_dev
+                        value = 0.01
+                    }
+                }
+            }
+            set_variable = { which = local_development_cost_modifier_auto_dev value = 0.01 }#自然衰减率
+        }
+        set_variable = {
+            which = progress_down_modifer
+            value = 1
+        }
+        multiply_variable = {		#Applies the development cost modifier
+            which = progress_down_modifer
+            which = local_development_cost_auto_dev#发展成本
+        }
+        multiply_variable = {		#Applies the 'development cost modifier' modifier
+            which = progress_down_modifer
+            which = local_development_cost_modifier_auto_dev#发展成本修正
+        }
+        # [FIX] 保存原始乘数（≈1.0）；progress_down_modifer 之后只作百分比显示
+        set_variable = { which = dev_cost_raw_mult which = progress_down_modifer }
+        multiply_variable = {		#Applies the development cost modifier
+            which = local_development_cost_auto_dev#发展成本
+            value = 100
+        }
+        multiply_variable = {		#Applies the 'development cost modifier' modifier
+            which = local_development_cost_modifier_auto_dev#发展成本修正
+            value = 100
+        }
+    }
+}
+
+# ============================================================================
+#  月度脉冲总控（ROOT = 国家）
+# ----------------------------------------------------------------------------
+# 由 common/on_actions/NE_dev_on_actions.txt 的 on_monthly_pulse 每国每月触发一次。
+# 性能改造（2026-10-21）：
+#   · 人类国家（ai = no，含联机多真人国家）：每月整跑 NE_dev_monthly_full。
+#   · AI 国家：首次进脉冲时用 random_list 抽一个 1..12 的偏移 NE_dev_month_off
+#     （置 has_country_flag NE_dev_bucket_set，新建/释放国家懒补抽），每 12 个月整跑一次；
+#     其余 11 个月只跑 NE_dev_monthly_cheap——把上次整跑算出的「月度净变化」
+#     mothly_$P$_progress_show 累加回人口，每省约 6 条语句。
+#   收益：AI 侧月度负载（全球约 701 国、2935 个城市省 × 295 条语句/月）降到约 1/12，
+#     且各国偏移随机，年度结算不会压在同一个月。
+#   代价：AI 省的发展度与人口年内短暂脱钩（人口先漂移，年度整跑时反解追平）。
+# ============================================================================
+auto_dev_effect = {
+    # 原生 MT 引擎激活时彻底停用 F(dev)/F⁻¹(pop) 自动发展反解（改由 Rust 职位容量相对锚定同步）。
+    if = {
+        limit = { NOT = { 1 = { check_variable = { which = TAU_native_active value = 1 } } } }
+        # 2026-10-22 R1 诊断：本效果实际被调用次数（累计，只增不清，国级）。
+        # 设计值 ≈ 701 国 × 12 月 = 8412 次/游戏年。偏离说明月度脉冲分发异常。
+        change_variable = { which = NE_dev_calls_auto value = 1 }
+        if = {
+            limit = { ai = yes  NOT = { has_country_modifier = NE_panel_open } }
+            # ---- 一次性抽偏移（等权 random_list，机制同 vanilla
+            #      church_aspects/02_anglican_aspects.txt:287 的重复权重键写法）----
+            if = {
+                limit = { not = { has_country_flag = NE_dev_bucket_set } }
+                random_list = {
+                    1 = { set_variable = { which = NE_dev_month_off value = 1 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 2 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 3 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 4 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 5 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 6 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 7 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 8 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 9 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 10 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 11 } }
+                    1 = { set_variable = { which = NE_dev_month_off value = 12 } }
+                }
+                set_country_flag = NE_dev_bucket_set
+                set_variable = { which = NE_dev_tick value = 1 }
+            }
+            else = {
+                change_variable = { which = NE_dev_tick value = 1 }
+            }
+            # ---- 计到偏移月才整跑（执行后 tick −12，保持 12 个月周期）----
+            if = {
+                limit = { check_variable = { which = NE_dev_tick which = NE_dev_month_off } }
+                subtract_variable = { which = NE_dev_tick value = 12 }
+                change_variable = { which = NE_dev_full_cnt value = 1 }
+                NE_dev_monthly_full = yes
+            }
+            else = {
+                NE_dev_monthly_cheap = yes
+            }
+        }
+        else = {
+            NE_dev_monthly_full = yes
+        }
+    }
+}
+
+# ============================================================================
+#  AI 非整跑月的便宜路径：只把上次整跑缓存的「月度净变化」累加回人口
+# ----------------------------------------------------------------------------
+#  不读任何 modifier、不反解发展度。发展度反解交给 NE_dev_monthly_full 年度消化。
+#  兜底：若抽签失败致 NE_dev_month_off = 0，则 check_variable 恒真，
+#  自动退化为原月度行为（AI 也每月整跑），不会把 AI 省份冻住。
+#  v8：补上显示值刷新（原来没有，见下方注释）。
+# ============================================================================
+NE_dev_monthly_cheap = {
+    # 2026-10-22 R1 诊断：便宜路径调用计数。设计值 ≈ 8412 − 整跑数 ≈ 7700 次/游戏年。
+    change_variable = { which = NE_dev_calls_cheap value = 1 }
+    every_owned_province = {
+        limit = { is_city = yes }
+        change_variable = { which = pop_tax which = mothly_tax_progress_show }
+        change_variable = { which = pop_production which = mothly_production_progress_show }
+        change_variable = { which = pop_manpower which = mothly_manpower_progress_show }
+        # 人口不为负（pop<0.01 的省交给年度整跑重锚回 F(dev)）
+        # 人口地板（ADR-0091）：便宜路径也要夹，否则 AI 省会连续 11 个月跌破 0.1 才被年度整跑纠正。
+        if = { limit = { not = { check_variable = { which = pop_tax value = 0.1 } } } set_variable = { which = pop_tax value = 0.1 } }
+        if = { limit = { not = { check_variable = { which = pop_production value = 0.1 } } } set_variable = { which = pop_production value = 0.1 } }
+        if = { limit = { not = { check_variable = { which = pop_manpower value = 0.1 } } } set_variable = { which = pop_manpower value = 0.1 } }
+
+        # ---- G-016（2026-11-09 用户实测「年人口变化全为 0」）------------------
+        # 「本年变化」改由月度回路累加（整跑月与便宜月都累），年度脉冲只负责清零。
+        # 原口径 `dpop = pop − prev_pop` 只在年度脉冲算一次，且脉冲紧接着就 prev ← pop，
+        # 第二年之前永远是 0；玩家在 1445.6 打开面板看到的正是这个 0。
+        # 代价：3 条 change_variable/省/月（城市省 ≈ 2935 → ≈ 10 万条/年），可忽略。
+        change_variable = { which = NE_ec_dpop_lower which = mothly_tax_progress_show }
+        change_variable = { which = NE_ec_dpop_middle which = mothly_production_progress_show }
+        change_variable = { which = NE_ec_dpop_upper which = mothly_manpower_progress_show }
+        change_variable = { which = NE_ec_dpop_total which = mothly_tax_progress_show }
+        change_variable = { which = NE_ec_dpop_total which = mothly_production_progress_show }
+        change_variable = { which = NE_ec_dpop_total which = mothly_manpower_progress_show }
+
+        # ---- v8：便宜路径也刷新显示值 ----------------------------------------
+        # 为什么必须：整跑路径末尾有 NE_population_display，便宜路径原来没有 →
+        #   AI 省的人口状态每月在变，但 population_show / pop_*_show 冻结在上次整跑
+        #   的值，最多 11 个月不复原，违背「面板上永远是当前真值」。
+        # 代价：每省每月约 31 条语句；2935 城市省 × 11 个便宜月 ≈ 100 万语句/年。
+        #   （参照：整跑路径每省每月约 295 条；统治基础 ≈10–15M 语句/年）
+        #   若日后要压成本，把下面两段用
+        #   if = { limit = { owner = { has_country_modifier = NE_panel_open } } }
+        #   包起来即可——面板打开时该国本来就走整跑，包不包结果一样。
+        NE_population_display = yes
+
+        # 本月净变化与整跑路径同口径。必须放在 NE_population_display 之后：
+        # 后者会把 population_growth_show 清 0。
+        set_variable = { which = population_growth_show value = 0 }
+        change_variable = { which = population_growth_show which = mothly_tax_progress_show }
+        change_variable = { which = population_growth_show which = mothly_production_progress_show }
+        change_variable = { which = population_growth_show which = mothly_manpower_progress_show }
+        one_decimal = { var = population_growth_show }
+    }
+}
+
+# 整跑：原 auto_dev_effect 的全部内容（国家级修正缓存 + 每省三轨完整链路）。
+NE_dev_monthly_full = {
+    # 2026-10-22 R1 诊断：整跑调用计数。设计值 ≈ 701 次/游戏年（AI 每 12 个月一次 + 人类每月）。
+    change_variable = { which = NE_dev_calls_full value = 1 }
+    # 国家级修正缓存：每月度 pulse 每国家刷新一次，省域内以 ROOT 同名读取值（方案 M2）
+    NE_dev_read_national = yes
+    every_owned_province = {
+        limit = {
+            is_city = yes
+        }
+        # 兜底：新占省份可能没有该旗（calculate_development_cost 只在开局跑一次）
+        if = {
+            limit = { not = { has_province_flag = has_check_province_flag } }
+            set_province_flag = has_check_province_flag
+        }
+
+        # 人口懒初始化（仅首次）：由本省各轨发展度换算人口，之后人口独立演化
+        if = {
+            limit = { not = { has_province_flag = has_population_init } }
+            NE_population_init = yes
+            set_province_flag = has_population_init
+        }
+        # ---- 人口参数（ADR-0091）：本体默认值，生产 submod 在 bootstrap 里写同名变量覆盖 ----
+        # 这里四个数是**兜底默认**，权威值在 canglongweifu_production/tools/econ_params.py 的 POP_* 段；
+        # 两边必须相等，verify_p1a.py 有一条断言专门比这两处。
+        set_variable = { which = dev_pop_growth_rate value = 0.01 }# 历史变量，已不参与人口（留作旧档兼容）
+        set_variable = { which = dev_pop_death_rate value = 0.01 }# 同上
+        set_variable = { which = NE_pop_g value = 3.0 }# 出生 0.30%/月 = 3.66%/年（‰/月，G-012）
+        set_variable = { which = NE_pop_d value = 2.5 }# 死亡基线 0.25%/月 = 3.04%/年（‰/月，G-012）
+        set_variable = { which = NE_pop_k value = 3 }# 饥荒加项系数
+        set_variable = { which = NE_pop_fmin value = 0.1 }# 人口地板（千/轨）
+        # G-032：出生侧 SoL 项的灵敏度/跨度。以前写死在公式里（÷2、×0.10），改不动；
+        # span 2.0 时 1448 档 35.6% 下层 / 27.0% 上层饱和，4.0 降到 7% / 16%（P9 实测）。
+        set_variable = { which = NE_pop_span value = 4.0 }# SoL 偏离目标 4 点即到 ±100%（原 2.0，可改回）
+        set_variable = { which = NE_pop_sens value = 0.1 }# 出生随 SoL 相对目标 ±10%
+        if = {
+            limit = { check_variable = { which = NE_pop_birth_rate value = 0.0001 } }
+            set_variable = { which = NE_pop_g which = NE_pop_birth_rate }
+        }
+        if = {
+            limit = { check_variable = { which = NE_pop_death_rate value = 0.0001 } }
+            set_variable = { which = NE_pop_d which = NE_pop_death_rate }
+        }
+        if = {
+            limit = { check_variable = { which = NE_pop_hunger_k value = 0.0001 } }
+            set_variable = { which = NE_pop_k which = NE_pop_hunger_k }
+        }
+        if = {
+            limit = { check_variable = { which = NE_pop_floor_v value = 0.0001 } }
+            set_variable = { which = NE_pop_fmin which = NE_pop_floor_v }
+        }
+
+        # 食物缺口乘数（ADR-0017）——**ADR-0091 起不再进入人口**，保留只为不打断旧引用。
+        # 生产 submod 仍在写 NE_pgn_food_mult；本效果不再读它。
+        set_variable = { which = NE_food_mult value = 1 }
+        if = {
+            limit = { check_variable = { which = NE_pgn_food_mult value = 0.001 } }
+            set_variable = { which = NE_food_mult which = NE_pgn_food_mult }
+        }
+
+        set_variable = { which = years_manpower_progress value = 0 }
+        set_variable = { which = years_tax_progress value = 0 }
+        set_variable = { which = years_production_progress value = 0 }
+        set_variable = { which = amuont_base_manpower value = 0 }
+        set_variable = { which = amuont_base_tax value = 0 }
+        set_variable = { which = amuont_base_production value = 0 }
+        export_to_variable = {
+            which = amuont_base_tax
+            value = base_tax
+        }
+        export_to_variable = {
+            which = amuont_base_production
+            value = base_production
+        }
+        export_to_variable = {
+            which = amuont_base_manpower
+            value = base_manpower
+        }
+        if = {
+            limit = { not = { has_province_flag = NE_pop_migrated } }
+            export_to_variable = { which = dev_now value = base_tax }
+            NE_dev_F_tax = yes
+            set_variable = { which = pop_tax which = dev_F }
+            export_to_variable = { which = dev_now value = base_production }
+            NE_dev_F_production = yes
+            set_variable = { which = pop_production which = dev_F }
+            export_to_variable = { which = dev_now value = base_manpower }
+            NE_dev_F_manpower = yes
+            set_variable = { which = pop_manpower which = dev_F }
+            export_to_variable = { which = last_base_tax value = base_tax }
+            export_to_variable = { which = last_base_production value = base_production }
+            export_to_variable = { which = last_base_manpower value = base_manpower }
+            set_province_flag = NE_pop_migrated
+        }
+        # ---- 旧存档兜底：人口为 0 → 按当前发展度重锚，**每轨只做一次**（ADR-0091）----
+        # 旧写法每次 tick 都检查，等于把「人口为 0」当成持续状态反复重锚；
+        # 现在有 0.1 的人口地板兜住，这一块只在读入第十七轮之前的旧档时生效一次。
+        if = {
+            limit = { not = { check_variable = { which = NE_pop_rebase_tax value = 0.5 } } }
+            set_variable = { which = NE_pop_rebase_tax value = 1 }
+            if = {
+                limit = { not = { check_variable = { which = pop_tax value = 0.1 } } }
+                set_variable = { which = dev_now which = amuont_base_tax }# [A8] 同上：value= 不吃变量名
+                NE_dev_F_tax = yes
+                set_variable = { which = pop_tax which = dev_F }
+            }
+        }
+        if = {
+            limit = { not = { check_variable = { which = NE_pop_rebase_production value = 0.5 } } }
+            set_variable = { which = NE_pop_rebase_production value = 1 }
+            if = {
+                limit = { not = { check_variable = { which = pop_production value = 0.1 } } }
+                set_variable = { which = dev_now which = amuont_base_production }# [A8] 同上
+                NE_dev_F_production = yes
+                set_variable = { which = pop_production which = dev_F }
+            }
+        }
+        if = {
+            limit = { not = { check_variable = { which = NE_pop_rebase_manpower value = 0.5 } } }
+            set_variable = { which = NE_pop_rebase_manpower value = 1 }
+            if = {
+                limit = { not = { check_variable = { which = pop_manpower value = 0.1 } } }
+                set_variable = { which = dev_now which = amuont_base_manpower }# [A8] 同上
+                NE_dev_F_manpower = yes
+                set_variable = { which = pop_manpower which = dev_F }
+            }
+        }
+        # ---- NE: 读取本省发展系统修正键（统治阻力/效率、三轨效率/提升、本地统治存在）----
+        NE_dev_read_runtime = yes
+
+        # ---- [T-0147] dev_efficiency_down 修正链已退役；L2 :187 仍读它，留常量桩 ----
+        set_variable = { which = dev_efficiency_down value = 1 }
+        # 月度发展进度：自然增减（税收）——抽取为公共子效果 NE_dev_monthly_progress
+        NE_dev_monthly_progress = { P = tax C = lower TOP = 0.85 SOLT = 5.365 W = 1.0 }
+
+        # 提升税收发展度（通用子效果）
+        NE_dev_apply_progress = { P = tax T = adm F = NE_dev_F_tax }
+
+        #生产
+        # 月度发展进度：自然增减（生产）——抽取为公共子效果 NE_dev_monthly_progress
+        NE_dev_monthly_progress = { P = production C = middle TOP = 1.00 SOLT = 7.375 W = 0.5 }
+
+        # 提升生产发展度（通用子效果）
+        NE_dev_apply_progress = { P = production T = dip F = NE_dev_F_production }
+
+        #人力
+        # 月度发展进度：自然增减（人力）——抽取为公共子效果 NE_dev_monthly_progress
+        NE_dev_monthly_progress = { P = manpower C = upper TOP = 1.00 SOLT = 9.355 W = 0.2 }
+
+        # 提升人力发展度（通用子效果）
+        NE_dev_apply_progress = { P = manpower T = mil F = NE_dev_F_manpower }
+
+        # 人口显示值（总人口 + 分类，1 位小数，供省份窗口 [This.xxx.GetValue] 显示）
+        NE_population_display = yes
+
+        # ---- [A7] 人口增长来源（面板显示用，单位千人，1 位小数）----
+        # 自然增长 / 死亡衰减 / 外流·参军 / 修正加成，均为三轨之和
+        set_variable = { which = pop_src_growth_show value = 0 }
+        change_variable = { which = pop_src_growth_show which = src_growth_tax }
+        change_variable = { which = pop_src_growth_show which = src_growth_production }
+        change_variable = { which = pop_src_growth_show which = src_growth_manpower }
+        one_decimal = { var = pop_src_growth_show }
+
+        set_variable = { which = pop_src_death_show value = 0 }
+        change_variable = { which = pop_src_death_show which = src_death_tax }
+        change_variable = { which = pop_src_death_show which = src_death_production }
+        change_variable = { which = pop_src_death_show which = src_death_manpower }
+        one_decimal = { var = pop_src_death_show }
+
+        set_variable = { which = pop_src_other_show value = 0 }
+        change_variable = { which = pop_src_other_show which = src_other_tax }
+        change_variable = { which = pop_src_other_show which = src_other_production }
+        change_variable = { which = pop_src_other_show which = src_other_manpower }
+        one_decimal = { var = pop_src_other_show }
+
+        set_variable = { which = pop_src_bonus_show value = 0 }
+        change_variable = { which = pop_src_bonus_show which = src_bonus_tax }
+        change_variable = { which = pop_src_bonus_show which = src_bonus_production }
+        change_variable = { which = pop_src_bonus_show which = src_bonus_manpower }
+        one_decimal = { var = pop_src_bonus_show }
+
+        # 人口月度净变化显示值（1 位小数）= 三轨净变化之和，供省份窗口显示
+        set_variable = { which = population_growth_show value = 0 }
+        change_variable = { which = population_growth_show which = mothly_tax_progress_show }
+        change_variable = { which = population_growth_show which = mothly_production_progress_show }
+        change_variable = { which = population_growth_show which = mothly_manpower_progress_show }
+        one_decimal = { var = population_growth_show }
+    }
+}
+
+# ============================================================================
+#  发展承载力（Development Capacity）
+# ============================================================================
+
+dev_capacity_modifier_effect = {
+    remove_province_modifier = over_capacity_1
+    remove_province_modifier = over_capacity_2
+    remove_province_modifier = over_capacity_3
+    remove_province_modifier = over_capacity_4
+    remove_province_modifier = over_capacity_5
+    remove_province_modifier = over_capacity_6
+    remove_province_modifier = over_capacity_7
+    remove_province_modifier = over_capacity_8
+    remove_province_modifier = over_capacity_9
+    remove_province_modifier = over_capacity_10
+
+    if = {
+        limit = {
+            check_variable = {
+                which = dev_capacity
+                value = 0.1
+            }
+        }
+        set_variable = { which = over_capacity_diff which = current_dev }
+        divide_variable = { which = over_capacity_diff which = dev_capacity }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.9
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_10
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.8
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_9
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.7
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_8
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.6
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_7
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.5
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_6
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.4
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_5
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.3
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_4
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.2
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_3
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.1
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_2
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = over_capacity_diff
+                value = 1.001
+            }
+        }
+        add_province_modifier = {
+            name = over_capacity_1
+            duration = -1
+            hidden = yes
+        }
+    }
+
+}
+
+calculate_dev_capacity_effect = {
+    # 2026-10-22 R1 诊断：容量线调用计数。设计值 ≈ 701 次/游戏年（每国每年一次，按月份错峰）。
+    change_variable = { which = NE_dev_calls_cap value = 1 }
+    # 国家级修正缓存：NE_dev_read_cap 的国家半边经 ROOT 同名读取值（年度一次，零成本）
+    # 2026-10-22 A6：改用 2 键专用缓存（本块全文不用任何 years_* 键，原读 24 键纯属浪费）
+    NE_dev_read_national_cap = yes
+    # 国家级 global_trade_goods_size_modifier：原为省域 who = PREV 逐省读取，
+    # 现每年一次读入同名国级变量，省域 ROOT 同名拷贝（方案 A4）
+    set_variable = { which = dev_capacity_multiply_global_trade_goods_size_modifier value = 0 }
+    export_to_variable = { which = dev_capacity_multiply_global_trade_goods_size_modifier value = modifier:global_trade_goods_size_modifier }
+
+    ###################发展承载基准###############################
+    # 计算承载力上限
+    every_owned_province = {
+        if = {
+            limit = {
+                not = {
+                    has_province_flag = has_check_province_flag
+                }
+            }
+            set_province_flag = has_check_province_flag
+        }
+
+        set_variable = {
+            which = dev_capacity
+            value = 0
+        }
+        set_variable = {
+            which = dev_capacity_value
+            value = 0
+        }
+
+        #边界
+        #贸易中心
+        if = {
+            limit = {
+                province_has_center_of_trade_of_level = 3
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 3
+            }
+        }
+        else_if = {
+            limit = {
+                province_has_center_of_trade_of_level = 2
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 2.5
+            }
+        }
+        else_if = {
+            limit = {
+                province_has_center_of_trade_of_level = 1
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 2
+            }
+        }
+
+        #区域中心
+        if = {
+            limit = {
+                has_province_modifier = largest_city_world_modifier
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 2
+            }
+        }
+        else_if = {
+            limit = {
+                has_province_modifier = largest_city_continent_modifier
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 1.75
+            }
+        }
+        else_if = {
+            limit = {
+                has_province_modifier = largest_city_superregion_modifier
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 1.5
+            }
+        }
+        else_if = {
+            limit = {
+                has_province_modifier = largest_city_region_modifier
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 1.25
+            }
+        }
+        if = {
+            limit = {
+                is_capital = yes
+                owner = { government_rank = 3 }
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 2
+            }
+        }
+        else_if = {
+            limit = {
+                is_capital = yes
+                owner = { government_rank = 2 }
+            }
+            change_variable = {
+                which = dev_capacity_value
+                value = 1
+            }
+        }
+
+        clr_province_flag = neighbor_grain_1
+        if = {#临近省份有谷物
+            limit = {
+                not = { trade_goods = grain }
+                any_neighbor_province = {
+                    trade_goods = grain
+                    country_or_non_sovereign_subject_holds = ROOT
+                }
+            }
+            set_province_flag = neighbor_grain_1
+            change_variable = { which = dev_capacity_value value = 2 }
+        }
+        else_if = {#临近省份有谷物
+            limit = {
+                not = { trade_goods = grain }
+                owner = {
+                    production_leader = {
+                        trade_goods = grain
+                    }
+                }
+                any_neighbor_province = {
+                    has_province_flag = neighbor_grain_1
+                    country_or_non_sovereign_subject_holds = ROOT
+                }
+            }
+            change_variable = { which = dev_capacity_value value = 1 }
+        }
+        else_if = {#临近省份有食物
+            limit = {
+                not = { trade_goods = fish }
+                not = { trade_goods = grain }
+                any_neighbor_province = {
+                    trade_goods = fish
+                    country_or_non_sovereign_subject_holds = ROOT
+                }
+            }
+            change_variable = { which = dev_capacity_value value = 1 }
+        }
+        else_if = {#临近省份有食物
+            limit = {
+                not = { trade_goods = fish }
+                not = { trade_goods = livestock }
+                not = { trade_goods = grain }
+                any_neighbor_province = {
+                    trade_goods = livestock
+                    country_or_non_sovereign_subject_holds = ROOT
+                }
+            }
+            change_variable = { which = dev_capacity_value value = 0.5 }
+        }
+        if = {
+            limit = { trade_goods = grain }
+            change_variable = { which = dev_capacity_value value = 5 }
+        }
+        if = {
+            limit = { trade_goods = silk }
+            change_variable = { which = dev_capacity_value value = 5 }
+        }
+        if = {
+            limit = { trade_goods = cloth }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = paper }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = coal }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = chinaware }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = gold }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = fish }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = salt }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = wine }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = glass }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = gems }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = cotton }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = sugar }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = dyes }
+            change_variable = { which = dev_capacity_value value = 4 }
+        }
+        if = {
+            limit = { trade_goods = livestock }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = wool }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = naval_supplies }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = incense }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = iron }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = copper }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = ivory }
+            change_variable = { which = dev_capacity_value value = 2 }
+        }
+        if = {
+            limit = { trade_goods = coffee }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = tobacco }
+            change_variable = { which = dev_capacity_value value = 2 }
+        }
+        if = {
+            limit = { trade_goods = cocoa }
+            change_variable = { which = dev_capacity_value value = 2 }
+        }
+        if = {
+            limit = { trade_goods = tea }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = spices }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = cloves }
+            change_variable = { which = dev_capacity_value value = 3 }
+        }
+        if = {
+            limit = { trade_goods = fur }
+            change_variable = { which = dev_capacity_value value = 2 }
+        }
+        if = {
+            limit = { trade_goods = tropical_wood }
+            change_variable = { which = dev_capacity_value value = 2 }
+        }
+        if = {
+            limit = { trade_goods = slaves }
+            change_variable = { which = dev_capacity_value value = 2 }
+        }
+
+        # 食物
+
+        # ============================================================
+        # 地形承载力影响模块（乘法修正 - 四等级分类）
+        # ============================================================
+        # 以下代码块用于 multiply_variable 操作
+        # 作用：根据省份的地形类型，乘以相应的系数调整承载力上限
+        # 乘数等级：4（极优） > 3（优良） > 2（普通） > 1（贫瘠）
+        # 注意：multiply_variable 应在所有加法修正完成后、承载力下限保护之前执行
+
+        set_variable = {
+            which = dev_capacity_multiply value = 0
+        }
+        #气候
+        if = {
+            limit = {
+                has_climate = tropical
+            }
+            change_variable = {
+                which = dev_capacity_multiply
+                value = 0
+            }
+        }
+        else_if = {
+            limit = {
+                has_climate = arid
+            }
+            subtract_variable = {
+                which = dev_capacity_multiply
+                value = 0
+            }
+        }
+        else_if = {
+            limit = {
+                has_climate = arctic
+            }
+            subtract_variable = {
+                which = dev_capacity_multiply
+                value = 0.25
+            }
+        }
+        else = {
+            change_variable = {
+                which = dev_capacity_multiply
+                value = 0.25
+            }
+        }
+        # ==================== 等级 3（优良地形 - ×3） ====================
+        # 最适宜大规模农业和密集人口聚居的地形
+        # [融合修复] 地形 shuitian 在万方底图上不存在，整块注释（保持原有效行为：恒不触发）
+#if = {
+#            limit = {
+#                has_terrain = shuitian
+#            }
+#            change_variable = {
+#                which = dev_capacity_multiply
+#                value = 3.5
+#            }
+#        }
+        if = {
+            limit = { has_terrain = farmlands }      # 农田：沃土千里，农业革命核心区
+            change_variable = { which = dev_capacity_multiply value = 3 }    # 承载力 × 4
+        }
+        if = {
+            limit = { has_terrain = grasslands }     # 草原：肥沃的天然草场和农耕区
+            change_variable = { which = dev_capacity_multiply value = 2.5 }    # 承载力 × 3
+        }
+        # ==================== 等级 2（普通地形 - ×2） ====================
+        # 可定居开发，但存在一定限制的地形
+
+        if = {
+            limit = { has_terrain = drylands }       # 旱地：半干旱农耕区，仍有较高产能
+            change_variable = { which = dev_capacity_multiply value = 2 }    # 承载力 × 3
+        }
+        if = {
+            limit = { has_terrain = savannah }       # 热带草原：季节性降雨，承载力中等
+            change_variable = { which = dev_capacity_multiply value = 2 }    # 承载力 × 2
+        }
+        if = {
+            limit = { has_terrain = woods }          # 树林：有林地的农耕区
+            change_variable = { which = dev_capacity_multiply value = 2 }    # 承载力 × 2
+        }
+        if = {
+            limit = { has_terrain = coastline }      # 海岸线：沿海平原，交通优势
+            change_variable = { which = dev_capacity_multiply value = 2 }    # 承载力 × 2
+        }
+        if = {
+            limit = { has_terrain = steppe }         # 大草原：游牧经济，承载力普通
+            change_variable = { which = dev_capacity_multiply value = 2 }    # 承载力 × 2
+        }
+        if = {
+            limit = { has_terrain = forest }         # 森林：需开垦，承载力普通
+            change_variable = { which = dev_capacity_multiply value = 2 }    # 承载力 × 2
+        }
+        if = {
+            limit = { has_terrain = hills }          # 丘陵：可耕种但受坡度限制
+            change_variable = { which = dev_capacity_multiply value = 2 }    # 承载力 × 2
+        }
+        if = {
+            limit = { has_terrain = jungle }         # 丛林：茂密雨林，开发困难
+            change_variable = { which = dev_capacity_multiply value = 1.5 }    # 承载力 × 1
+        }
+        if = {
+            limit = { has_terrain = marsh }          # 沼泽：排水困难，易发疫病
+            change_variable = { which = dev_capacity_multiply value = 1.5 }    # 承载力 × 1
+        }
+        if = {
+            limit = { has_terrain = highlands }      # 高原：海拔较高，承载力较低
+            change_variable = { which = dev_capacity_multiply value = 1.5 }    # 承载力 × 1
+        }
+        if = {
+            limit = { has_terrain = coastal_desert } # 沿海沙漠：近海但依然干旱
+            change_variable = { which = dev_capacity_multiply value = 1.5 }    # 承载力 × 1
+        }
+        if = {
+            limit = { has_terrain = desert }         # 沙漠：极度干旱，水源匮乏
+            change_variable = { which = dev_capacity_multiply value = 1.25 }    # 承载力 × 1
+        }
+        if = {
+            limit = { has_terrain = mountain }       # 山地：陡峭崎岖，开发困难
+            change_variable = { which = dev_capacity_multiply value = 1.25 }    # 承载力 × 1
+        }
+        if = {
+            limit = { has_terrain = glacier }        # 冰川：极寒冰盖，生命禁区
+            change_variable = { which = dev_capacity_multiply value = 1.0 }    # 承载力 × 1
+        }
+        #思潮
+
+        ##########额外发展承载############
+        # 扩建基础设施
+        export_to_variable = {
+            which = dev_capacity_multiply_trade_goods_size_modifier#本地生产效率
+            value = modifier:trade_goods_size_modifier
+        }
+        set_variable = {		#Gets the development cost modifier（国级缓存 A4：每年一次读，省域 ROOT 同名拷贝）
+            which = dev_capacity_multiply_global_trade_goods_size_modifier
+            which = ROOT
+        }
+        set_variable = {
+            which = dev_capacity_multiply_production_efficiency_show
+            which = dev_capacity_multiply_trade_goods_size_modifier
+        }
+        change_variable = {
+            which = dev_capacity_multiply_production_efficiency_show
+            which = dev_capacity_multiply_global_trade_goods_size_modifier
+        }
+        change_variable = {
+            which = dev_capacity_multiply_production_efficiency_show
+            value = 1
+        }
+
+        set_variable = {
+            which = dev_capacity
+            which = dev_capacity_value
+        }
+        multiply_variable = {
+            which = dev_capacity
+            which = dev_capacity_multiply
+        }
+        multiply_variable = {
+            which = dev_capacity
+            which = dev_capacity_multiply_production_efficiency_show
+        }
+        multiply_variable = {
+            which = dev_capacity_multiply_production_efficiency
+            value = 100
+        }
+        multiply_variable = {
+            which = dev_capacity_multiply_local_production_efficiency
+            value = 100
+        }
+        multiply_variable = {
+            which = dev_capacity_multiply_global_trade_goods_size_modifier
+            value = 100
+        }
+        multiply_variable = {
+            which = dev_capacity_multiply_trade_goods_size_modifier
+            value = 100
+        }
+        multiply_variable = {
+            which = dev_capacity_multiply
+            value = 100
+        }
+
+        # ============================================================
+        # NE: 发展上限 / 发展上限效率
+        #   dev_capacity = (dev_capacity + NE_dev_cap) × (1 + NE_dev_cap_eff)
+        # ============================================================
+        NE_dev_read_cap = yes
+        change_variable = { which = dev_capacity which = NE_dev_cap }
+        set_variable = { which = NE_dev_cap_mult value = 1 }
+        change_variable = { which = NE_dev_cap_mult which = NE_dev_cap_eff }
+        if = {
+            limit = { not = { check_variable = { which = NE_dev_cap_mult value = 0 } } }
+            set_variable = { which = NE_dev_cap_mult value = 0 }
+        }
+        multiply_variable = { which = dev_capacity which = NE_dev_cap_mult }
+
+        #保底
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = dev_capacity
+                        value = 3
+                    }
+                }
+            }
+            set_variable = {
+                which = dev_capacity
+                value = 3
+            }
+        }
+
+        integer_down = {
+            var = dev_capacity
+        }
+        # 获取当前发展度
+        export_to_variable = {
+            which = current_dev#发展度数值
+            value = development
+        }
+        set_variable = {
+            which = capacity_amount#储存发展容量数值
+            which = dev_capacity#发展容量
+        }
+
+        # 计算差值：正数表示溢出（发展度过高），负数表示不足（发展度过低）
+        if = {
+            limit = {
+                check_variable = {
+                    which = current_dev
+                    which = capacity_amount
+                }
+            }
+            set_variable = {
+                which = diff_over
+                which = current_dev
+            }
+            subtract_variable = {
+                which = diff_over
+                which = capacity_amount
+            }
+        }
+
+        if = {
+            limit = {
+                check_variable = {
+                    which = capacity_amount
+                    which = current_dev
+                }
+            }
+            set_variable = {
+                which = diff_under
+                which = capacity_amount
+            }
+            subtract_variable = {
+                which = diff_under
+                which = current_dev
+            }
+        }
+        set_variable = {
+            which = diff#发展度
+            which = current_dev
+        }
+        subtract_variable = {
+            which = diff#发展度减发展容量
+            which = capacity_amount
+        }
+        # === 过度发展惩罚（月度荒废） ===
+        # 如果未超出，则无需额外操作（已清理过修饰符）
+
+        # 清理临时变量
+
+        #计算总发展承载力
+        dev_capacity_modifier_effect = yes
+    }
+    # 先清除现有惩罚修饰符
+}
+
+# ============================================================================
+#  最大城市（Largest City）
+# ============================================================================
+
+# ============================================================================
+#  最大城市（Largest City）
+# ----------------------------------------------------------------------------
+# 2026-10-22 A6 改造（用户裁决：允许最大城市认知延迟）：
+#   ① 三遍全图扫 → 两遍：原「移除旧修正 / 随机取基准 / 比较取最大」三遍 every_province，
+#      现把「移除旧修正」并入比较循环的循环体。比较只读 development，移除旧修正不影响
+#      比较结果；旧目标若仍胜出，末尾会重新加回，最终状态与改造前一致。
+#   ② 比较触发去掉两层作用域嵌套：event_target:X = { PREV = { higher_development_than = PREV } }
+#      → higher_development_than = event_target:X（同为「本省发展度 > 目标省」，少两次作用域切换）。
+#   ③ 104 个 worker 拆成 4 个分块，每个 5 年脉冲只跑一块，完整一轮 20 年：
+#      按层级分块（region → superregion → continent → world），保证分级顺序。
+# 2026-10-29 二次修订（用户裁决）：分块从「27/27/25+混合」改为「一层一块」。
+#   原因：旧分块第 4 块独占 17 超区 + 6 大洲 + 世界 ≈ 12,000 省次，
+#   而第 1 块只有 ≈1,400，单次脉冲卡顿极不均匀。
+#   四层各自恰好覆盖全图一次（≈4,092 省次/块），四层一块 = 天然等成本。
+# 2026-10-29 改造（用户裁决 A）：第一层从「贸易公司省表」改为「map region」。
+#   理由：① 参数名 REGION 名下挂的是 trade_company_*，名实不符；
+#         ② 省表是 area.txt/region.txt 已有信息的第二份副本，改地图时要手工同步。
+#   只取陆地 region（有非海域省的 79 个），19 个纯海 region 不进 worker 名单。
+#   6 个陆地 region 在 1444 没有贸易中心（east_siberia / southeast_america /
+#   california / cascadia / hudson_bay / rio_grande），按现有门槛没有冠军，属预期。
+#   驱动方式见 common/on_actions/proximity_on_actions.txt 的 on_five_year_pulse。
+# ============================================================================
+
+# 一次跑完全部 104 个 worker（调试 / 手动补算用；常规流程走 calculate_largest_city_phase）
+calculate_largest_city = {
+    calculate_largest_city_chunk_1 = yes
+    calculate_largest_city_chunk_2 = yes
+    calculate_largest_city_chunk_3 = yes
+    calculate_largest_city_chunk_4 = yes
+}
+
+# 分块轮转：每 5 年脉冲推进一步，4 步一轮 = 20 年
+#   NE_lc_chunk_N 全局旗由本效果自己维护，不依赖任何国家或省份的存续。
+calculate_largest_city_phase = {
+    # 2026-10-22 R1 诊断：最大城市评选调用计数。设计值 = 每 5 年脉冲 1 次 = 0.2 次/游戏年。
+    # 2026-10-23 自检判据：取两个相隔 1 游戏年的 autosave 做差，年增量远大于 0.2
+    #   （历史故障值 ~150）即 token 被打穿——检查 NE_dev_on_actions.txt 的清除条件
+    #   是否为"精确单月且远离 12 月底脉冲窗口"（is_month 是 ≥ 语义，单= 必须双侧收）。
+    change_variable = { which = NE_dev_calls_lc value = 1 }
+    if = {
+        limit = { has_global_flag = NE_lc_chunk_1 }
+        clr_global_flag = NE_lc_chunk_1
+        set_global_flag = NE_lc_chunk_2
+        calculate_largest_city_chunk_2 = yes
+    }
+    else_if = {
+        limit = { has_global_flag = NE_lc_chunk_2 }
+        clr_global_flag = NE_lc_chunk_2
+        set_global_flag = NE_lc_chunk_3
+        calculate_largest_city_chunk_3 = yes
+    }
+    else_if = {
+        limit = { has_global_flag = NE_lc_chunk_3 }
+        clr_global_flag = NE_lc_chunk_3
+        set_global_flag = NE_lc_chunk_4
+        calculate_largest_city_chunk_4 = yes
+    }
+    else = {
+        # 无旗（首次 / 旧存档）或上一轮跑到第 4 块 → 从第 1 块开始
+        clr_global_flag = NE_lc_chunk_4
+        set_global_flag = NE_lc_chunk_1
+        calculate_largest_city_chunk_1 = yes
+    }
+}
+
+# 第 1 块：79 个陆地 region（≈4092 省次）
+calculate_largest_city_chunk_1 = {
+    calculate_region_largest_city_effects = { REGION = france_region }
+    calculate_region_largest_city_effects = { REGION = scandinavia_region }
+    calculate_region_largest_city_effects = { REGION = low_countries_region }
+    calculate_region_largest_city_effects = { REGION = italy_region }
+    calculate_region_largest_city_effects = { REGION = north_german_region }
+    calculate_region_largest_city_effects = { REGION = south_german_region }
+    calculate_region_largest_city_effects = { REGION = russia_region }
+    calculate_region_largest_city_effects = { REGION = ural_region }
+    calculate_region_largest_city_effects = { REGION = iberia_region }
+    calculate_region_largest_city_effects = { REGION = british_isles_region }
+    calculate_region_largest_city_effects = { REGION = baltic_region }
+    calculate_region_largest_city_effects = { REGION = poland_region }
+    calculate_region_largest_city_effects = { REGION = ruthenia_region }
+    calculate_region_largest_city_effects = { REGION = crimea_region }
+    calculate_region_largest_city_effects = { REGION = balkan_region }
+    calculate_region_largest_city_effects = { REGION = carpathia_region }
+    calculate_region_largest_city_effects = { REGION = maghreb_region }
+    calculate_region_largest_city_effects = { REGION = mashriq_region }
+    calculate_region_largest_city_effects = { REGION = anatolia_region }
+    calculate_region_largest_city_effects = { REGION = persia_region }
+    calculate_region_largest_city_effects = { REGION = khorasan_region }
+    calculate_region_largest_city_effects = { REGION = caucasia_region }
+    calculate_region_largest_city_effects = { REGION = arabia_region }
+    calculate_region_largest_city_effects = { REGION = niger_region }
+    calculate_region_largest_city_effects = { REGION = guinea_region }
+    calculate_region_largest_city_effects = { REGION = sahel_region }
+    calculate_region_largest_city_effects = { REGION = egypt_region }
+    calculate_region_largest_city_effects = { REGION = horn_of_africa_region }
+    calculate_region_largest_city_effects = { REGION = east_africa_region }
+    calculate_region_largest_city_effects = { REGION = central_africa_region }
+    calculate_region_largest_city_effects = { REGION = kongo_region }
+    calculate_region_largest_city_effects = { REGION = central_asia_region }
+    calculate_region_largest_city_effects = { REGION = kipchak_region }
+    calculate_region_largest_city_effects = { REGION = south_africa_region }
+    calculate_region_largest_city_effects = { REGION = west_siberia_region }
+    calculate_region_largest_city_effects = { REGION = east_siberia_region }
+    calculate_region_largest_city_effects = { REGION = mongolia_region }
+    calculate_region_largest_city_effects = { REGION = manchuria_region }
+    calculate_region_largest_city_effects = { REGION = korea_region }
+    calculate_region_largest_city_effects = { REGION = tibet_region }
+    calculate_region_largest_city_effects = { REGION = hindusthan_region }
+    calculate_region_largest_city_effects = { REGION = bengal_region }
+    calculate_region_largest_city_effects = { REGION = west_india_region }
+    calculate_region_largest_city_effects = { REGION = deccan_region }
+    calculate_region_largest_city_effects = { REGION = coromandel_region }
+    calculate_region_largest_city_effects = { REGION = burma_region }
+    calculate_region_largest_city_effects = { REGION = japan_region }
+    calculate_region_largest_city_effects = { REGION = australia_region }
+    calculate_region_largest_city_effects = { REGION = brazil_region }
+    calculate_region_largest_city_effects = { REGION = la_plata_region }
+    calculate_region_largest_city_effects = { REGION = colombia_region }
+    calculate_region_largest_city_effects = { REGION = peru_region }
+    calculate_region_largest_city_effects = { REGION = upper_peru_region }
+    calculate_region_largest_city_effects = { REGION = malaya_region }
+    calculate_region_largest_city_effects = { REGION = moluccas_region }
+    calculate_region_largest_city_effects = { REGION = lvsong_region }
+    calculate_region_largest_city_effects = { REGION = indonesia_region }
+    calculate_region_largest_city_effects = { REGION = oceanea_region }
+    calculate_region_largest_city_effects = { REGION = indo_china_region }
+    calculate_region_largest_city_effects = { REGION = canada_region }
+    calculate_region_largest_city_effects = { REGION = great_lakes_region }
+    calculate_region_largest_city_effects = { REGION = northeast_america_region }
+    calculate_region_largest_city_effects = { REGION = southeast_america_region }
+    calculate_region_largest_city_effects = { REGION = mississippi_region }
+    calculate_region_largest_city_effects = { REGION = great_plains_region }
+    calculate_region_largest_city_effects = { REGION = california_region }
+    calculate_region_largest_city_effects = { REGION = cascadia_region }
+    calculate_region_largest_city_effects = { REGION = hudson_bay_region }
+    calculate_region_largest_city_effects = { REGION = mexico_region }
+    calculate_region_largest_city_effects = { REGION = rio_grande_region }
+    calculate_region_largest_city_effects = { REGION = central_america_region }
+    calculate_region_largest_city_effects = { REGION = carribeans_region }
+    calculate_region_largest_city_effects = { REGION = xiyu_region }
+    calculate_region_largest_city_effects = { REGION = inner_mongolia_region }
+    calculate_region_largest_city_effects = { REGION = south_china_region }
+    calculate_region_largest_city_effects = { REGION = xinan_region }
+    calculate_region_largest_city_effects = { REGION = north_china_region }
+    calculate_region_largest_city_effects = { REGION = east_china_region }
+    calculate_region_largest_city_effects = { REGION = northwest_china_region }
+}
+
+# 第 2 块：18 个超级区（≈4092 省次）
+calculate_largest_city_chunk_2 = {
+    calc_superregion_begin = yes
+    india_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    china_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    damo_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    xinan_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    east_indies_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    far_east_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    tartary_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    europe_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    eastern_europe_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    oceania_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    africa_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    southern_africa_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    south_america_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    andes_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    north_america_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    central_america_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    near_east_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+    calc_superregion_begin = yes
+    persia_superregion = { calc_superregion_elect = yes }
+    calc_superregion_apply = yes
+}
+
+# 第 3 块：六大洲（≈4092 省次）
+calculate_largest_city_chunk_3 = {
+    calculate_continent_largest_city_effects = { CONTINENT = europe }
+    calculate_continent_largest_city_effects = { CONTINENT = asia }
+    calculate_continent_largest_city_effects = { CONTINENT = africa }
+    calculate_continent_largest_city_effects = { CONTINENT = north_america }
+    calculate_continent_largest_city_effects = { CONTINENT = south_america }
+    calculate_continent_largest_city_effects = { CONTINENT = oceania }
+}
+
+# 第 4 块：世界（≈4092 省次）
+calculate_largest_city_chunk_4 = {
+    calculate_world_largest_city_effects = yes
+}
+
+calculate_region_largest_city_effects = {
+    # 2026-10-24 优化：删播种遍。原 random_province（1 遍全图）唯一作用是给冠军
+    #   初值；现 worker 开头清空目标（同一 chunk 内多个 worker 共用 event_target 名，
+    #   不清会跨 worker 持久），作用域内首个合格省直接当选、后续严格更高才替换。
+    #   行为变化（用户 2026-10-24 裁决接受）：平局时从随机选省变为遍历序第一个；
+    #   附带修正：冠军必为合格省（原播种不限 is_city，理论上可能给非城市省加头衔）。
+    #   扫描遍数 2→1/worker，NE_lc_full_scans 计数器可证（一次 phase 应 +worker 数）。
+    #
+    # 2026-10-29 修复（最大城市「未生效」根因）：原写法 save_event_target_as /
+    #   has_saved_event_target（作用域内目标）配 clear_global_event_target（global
+    #   命名空间）—— 两者不是同一个存储，clear 永远清不掉，于是选举退化成「只升不降」
+    #   的棘轮：每个 chunk 里只有刷新发展度纪录的省拿到头衔，其余区域全被跳过。
+    #   实证：1591 存档只有 8 region / 4 superregion / 0 continent / 1 world 头衔
+    #   （应 ~79 / 16 / 5 / 1），且 error.log 有 19,845 条
+    #   "Trying to remove undefined event target"。三件套必须同命名空间 → 统一改 global。
+    #   语法先例：clear_global_event_target 见 vanilla 00_on_actions.txt:1759；
+    #   has_saved_global_event_target / save_global_event_target_as 见
+    #   vanilla 01_scripted_effects_for_on_actions.txt:3587 / events/FlavorTUR.txt:2464。
+    if = {
+        limit = { has_saved_global_event_target = largest_city_region_target }
+        clear_global_event_target = largest_city_region_target
+    }
+    change_variable = { which = NE_lc_full_scans value = 1 }
+    # 2026-10-24 优化（点 A）：region 是 dual scope，参数直接作作用域遍历该 region
+    # 区域的省（~50 个），替代 every_province + limit 的全图 5590 迭代。
+    # 语法依据：vanilla 00_on_actions.txt:1829 直接以 china_superregion = { } 作作用域。
+    # 2026-10-29：参数改为 map region 名（原为 trade_company_*），省集由
+    # area.txt/region.txt 推导，不再有第二份省表。
+    $REGION$ = {
+        # 移除旧修正（原为独立一遍全图扫，现并入本循环）
+        if = {
+            limit = { has_province_modifier = largest_city_region_modifier }
+            remove_province_modifier = largest_city_region_modifier
+        }
+        if = {
+            limit = {
+                is_city = yes
+                province_has_center_of_trade_of_level = 1
+                owner = { NOT = { is_native_tribe = yes } }
+            }
+            if = {
+                limit = { NOT = { has_saved_global_event_target = largest_city_region_target } }
+                save_global_event_target_as = largest_city_region_target
+            }
+            else_if = {
+                limit = { higher_development_than = event_target:largest_city_region_target }
+                save_global_event_target_as = largest_city_region_target
+            }
+        }
+    }
+    if = {
+        limit = { has_saved_global_event_target = largest_city_region_target }
+        event_target:largest_city_region_target = {
+            # 2026-10-22 A6b：分块后「区域块」可能晚于「超级区/大洲/世界块」执行，
+            # 会把区域头衔重新加到已持有更高一级头衔的省份上（存档实测 12 省出现双头衔）。
+            # 这里改为互斥：已有更高一级 → 移除自身头衔；否则才加。
+            if = {
+                limit = {
+                    OR = {
+                        has_province_modifier = largest_city_superregion_modifier
+                        has_province_modifier = largest_city_continent_modifier
+                        has_province_modifier = largest_city_world_modifier
+                    }
+                }
+                remove_province_modifier = largest_city_region_modifier
+            }
+            else = {
+                add_permanent_province_modifier = {
+                    name = largest_city_region_modifier
+                    duration = -1
+                }
+            }
+        }
+    }
+}
+
+# 三段式：因为「超区名作 metascript 参数」会编译失败（missing args），
+# 改为在调用点直接进入超区作用域。调用顺序固定为 begin → elect → apply。
+calc_superregion_begin = {
+
+    # 2026-10-24 优化：同 region worker——删播种遍，clear + 单遍内选举 + 尾部守卫。
+    if = {
+        limit = { has_saved_global_event_target = largest_city_superregion_target }
+        clear_global_event_target = largest_city_superregion_target
+    }
+    change_variable = { which = NE_lc_full_scans value = 1 }
+    # 2026-10-24 优化（点 A）：原用 metascript 参数遍历超区，现改为在调用点进入超区作用域。
+}
+
+# 在超区作用域调用：<superregion> = { calc_superregion_elect = yes }
+calc_superregion_elect = {
+    if = {
+        limit = { has_province_modifier = largest_city_superregion_modifier }
+        remove_province_modifier = largest_city_superregion_modifier
+    }
+    if = {
+        limit = {
+            is_city = yes
+            province_has_center_of_trade_of_level = 1
+            owner = { NOT = { is_native_tribe = yes } }
+        }
+        if = {
+            limit = { NOT = { has_saved_global_event_target = largest_city_superregion_target } }
+            save_global_event_target_as = largest_city_superregion_target
+        }
+        else_if = {
+            limit = { higher_development_than = event_target:largest_city_superregion_target }
+            save_global_event_target_as = largest_city_superregion_target
+        }
+    }
+}
+
+calc_superregion_apply = {
+    if = {
+        limit = { has_saved_global_event_target = largest_city_superregion_target }
+        event_target:largest_city_superregion_target = {
+            remove_province_modifier = largest_city_region_modifier
+            if = {
+                limit = {
+                    OR = {
+                        has_province_modifier = largest_city_continent_modifier
+                        has_province_modifier = largest_city_world_modifier
+                    }
+                }
+                remove_province_modifier = largest_city_superregion_modifier
+            }
+            else = {
+                add_permanent_province_modifier = {
+                    name = largest_city_superregion_modifier
+                    duration = -1
+                }
+            }
+        }
+    }
+}
+
+calculate_continent_largest_city_effects = {
+    # 2026-10-24 优化：同 region worker——删播种遍，clear + 单遍内选举 + 尾部守卫。
+    if = {
+        limit = { has_saved_global_event_target = largest_city_continent_target }
+        clear_global_event_target = largest_city_continent_target
+    }
+    change_variable = { which = NE_lc_full_scans value = 1 }
+    # 2026-10-24 优化（点 A）：continent 是 dual scope，参数直接作作用域遍历。
+    $CONTINENT$ = {
+        if = {
+            limit = { has_province_modifier = largest_city_continent_modifier }
+            remove_province_modifier = largest_city_continent_modifier
+        }
+        if = {
+            limit = {
+                is_city = yes
+                province_has_center_of_trade_of_level = 1
+                owner = { NOT = { is_native_tribe = yes } }
+            }
+            if = {
+                limit = { NOT = { has_saved_global_event_target = largest_city_continent_target } }
+                save_global_event_target_as = largest_city_continent_target
+            }
+            else_if = {
+                limit = { higher_development_than = event_target:largest_city_continent_target }
+                save_global_event_target_as = largest_city_continent_target
+            }
+        }
+    }
+    if = {
+        limit = { has_saved_global_event_target = largest_city_continent_target }
+        event_target:largest_city_continent_target = {
+            remove_province_modifier = largest_city_superregion_modifier
+            if = {
+                limit = { has_province_modifier = largest_city_world_modifier }
+                remove_province_modifier = largest_city_continent_modifier
+            }
+            else = {
+                add_permanent_province_modifier = {
+                    name = largest_city_continent_modifier
+                    duration = -1
+                }
+            }
+        }
+    }
+}
+
+calculate_world_largest_city_effects = {
+    # 2026-10-24 优化：同 region worker——删播种遍，clear + 单遍内选举 + 尾部守卫。
+    if = {
+        limit = { has_saved_global_event_target = largest_city_world_target }
+        clear_global_event_target = largest_city_world_target
+    }
+    change_variable = { which = NE_lc_full_scans value = 1 }
+    every_province = {
+        if = {
+            limit = { has_province_modifier = largest_city_world_modifier }
+            remove_province_modifier = largest_city_world_modifier
+        }
+        if = {
+            limit = {
+                is_city = yes
+                province_has_center_of_trade_of_level = 1
+                owner = { NOT = { is_native_tribe = yes } }
+            }
+            if = {
+                limit = { NOT = { has_saved_global_event_target = largest_city_world_target } }
+                save_global_event_target_as = largest_city_world_target
+            }
+            else_if = {
+                limit = { higher_development_than = event_target:largest_city_world_target }
+                save_global_event_target_as = largest_city_world_target
+            }
+        }
+    }
+    if = {
+        limit = { has_saved_global_event_target = largest_city_world_target }
+        event_target:largest_city_world_target = {
+            remove_province_modifier = largest_city_continent_modifier
+            add_permanent_province_modifier = {
+                name = largest_city_world_modifier
+                duration = -1
+            }
+        }
+    }
+}

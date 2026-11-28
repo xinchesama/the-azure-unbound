@@ -1,0 +1,15 @@
+﻿#4839 - Ubon
+owner = LXA
+controller = LXA
+culture = lao
+religion = animism
+trade_goods = tea
+discovered_by = chinese
+discovered_by = indian
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Champasak"
+add_core = LXA
+hre = no

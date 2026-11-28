@@ -1,0 +1,14 @@
+﻿#2649 - Tehuantepec
+owner = ZAP
+controller = ZAP
+culture = zapotek
+religion = nahuatl
+trade_goods = fish
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Tehuantepec"
+add_core = ZAP
+hre = no

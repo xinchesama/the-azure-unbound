@@ -1,0 +1,2 @@
+﻿#4930 - Alleghenies
+discovered_by = north_american

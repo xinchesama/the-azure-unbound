@@ -1,0 +1,132 @@
+graphical_culture = asiangfx
+color = {
+  192
+  208
+  192
+}
+revolutionary_colors = {
+  0
+  3
+  0
+}
+historical_idea_groups = {
+  religious_ideas
+  trade_ideas
+  quantity_ideas
+  offensive_ideas
+  expansion_ideas
+  economic_ideas
+  defensive_ideas
+  administrative_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+monarch_names = {
+  "?�N�� KQ(g #0" = 20  # Abdul-Karim #0
+  "?�N�� LR�+u #0" = 20  # Abdul-Latif #0
+  "?�^�� �b1Y�V #0" = 20  # Abdul-Rash�d #0
+  "?�N���b�T #0" = 20  # Abdullah #0
+  "?�Tl� #0" = 20  # Ahmad #0
+  "?����V #0" = 20  # Alghu #0
+  "?�̑ #0" = 20  # Ali #0
+  "kQLR #0" = 20  # Baraq #0
+  "�TfV #0" = 20  # Bayan Quli #0
+  "N��^(g?Q #0" = 20  # Buqa Tem�r #0
+  "^^� #0" = 20  # Buzan #0
+  "�RT�S #0" = 10  # Chagatay #0
+  "^e1Y #0" = 20  # Changshi #0
+  "Tr1Y��R #0" = 20  # Danishmendji #0
+  "r`�Vl�ў�� #0" = 20  # Dost Muhammad #0
+  "5gA�LR�` #0" = 20  # Dughlat #0
+  "r�T #0" = 20  # Duwa #0
+  "���T^(g?Q #0" = 20  # Duwa Tem�r #0
+  "�q�S	T�S #0" = 20  # Eljigidey #0
+  "mNHQN�� #0" = 20  # Esen Buqa #0
+  "�N�R�T` #0" = 20  # Ilbars #0
+  "�N̑Yr` #0" = 20  # Ilyas #0
+  "�N`l��V #0" = 20  # Ismail #0
+  "=`+R #0" = 20  # Kebek #0
+  "TN�R #0" = 20  # Khabul #0
+  "ў�v?Q #0" = 20  # Khizr #0
+  "�R� #0" = 20  # K�nchek #0
+  "l�T(g #0" = 20  # Mahmud #0
+  "�n�?Q #0" = 20  # Mansur #0
+  "(gkQLR #0" = 20  # Mubarak #0
+  "l��T�� #0" = 20  # Muhammad #0
+  "l��T�� ��Oe #0" = 20  # Muhammad Amin #0
+  "l��T�� (gf #0" = 20  # Muhammad Mumin #0
+  "�uў1Y�SU #0" = 20  # Naqsh-i-Jahan #0
+  "Bw�S=O #0" = 20  # Neg�bei #0
+  "�TLR �e�pNQ #0" = 10  # Qara Hulagu #0
+  "�RyQU #0" = 20  # Qazaghan #0
+  "T^� #0" = 20  # Qazan #0
+  "�Veg1Y #0" = 10  # Quraysh #0
+  "�d�N #0" = 20  # Sa'id #0
+  "�d�y #0" = 20  # Satuq #0
+  "�l���gr^ #1" = 20  # Shams-i-Jahan #1
+  "1Y?Ql�ў�� #0" = 20  # Sher Muhammad #0
+  "��T?Q�T�vs|1Y #0" = 20  # Soyurghatmish #0
+  "TX̑�V #0" = 20  # Taliqu #0
+  "Tr?Q��1Y̑ #0" = 20  # Tarmashirin #0
+  "^(g?Q #0" = 20  # Tem�r #0
+  "�y�V��^(g?Q #1" = 20  # Tughlugh Tem�r #1
+  "jk` #0" = 20  # Uwais #0
+  "Yr�d>T?Q #0" = 20  # Yasa'ur #0
+  "mN����T #0" = 10  # Yesu Mongke #0
+  "mNYR^(g?Q #0" = 20  # Yesun Tem�r #0
+  "�tY` #0" = 20  # Yunus #0
+  "NQ���VCN #0" = -1  # Orqina #0
+  "(�	TZ #0" = -1  # Sakina #0
+  "1�R�T�� #0" = -1  # Turakina #0
+  "��vQŖ #0" = -1  # Ruqia #0
+}
+leader_names = {
+  "?��RiW�N"  # Altanqai
+  "ZSKQ�S"  # Boketei
+  "^�S`�V"  # Tegusteni
+  "TTr�R�?Q"  # Qadancher
+  "�b���T��"  # Tolui-gene
+  "�TŖS�S"  # Bayardai
+  "mN�S�S"  # Yekedai
+  "ς&O d���"  # Suren Chinua
+  "?��RiW�VOcZW"  # Altan Unegen
+  "ZSKQ �V?Qd�"  # Boke Qorchi
+  "?�̑ ��S�V<S"  # Arigh Erdene
+  "�TfV�ed�?Q"  # Bayan Vachir
+  "��R<h?QTr1Y"  # Delger Dash
+}
+ship_names = {
+  "?����VWl"  # Alghu Khan
+  "kQLRWl"  # Baraq Khan
+  "�RT�S"  # Chagatai
+  "NQ���VCN"  # Orghina
+  "b	T`Wl"  # Genghis Khan
+  "(gkQLR �l"  # Mubarak Shah
+  "mNYR^��"  # Yes�nto'a
+  "���R"  # Qipchaq
+  "�RT�SWl"  # Jagatai Khan
+  "?��Y�l"  # Amo Darya
+  "!�S�l"  # Syr Darya
+  "�z��SWl"  # �gedai Khan
+  "5�1u"  # G�y�k
+  "���TWl"  # M�ngke Khan
+  "�V�V�pWl"  # Qubilai Khan
+  "r�T"  # Duwa
+  "T^�Wl"  # Qazan Khan
+  "�y�V��^(g?Q"  # Tughlugh Timur
+  "mN?Q�v�w"  # Irtysh
+  "V�R�V��"  # Amir Husayn
+  "ۍ��^(g?Q"  # Timur i Leng
+  "�dl�SU"  # Samarqand
+}

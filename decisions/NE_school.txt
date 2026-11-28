@@ -1,0 +1,486 @@
+# country_decisions = {   # 改革教派
+#     NE_gaige_zhuzi_school = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         allow = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         effect = {
+#             set_country_flag = has_chinese_school
+#             set_religious_school = {
+#                 group = eastern
+#                 school = zhuzi_school
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 9
+#                 modifier = {
+#                 factor = 0
+#                 primary_culture = india_new
+#             }
+#             # modifier = {
+#             #     factor = 0
+#             #     primary_culture = gan
+#             # }
+#             # modifier = {
+#             #     factor = 0
+#             #     primary_culture = shandong_culture
+#             # }
+#             # modifier = {
+#             #     factor = 0
+#             #     primary_culture = sichuanese
+#             # }
+#             # modifier = {
+#             #     factor = 0
+#             #     primary_culture = xibei
+#             # }
+#             # modifier = {
+#             #     factor = 0
+#             #     primary_culture = wu
+#             # }
+#         }
+#     }
+# }
+
+# country_decisions = {   # 改革教派
+#     NE_gaige_kongzi_school = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#                 religion = mahayana
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         allow = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#                 religion = mahayana
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         effect = {
+#             set_country_flag = has_chinese_school
+#             set_religious_school = {
+#                 group = eastern
+#                 school = kongzi_school
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 1
+#                 modifier = {
+#                 factor = 0
+#                 primary_culture = india_new
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = gan
+#             }
+#             modifier = {
+#                 factor = 10
+#                 primary_culture = shandong_culture
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = sichuanese
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = xibei
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = wu
+#             }
+#         }
+#     }
+# }
+# country_decisions = {   # 改革教派
+#     NE_gaige_yangming_school = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         allow = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         effect = {
+#             set_country_flag = has_chinese_school
+#             set_religious_school = {
+#                 group = eastern
+#                 school = yangming_school
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 1
+#             modifier = {
+#                 factor = 10
+#                 primary_culture = kyushuan  #九州
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = india_new
+#             }
+#             modifier = {
+#                 factor = 10
+#                 primary_culture = gan
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = shandong_culture
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = sichuanese
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = xibei
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = wu
+#             }
+#         }
+#     }
+# }
+
+# country_decisions = {   # 改革教派
+#     NE_gaige_guru_school = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             primary_culture = india_new
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = shixue_religion
+#                 religion = taoism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         allow = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = shixue_religion
+#                 religion = taoism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         effect = {
+#             set_country_flag = has_chinese_school
+#             set_religious_school = {
+#                 group = eastern
+#                 school = guru_school
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 0.1
+#             modifier = {
+#                 factor = 100
+#                 primary_culture = india_new
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = gan
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = shandong_culture
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = sichuanese
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = xibei
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = wu
+#             }
+#         }
+#     }
+# }
+
+# country_decisions = {   # 改革教派
+#     NE_gaige_laozi_school = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         allow = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         effect = {
+#             set_country_flag = has_chinese_school
+#             set_religious_school = {
+#                 group = eastern
+#                 school = laozi_school
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 1
+#                 modifier = {
+#                 factor = 0
+#                 primary_culture = india_new
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = gan
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = shandong_culture
+#             }
+#             modifier = {
+#                 factor = 10
+#                 primary_culture = sichuanese
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = xibei
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = wu
+#             }
+#         }
+#     }
+# }
+# country_decisions = {   # 改革教派
+#     NE_gaige_shixue_school = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         allow = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         effect = {
+#             set_country_flag = has_chinese_school
+#             set_religious_school = {
+#                 group = eastern
+#                 school = shixue_school
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 1
+#                 modifier = {
+#                 factor = 0
+#                 primary_culture = india_new
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = gan
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = shandong_culture
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = sichuanese
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = xibei
+#             }
+#             modifier = {
+#                 factor = 10
+#                 primary_culture = wu
+#             }
+#         }
+#     }
+# }
+# country_decisions = {   # 改革教派
+#     NE_gaige_faru_school = {
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         allow = {
+#             has_religious_school = no
+#             OR = {
+#                 religion = confucianism
+#                 religion = jingxue
+#                 religion = shinto
+#             }
+#             NOT = { has_country_flag = has_chinese_school }
+#         }
+#         effect = {
+#             set_country_flag = has_chinese_school
+#             set_religious_school = {
+#                 group = eastern
+#                 school = faru_school
+#             }
+#         }
+#         ai_will_do = {
+#             factor = 1
+#                 modifier = {
+#                 factor = 0
+#                 primary_culture = india_new
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = gan
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = shandong_culture
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = sichuanese
+#             }
+#             modifier = {
+#                 factor = 10
+#                 primary_culture = xibei
+#             }
+#             modifier = {
+#                 factor = 0
+#                 primary_culture = wu
+#             }
+#         }
+#     }
+# }
+
+
+
+# #     option = {
+# #         name = NE_school_events.1.b #阳明
+# #         trigger = {
+# #             primary_culture = gan
+# # 			ai = no
+# #         }
+# #         set_religious_school = {
+# #             group = eastern
+# #             school = yangming_school
+# #         }
+# #     }
+# #     option = {
+# #         name = NE_school_events.1.c #朱子
+# #         trigger = {
+# #             always = yes
+# # 			ai = no
+# #         }
+# #         set_religious_school = {
+# #             group = eastern
+# #             school = zhuzi_school
+# #         }
+# #     }
+# #     #kongzi
+# #     option = {
+# #     	name = NE_school_events.1.e #kongzi
+# #     	trigger = {
+# #     		primary_culture = shandong_culture
+# # 			ai = no
+# #     	}
+# #     	set_religious_school = {
+# #     		group = eastern
+# #     		school = kongzi_school
+# #     	}
+# #     }
+# #     option = {
+# #         name = NE_school_events.1.f #guru
+# #         trigger = {
+# #             always = yes
+# # 			ai = no
+# #         }
+# #         set_religious_school = {
+# #             group = eastern
+# #             school = guru_school
+# #         }
+# #     }
+
+# # }
+
+
+# # kongzi_scholar_modifier:0 "儒学学者"
+# # zhuzi_scholar_modifier:0 "理学学者"
+# # yangming_scholar_modifier:0 "心学学者"
+# # guru_scholar_modifier:0 "古学学者"
+# # laozi_scholar_modifier:0 "道学学者"
+# # shixue_scholar_modifier:0 "实学学者"
+# # faru_scholar_modifier:0 "法学学者"
+# # desc_kongzi_scholar_modifier:0 "我们当前款儒学学者再开鹅湖之会。"
+# # desc_zhuzi_scholar_modifier:0 "我们当前款理学学者再开鹅湖之会。"
+# # desc_yangming_scholar_modifier:0 "我们当前款心学学者再开鹅湖之会。"
+# # desc_guru_scholar_modifier:0 "我们当前款古学学者再开鹅湖之会。"
+# # desc_laozi_scholar_modifier:0 "我们当前款道学学者再开鹅湖之会。"
+# # desc_shixue_scholar_modifier:0 "我们当前款实学学者再开鹅湖之会。"
+# # desc_faru_scholar_modifier:0 "我们当前款法学学者再开鹅湖之会。"

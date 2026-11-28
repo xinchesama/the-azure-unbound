@@ -1,0 +1,15 @@
+﻿#5372 - 顺庆
+owner = MNG
+controller = MNG
+culture = sichuanese
+religion = confucianism
+trade_goods = salt
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Langzhong"
+add_core = MNG
+hre = no

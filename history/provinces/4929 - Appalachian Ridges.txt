@@ -1,0 +1,2 @@
+﻿#4929 - Appalachian Ridges
+discovered_by = north_american

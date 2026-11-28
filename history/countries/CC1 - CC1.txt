@@ -1,0 +1,57 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+
+primary_culture = chimin
+capital = 2156
+
+1444.11.11 = {
+	primary_culture = hakka
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "袭"
+		dynasty = "¿叶"
+		birth_date = 1389.1.1
+		death_date = 1444.11.13
+		adm = 1
+		dip = 1
+		mil = 3
+		leader = { 
+			name = "叶袭"
+			type = general
+			fire = 2
+			shock = 3
+			manuever = 3
+			siege = 0
+			personality = goal_oriented_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = craven_personality
+	#add_ruler_personality = entrepreneur_personality
+	#add_ruler_personality = scholar_personality
+	heir = {
+        name = "若汐" 
+        monarch_name = "若汐"  
+        dynasty = "¿叶"  
+        birth_date = 1427.1.1
+		death_date = 1444.11.13
+		female = yes
+		claim = 95
+        adm = 3
+        dip = 6
+        mil = 0
+		block_disinherit = yes
+    }
+	#add_heir_personality = immortal_omniscience_personality
+}
+1444.11.13 = {
+	primary_culture = chimin
+	add_government_reform = chinese_warlord
+}

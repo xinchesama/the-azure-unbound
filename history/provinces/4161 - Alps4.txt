@@ -1,0 +1,5 @@
+﻿#4161 - Alps4
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman

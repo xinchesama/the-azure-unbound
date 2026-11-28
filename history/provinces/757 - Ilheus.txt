@@ -1,0 +1,14 @@
+﻿#757 - Ilheus
+owner = TPQ
+controller = TPQ
+culture = tupinamba
+religion = animism
+trade_goods = cocoa
+discovered_by = south_american
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Ilheus"
+add_core = TPQ
+hre = no

@@ -1,0 +1,15 @@
+﻿#5276 - 归德所
+discovered_by = chinese
+discovered_by = nomad_group
+owner = KAM
+controller = KAM
+culture = qiang
+religion = vajrayana
+trade_goods = cloth
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Rebgong"
+add_core = KAM
+hre = no

@@ -1,0 +1,664 @@
+tianzi_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 8
+    available = {
+    }
+    powers = {
+        NE_tianzi_adm_power = {  #圣道
+            increases_with_global = no
+            max = 100
+            min = 0
+            reset_on_new_ruler = no
+            base_monthly_growth = -0.3
+            monarch_power = ADM
+            default = 50
+            scaled_modifier = {
+                start_value = 50
+                modifier = {
+                    development_cost = -0.1
+                    global_unrest = -2
+                    church_loyalty_modifier = 0.1
+                    # tolerance_own = 1
+                    monthly_NE_tianzi_adm_power = -0.25
+                }
+            }
+            reverse_scaled_modifier = {
+                start_value = 0
+                end_value = 50
+                modifier = {
+                    all_power_cost = 0.05
+                    imperial_mandate = -0.05
+                    church_loyalty_modifier = -0.1
+                    # tolerance_own = -2
+                    monthly_NE_tianzi_adm_power = 0.25
+                }
+            }
+            # range_modifier = {
+            #     trigger = {
+            #         ai = yes
+            #         has_government_power = {
+            #             mechanic_type = tianzi_mechanic
+            #             power_type = NE_tianzi_adm_power
+            #             value = 75
+            #         }
+            #     }
+            #     modifier = {
+            #         stability_cost_to_declare_war = 1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         ai = yes
+            #         has_government_power = {
+            #             mechanic_type = tianzi_mechanic
+            #             power_type = NE_tianzi_adm_power
+            #             value = 100
+            #         }
+            #     }
+            #     modifier = {
+            #         can_not_declare_war = yes
+            #     }
+            # }
+            range_modifier = {
+                trigger = {
+                    has_country_modifier = NE_shengdao_modifier_1
+                }
+                modifier = {
+                    monthly_NE_tianzi_adm_power = 0.25
+                }
+            }
+        }
+
+        NE_tianzi_dip_power = {  #王道
+            increases_with_global = no
+            max = 100
+            min = 0
+            reset_on_new_ruler = no
+            base_monthly_growth = -0.3
+            monarch_power = DIP
+            default = 50
+            scaled_modifier = {
+                start_value = 50
+                modifier = {
+                    all_estate_loyalty_equilibrium = 0.05
+                    global_trade_goods_size_modifier = 0.1
+                    global_autonomy = -0.1
+                    # embracement_cost = -0.25
+                    monthly_NE_tianzi_dip_power = -0.25
+                }
+            }
+            reverse_scaled_modifier = {
+                start_value = 0
+                end_value = 50
+                modifier = {
+                    all_estate_loyalty_equilibrium = -0.05
+                    global_trade_goods_size_modifier = -0.1
+                    global_autonomy = 0.1
+                    # embracement_cost = 0.5
+                    monthly_NE_tianzi_dip_power = 0.25
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    has_country_modifier = NE_wangdao_modifier_1
+                }
+                modifier = {
+                    monthly_NE_tianzi_dip_power = 0.25
+                }
+            }
+        }
+
+        NE_tianzi_mil_power = {  #霸道
+            increases_with_global = no
+            max = 100
+            min = 0
+            reset_on_new_ruler = no
+            base_monthly_growth = -0.3
+            monarch_power = MIL
+            default = 50
+            scaled_modifier = {
+                start_value = 50
+                modifier = {
+                    # discipline = 0.05
+                    recover_army_morale_speed = 0.5
+                    land_morale = 0.1
+                    nobles_loyalty_modifier = 0.1
+                    monthly_NE_tianzi_mil_power = -0.25
+                }
+            }
+            reverse_scaled_modifier = {
+                start_value = 0
+                end_value = 50
+                modifier = {
+                    # discipline = -0.1
+                    nobles_loyalty_modifier = -0.1
+                    recover_army_morale_speed = -0.5
+                    land_morale = -0.1
+                    monthly_NE_tianzi_mil_power = 0.25
+                }
+            }
+            range_modifier = {
+                trigger = {
+                    has_country_modifier = NE_badao_modifier_1
+                }
+                modifier = {
+                    monthly_NE_tianzi_mil_power = 0.25
+                }
+            }
+        }
+    }
+
+    interactions = {
+        NE_tianzi_adm_interaction = {  #仁德垂裳
+            gui = tianchao_mechanics_interaction_gui
+            icon = GFX_tianchao_neisheng_power
+            cost_type = NE_tianzi_adm_power
+            trigger = {
+                if = {
+                    limit = {
+                        not = {
+                            or = {
+                                has_country_modifier = NE_shengdao_modifier_1
+                                has_country_modifier = NE_wangdao_modifier_1
+                                has_country_modifier = NE_badao_modifier_1
+                            }
+                        }
+                    }
+                    has_government_power = {
+                        mechanic_type = tianchao_mechanic
+                        power_type = NE_tianchao_jianbing_power
+                        value = 0
+                    }
+                }
+                else = {
+                    has_government_power = {
+                        mechanic_type = tianchao_mechanic
+                        power_type = NE_tianchao_jianbing_power
+                        value = 25
+                    }
+                }
+                # has_government_power = {
+                #     mechanic_type = tianzi_mechanic
+                #     power_type = NE_tianzi_adm_power
+                #     value = 50
+                # }
+            }
+            # cost = 0
+            effect = {
+                add_government_power = {
+                    mechanic_type = tianchao_mechanic
+                    power_type = NE_tianchao_jianbing_power
+                    value = -25
+                }
+                add_government_power = {
+                    mechanic_type = tianzi_mechanic
+                    power_type = NE_tianzi_adm_power
+                    value = 10
+                }
+                add_stability = 1
+                # add_mandate = 5
+                hidden_effect = {
+                    remove_country_modifier = NE_shengdao_modifier_1
+                    remove_country_modifier = NE_wangdao_modifier_1
+                    remove_country_modifier = NE_badao_modifier_1
+
+                    remove_country_modifier = NE_shengdao_modifier_2
+                    remove_country_modifier = NE_wangdao_modifier_2
+                    remove_country_modifier = NE_badao_modifier_2
+                    
+                    remove_country_modifier = NE_badao_modifier_3
+                }
+                add_country_modifier = {
+                    name = ai_cooldown
+                    duration = 3650
+                    hidden = yes # 隐藏以减少界面拥挤
+                }
+                add_country_modifier = {
+                    name = NE_shengdao_modifier_2
+                    duration = -1
+                    hidden = yes # 隐藏以减少界面拥挤
+                }
+                add_country_modifier = {
+                    name = NE_shengdao_modifier_1
+                    duration = -1
+                    desc = until_different_focus_tt
+                }
+            }
+            ai_chance = {
+                factor = 1
+                modifier = {
+                    factor = 0.01
+                    has_country_modifier = ai_cooldown
+                }
+                modifier = {
+                    factor = 0.01
+                    or = {
+                        has_country_modifier = NE_shengdao_modifier_1
+                        has_country_modifier = NE_wangdao_modifier_1
+                        has_country_modifier = NE_badao_modifier_1
+                    }
+                }
+                modifier = {
+                    factor = 0.1
+                    not = {
+                        has_government_power = {
+                            mechanic_type = tianchao_mechanic
+                            power_type = NE_tianchao_jianbing_power
+                            value = 75
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 10
+                    average_home_autonomy = 50
+                }
+                modifier = {
+                    factor = 2
+                    adm = 6
+                }
+                modifier = {
+                    factor = 2
+                    adm = 5
+                }
+                modifier = {
+                    factor = 2
+                    adm = 4
+                }
+                modifier = {
+                    factor = 2
+                    adm = 3
+                }
+                modifier = {
+                    factor = 10
+                    not = { great_power_rank = 2 }
+                }
+                modifier = {
+                    factor = 0.5
+                    not = {
+                        num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                            value = 200
+                            superregion = china_superregion
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 2
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 250
+                        superregion = china_superregion
+                    }
+                }
+                modifier = {
+                    factor = 2
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 275
+                        superregion = china_superregion
+                    }
+                }
+                modifier = {
+                    factor = 2
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 300
+                    }
+                }
+                modifier = {
+                    factor = 2
+                    not = { stability = 0 }
+                }
+            }
+        }
+        NE_tianzi_dip_interaction = {   #九鼎承天
+            gui = tianchao_mechanics_interaction_gui
+            icon = GFX_tianchao_jianbing_power
+            cost_type = NE_tianzi_dip_power
+            trigger = {
+                # has_government_power = {
+                #     mechanic_type = tianzi_mechanic
+                #     power_type = NE_tianzi_dip_power
+                #     value = 50
+                # }
+                if = {
+                    limit = {
+                        not = {
+                            or = {
+                                has_country_modifier = NE_shengdao_modifier_1
+                                has_country_modifier = NE_wangdao_modifier_1
+                                has_country_modifier = NE_badao_modifier_1
+                            }
+                        }
+                    }
+                    has_government_power = {
+                        mechanic_type = tianchao_mechanic
+                        power_type = NE_tianchao_jianbing_power
+                        value = 0
+                    }
+                }
+                else = {
+                    has_government_power = {
+                        mechanic_type = tianchao_mechanic
+                        power_type = NE_tianchao_jianbing_power
+                        value = 25
+                    }
+                }
+            }
+            # cost = 0
+            effect = {
+                add_government_power = {
+                    mechanic_type = tianchao_mechanic
+                    power_type = NE_tianchao_jianbing_power
+                    value = -25
+                }
+                add_government_power = {
+                    mechanic_type = tianzi_mechanic
+                    power_type = NE_tianzi_dip_power
+                    value = 10
+                }
+                add_rebel_progress = {
+                    value = -30
+                }
+                # if = {
+                #     limit = {
+                #         any_war_enemy_country = {  
+                #             war_score_against = {
+                #                 who = root
+                #                 value = 50
+                #             }
+                #         }
+                #     }
+                #     every_war_enemy_country = {
+                #         limit = {
+                #             war_score_against = {
+                #                 who = root
+                #                 value = 50
+                #             }
+                #         }
+                #         white_peace = root
+                #     }
+                # }
+                # every_subject_country = {
+                #     add_trust = {
+                #         who = root
+                #         value = 25
+                #     }
+                # }
+                add_mandate = 10
+                hidden_effect = {
+                    remove_country_modifier = NE_shengdao_modifier_1
+                    remove_country_modifier = NE_wangdao_modifier_1
+                    remove_country_modifier = NE_badao_modifier_1
+
+                    remove_country_modifier = NE_shengdao_modifier_2
+                    remove_country_modifier = NE_wangdao_modifier_2
+                    remove_country_modifier = NE_badao_modifier_2
+                    
+                    remove_country_modifier = NE_badao_modifier_3
+                }
+                add_country_modifier = {
+                    name = ai_cooldown
+                    duration = 3650
+                    hidden = yes # 隐藏以减少界面拥挤
+                }
+                add_country_modifier = {
+                    name = NE_wangdao_modifier_2
+                    duration = -1
+                    hidden = yes # 隐藏以减少界面拥挤
+                }
+                add_country_modifier = {
+                    name = NE_wangdao_modifier_1
+                    duration = -1
+                    desc = until_different_focus_tt
+                }
+            }
+            ai_chance = {
+                factor = 1
+                modifier = {
+                    factor = 0.01
+                    has_country_modifier = ai_cooldown
+                }
+                modifier = {
+                    factor = 0.01
+                    or = {
+                        has_country_modifier = NE_shengdao_modifier_1
+                        has_country_modifier = NE_wangdao_modifier_1
+                        has_country_modifier = NE_badao_modifier_1
+                    }     
+                }
+                modifier = {
+                    factor = 0.1
+                    not = {
+                        has_government_power = {
+                            mechanic_type = tianchao_mechanic
+                            power_type = NE_tianchao_jianbing_power
+                            value = 75
+                        }
+                    }
+                }
+                # modifier = {
+                #     factor = 0
+                #     has_government_power = {
+                #         mechanic_type = tianzi_mechanic
+                #         power_type = NE_tianzi_dip_power
+                #         value = 100
+                #     }
+                # }
+                modifier = {
+                    factor = 100
+                    any_war_enemy_country = {
+                        war_score_against = {
+                            who = root
+                            value = 75
+                        }
+                    }
+                }
+                modifier = {
+                    factor = 2
+                    liberty_desire = 50
+                }
+                modifier = {
+                    factor = 2
+                    dip = 6
+                }
+                modifier = {
+                    factor = 2
+                    dip = 5
+                }
+                modifier = {
+                    factor = 2
+                    dip = 4
+                }
+                modifier = {
+                    factor = 2
+                    dip = 3
+                }
+            }
+        }
+
+        NE_tianzi_mil_interaction = {  #六合征伐
+            gui = tianchao_mechanics_interaction_gui
+            icon = GFX_tianchao_waiwang_power
+            cost_type = NE_tianzi_mil_power
+            trigger = {
+                # has_government_power = {
+                #     mechanic_type = tianzi_mechanic
+                #     power_type = NE_tianzi_mil_power
+                #     value = 50
+                # }
+                if = {
+                    limit = {
+                        not = {
+                            or = {
+                                has_country_modifier = NE_shengdao_modifier_1
+                                has_country_modifier = NE_wangdao_modifier_1
+                                has_country_modifier = NE_badao_modifier_1
+                            }
+                        }
+                    }
+                    has_government_power = {
+                        mechanic_type = tianchao_mechanic
+                        power_type = NE_tianchao_jianbing_power
+                        value = 0
+                    }
+                }
+                else = {
+                    has_government_power = {
+                        mechanic_type = tianchao_mechanic
+                        power_type = NE_tianchao_jianbing_power
+                        value = 25
+                    }
+                }
+            }
+            # cost = 0
+            effect = {
+                add_government_power = {
+                    mechanic_type = tianchao_mechanic
+                    power_type = NE_tianchao_jianbing_power
+                    value = -25
+                }
+                add_government_power = {
+                    mechanic_type = tianzi_mechanic
+                    power_type = NE_tianzi_mil_power
+                    value = 10
+                }
+                create_general = {
+                    tradition = 100
+                    culture = root
+                }
+                # add_yearly_manpower = 0.5
+                # add_mandate = 5
+                hidden_effect = {
+                    remove_country_modifier = NE_shengdao_modifier_1
+                    remove_country_modifier = NE_wangdao_modifier_1
+                    remove_country_modifier = NE_badao_modifier_1
+                    
+                    remove_country_modifier = NE_shengdao_modifier_2
+                    remove_country_modifier = NE_wangdao_modifier_2
+                    remove_country_modifier = NE_badao_modifier_2
+                    
+                    remove_country_modifier = NE_badao_modifier_3
+                }
+                add_country_modifier = {
+                    name = ai_cooldown
+                    duration = 3650
+                    hidden = yes # 隐藏以减少界面拥挤
+                }
+                add_country_modifier = {
+                    name = NE_badao_modifier_2
+                    duration = -1
+                    hidden = yes # 隐藏以减少界面拥挤
+                }
+                add_country_modifier = {
+                    name = NE_badao_modifier_1
+                    duration = -1
+                    desc = until_different_focus_tt
+                }
+                custom_tooltip = NE_badao_modifier_3_tooltip
+                hidden_effect = {
+                    add_country_modifier = {
+                        name = NE_badao_modifier_3
+                        duration = -1
+                        # hidden = yes
+                    }
+                }
+            }
+            ai_chance = {
+                factor = 2
+                modifier = {
+                    factor = 0.01
+                    has_country_modifier = ai_cooldown
+                }
+                modifier = {
+                    factor = 0.01
+                    or = {
+                        has_country_modifier = NE_shengdao_modifier_1
+                        has_country_modifier = NE_wangdao_modifier_1
+                        has_country_modifier = NE_badao_modifier_1
+                    }
+                }
+                modifier = {
+                    factor = 2
+                    not = { 
+                        has_country_modifier = NE_badao_modifier_3
+                    }
+                    has_unified_culture_group = no
+                }
+                modifier = {
+                    factor = 0.1
+                    not = {
+                        has_government_power = {
+                            mechanic_type = tianchao_mechanic
+                            power_type = NE_tianchao_jianbing_power
+                            value = 75
+                        }
+                    }
+                }
+                # modifier = {
+                #     factor = 0
+                #     has_government_power = {
+                #         mechanic_type = tianzi_mechanic
+                #         power_type = NE_tianzi_mil_power
+                #         value = 90
+                #     }
+                # }
+                modifier = {
+                    factor = 2
+                    is_at_war = yes
+                }
+                modifier = {
+                    factor = 2
+                    is_emperor_of_china = no
+                }
+                modifier = {
+                    factor = 2
+                    war_exhaustion = 5
+                }
+                modifier = {
+                    factor = 2
+                    mil = 6
+                }
+                modifier = {
+                    factor = 2
+                    mil = 5
+                }
+                modifier = {
+                    factor = 2
+                    mil = 4
+                }
+                modifier = {
+                    factor = 2
+                    mil = 3
+                }
+                modifier = {
+                    factor = 2
+                    great_power_rank = 2
+                }
+                modifier = {
+                    factor = 0.5
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 150
+                        superregion = china_superregion
+                    }
+                }
+                modifier = {
+                    factor = 0.5
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 200
+                        superregion = china_superregion
+                    }
+                }
+                modifier = {
+                    factor = 0.5
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 250
+                        superregion = china_superregion
+                    }
+                }
+                modifier = {
+                    factor = 0.5
+                    num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+                        value = 300
+                    }
+                }
+            }
+        }
+    }
+}

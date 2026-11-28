@@ -1,0 +1,10 @@
+﻿#806 - Nazca
+culture = inca
+religion = inti
+trade_goods = fish
+discovered_by = south_american
+discovered_by = andean
+base_tax = 1
+base_production = 1
+base_manpower = 1
+hre = no

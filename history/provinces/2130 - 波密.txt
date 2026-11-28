@@ -1,0 +1,16 @@
+﻿#2130 - 波密
+add_core = BM1
+owner = BM1
+controller = BM1
+culture = tibetan
+religion = vajrayana
+trade_goods = naval_supplies
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Nyingchi"
+hre = no

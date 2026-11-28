@@ -1,0 +1,15 @@
+﻿#5204 - 奄美
+owner = RYU
+controller = RYU
+culture = kyushuan
+religion = animism
+trade_goods = fish
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Shuri"
+add_core = RYU
+hre = no
+center_of_trade = 1

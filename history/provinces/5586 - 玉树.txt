@@ -1,0 +1,16 @@
+﻿#5586 - 玉树
+add_core = HND
+owner = HND
+controller = HND
+culture = kham
+religion = vajrayana
+trade_goods = livestock
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Rebgong"
+hre = no

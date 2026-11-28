@@ -1,0 +1,10 @@
+﻿#2666 - Tuintsund¨¦
+culture = lipan
+religion = totemism
+trade_goods = unknown
+discovered_by = mesoamerican
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+hre = no

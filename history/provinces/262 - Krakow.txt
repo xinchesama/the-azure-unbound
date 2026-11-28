@@ -1,0 +1,22 @@
+﻿#262 - Krakow
+owner = POL
+controller = POL
+culture = polish
+religion = catholic
+trade_goods = salt
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 4
+is_city = yes
+capital = "Krak"
+add_core = POL
+hre = no
+fort_15th = yes
+center_of_trade = 2
+latent_trade_goods = {
+	coal
+}

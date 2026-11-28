@@ -1,0 +1,17 @@
+﻿#2798 - Soba
+owner = ALO
+controller = ALO
+culture = nubian
+religion = coptic
+trade_goods = grain
+discovered_by = east_african
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Soba"
+add_core = ALO
+hre = no
+center_of_trade = 2

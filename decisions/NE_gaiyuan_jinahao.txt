@@ -1,0 +1,510 @@
+
+country_decisions = {	# 改革成为中华朝代
+    Consolidate_into_Chinese_Dynasty = {
+        color = { 155 167 160 }
+        major = yes
+        potential = {
+            is_emperor_of_china = no
+            normal_or_historical_nations = yes
+            is_colonial_nation = no
+            OR = {
+                religion_group = eastern
+                religion_group = pagan
+            }
+            culture_group = east_asian # 中华文化国家
+            has_reform = chinese_warlord
+        }
+
+        allow = {
+            is_at_war = no
+            is_free_or_tributary_trigger = yes
+            has_reform = chinese_warlord
+            OR = {
+                total_development = 300
+                num_of_provinces_owned_or_owned_by_subjects_with = {
+                    value = 30
+                    culture_group = east_asian
+                    superregion = china_superregion
+                }
+                is_great_power = yes
+            }
+        }
+
+        effect = {
+            swap_non_generic_missions = yes
+            # set_country_flag = can_select_chinese_dyansty_flag
+            add_government_reform = chinese_dynasty
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { government_rank = 3 } }
+                    set_government_rank = 3
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 500
+        }
+        ai_importance = 400
+    }
+}
+
+
+country_decisions = {   # 改元建号
+    gaiyuan_jianhao ={# 改元建号
+        color = { 155 167 160 }
+        major = yes
+        potential = {
+            was_never_end_game_tag_trigger = yes
+            culture_group = east_asian
+            num_of_owned_provinces_with = {	 # 有25个省份之后解锁
+                value = 1
+                is_core = ROOT
+                superregion = china_superregion
+            }
+            not = { has_country_flag = chengdai_flag }
+        }
+        allow = {
+            or = {
+                has_reform = chinese_dynasty
+                has_reform = chinese_warlord
+                capital_scope = { superregion = china_superregion }
+            }
+            is_at_war = no
+            is_free_or_tributary_trigger = yes
+            or = {
+                num_of_owned_provinces_with = {
+                    value = 35
+                    is_core = ROOT
+                    superregion = china_superregion
+                }
+                total_development = 300
+                not = { great_power_rank = 2 }
+            }
+            # or = {
+            # has_reform = chinese_dynasty
+            # has_reform = chinese_warlord
+            # }
+        }
+        effect = {
+            country_event = { id = gaiyuan_jianhao.1 }
+            swap_non_generic_missions = yes
+            # set_country_flag = can_select_chinese_dyansty_flag
+            if = {
+                limit = {
+                    not = { has_reform = celestial_empire }
+                }
+                add_government_reform = celestial_empire
+            }
+            hidden_effect = {
+                if = {
+                    limit = { NOT = { government_rank = 3 } }
+                    set_government_rank = 3
+                }
+            }
+            add_prestige_or_monarch_power = { amount = 100 }
+            add_stability = 2
+        }
+        ai_will_do = {
+            factor = 500
+        }
+    }
+}
+country_decisions = {   # 修书撰史
+    xiushu_zhuanshi ={# 修书撰史
+        color = { 155 167 160 }
+        major = yes
+        potential = {
+            has_reform = celestial_empire
+            any_owned_province = {
+                any_core_country = {
+                    NOT = { tag = ROOT }
+                }
+            }
+            not = {
+                num_of_owned_provinces_with = {
+                    value = 3
+                    has_province_modifier = xiushu_zhuanshi_province_modifier
+                }
+            }
+        }
+        provinces_to_highlight = {
+            NOT = { owned_by = ROOT }
+            culture_group = east_asian
+            superregion = china_superregion
+        }
+        allow = {
+            not = {
+                num_of_owned_provinces_with = {
+                    value = 3
+                    has_province_modifier = xiushu_zhuanshi_province_modifier
+                }
+            }
+            any_owned_province = {
+                any_core_country = {
+                    NOT = { tag = ROOT }
+                }
+            }
+            has_reform = celestial_empire
+            is_emperor_of_china = yes
+            num_of_owned_provinces_with = {
+                value = 3
+                OR = {
+                    province_id = 1816
+                    province_id = 1821
+                    province_id = 700
+                    province_id = 1836
+                    province_id = 679
+                    province_id = 684
+                    province_id = 667
+                    province_id = 688
+                }
+            }
+            num_of_provinces_owned_or_owned_by_subjects_with = {
+                value = 150
+                culture_group = east_asian
+                superregion = china_superregion
+            }
+        }
+        effect = {
+            add_prestige_or_monarch_power = { amount = 100 }
+            add_stability = 2
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        province_id = 1816
+                        province_id = 1821
+                        province_id = 700
+                        province_id = 1836
+                        province_id = 679
+                        province_id = 684
+                        province_id = 667
+                        province_id = 688
+                        is_capital = yes
+                    }
+                }
+                add_province_modifier = {
+                    name = xiushu_zhuanshi_province_modifier
+                    duration = -1
+                }
+            }
+            # set_country_flag = xiushu_zhuanshi_flag
+            every_known_country = {
+                limit = {
+                    capital_scope = { superregion = china_superregion }
+                }
+                country_event = { id = xiushu_zhuanshi.1 }
+            }
+            every_owned_province = {
+                limit = {
+                    superregion = china_superregion
+                    culture_group = east_asian
+                    any_core_country = {
+                        NOT = { tag = ROOT }
+                    }
+                }
+                every_core_province = {
+                    limit = {
+                        NOT = { tag = ROOT }
+                    }
+                    remove_core = prev
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 500
+        }
+    }
+}
+
+
+# country_decisions = {   # 僭越称帝
+#     Unification_of_china ={# 统一中国
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             culture_group = east_asian
+#             or = {
+#                 religion = confucianism
+#                 religion = shixue_religion
+#                 religion = jing_xue_religion
+#                 religion = taoism
+#                 religion = jingxue
+#             }
+#             is_subject = no
+#             any_known_country = {
+#                 has_country_flag  = chengdai_flag
+#                 not = { is_subject_of = root }
+#             }
+#         }
+#         allow = {
+#             any_owned_province = { superregion = china_superregion }
+#             any_neighbor_country = {
+#                 has_country_flag  = chengdai_flag
+#                 not = { is_subject_of = root }
+#                 any_owned_province = { superregion = china_superregion }
+#             }
+#             not = {
+#                 num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+#                     value = 250
+#                     superregion = china_superregion
+#                 }
+#             }
+#             is_at_war = no
+#             is_subject = no
+#             # capital_scope = { superregion = china_superregion }
+#             NOT = { has_country_modifier = NE_Unification_of_china_1 }
+#         }
+#         effect = {
+#             add_country_modifier = {
+#                 name = NE_Unification_of_china_1
+#                 duration = 3650
+#             }
+#             country_event = { id = gaiyuan_jianhao.4 }
+#         }
+#         ai_will_do = {
+#             factor = 1
+#             modifier = {
+#                 factor = 2
+#                 any_neighbor_country = {
+#                     has_country_flag  = chengdai_flag
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 0.5
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 any_neighbor_country = {
+#                     has_country_flag  = chengdai_flag
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 0.75
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 any_neighbor_country = {
+#                     has_country_flag  = chengdai_flag
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 0.9
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 any_neighbor_country = {
+#                     has_country_flag  = chengdai_flag
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 1
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.5
+#                 any_neighbor_country = {
+#                     has_country_flag  = chengdai_flag
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 1.25
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.5
+#                 any_neighbor_country = {
+#                     has_country_flag  = chengdai_flag
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 1.5
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 any_neighbor_country = {
+#                     has_country_flag  = chengdai_flag
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 1.75
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 not = { manpower_percentage = 0.51 }
+#             }
+#         }
+#     }
+# }
+
+
+# country_decisions = {   # 统一的中国
+#     duoqu_tianming ={#夺取天命
+#         color = { 155 167 160 }
+#         major = yes
+#         potential = {
+#             culture_group = east_asian
+#             # or = {
+#             #     religion = confucianism
+#             #     religion = shixue_religion
+#             #     religion = jing_xue_religion
+#             #     religion = taoism
+#             #     religion = jingxue
+#             # }
+#             is_subject = no
+#             any_known_country = {
+#                 is_emperor_of_china = yes
+#                 # has_country_flag  = chengdai_flag
+#             }
+#         }
+#         allow = {
+#             #     NOT = {
+#             #         owns_all_provinces = {
+#             #         superregion = china_superregion
+#             #     }
+#             # }
+#             any_neighbor_country = {
+#                 is_emperor_of_china = yes
+#                 # has_country_flag  = chengdai_flag
+#                 # is_at_war = no
+#             }
+#             not = { imperial_mandate = 10 }
+#             # num_of_owned_provinces_with = {
+#             #     value = 10
+#             #     superregion = china_superregion
+#             # }
+#             # manpower_percentage = 0.51
+#             is_at_war = no
+#             # capital_scope = { superregion = china_superregion }
+#             NOT = { has_country_modifier = NE_Unification_of_china_1 }
+#         }
+#         effect = {
+#             add_country_modifier = {
+#                 name = NE_Unification_of_china_1
+#                 duration = 3650
+#             }
+#             country_event = { id = gaiyuan_jianhao.5 }
+#         }
+#         ai_will_do = {
+#             factor = 1
+#             modifier = {
+#                 factor = 0.01
+#                 any_neighbor_country = {
+#                     is_emperor_of_china = yes
+#                     tag = MNG
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 any_neighbor_country = {
+
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     not = { army_strength = {
+#                         who = root
+#                         value = 0.25
+#                     } }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 any_neighbor_country = {
+
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     not = { army_strength = {
+#                         who = root
+#                         value = 0.5
+#                     } }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 any_neighbor_country = {
+
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     not = { army_strength = {
+#                         who = root
+#                         value = 0.75
+#                     } }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.5
+#                 any_neighbor_country = {
+
+#                     not = { is_subject_of = root }
+#                     any_owned_province = { superregion = china_superregion }
+#                     army_strength = {
+#                         who = root
+#                         value = 0.9
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.5
+#                 any_neighbor_country = {
+#                     is_emperor_of_china = yes
+
+#                     army_strength = {
+#                         who = root
+#                         value = 1
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.01
+#                 any_neighbor_country = {
+#                     is_emperor_of_china = yes
+
+#                     army_strength = {
+#                         who = root
+#                         value = 2
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.01
+#                 any_neighbor_country = {
+#                     is_emperor_of_china = yes
+
+#                     army_strength = {
+#                         who = root
+#                         value = 3
+#                     }
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 any_neighbor_country = {
+#                     is_emperor_of_china = yes
+
+#                     land_forcelimit = ROOT
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 not = { manpower_percentage = 0.51 }
+#             }
+#         }
+#     }
+# }

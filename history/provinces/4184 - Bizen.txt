@@ -1,0 +1,14 @@
+﻿#4184 - Bizen
+owner = YMN
+controller = YMN
+culture = japanese
+religion = shinto
+trade_goods = iron
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Okayama"
+add_core = YMN
+hre = no

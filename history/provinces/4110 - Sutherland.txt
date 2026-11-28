@@ -1,0 +1,17 @@
+﻿#4110 - Sutherland
+owner = SCO
+controller = SCO
+culture = highland_scottish
+religion = catholic
+trade_goods = grain
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Dornoch"
+add_core = SCO
+hre = no

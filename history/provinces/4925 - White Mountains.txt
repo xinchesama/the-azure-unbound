@@ -1,0 +1,2 @@
+﻿#4925 - White Mountains
+discovered_by = north_american

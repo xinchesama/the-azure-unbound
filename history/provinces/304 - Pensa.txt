@@ -1,0 +1,17 @@
+﻿#304 - Pensa
+owner = KAZ
+controller = KAZ
+culture = kazani
+religion = sunni
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+discovered_by = nomad_group
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Mohshi"
+add_core = KAZ
+hre = no

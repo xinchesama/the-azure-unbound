@@ -1,0 +1,15 @@
+﻿#2398 - Thaungdut
+discovered_by = chinese
+discovered_by = indian
+owner = MLB
+controller = MLB
+culture = chin
+religion = animism
+trade_goods = cloth
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Imphal"
+add_core = MLB
+hre = no

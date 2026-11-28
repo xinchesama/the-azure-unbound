@@ -1,0 +1,16 @@
+﻿#5381 - 九文山
+add_core = WS1
+owner = WS1
+controller = WS1
+culture = yi
+religion = animism
+trade_goods = cotton
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Umung"
+hre = no

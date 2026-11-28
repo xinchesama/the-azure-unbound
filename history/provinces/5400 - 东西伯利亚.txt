@@ -1,0 +1,3 @@
+﻿#5400 - 东西伯利亚
+discovered_by = western
+discovered_by = eastern

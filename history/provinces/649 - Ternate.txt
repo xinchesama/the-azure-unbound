@@ -1,0 +1,14 @@
+﻿#649 - Ternate
+owner = TER
+controller = TER
+culture = moluccan
+religion = animism
+trade_goods = cloves
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Ternate"
+add_core = TER
+hre = no

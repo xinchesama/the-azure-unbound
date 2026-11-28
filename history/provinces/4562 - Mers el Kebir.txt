@@ -1,0 +1,17 @@
+﻿#4562 - Mers el Kebir
+owner = TLC
+controller = TLC
+culture = algerian
+religion = sunni
+trade_goods = cloth
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Mers"
+add_core = TLC
+hre = no

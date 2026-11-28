@@ -1,0 +1,2 @@
+﻿#1532 - Coast of Pernambuc
+discovered_by = south_american

@@ -1,0 +1,14 @@
+﻿#4642 - Pame
+owner = CCM
+controller = CCM
+culture = chichimecan
+religion = animism
+trade_goods = unknown
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Pame"
+add_core = CCM
+hre = no

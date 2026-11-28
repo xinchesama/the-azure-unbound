@@ -1,0 +1,2 @@
+﻿#1805 - Qu¨¦bec
+discovered_by = north_american

@@ -1,0 +1,2 @@
+﻿#1505 - Florida Straits
+discovered_by = north_american

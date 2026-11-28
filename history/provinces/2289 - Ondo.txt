@@ -1,0 +1,14 @@
+﻿#2289 - Ondo
+owner = BEN
+controller = BEN
+culture = yorumba
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Warri"
+add_core = BEN
+hre = no

@@ -1,0 +1,17 @@
+﻿#105 - Parma
+owner = MLO
+controller = MLO
+culture = romagnan
+religion = catholic
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 4
+is_city = yes
+capital = "Parma"
+add_core = MLO
+hre = yes

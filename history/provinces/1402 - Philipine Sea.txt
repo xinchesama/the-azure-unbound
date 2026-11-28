@@ -1,0 +1,2 @@
+﻿#1402 - Philipine Sea
+discovered_by = chinese

@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+primary_culture = qin
+capital = 700	#Xi'an
+
+1435.4.9 = {
+    monarch = {
+        name = "恩"
+        dynasty = "᝼孙"
+        birth_date = 1420.11.25
+        death_date = 1492.4.21
+        adm = 3
+        dip = 3
+        mil = 5
+    }
+}

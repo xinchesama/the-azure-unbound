@@ -1,0 +1,2 @@
+﻿#4932 - Smoky Mountains
+discovered_by = north_american

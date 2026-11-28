@@ -1,0 +1,2 @@
+﻿#1666 - Western Pacific #1
+discovered_by = polynesian_tech

@@ -1,0 +1,134 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+religious_school = zhuzi_school                           
+
+primary_culture = xibei
+#capital = 5290
+
+1395.6.3 = {
+	capital = 4198
+	government_rank = 1
+#	add_government_reform = fanwang_guo_reform
+	monarch = {
+		name = "楧"
+		dynasty = "¿朱"
+		birth_date = 1395.6.3
+		death_date = 1450.12.20
+		adm = 5
+		dip = 5
+		mil = 6
+		leader = {
+			name = "丁国栋"  
+			type = general
+			fire = 2
+			shock = 6
+			manuever = 2
+			siege = 1
+		}
+	}
+}
+# 1399.1.1 = { capital = 699 }
+# 1406.1.1 = {
+# 	heir = {
+# 		name = "赡焰"
+# 		monarch_name = "赡焰"
+# 		dynasty = "¿朱"
+# 		birth_date = 1406.1.1
+# 		death_date = 1464.1.1
+# 		claim = 95
+# 		adm = 1
+# 		dip = 1
+# 		mil = 1
+# 	}
+# 	set_heir_flag = ce_heir_name_flag
+# }
+# 1420.12.20 = {
+# 	monarch = {
+# 		name = "赡焰"
+# 		dynasty = "¿朱"
+# 		birth_date = 1406.1.1
+# 		death_date = 1464.1.1
+# 		adm = 1
+# 		dip = 1
+# 		mil = 1
+# 	}
+# }
+# 1428.1.1 = {
+# 	heir = {
+# 		name = "禄埤"
+# 		monarch_name = "禄埤"
+# 		dynasty = "¿朱"
+# 		birth_date = 1428.1.1
+# 		death_date = 1479.1.1
+# 		claim = 95
+# 		adm = 1
+# 		dip = 1
+# 		mil = 1
+# 	}
+# }
+# 1444.11.11 = {
+# 	#capital = 5290
+# 	add_government_reform = chinese_warlord
+# }
+# 1444.11.13 = {
+# 	add_government_reform = chinese_warlord
+# }
+# 1621.1.1 = {
+# 	capital = 699
+# #	add_government_reform = fanwang_guo_reform
+# 	monarch = {
+# 		name = "识𬭎"
+# 		dynasty = "¿朱"
+# 		death_date = 1643.1.1
+# 		adm = 0
+# 		dip = 1
+# 		mil = 0
+# 	}
+# 	# add_country_modifier = {
+# 	# 	name = "zhuhou_regime_of_china"
+# 	# 	duration = -1
+# 	# }
+# }
+# 1643.1.1 = {
+# 	# remove_country_modifier = zhuhou_regime_of_china
+# }
+# 1644.2.8 = {
+# 	add_government_reform = chinese_warlord
+# #	add_government_reform = fanzhen_warlord_government
+# #	add_government_reform = officers_in_charge_rep
+# 	monarch = {
+# 		name = "国栋"
+# 		dynasty = "¿丁"
+# 		death_date = 1650.1.1 
+# 		religion = sunni
+# 		adm = 0
+# 		dip = 3
+# 		mil = 2
+# 		leader = {
+# 			name = "丁国栋"  
+# 			type = general
+# 			fire = 2
+# 			shock = 3
+# 			manuever = 2
+# 			siege = 0
+# 		}
+# 	}
+# 	leader = {
+#         name = "米剌印"  
+#         type = general
+#         fire = 2
+#         shock = 3
+#         manuever = 3
+#         siege = 0
+#         death_date = 1648.1.1
+#     }
+# #	add_country_modifier = {
+# #		name = "junfa_regime_of_china"
+# #		duration = -1
+# #	}
+# }

@@ -1,0 +1,4 @@
+﻿culture = kirgiz
+discovered_by = chinese
+discovered_by = nomad_group
+#2364 - Talas

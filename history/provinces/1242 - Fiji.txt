@@ -1,0 +1,14 @@
+﻿#1242 - Fiji
+owner = VIL
+controller = VIL
+culture = melanesian
+religion = animism
+trade_goods = livestock
+discovered_by = polynesian_tech
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Viseisei"
+add_core = VIL
+hre = no

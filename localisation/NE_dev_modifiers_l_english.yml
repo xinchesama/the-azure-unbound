@@ -1,0 +1,12 @@
+﻿l_english:
+ NE_dev_cap:0 "发展上限"
+ NE_dev_cap_modifier:0 "发展上限效率"
+ NE_govern_resistance:0 "统治阻力"
+ NE_govern_efficiency:0 "统治效率"
+ NE_tax_dev_efficiency:0 "税收发展效率"
+ NE_tax_dev_gain:0 "月度税收提升"
+ NE_production_dev_efficiency:0 "生产发展效率"
+ NE_production_dev_gain:0 "月度生产提升"
+ NE_manpower_dev_efficiency:0 "人力发展效率"
+ NE_manpower_dev_gain:0 "月度人力提升"
+ NE_local_proximity:0 "本地统治存在"

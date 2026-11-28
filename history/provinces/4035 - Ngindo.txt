@@ -1,0 +1,14 @@
+﻿#4035 - Ngindo
+owner = BEN
+controller = BEN
+culture = yorumba
+religion = shamanism
+trade_goods = ivory
+discovered_by = sub_saharan
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Oredo"
+add_core = BEN
+hre = no

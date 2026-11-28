@@ -1,0 +1,12 @@
+# [NE] 非 1444 年剧本，已停用（原版内容注释保留，需恢复时去掉行首 # 即可）
+# bookmark =
+# {
+# 	name = "SPANISH_SUCCESSION_NAME"
+# 	desc = "SPANISH_SUCCESSION_DESC"
+# 	date = 1701.9.1
+#
+# 	country = FRA
+# 	country = ENG
+# 	country = NED
+# 	country = HAB
+# }

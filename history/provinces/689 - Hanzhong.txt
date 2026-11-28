@@ -1,0 +1,16 @@
+﻿#689 - Fengyuan
+owner = MNG
+controller = MNG
+culture = qin
+religion = confucianism
+trade_goods = iron
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 5
+base_production = 5
+base_manpower = 2
+center_of_trade = 1
+is_city = yes
+capital = "Hanzhong"
+add_core = MNG
+hre = no

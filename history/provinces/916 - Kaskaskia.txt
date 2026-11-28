@@ -1,0 +1,14 @@
+﻿#916 - Kaskaskia
+owner = KSK
+controller = KSK
+culture = illini
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Kaskaskia"
+add_core = KSK
+hre = no

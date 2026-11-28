@@ -1,0 +1,3 @@
+﻿#1884 - East Finish lakes
+discovered_by = western
+discovered_by = eastern

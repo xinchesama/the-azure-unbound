@@ -1,0 +1,63 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = zhongyuan
+capital = 5342
+
+federation = {
+    name = "FG1_UION"
+    members = { MF9 FG4 MF5 CW0 }
+}
+1444.11.11 = {
+	primary_culture = yi
+	#add_government_reform = chinese_warlord
+	monarch = {
+		name = "煜"
+		dynasty = "¿杨"
+		birth_date = 1422.1.1
+		death_date = 1444.11.13
+		adm = 1
+		dip = 3
+		mil = 1
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = calm_personality
+}
+1444.11.13 = {
+	capital = 2175
+	primary_culture = zhongyuan
+	#add_government_reform = chinese_warlord
+}
+1612.1.1 = {
+	government_rank = 2
+#	add_government_reform = fanwang_guo_reform
+	monarch = {
+		name = "由樻"
+		dynasty = "¿朱"
+		birth_date = 1602.1.1
+		death_date = 1642.11.1
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	heir = {
+		name = "慈煇"
+		monarch_name = "慈煇"
+		dynasty = "¿朱"
+		death_date = 1642.11.1
+		claim = 90
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	#clear_scripted_personalities = yes
+	# add_country_modifier = {
+	# 	name = "zhuhou_regime_of_china"
+	# 	duration = -1
+	# }
+}

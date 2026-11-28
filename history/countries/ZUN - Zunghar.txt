@@ -1,0 +1,195 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+primary_culture = oirats
+
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+technology_group = nomad_group
+capital = 4683	# Kobdo
+
+
+1434.1.1 = {
+	monarch = {
+		name = "额尔德尼 巴图尔"
+		dynasty = "绰罗斯"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
+1634.1.1 = {
+	heir = {
+		name = "僧格"
+		monarch_name = "僧格"
+		dynasty = "绰罗斯"
+		birth_date = 1630.1.1
+		death_date = 1671.1.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+}
+
+1653.1.1 = {
+	monarch = {
+		name = "僧格"
+		dynasty = "绰罗斯"
+		adm = 2
+		dip = 2
+		mil = 3
+	}
+
+}
+
+1653.1.1 = {
+	heir = {
+		name = "噶尔丹 博硕克图"
+		monarch_name = "噶尔丹 博硕克图"
+		dynasty = "绰罗斯"
+		birth_date = 1644.1.1
+		death_Date = 1698.9.4
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1671.1.1 = {
+	monarch = {
+		name = "噶尔丹 博硕克图"
+		dynasty = "绰罗斯"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1680.1.1 = {
+	heir = {
+		name = "策妄阿喇布坦"
+		monarch_name = "策妄阿喇布坦"
+		dynasty = "绰罗斯"
+		birth_date = 1680.1.1
+		death_Date = 1727.12.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1698.9.4 = {
+	monarch = {
+		name = "策妄阿喇布坦"
+		dynasty = "绰罗斯"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+
+}
+
+1698.9.4 = {
+	heir = {
+		name = "噶尔丹策零"
+		monarch_name = "噶尔丹策零"
+		dynasty = "绰罗斯"
+		birth_date = 1690.1.1
+		death_Date = 1745.8.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1727.12.1 = {
+	monarch = {
+		name = "噶尔丹策零"
+		dynasty = "绰罗斯"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+
+}
+
+1727.12.1 = {
+	heir = {
+		name = "喇嘛达尔扎"
+		monarch_name = "喇嘛达尔扎"
+		dynasty = "绰罗斯"
+		birth_date = 1700.1.1
+		death_Date = 1750.1.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1745.8.1 = {
+	monarch = {
+		name = "喇嘛达尔扎"
+		dynasty = "绰罗斯"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+
+}
+
+1745.8.1 = {
+	heir = {
+		name = "达瓦齐"
+		monarch_name = "达瓦齐"
+		dynasty = "绰罗斯"
+		birth_date = 1700.1.1
+		death_Date = 1755.10.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1750.1.1 = {
+	monarch = {
+		name = "达瓦齐"
+		dynasty = "绰罗斯"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+
+}
+
+1750.1.1 = {
+	heir = {
+		name = "阿睦尔撒纳"
+		monarch_name = "阿睦尔撒纳"
+		dynasty  = "绰罗斯"
+		birth_date = 1750.1.1
+		death_Date = 1756.3.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1755.10.1 = {
+	monarch = {
+		name = "阿睦尔撒纳"
+		dynasty = "绰罗斯"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+
+}
+
+#Annexed by Qing in March 1756

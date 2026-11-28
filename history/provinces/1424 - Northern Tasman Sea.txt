@@ -1,0 +1,2 @@
+﻿#1424 - Northern Tasman Sea
+discovered_by = aboriginal_tech

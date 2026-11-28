@@ -1,0 +1,17 @@
+﻿#4728 - Pavia
+owner = MLO
+controller = MLO
+culture = lombard
+religion = catholic
+trade_goods = grain
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 3
+is_city = yes
+capital = "Pavia"
+add_core = MLO
+hre = yes

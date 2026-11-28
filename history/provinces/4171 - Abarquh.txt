@@ -1,0 +1,17 @@
+﻿#4171 - Abarquh
+owner = QOM
+controller = QOM
+culture = persian
+religion = sunni
+trade_goods = livestock
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Abarquh"
+add_core = QOM
+hre = no

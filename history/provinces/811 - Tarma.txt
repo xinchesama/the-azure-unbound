@@ -1,0 +1,15 @@
+﻿#811 - Tarma
+owner = WKA
+controller = WKA
+culture = inca
+religion = inti
+trade_goods = wool
+discovered_by = south_american
+discovered_by = andean
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Jauja"
+add_core = WKA
+hre = no

@@ -1,0 +1,17 @@
+﻿#2687 - Pakuan
+owner = SUN
+controller = SUN
+culture = sundanese
+religion = hinduism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Pakuan"
+add_core = SUN
+hre = no

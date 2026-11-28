@@ -1,0 +1,14 @@
+﻿#2622 - Cuitzeo
+owner = TAR
+controller = TAR
+culture = purepecha
+religion = nahuatl
+trade_goods = grain
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Zinapecuaro"
+add_core = TAR
+hre = no

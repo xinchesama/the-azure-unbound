@@ -1,0 +1,99 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+
+primary_culture = qin
+capital = 2180
+
+ 1444.11.11 = {
+	capital = 2180
+	primary_culture = qin
+	add_government_reform = chinese_warlord
+	add_army_tradition = 25
+	monarch = {
+		name = "牡牧"
+		dynasty = "¿龙"
+		birth_date = 1415.1.1
+		death_date = 1444.11.13
+		adm = 2
+		dip = 3
+		mil = 4
+	}
+	queen = {
+		name = "瑾琳"
+		dynasty = "¿刘"
+		birth_date = 1416.5.20
+		death_date = 1444.11.13
+		female = yes
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+	leader = {
+		name = "朱昆骆"  
+		type = general
+		death_date = 1444.11.13
+		fire = 2
+		shock = 3
+		manuever = 3
+		siege = 3
+	}
+	# leader = {
+	# 	name = "李宇峰"  
+	# 	type = general
+	# 	death_date = 1444.11.13
+	# 	fire = 2
+	# 	shock = 4
+	# 	manuever = 4
+	# 	siege = 3
+	# }
+	# leader = {
+	# 	name = "雷资浩"  
+	# 	type = general
+	# 	death_date = 1444.11.13
+	# 	fire = 5
+	# 	shock = 3
+	# 	manuever = 2
+	# 	siege = 2
+	# }
+}
+# 1444.11.13 = {
+# 	capital = 2164
+# 	primary_culture = zhuang
+# 	add_government_reform = chinese_warlord
+# }
+# 1627.11.3 = {
+# 	capital = 2174
+# 	primary_culture = xiang
+# #	add_government_reform = fanwang_guo_reform
+# 	monarch = {
+# 		name = "常瀛"
+# 		dynasty = "¿朱"
+# 		birth_date = 1597.4.25
+# 		death_date = 1645.12.21
+# 		adm = 0
+# 		dip = 1
+# 		mil = 0
+# 	}
+# 	heir = {
+# 		name = "由楥"
+# 		monarch_name = "由楥"
+# 		dynasty = "¿朱"
+# 		death_date = 1644.4.18 #卒年不可考
+# 		claim = 90
+# 		adm = 0
+# 		dip = 1
+# 		mil = 0
+# 	}
+# 	# add_country_modifier = {
+# 	# 	name = "zhuhou_regime_of_china"
+# 	# 	duration = -1
+# 	# }
+# }
+# 1643.1.1 = { capital = 2162 }

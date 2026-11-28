@@ -1,0 +1,8 @@
+﻿#532 - Raichur Doab
+culture = lunda
+religion = shamanism
+trade_goods = unknown
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 1

@@ -1,0 +1,15 @@
+﻿#1166 - Loango
+owner = LOA
+controller = LOA
+culture = kongolese
+religion = shamanism
+trade_goods = ivory
+discovered_by = central_african
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Mayumba"
+add_core = LOA
+hre = no

@@ -1,0 +1,17 @@
+﻿#100 - Friesland
+owner = FRI
+controller = FRI
+culture = frisian
+religion = catholic
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+capital = "Leeuwarden"
+add_core = FRI
+hre = yes

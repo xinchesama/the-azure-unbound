@@ -1,0 +1,17 @@
+﻿#36 - Estland
+owner = LIV
+controller = LIV
+culture = estonian
+religion = catholic
+trade_goods = grain
+discovered_by = western
+discovered_by = eastern
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Reval"
+add_core = LIV
+hre = no
+fort_15th = yes
+center_of_trade = 1

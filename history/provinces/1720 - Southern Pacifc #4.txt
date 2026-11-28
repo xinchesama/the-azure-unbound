@@ -1,0 +1,2 @@
+﻿#1720 - Southern Pacifc #4
+discovered_by = polynesian_tech

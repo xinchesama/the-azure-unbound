@@ -1,0 +1,17 @@
+﻿#2763 - Asosa
+owner = DAM
+controller = DAM
+culture = amhara
+religion = coptic
+trade_goods = slaves
+discovered_by = east_african
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Assosa"
+add_core = DAM
+hre = no

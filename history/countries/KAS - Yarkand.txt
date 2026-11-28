@@ -1,0 +1,419 @@
+government = tribal 
+add_government_reform = menggu_zhubu
+primary_culture = uyghur
+religion = mingjiao
+technology_group = nomad_group
+capital = 712	# kashgar
+religious_school = kongzi_school
+
+1434.1.1 = {
+	monarch = {
+		name = "赛亦德 阿力"
+		dynasty = "朵豁剌惕"
+		adm = 4
+		dip = 2
+		mil = 3
+	}
+}
+
+1440.1.1 = {
+	heir = {
+		name = "米尔咱 阿布巴合儿"
+		monarch_name = "米尔咱 阿布巴合儿"
+		dynasty = "朵豁剌惕"
+		birth_date = 1440.1.1
+		death_date = 1514.1.1
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1457.1.1 = {
+	monarch = {
+		name = "米尔咱 阿布巴合儿"
+		dynasty = "朵豁剌惕"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+
+1472.1.1 = {
+	heir = {
+		name = "只罕杰儿 米儿咱"
+		monarch_name = "只罕杰儿 米儿咱"
+		dynasty = "朵豁剌惕"
+		birth_date = 1472.1.1
+		death_date = 1515.1.1
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1514.1.1 = {
+	monarch = {
+		name = "只罕杰儿 米儿咱"
+		dynasty = "朵豁剌惕"
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1514.5.1 = {
+	monarch = {
+		name = "赛德 汗"
+		dynasty = "察合台"
+		adm = 3
+		dip = 3
+		mil = 5
+	}
+}
+
+1514.5.1 = {
+	heir = {
+		name = "阿不都 拉失德"
+		monarch_name = "阿不都 拉失德"
+		dynasty = "察合台"
+		birth_date = 1510.1.1
+		death_date = 1560.1.1
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1533.7.9 = {
+	monarch = {
+		name = "阿不都 拉失德"
+		dynasty = "察合台"
+		adm = 3
+		dip = 3
+		mil = 3
+	}
+}
+
+1533.7.9 = {
+	heir = {
+		name = "阿不都克木"
+		monarch_name = "阿不都克木"
+		dynasty = "察合台"
+		birth_date = 1530.1.1
+		death_date = 1591.1.1
+		claim = 95
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+
+1560.1.1 = {
+	monarch = {
+		name = "阿不都克木"
+		dynasty = "察合台"
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+
+1560.1.1 = {
+	heir = {
+		name = "马合谟沙"
+		monarch_name = "马合谟沙"
+		dynasty = "察合台"
+		birth_date = 1532.1.1
+		death_date = 1609.1.1
+		claim = 95
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+}
+
+1592.1.1 = {
+	monarch = {
+		name = "马黑麻"
+		dynasty = "察合台"
+		adm = 4
+		dip = 3
+		mil = 3
+	}
+	add_piety = 0.5
+}
+
+1592.1.1 = {
+	heir = {
+		name = "速只丁 阿黑麻"
+		monarch_name = "速只丁 阿黑麻"
+		dynasty = "察合台"
+		birth_date = 1560.1.1
+		death_date = 1618.1.1
+		claim = 95
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1610.1.1 = {
+	monarch = {
+		name = "速只丁 阿黑麻"
+		dynasty = "察合台"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1618.1.1 = {
+	monarch = {
+		name = "忽来失"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1618.1.9 = {
+	monarch = {
+		name = "阿不都 拉提甫"
+		birth_date = 1605.1.15
+		dynasty = "察合台"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1620.1.1 = {
+	heir = {
+		name = "阿黑麻"
+		monarch_name = "阿黑麻"
+		dynasty = "察合台"
+		birth_date = 1620.1.1
+		death_date = 1640.1.1
+		claim = 95
+		adm = 2
+		dip = 1
+		mil = 2
+	}
+}
+
+1630.1.1 = {
+	monarch = {
+		name = "阿黑麻"
+		dynasty = "察合台"
+		adm = 2
+		dip = 1
+		mil = 2
+	}
+}
+
+1630.1.1 = {
+	heir = {
+		name = "马哈茂德"
+		monarch_name = "马哈茂德"
+		dynasty = "察合台"
+		birth_date = 1622.1.1
+		death_date = 1636.1.1
+		claim = 95
+		adm = 2
+		dip = 0
+		mil = 2
+	}
+}
+
+1633.1.1 = {
+	monarch = {
+		name = "马合木"
+		dynasty = "察合台"
+		adm = 2
+		dip = 0
+		mil = 2
+	}
+}
+
+1636.1.1 = {
+	monarch = {
+		name = "阿黑麻"  #Second Time
+		dynasty = "察合台"
+		adm = 2
+		dip = 0
+		mil = 2
+	}
+}
+
+1638.1.1 = {
+	monarch = {
+		name = "阿不都拉哈"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1638.1.1 = {
+	heir = {
+		name = "奴儿丁"
+		monarch_name = "奴儿丁"
+		dynasty = "察合台"
+		birth_date = 1622.1.1
+		death_date = 1675.10.30
+		claim = 95
+		adm = 0
+		dip = 0
+		mil = 1
+	}
+}
+
+1667.1.1 = {
+	monarch = {
+		name = "奴儿丁"
+		dynasty = "察合台"
+		adm = 0
+		dip = 0
+		mil = 1
+	}
+}
+
+1668.1.1 = {
+	monarch = {
+		name = "伊思玛业勒"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1669.1.1 = {
+	monarch = {
+		name = "尧勒巴斯"
+		dynasty = "察合台"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1669.1.1 = {
+	heir = {
+		name = "阿不都 拉提甫"
+		monarch_name = "阿不都 拉提甫"
+		dynasty = "察合台"
+		birth_date = 1650.1.1
+		death_date = 1670.4.2
+		claim = 95
+		adm = 1
+		dip = 0
+		mil = 1
+	}
+}
+
+1670.1.1 = {
+	monarch = {
+		name = "阿不都 拉提甫"
+		dynasty = "察合台"
+		adm = 1
+		dip = 0
+		mil = 1
+	}
+}
+
+1670.4.2 = {
+	monarch = {
+		name = "伊思玛业勒"  #Second Time
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1678.4.2 = {
+	monarch = {
+		name = "阿不都 拉失德"
+		dynasty = "察合台"
+		adm = 1
+		dip = 2
+		mil = 2
+	}
+}
+
+1680.1.1 = {
+	monarch = {
+		name = "马哈麻 额敏"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1681.1.1 = {
+	monarch = {
+		name = "阿帕克"
+		dynasty = "和卓"
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+	government = theocracy
+	add_government_reform = leading_clergy_reform
+}
+
+1690.1.1 = {
+	monarch = {
+		name = "马哈麻 额敏"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+	government = tribal 
+	add_government_reform = autocracy_reform
+}
+
+1692.1.1 = {
+	monarch = {
+		name = "雅赫雅"
+		dynasty = "和卓"
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+	government = theocracy
+	add_government_reform = leading_clergy_reform
+}
+
+1695.1.1 = {
+	monarch = {
+		name = "阿来木"
+		dynasty = "察合台"
+		female = yes
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+	government = tribal 
+add_government_reform = iqta
+}
+
+1695.8.1 = {
+	monarch = {
+		name = "马哈麻 木明"
+		dynasty = "察合台"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}

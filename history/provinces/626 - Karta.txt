@@ -1,0 +1,17 @@
+﻿#626 - Mataram
+owner = MAJ
+controller = MAJ
+culture = javanese
+religion = hinduism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 3
+is_city = yes
+capital = "Karta"
+add_core = MAJ
+hre = no

@@ -1,0 +1,2 @@
+﻿#1390 - Setto Inland Sea
+discovered_by = chinese

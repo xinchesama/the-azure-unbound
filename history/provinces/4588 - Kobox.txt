@@ -1,0 +1,14 @@
+﻿#4588 - Kobox
+owner = ITZ
+controller = ITZ
+culture = putun
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Kobox"
+add_core = ITZ
+hre = no

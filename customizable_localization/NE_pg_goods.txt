@@ -1,0 +1,157 @@
+# ============================================================================
+# NE_pg_goods.txt — 本省物产名（脚本化本地化，本省行用）
+# 必须降序：check_variable = { which = X value = N } 是 >= 不是 ==。
+# ============================================================================
+
+defined_text = {
+    name = NE_pg_good_name
+    random = no
+    text = {
+        localisation_key = dyes
+        trigger = { check_variable = { which = NE_pg_good value = 30 } }
+    }
+    text = {
+        localisation_key = cocoa
+        trigger = { check_variable = { which = NE_pg_good value = 29 } }
+    }
+    text = {
+        localisation_key = cloves
+        trigger = { check_variable = { which = NE_pg_good value = 28 } }
+    }
+    text = {
+        localisation_key = spices
+        trigger = { check_variable = { which = NE_pg_good value = 27 } }
+    }
+    text = {
+        localisation_key = ivory
+        trigger = { check_variable = { which = NE_pg_good value = 26 } }
+    }
+    text = {
+        localisation_key = gems
+        trigger = { check_variable = { which = NE_pg_good value = 25 } }
+    }
+    text = {
+        localisation_key = silk
+        trigger = { check_variable = { which = NE_pg_good value = 24 } }
+    }
+    text = {
+        localisation_key = coal
+        trigger = { check_variable = { which = NE_pg_good value = 23 } }
+    }
+    text = {
+        localisation_key = chinaware
+        trigger = { check_variable = { which = NE_pg_good value = 22 } }
+    }
+    text = {
+        localisation_key = incense
+        trigger = { check_variable = { which = NE_pg_good value = 21 } }
+    }
+    text = {
+        localisation_key = tobacco
+        trigger = { check_variable = { which = NE_pg_good value = 20 } }
+    }
+    text = {
+        localisation_key = sugar
+        trigger = { check_variable = { which = NE_pg_good value = 19 } }
+    }
+    text = {
+        localisation_key = coffee
+        trigger = { check_variable = { which = NE_pg_good value = 18 } }
+    }
+    text = {
+        localisation_key = tea
+        trigger = { check_variable = { which = NE_pg_good value = 17 } }
+    }
+    text = {
+        localisation_key = fur
+        trigger = { check_variable = { which = NE_pg_good value = 16 } }
+    }
+    text = {
+        localisation_key = paper
+        trigger = { check_variable = { which = NE_pg_good value = 15 } }
+    }
+    text = {
+        localisation_key = glass
+        trigger = { check_variable = { which = NE_pg_good value = 14 } }
+    }
+    text = {
+        localisation_key = wine
+        trigger = { check_variable = { which = NE_pg_good value = 13 } }
+    }
+    text = {
+        localisation_key = cloth
+        trigger = { check_variable = { which = NE_pg_good value = 12 } }
+    }
+    text = {
+        localisation_key = copper
+        trigger = { check_variable = { which = NE_pg_good value = 11 } }
+    }
+    text = {
+        localisation_key = iron
+        trigger = { check_variable = { which = NE_pg_good value = 10 } }
+    }
+    text = {
+        localisation_key = slaves
+        trigger = { check_variable = { which = NE_pg_good value = 9 } }
+    }
+    text = {
+        localisation_key = naval_supplies
+        trigger = { check_variable = { which = NE_pg_good value = 8 } }
+    }
+    text = {
+        localisation_key = tropical_wood
+        trigger = { check_variable = { which = NE_pg_good value = 7 } }
+    }
+    text = {
+        localisation_key = cotton
+        trigger = { check_variable = { which = NE_pg_good value = 6 } }
+    }
+    text = {
+        localisation_key = wool
+        trigger = { check_variable = { which = NE_pg_good value = 5 } }
+    }
+    text = {
+        localisation_key = salt
+        trigger = { check_variable = { which = NE_pg_good value = 4 } }
+    }
+    text = {
+        localisation_key = livestock
+        trigger = { check_variable = { which = NE_pg_good value = 3 } }
+    }
+    text = {
+        localisation_key = fish
+        trigger = { check_variable = { which = NE_pg_good value = 2 } }
+    }
+    text = {
+        localisation_key = grain
+        trigger = { check_variable = { which = NE_pg_good value = 1 } }
+    }
+    text = {
+        localisation_key = NE_pg_good_none
+    }
+}
+
+# ============================================================================
+# 槽 2 加工组名（ADR-0032）
+# 0 = 未解锁（无工场），4/5/6 = 目标组。降序判断。
+# ============================================================================
+defined_text = {
+    name = NE_pg_slot2_name
+    random = no
+    text = {
+        localisation_key = NE_pgn_grp_utensil
+        trigger = { check_variable = { which = NE_pg_slot2 value = 6 } }
+    }
+    text = {
+        localisation_key = NE_pgn_grp_drink
+        trigger = { check_variable = { which = NE_pg_slot2 value = 5 } }
+    }
+    text = {
+        localisation_key = NE_pgn_grp_clothleather
+        trigger = { check_variable = { which = NE_pg_slot2 value = 4 } }
+    }
+    text = {
+        localisation_key = NE_pgn_grp_none
+        trigger = { always = yes }
+    }
+}

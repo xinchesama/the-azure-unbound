@@ -1,0 +1,14 @@
+﻿#1825 - Aki
+owner = HSK
+controller = HSK
+culture = japanese
+religion = shinto
+trade_goods = grain
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Tomo"
+add_core = HSK
+hre = no

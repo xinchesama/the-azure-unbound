@@ -1,0 +1,2 @@
+﻿#1661 - Lake Huron
+discovered_by = north_american

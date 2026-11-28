@@ -1,0 +1,14 @@
+﻿#5178 - 佐渡
+owner = UES
+controller = UES
+culture = togoku
+religion = shinto
+trade_goods = grain
+discovered_by = chinese
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Naoetsu"
+add_core = UES
+hre = no

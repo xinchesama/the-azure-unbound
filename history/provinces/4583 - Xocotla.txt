@@ -1,0 +1,14 @@
+﻿#4583 - Xocotla
+owner = TLX
+controller = TLX
+culture = aztek
+religion = nahuatl
+trade_goods = sugar
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Xocotla"
+add_core = TLX
+hre = no

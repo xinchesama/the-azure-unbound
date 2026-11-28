@@ -1,0 +1,132 @@
+graphical_culture = asiangfx
+
+color = { 171  194  255 }
+
+revolutionary_colors = { 171  17  20 }
+
+historical_idea_groups = {
+	defensive_ideas
+	economic_ideas
+	administrative_ideas
+	trade_ideas
+	diplomatic_ideas
+	quality_ideas
+	religious_ideas
+	influence_ideas
+}
+
+historical_units = {
+	chinese_longspear
+	eastern_bow
+	chinese_footsoldier
+	chinese_steppe
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	manchu_banner
+	han_banner
+	asian_musketeer
+	chinese_dragoon
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+	reformed_manchu_rifle
+}
+
+monarch_names = {
+  "阿不都 克木 #0" = 20  # Abdul-Karim #0  # 来源:原版
+  "阿不都 剌迪甫 #0" = 20  # Abdul-Latif #0  # 来源:原版
+  "阿布都 拉失德 #0" = 20  # Abdul-Rashîd #0
+  "阿卜杜拉 #0" = 20  # Abdullah #0  # 来源:原版
+  "艾哈迈德 #0" = 20  # Ahmad #0  # 来源:原版
+  "阿鲁忽 #0" = 20  # Alghu #0  # 来源:原版
+  "阿里 #0" = 20  # Ali #0  # 来源:原版
+  "八剌 #0" = 20  # Baraq #0  # 来源:原版
+  "巴彦 #0" = 20  # Bayan Quli #0  # 来源:原版
+  "不花帖木儿 #0" = 20  # Buqa Temür #0
+  "布赞 #0" = 20  # Buzan #0  # 来源:原版
+  "察合台 #0" = 10  # Chagatay #0  # 来源:原版
+  "敞失 #0" = 20  # Changshi #0  # 来源:原版
+  "答失蛮察 #0" = 20  # Danishmendji #0  # 来源:原版
+  "笃思忒马黑麻 #0" = 20  # Dost Muhammad #0  # 来源:原版
+  "朵豁剌惕 #0" = 20  # Dughlat #0  # 来源:原版
+  "笃哇 #0" = 20  # Duwa #0  # 来源:原版
+  "都哇帖木儿 #0" = 20  # Duwa Temür #0
+  "燕只吉台 #0" = 20  # Eljigidey #0  # 来源:原版
+  "也先不花 #0" = 20  # Esen Buqa #0  # 来源:原版
+  "亦勒巴思 #0" = 20  # Ilbars #0  # 来源:原版
+  "亦里牙思 #0" = 20  # Ilyas #0  # 来源:原版
+  "伊斯玛仪 #0" = 20  # Ismail #0  # 来源:原版
+  "怯别 #0" = 20  # Kebek #0  # 来源:原版
+  "合不勒 #0" = 20  # Khabul #0  # 来源:原版
+  "黑的儿 #0" = 20  # Khizr #0  # 来源:原版
+  "宽阇 #0" = 20  # Könchek #0
+  "马哈茂德 #0" = 20  # Mahmud #0  # 来源:原版
+  "曼苏尔 #0" = 20  # Mansur #0  # 来源:原版
+  "木八剌 #0" = 20  # Mubarak #0  # 来源:原版
+  "穆罕默德 #0" = 20  # Muhammad #0  # 来源:原版
+  "马哈麻 额敏 #0" = 20  # Muhammad Amin #0  # 来源:原版
+  "马哈麻 木明 #0" = 20  # Muhammad Mumin #0  # 来源:原版
+  "纳黑失只罕 #0" = 20  # Naqsh-i-Jahan #0  # 来源:原版
+  "聂古伯 #0" = 20  # Negübei #0
+  "哈剌 旭烈兀 #0" = 10  # Qara Hulagu #0  # 来源:原版
+  "加兹罕 #0" = 20  # Qazaghan #0  # 来源:原版
+  "合赞 #0" = 20  # Qazan #0  # 来源:原版
+  "忽来失 #0" = 10  # Quraysh #0  # 来源:原版
+  "赛义德 #0" = 20  # Sa'id #0  # 来源:原版
+  "撒秃 #0" = 20  # Satuq #0  # 来源:原版
+  "沙迷查干" = 20  # Shams-i-Jahan #1  # 来源:原版
+  "失儿马黑麻 #0" = 20  # Sher Muhammad #0  # 来源:原版
+  "锁咬儿哈的米失 #0" = 20  # Soyurghatmish #0  # 来源:原版
+  "塔里忽 #0" = 20  # Taliqu #0  # 来源:原版
+  "答儿麻失里 #0" = 20  # Tarmashirin #0  # 来源:原版
+  "帖木儿 #0" = 20  # Temür #0
+  "秃忽鲁帖木儿 #1" = 20  # Tughlugh Temür #1
+  "歪思 #0" = 20  # Uwais #0  # 来源:原版
+  "牙撒吾儿 #0" = 20  # Yasa'ur #0  # 来源:原版
+  "也速蒙哥 #0" = 10  # Yesu Mongke #0  # 来源:原版
+  "也孙帖木儿 #0" = 20  # Yesun Temür #0
+  "尤努斯 #0" = 20  # Yunus #0  # 来源:原版
+  "兀鲁忽乃 #0" = -1  # Orqina #0  # 来源:原版
+  "萨吉娜 #0" = -1  # Sakina #0  # 来源:原版
+  "脱列哥那 #0" = -1  # Turakina #0  # 来源:原版
+  "鲁其雅 #0" = -1  # Ruqia #0  # 来源:原版
+}
+leader_names = {
+  "阿勒坛亥"  # Altanqai  # 来源:原版
+  "博克台"  # Boketei  # 来源:原版
+  "脱古思忒"  # Tegusteni  # 来源:原版
+  "合答安锁儿"  # Qadancher  # 来源:原版
+  "拖雷哥那"  # Tolui-gene  # 来源:原版
+  "巴雅尔台"  # Bayardai  # 来源:原版
+  "也可台"  # Yekedai  # 来源:原版
+  "苏伦 赤那"  # Suren Chinua  # 来源:原版
+  "阿勒坛忽捏坚"  # Altan Unegen  # 来源:原版
+  "博克 忽儿赤"  # Boke Qorchi  # 来源:原版
+  "阿里 额尔德尼"  # Arigh Erdene  # 来源:原版
+  "巴彦斡赤儿"  # Bayan Vachir  # 来源:原版
+  "迭勒格儿答失"  # Delger Dash  # 来源:原版
+}
+ship_names = {
+  "阿鲁忽汗"  # Alghu Khan  # 来源:原版
+  "八剌汗"  # Baraq Khan  # 来源:原版
+  "察合台"  # Chagatai  # 来源:原版
+  "兀鲁忽乃"  # Orghina  # 来源:原版
+  "成吉思汗"  # Genghis Khan  # 来源:原版
+  "木八剌沙"  # Mubarak Shah  # 来源:原版
+  "也孙帖额"  # Yesünto'a
+  "钦察"  # Qipchaq  # 来源:原版
+  "察合台汗"  # Jagatai Khan  # 来源:原版
+  "阿姆河"  # Amo Darya  # 来源:原版
+  "锡尔河"  # Syr Darya  # 来源:原版
+  "窝阔台汗"  # Ögedai Khan
+  "贵由"  # Güyük
+  "蒙哥汗"  # Möngke Khan
+  "忽必烈汗"  # Qubilai Khan  # 来源:原版
+  "笃哇"  # Duwa  # 来源:原版
+  "合赞汗"  # Qazan Khan  # 来源:原版
+  "秃忽鲁帖木儿"  # Tughlugh Timur  # 来源:原版
+  "也儿的石"  # Irtysh  # 来源:原版
+  "异密忽辛"  # Amir Husayn  # 来源:原版
+  "跛足帖木儿"  # Timur i Leng  # 来源:原版
+  "撒马尔罕"  # Samarqand  # 来源:原版
+}

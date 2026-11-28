@@ -1,0 +1,27 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_NE_china_junfa_button"
+		texturefile = "gfx//interface//government_mechanics/china_junfa/NE_china_junfa_button.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	
+	progressbartype = {
+		name = "GFX_NE_china_junfa_bar"
+		color = { 1.0 0.0 0.0 }
+		colortwo = { 1.0 1.0 1.0 }
+		textureFile1 = "gfx/interface/government_mechanics/china_junfa/NE_china_junfa_full.dds"
+		textureFile2 = "gfx/interface/government_mechanics/china_junfa/NE_china_junfa_empty.dds"
+		size = { x = 268 y = 48 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+	
+	spriteType = {
+		name = "GFX_NE_china_junfa_frame"
+		texturefile = "gfx/interface/government_mechanics/china_junfa/NE_china_junfa_frame.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+}

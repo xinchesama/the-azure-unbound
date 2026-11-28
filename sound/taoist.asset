@@ -1,0 +1,14 @@
+sound = {
+	name = start_convert_taoism
+	file = "start_conversion_eastern_shinto.wav"
+}
+
+sound = {
+	name = religion_taoism
+	file = "tab_religion_eastern.wav"
+}
+
+sound = {
+	name = defender_of_the_taoism_faith
+	file = "claim_defender_faith_catholic.wav"
+}

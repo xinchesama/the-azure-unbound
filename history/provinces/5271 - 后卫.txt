@@ -1,0 +1,16 @@
+﻿#5271 - 后卫
+owner = MNG
+controller = MNG
+culture = xibei
+religion = huijiao
+trade_goods = livestock
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Ningxia"
+add_core = MNG
+hre = no
+fort_15th = yes

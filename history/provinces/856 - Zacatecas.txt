@@ -1,0 +1,14 @@
+﻿#856 - Zacatecas
+owner = CCM
+controller = CCM
+culture = guamares
+religion = animism
+trade_goods = wool
+discovered_by = mesoamerican
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Xochipillan"
+add_core = CCM
+hre = no

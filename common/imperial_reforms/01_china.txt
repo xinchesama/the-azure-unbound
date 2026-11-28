@@ -1,0 +1,1489 @@
+# reworked by hf, they are mostly the historical reforms
+
+kanhe_certificate_decision = {				#勘合符契
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+    }
+    member = { 
+        trade_efficiency = 0.05
+    }
+    emperor = {
+        global_own_trade_power = 0.1
+        placed_merchant_power = 10
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+    }
+}
+establish_gaituguiliu_decision = { 			#改土归流
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        stability = -2
+        dip = 3
+    }
+    emperor = {
+        meritocracy = 0.5
+        technology_cost = -0.1
+    }
+    member = { advisor_pool = 1 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+    }
+}
+new_world_discovery_decision = {			#杨帆异域
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        hidden_trigger = { ai = no }
+        OR = {
+            num_of_explorers = 1
+            dip = 4
+        }
+        num_of_light_ship = 50
+    }
+    member = {
+        global_colonial_growth = 10
+    }
+    emperor = {
+        colonists = 1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		stability = -2
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = new_world_discovery_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # 	add_idea_group = exploration_ideas
+        # }
+    }
+}
+establish_silver_standard_decision = { 		#稳固银本
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        # before 1444
+        #current_age = age_of_discovery
+        #NOT = { inflation = 1 }
+        #OR = {
+        #	monthly_adm = 10
+        #	adm = 5
+        #	national_focus = ADM
+        #}
+        #is_in_deficit = no
+    }
+    member = { interest = -0.25 }
+    emperor = {
+        monthly_gold_inflation_modifier = -0.1
+        inflation_reduction = 0.05
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+    }
+}
+# 1444
+prohibit_human_sacrifice = { 				#废除人殉 		1464		note: localisation need <reform>_member
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+    }
+    emperor = {
+        prestige = 0.25
+        meritocracy = 0.1
+    }
+    member = {
+        prestige = 0.15
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1464 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = prohibit_human_sacrifice_modifier
+        # 		duration = 7300
+        # 	}
+        # 	set_country_flag = first_reform_done
+        # }
+    }
+}
+reform_the_military_branch_decision = { 	#勋臣团营 *		1465
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1465 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            estate_loyalty = {
+                estate = estate_nobles
+                loyalty = 50
+            }
+        }
+    }
+    member = {
+        yearly_army_professionalism = 0.0025
+    }
+    emperor = {
+        movement_speed = 0.1
+        drill_decay_modifier = -0.25
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1465 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = reform_the_military_branch_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+promote_bureaucratic_faction_decision = { 	#崇文抑武 a
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        hidden_trigger = { ai = no }
+        NOT = { empire_of_china_reform_passed = promote_military_faction_decision }
+        NOT = { empire_of_china_reform_passed = promote_eunuch_faction_decision }
+        adm = 3
+    }
+    member = {
+        church_loyalty_modifier = 0.05
+    }
+    emperor = {
+        church_loyalty_modifier = 0.1
+        tolerance_own = 1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = promote_bureaucratic_faction_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+promote_military_faction_decision = { 		#崇武抑文 b
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        hidden_trigger = { ai = no }
+        NOT = { empire_of_china_reform_passed = promote_bureaucratic_faction_decision }
+        NOT = { empire_of_china_reform_passed = promote_eunuch_faction_decision }
+        mil = 3
+    }
+    member = {
+        nobles_loyalty_modifier = 0.05
+    }
+    emperor = {
+        nobles_loyalty_modifier = 0.1
+        army_tradition = 0.5
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = promote_military_faction_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+promote_eunuch_faction_decision = { 		#内臣监军 c 		1476
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        NOT = { empire_of_china_reform_passed = promote_bureaucratic_faction_decision }
+        NOT = { empire_of_china_reform_passed = promote_military_faction_decision }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1476 }
+        # 	}
+        # 	OR = {
+        # 		has_estate_privilege = estate_eunuchs_royal_intrigue_keepers_privilege
+        # 		faction_in_power = hf_nobles
+        # 	}
+        # }
+    }
+    member = {
+        max_absolutism = 5
+    }
+    emperor = {
+        eunuchs_loyalty_modifier = 0.1
+        max_absolutism = 5
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1476 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = promote_eunuch_faction_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+update_fish_scale_book_decision = { 		#匠户改革 *		1485 		note: should added privilege of burghers on beginning as debuff
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1485 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            adm = 3
+            estate_loyalty = {
+                estate = estate_burghers
+                loyalty = 50
+            }
+        }
+    }
+    emperor = {
+        global_tax_modifier = 0.1
+        global_prosperity_growth = 0.15
+    }
+    member = {
+        global_prosperity_growth = 0.1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1485 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = update_fish_scale_book_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+new_keju_formats_decision = { 				#整肃科举 a 		1522
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        NOT = { empire_of_china_reform_passed = foreign_diplomat_etiquette_decision }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1522 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            OR = {
+                has_reform = examination_system_reform
+                full_idea_group = administrative_ideas
+            }
+            OR = {
+                adm = 3
+                monthly_adm = 9
+            }
+        }
+    }
+    member = { reform_progress_growth = 0.05 }
+    emperor = {
+        reform_progress_growth = 0.1
+        meritocracy = 0.15
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1522 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = new_keju_formats_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+foreign_diplomat_etiquette_decision = { 	#巩固科举 b*
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        hidden_trigger = { ai = no }
+        NOT = { empire_of_china_reform_passed = new_keju_formats_decision }
+        OR = {
+            has_reform = examination_system_reform
+            full_idea_group = administrative_ideas
+        }
+        OR = {
+            adm = 3
+            monthly_adm = 9
+        }
+    }
+    emperor = {
+        stability_cost_modifier = -0.1
+        war_exhaustion = -0.1
+    }
+    member = {
+        war_exhaustion = -0.1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = foreign_diplomat_etiquette_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+seaban_decision = { 						#开海新政 a		1567
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+
+        NOT = { empire_of_china_reform_passed = isolation_decision }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1567 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+        }
+    }
+    emperor = {
+        merchants = 1
+        trade_efficiency = 0.1
+    }
+    member = {
+        trade_efficiency = 0.05
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1567 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = seaban_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+        # set_country_flag = seaban_reform
+    }
+}
+isolation_decision = { 						#闭关锁国 b*
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        hidden_trigger = { ai = no }
+        NOT = { empire_of_china_reform_passed = seaban_decision }
+    }
+    emperor = {
+        diplomats = 1
+        global_prov_trade_power_modifier = 0.1
+    }
+    member = {
+        global_prov_trade_power_modifier = 0.05
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = isolation_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+tributary_embassies_decision = { 			#商舶贸易法 *	1567
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1567 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+        }
+        OR = {
+            empire_of_china_reform_passed = seaban_decision
+            empire_of_china_reform_passed = isolation_decision
+        }
+    }
+    member = {
+        trade_efficiency = 0.05
+    }
+    emperor = {
+        global_trade_power = 0.15
+        trade_efficiency = 0.1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1567 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = tributary_embassies_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+codify_single_whip_law_decision = { 		#条鞭赋役		1581
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1581 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            OR = {
+                mission_completed = mng_single_whip_law
+                # full_idea_group = sino_economic_ideas
+                full_idea_group = economic_ideas
+                has_estate_privilege = estate_eunuchs_single_whip_law_privilege
+                adm = 3
+            }
+        }
+    }
+    member = { yearly_corruption  = -0.05 }
+    emperor = {
+        vassal_income = 0.25
+        global_tax_modifier = 0.1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1581 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = codify_single_whip_law_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+reform_land_tax_decision = { 				#摊丁入亩		1581
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        empire_of_china_reform_passed = codify_single_whip_law_decision
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1581 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            OR = {
+                crown_land_share = 35
+                adm = 5
+                AND = {
+                    treasurer = 3
+                    reform_level = 7
+                }
+            }
+        }
+    }
+    emperor = {
+        global_autonomy = -0.05
+        state_governing_cost = -0.05
+    }
+    member = { state_maintenance_modifier = -0.25 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1581 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = reform_land_tax_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+study_foreign_ship_designs_decision = { 	#西学东渐 *		1605
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1605 }
+            }
+            adm = 3
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+        }
+    }
+    member = {
+        embracement_cost = -0.1
+    }
+    emperor = {
+        embracement_cost = -0.15
+        global_institution_spread = 0.1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1605 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = study_foreign_ship_designs_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+reign_in_estates_decision = { 				#禁锢朋党		1627
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1627 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            OR = {
+                crown_land_share = 70
+                absolutism = 50
+            }
+        }
+    }
+    member = { max_absolutism = 5 }
+    emperor = { administrative_efficiency = 0.025 all_estate_influence_modifier = -0.05 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1627 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = reign_in_estates_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+princes_reform_decision = { 				#宗室改制		1636+
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1636 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            estate_loyalty = {
+                estate = estate_nobles
+                loyalty = 50
+            }
+        }
+    }
+    emperor = {
+        development_cost = -0.05
+        global_tax_modifier = 0.05
+    }
+    member = { development_cost = -0.05 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1636 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = princes_reform_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+reform_civil_registration_decision = {		#族群歧视 a*		1636+
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1636 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+        }
+        NOT = { empire_of_china_reform_passed = unity_of_chinese_decision }
+    }
+    member = { global_tax_modifier = 0.1 }
+    emperor = { development_cost = -0.05 autonomy_change_time = -0.2 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1636 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = reform_civil_registration_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+unity_of_chinese_decision = {				#华族大同 b*
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        hidden_trigger = { ai = no }
+        NOT = { empire_of_china_reform_passed = reform_civil_registration_decision }
+    }
+    member = { war_exhaustion = -0.15 }
+    emperor = { war_exhaustion = -0.15 state_maintenance_modifier = -0.15 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = unity_of_chinese_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+modernize_the_banners_decision = { 			#军机直属 *		1729+
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1729 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            OR = {
+                num_of_banners = 25
+                has_global_modifier_value = {
+                    which = cavalry_power
+                    value = 0.15
+                }
+            }
+        }
+    }
+    member = {
+        cavalry_cost = -0.1
+    }
+    emperor = { cav_to_inf_ratio = 0.1 cavalry_power = 0.05 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1729 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = modernize_the_banners_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+military_governors_decision = { 			#驻防都统 *		1735+
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = {
+            limit = {
+                NOT = { has_country_flag = hf_china_reform_1735 }
+            }
+            if = { limit = { ai = no } stability = 3 }
+            estate_loyalty = {
+                estate = all
+                loyalty = 10
+            }
+            OR = {
+                monthly_mil = 10
+                national_focus = MIL
+                mil = 3
+            }
+        }
+    }
+    emperor = {
+        core_creation = -0.1
+        global_spy_defence = 0.1
+    }
+    member = { autonomy_change_time = -0.2 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = {
+        # 		NOT = { has_country_flag = hf_china_reform_1735 }
+        # 	}
+        # 	add_country_modifier = {
+        # 		name = military_governors_decision_modifier
+        # 		duration = 7300
+        # 	}
+        # }
+    }
+}
+royal_house_use_tribute_decision = { 		#外交衙门 *		1861
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+    }
+    emperor = {
+        diplomats = 1
+        envoy_travel_time = -0.25
+    }
+    member = {
+        diplomats = 1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = royal_house_use_tribute_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+vassalize_tributaries_decision = { 			#帝国外藩 *		1894
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        empire_of_china_num_reforms_passed = 15
+    }
+    emperor = {
+        liberty_desire_from_subject_development = -0.4
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = vassalize_tributaries_decision_modifier
+        # 	duration = 7300
+        # }
+        custom_tooltip = vassalize_tributaries_decision_tt
+        set_global_flag = eoc_vassalize_tributaries
+    }
+    off_effect = {
+    	custom_tooltip = vassalize_tributaries_decision_ct
+    	clr_global_flag = eoc_vassalize_tributaries
+    }
+}
+unifed_trade_market_decision = {			#统一亚洲市场
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        empire_of_china_reform_passed = seaban_decision
+        empire_of_china_reform_passed = kanhe_certificate_decision
+        OR = {
+            mission_completed = mng_improve_haijin_policy
+            mission_completed = mng_repeal_haijin_policy
+            mercantilism = 50
+            dip = 6
+        }
+        OR = {
+            full_idea_group = trade_ideas
+            trade_income_percentage = 0.35
+            home_trade_node = {
+                highest_value_trade_node = yes
+                is_strongest_trade_power = ROOT
+            }
+        }
+    }
+    member = {
+        global_trade_power = 0.1
+    }
+    emperor = {
+        merchants = 1
+        global_trade_goods_size_modifier = 0.05
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = unifed_trade_market_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+centralizing_top_government_decision = { 	#责任内阁 *		1911
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        crown_land_share = 65
+    }
+    emperor = {
+        monarch_admin_power = 1
+        build_cost = -0.1
+    }
+    member = { all_estate_influence_modifier = -0.05 }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # hf_eoc_reforms_effect = yes
+        # add_country_modifier = {
+        # 	name = centralizing_top_government_decision_modifier
+        # 	duration = 7300
+        # }
+    }
+}
+
+inclusive_monarchy_decision = { 			#民治共和 *		1912
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        full_idea_group = humanist_ideas
+        stability = 1
+        empire_of_china_num_reforms_passed = 20
+        NOT = { empire_of_china_reform_passed = zhonghua_empire_decision }
+        NOT = { empire_of_china_reform_passed = theocracy_empire_decision }
+    }
+    member = { tolerance_heathen = 1 }
+    emperor = {
+        republican_tradition = 0.5
+        tolerance_heathen = 1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # if = {
+        # 	limit = { NOT = { tag = EMC } }
+        # 	country_event = { id = celestial_empere_hf.1 tooltip = longlive_the_zhonghua }
+        # }
+        # change_government = republic
+        # #add_government_reform = sino_rev_empire
+    }
+}
+zhonghua_empire_decision = { 				#皇帝万世 *
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        empire_of_china_num_reforms_passed = 20
+        NOT = { empire_of_china_reform_passed = inclusive_monarchy_decision }
+        NOT = { empire_of_china_reform_passed = theocracy_empire_decision }
+    }
+    emperor = {
+        diplomatic_reputation = 1
+        yearly_absolutism = 0.1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # add_government_power = { mechanic_type = chinese_emperor_mechanic power_type = hf_emperors_mind value = 20 }
+        # if = {
+        # 	limit = { NOT = { tag = EMC } }
+        # 	country_event = { id = celestial_empere_hf.1 tooltip = longlive_the_zhonghua }
+        # }
+        # set_country_flag = hf_full_reform_flag
+        # hidden_effect = {
+        # 	country_event = { id = celestial_empere_hf.34 }
+        # }
+        # custom_tooltip = hf_integrate_effect_tt
+        # country_event = { id = flavor_mng.38 }
+    }
+    # required_reform = vassalize_tributaries_decision
+}
+theocracy_empire_decision = { 				#受命天帝 *
+    empire = celestial_empire
+    trigger = {
+        stability = 1
+        has_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = 25
+        }
+        if = { limit = { ai = no } stability = 3 }
+        estate_loyalty = {
+            estate = all
+            loyalty = 10
+        }
+        empire_of_china_num_reforms_passed = 20
+        NOT = { empire_of_china_reform_passed = zhonghua_empire_decision }
+        NOT = { empire_of_china_reform_passed = inclusive_monarchy_decision }
+    }
+    emperor = {
+        diplomatic_reputation = 1
+        imperial_mandate = 0.1
+    }
+    on_effect = {
+        add_mandate = 5
+        add_stability = -1
+        add_country_modifier = {
+            name = celestial_empire_gaige_zhentong_modifier
+            duration = 1825
+        }
+        add_government_power = {
+            mechanic_type = tianchao_mechanic
+            power_type = NE_tianchao_jianbing_power
+            value = -50
+        }
+        # change_government = theocracy
+        # add_government_power = { mechanic_type = chinese_emperor_mechanic power_type = hf_emperors_mind value = 20 }
+        # if = {
+        # 	limit = { NOT = { tag = EMC } }
+        # 	country_event = { id = celestial_empere_hf.1 tooltip = longlive_the_zhonghua }
+        # }
+        # set_country_flag = hf_full_reform_flag
+        # hidden_effect = {
+        # 	country_event = { id = celestial_empere_hf.34 }
+        # }
+        # custom_tooltip = hf_integrate_effect_tt
+        # country_event = { id = flavor_mng.38 }
+    }
+    # required_reform = vassalize_tributaries_decision
+}
+

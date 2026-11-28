@@ -1,0 +1,2 @@
+﻿#1549 - Bay of Costa Rica
+discovered_by = mesoamerican

@@ -1,0 +1,14 @@
+﻿#2589 - Kesagami
+owner = WCR
+controller = WCR
+culture = cree
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Kesagami"
+add_core = WCR
+hre = no

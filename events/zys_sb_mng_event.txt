@@ -1,0 +1,434 @@
+# namespace = zys_lolita_event
+# namespace = zys_sb_mng_event
+
+# country_event = {
+# 	id = zys_lolita_event.2
+# 	title = zys_lolita_event_title2
+# 	desc = zys_lolita_event_desc2
+	
+# 	picture = WESTERNISATION_eventPicture
+	
+# 	trigger = { 
+# 		has_country_flag = zl_heir
+# 	}
+# 	after = { clr_country_flag = zl_heir add_heir_claim = 100  }
+# 	mean_time_to_happen = {
+# 		days = 1
+# 	}
+# 	immediate = {
+# 		hidden_effect = {
+# 			export_to_variable = {
+# 				variable_name = zlr_r_c
+# 				value = ruler_culture
+# 			}
+# 			export_to_variable = {
+# 				variable_name = zlr_r_r
+# 				value = ruler_religion
+# 			}
+# 			if = {
+# 				limit = {
+# 					ruler_has_personality = infertile_personality
+# 				}
+# 				add_ruler_modifier = {
+# 					name = zys_yangwei_lichu
+# 					duration = 1
+# 					hidden = yes
+# 				}
+# 			}
+# 		}
+# 		set_saved_name = {
+# 			key = new_heir
+# 			type = advisor
+# 			scope = ROOT
+# 		}
+# 		set_saved_name = {
+# 			key = new_consort
+# 			type = advisor
+# 			scope = ROOT
+# 		}
+# 		set_saved_name = {
+# 			key = new_consort_f
+# 			type = advisor
+# 			scope = ROOT
+# 			female = yes
+# 		}
+# 		if = {
+# 			limit = {
+# 				is_female = yes
+# 				has_consort = no
+# 				ruler_age = 30
+# 			}
+# 			set_ruler_flag = has_lowborn_consort #没有外戚
+# 			define_consort = { name = new_consort age = 24 
+# 			# change_adm = 1 change_dip = 1 change_mil = 1 
+# 			male = yes hide_skills = yes religion = variable:zlr_r_r culture = variable:zlr_r_c }	
+# 			set_consort_flag = ce_consort_zhongzhen #日不落同款配偶忠贞标志	
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				is_female = yes
+# 				has_consort = no
+# 				NOT = { ruler_age = 30 }
+# 			}
+# 			set_ruler_flag = has_lowborn_consort #没有外戚
+# 			define_consort = { name = new_consort age = 16 
+# 			# change_adm = 1 change_dip = 1 change_mil = 1
+# 			 male = yes hide_skills = yes religion = variable:zlr_r_r culture = variable:zlr_r_c }	
+# 			set_consort_flag = ce_consort_zhongzhen #日不落同款配偶忠贞标志	
+# 		}
+# 		if = {
+# 			limit = {
+# 				is_female = no
+# 				has_consort = no
+# 				ruler_age = 30
+# 			}
+# 			set_ruler_flag = has_lowborn_consort #没有外戚
+# 			define_consort = { name = new_consort_f age = 24 
+# 			# change_adm = 1 change_dip = 1 change_mil = 1 
+# 			female = yes hide_skills = yes religion = variable:zlr_r_r culture = variable:zlr_r_c }	
+# 			set_consort_flag = ce_consort_zhongzhen #日不落同款配偶忠贞标志	
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				is_female = no
+# 				has_consort = no
+# 				NOT = { ruler_age = 30 }
+# 			}
+# 			set_ruler_flag = has_lowborn_consort #没有外戚
+# 			define_consort = { name = new_consort_f age = 16 
+# 			# change_adm = 1 change_dip = 1 change_mil = 1 
+# 			female = yes hide_skills = yes religion = variable:zlr_r_r culture = variable:zlr_r_c }	
+# 			set_consort_flag = ce_consort_zhongzhen #日不落同款配偶忠贞标志	
+# 		}
+# 	}
+# 	after = {
+# 		clear_saved_name = new_heir
+# 		clear_saved_name = new_consort
+# 		clear_saved_name = new_consort_f
+# 	}
+# 	option = {
+# 	    name = zys_lolita_event2.a
+# 	    if = {
+# 		    limit = {
+# 			    NOT = { ruler_age = 30 }
+# 			}
+# 	        define_heir = {
+#                 dynasty = ROOT
+#                 age = 0
+# 				name = new_heir
+#                 # change_adm = 1
+#                 # change_dip = 1
+#    	            # change_mil = 1
+# 				culture = variable:zlr_r_c
+# 				religion = variable:zlr_r_r
+#    	            #no_consort_with_heir = yes
+# 	    		hide_skills = yes
+# 	    		block_disinherit = yes
+# 				male = yes
+#             }
+# 		}
+# 	    else = {
+# 	        define_heir = {
+#                 dynasty = ROOT
+# 				name = new_heir
+#      	        age = 12
+#                 # change_adm = 1
+#                 # change_dip = 1
+#                 # change_mil = 1
+# 				culture = variable:zlr_r_c
+# 				religion = variable:zlr_r_r
+#                 #no_consort_with_heir = yes
+# 	   			hide_skills = yes
+# 	   			block_disinherit = yes
+# 				male = yes
+#        	    }
+# 		}
+# 		set_heir_flag = zys_lh
+# 	}
+# }
+
+# # country_event = {
+# # 	id = zys_lolita_event.3
+# # 	title = hidden
+# # 	desc = hidden
+	
+# # 	picture = WESTERNISATION_eventPicture
+# # 	hidden = yes
+# # 	trigger = { 
+# # 		NOT = { has_country_flag = zl_heir }
+# # 		ai = yes
+# # 		has_sb_heir_tr = yes
+# # 	}
+# # 	after = { heir add_heir_claim = 100 }
+# # 	mean_time_to_happen = {
+# # 		days = 1
+# # 	}
+# # 	immediate = {
+# # 		export_to_variable = {
+# # 			variable_name = zlr_r_c
+# # 			value = ruler_culture
+# # 		}
+# # 		export_to_variable = {
+# # 			variable_name = zlr_r_r
+# # 			value = ruler_religion
+# # 		}
+# # 	}
+# # 	option = {
+# # 	    name = hidden
+# # 		kill_heir = { allow_new_heir = no }
+# # 	    #if = {
+# # 		#    limit = {
+# # 		#	    NOT = { ruler_age = 30 }
+# # 		#	}
+# # 	    #    define_heir = {
+# #         #        dynasty = ROOT
+# #         #        age = 0
+# #         #        change_adm = 1
+# #         #        change_dip = 1
+# #    	    #        change_mil = 1
+# # 		#		max_random_dip = 4
+# # 		#		max_random_adm = 4
+# # 		#		max_random_mil = 4
+# # 		#		culture = variable:zlr_r_c
+# # 		#		religion = variable:zlr_r_r
+# #    	    #        #no_consort_with_heir = yes
+# # 	    #		hide_skills = yes
+# # 	    #		block_disinherit = yes
+# # 		#		male = yes
+# #         #    }
+# # 		#}
+# # 	    #else = {
+# # 	    #    define_heir = {
+# #         #        dynasty = ROOT
+# #      	#        age = 12
+# #         #        change_adm = 1
+# #         #        change_dip = 1
+# #         #        change_mil = 1
+# # 		#		max_random_dip = 4
+# # 		#		max_random_adm = 4
+# # 		#		max_random_mil = 4
+# # 		#		culture = variable:zlr_r_c
+# # 		#		religion = variable:zlr_r_r
+# #         #        #no_consort_with_heir = yes
+# # 	   	#		hide_skills = yes
+# # 	   	#		block_disinherit = yes
+# # 		#		male = yes
+# #        	#    }
+# # 		#}
+# # 		#set_heir_flag = zys_lh
+# # 	}
+# # }
+
+# # country_event = {#闪电般归来
+# # 	id = zys_sb_mng_event.1
+# # 	title = hidden
+# # 	desc = hidden
+	
+# # 	picture = WESTERNISATION_eventPicture
+# # 	hidden = yes
+# # 	trigger = { 
+# # 		has_country_flag = zys_zhu_dyn_guilai_flag 
+# # 	}
+# # 	after = { }
+# # 	mean_time_to_happen = {
+# # 		days = 1
+# # 	}
+# # 	immediate = {
+# # 	}
+# # 	option = { #
+# # 	    name = hidden
+# # 		clr_country_flag = zys_zhu_dyn_guilai_flag
+# # 		zys_sb_mng_zhu_guilai_se = yes
+# # 		kill_heir = { allow_new_heir = no }
+# # 		add_country_modifier = {
+# # 			duration = -1
+# # 			hidden = yes
+# # 			name = zys_zhu_shandian
+# # 		}
+# # 		set_country_flag = zl_heir
+# # 	}
+# # }
+
+# # country_event = { #remove爱新觉罗
+# # 	id = zys_sb_mng_event.106
+# # 	title = zys_event_106.t
+# # 	desc = zys_event_106.d
+# # 	picture = ANGRY_MOB_eventPicture
+# # 	is_triggered_only = yes
+# # 	trigger = {
+# # 		TAG = MNG
+# # 		is_subject = no
+# # 		NOT = { primary_culture = manchu }
+# # 		NOT = { primary_culture = manchu_new }
+# # 		NOT = { has_country_flag = mng_ghj }
+# # 		zys_axjl_ruler_tr = yes 
+# # 	}
+# # 	#mean_time_to_happen = {
+# # 	#	days = 1
+# # 	#}
+# # 	immediate = {
+# # 	}
+# # 	option = {
+# # 	    name = zys_event_106.a 
+# # 		kill_ruler = yes
+# # 		zys_sb_mng_zhu_guilai_se = yes
+# # 		kill_heir = { allow_new_heir = no }
+# # 		set_country_flag = zl_heir
+# # 	}
+# # 	option = {
+# # 	    name = zys_event_106.b 
+# # 		trigger = { ai = no }
+# # 		set_country_flag = mng_ghj
+# # 		# add_stability = -6
+# # 		# add_legitimacy = -100
+# # 		# add_meritocracy = -100
+# # 		# add_prestige = -200
+# # 		# add_adm_power = -5000
+# # 		# add_dip_power = -5000
+# # 		# add_mil_power = -5000
+# # 		# add_manpower = -50
+# # 		# add_war_exhaustion = 20
+# # 		# add_years_of_income = -10
+# # 		# add_treasury = -50000
+# # 		# add_absolutism = -50
+# # 		# add_corruption = 100
+# # 		# add_splendor = -500
+# # 		random_owned_province = {
+# # 			limit = {
+# # 				is_state = yes
+# # 				is_capital = no
+# # 				is_in_capital_area = yes
+# # 			}
+# # 			spawn_rebels = {
+# # 				type = pretender_rebels
+# # 				culture = ROOT
+# # 				religion = ROOT
+# # 				size = 20
+# # 				should_take_capital = yes
+# # 				win = yes
+# # 			}
+# # 			random_neighbor_province = {
+# # 				limit = {
+# # 					owned_by = ROOT
+# # 					is_capital = no
+# # 				}
+# # 				spawn_rebels = {
+# # 					type = pretender_rebels
+# # 					size = 10
+# # 					culture = ROOT
+# # 					religion = ROOT
+# # 					should_take_capital = yes
+# # 					win = yes
+# # 				}
+# # 			}
+# # 			random_neighbor_province = {
+# # 				limit = {
+# # 					owned_by = ROOT
+# # 					is_capital = no
+# # 				}
+# # 				spawn_rebels = {
+# # 					type = pretender_rebels
+# # 					size = 10
+# # 					culture = ROOT
+# # 					religion = ROOT
+# # 					should_take_capital = yes
+# # 					win = yes
+# # 				}
+# # 			}
+# # 		}
+# # 		random_owned_province = {
+# # 			limit = {
+# # 				is_state = yes
+# # 				is_capital = no
+# # 				is_in_capital_area = yes
+# # 			}
+# # 			spawn_rebels = {
+# # 				type = pretender_rebels
+# # 				culture = ROOT
+# # 				religion = ROOT
+# # 				size = 20
+# # 				should_take_capital = yes
+# # 				win = yes
+# # 			}
+# # 			random_neighbor_province = {
+# # 				limit = {
+# # 					owned_by = ROOT
+# # 					is_capital = no
+# # 				}
+# # 				spawn_rebels = {
+# # 					type = pretender_rebels
+# # 					size = 10
+# # 					culture = ROOT
+# # 					religion = ROOT
+# # 					should_take_capital = yes
+# # 					win = yes
+# # 				}
+# # 			}
+# # 			random_neighbor_province = {
+# # 				limit = {
+# # 					owned_by = ROOT
+# # 					is_capital = no
+# # 				}
+# # 				spawn_rebels = {
+# # 					type = pretender_rebels
+# # 					size = 10
+# # 					culture = ROOT
+# # 					religion = ROOT
+# # 					should_take_capital = yes
+# # 					win = yes
+# # 				}
+# # 			}
+# # 		}
+# # 		random_owned_province = {
+# # 			limit = {
+# # 				is_state = yes
+# # 				is_capital = no
+# # 				is_in_capital_area = yes
+# # 			}
+# # 			spawn_rebels = {
+# # 				type = pretender_rebels
+# # 				culture = ROOT
+# # 				religion = ROOT
+# # 				size = 20
+# # 				should_take_capital = yes
+# # 				win = yes
+# # 			}
+# # 			random_neighbor_province = {
+# # 				limit = {
+# # 					owned_by = ROOT
+# # 					is_capital = no
+# # 				}
+# # 				spawn_rebels = {
+# # 					type = pretender_rebels
+# # 					size = 10
+# # 					culture = ROOT
+# # 					religion = ROOT
+# # 					should_take_capital = yes
+# # 					win = yes
+# # 				}
+# # 			}
+# # 			random_neighbor_province = {
+# # 				limit = {
+# # 					owned_by = ROOT
+# # 					is_capital = no
+# # 				}
+# # 				spawn_rebels = {
+# # 					type = pretender_rebels
+# # 					size = 10
+# # 					culture = ROOT
+# # 					religion = ROOT
+# # 					should_take_capital = yes
+# # 					win = yes
+# # 				}
+# # 			}
+# # 		}
+# # 		if = {
+# # 			limit = { is_emperor_of_china = yes }
+# # 			add_mandate = -200
+# # 		}
+# # 		add_disaster_progress = {
+# # 			disaster = civil_war
+# # 			value = 100
+# # 		}
+# # 	}
+# # }

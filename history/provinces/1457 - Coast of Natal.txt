@@ -1,0 +1,2 @@
+﻿#1457 - Coast of Natal
+discovered_by = east_african

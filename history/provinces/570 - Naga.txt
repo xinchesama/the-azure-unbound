@@ -1,0 +1,16 @@
+﻿#570 - Naga
+owner = KAC
+controller = KAC
+culture = chin
+religion = hinduism
+trade_goods = grain
+discovered_by = indian
+discovered_by = nomad_group
+discovered_by = chinese
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Maibang"
+add_core = KAC
+hre = no

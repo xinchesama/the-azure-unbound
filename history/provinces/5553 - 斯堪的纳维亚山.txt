@@ -1,0 +1,3 @@
+﻿#5553 - 斯堪的纳维亚山
+discovered_by = western
+discovered_by = eastern

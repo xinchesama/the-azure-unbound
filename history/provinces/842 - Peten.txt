@@ -1,0 +1,14 @@
+﻿#842 - Pet¨¦n
+owner = ITZ
+controller = ITZ
+culture = putun
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Pet"
+add_core = ITZ
+hre = no

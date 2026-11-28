@@ -1,0 +1,2 @@
+﻿#4926 - Adirondacks
+discovered_by = north_american

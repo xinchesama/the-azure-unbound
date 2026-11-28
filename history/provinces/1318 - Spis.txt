@@ -1,0 +1,17 @@
+﻿#1318 - Spis
+owner = KAZ
+controller = KAZ
+culture = uralic
+religion = tengri_pagan_reformed
+trade_goods = iron
+discovered_by = eastern
+discovered_by = western
+discovered_by = nomad_group
+discovered_by = ottoman
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Izhkar"
+add_core = KAZ
+hre = no

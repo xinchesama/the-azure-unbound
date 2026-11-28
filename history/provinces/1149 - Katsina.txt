@@ -1,0 +1,15 @@
+﻿#1149 - Katsina
+owner = KTS
+controller = KTS
+culture = hausa
+religion = sunni
+trade_goods = cloth
+discovered_by = sub_saharan
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+capital = "Katsina"
+add_core = KTS
+hre = no
+center_of_trade = 2

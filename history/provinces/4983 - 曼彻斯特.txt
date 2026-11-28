@@ -1,0 +1,18 @@
+﻿#4983 - 曼彻斯特
+owner = ENG
+controller = ENG
+culture = english
+religion = catholic
+trade_goods = salt
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Chester"
+add_core = ENG
+hre = no
+latent_trade_goods = { coal }

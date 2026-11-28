@@ -1,0 +1,14 @@
+﻿#1121 - Bure
+owner = MAL
+controller = MAL
+culture = mali
+religion = shamanism
+trade_goods = livestock
+discovered_by = sub_saharan
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Walata"
+add_core = MAL
+hre = no

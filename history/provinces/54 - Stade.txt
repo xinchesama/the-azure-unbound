@@ -1,0 +1,17 @@
+﻿#54 - Bremen
+owner = VER
+controller = VER
+culture = lower_saxon
+religion = catholic
+trade_goods = fish
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Stade"
+add_core = VER
+hre = yes

@@ -1,0 +1,15 @@
+﻿#1823 - Stung Treng
+owner = KHM
+controller = KHM
+culture = khmer
+religion = animism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Stung"
+add_core = KHM
+hre = no

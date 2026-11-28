@@ -1,0 +1,15 @@
+﻿#804 - Puno
+owner = CLA
+controller = CLA
+culture = aimara
+religion = inti
+trade_goods = gold
+discovered_by = south_american
+discovered_by = andean
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Hatuncolla"
+add_core = CLA
+hre = no

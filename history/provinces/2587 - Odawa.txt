@@ -1,0 +1,14 @@
+﻿#2587 - Odawa
+owner = OTT
+controller = OTT
+culture = anishinabe
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Odawa"
+add_core = OTT
+hre = no

@@ -1,0 +1,2 @@
+﻿#1396 - Coast of Luzon
+discovered_by = chinese

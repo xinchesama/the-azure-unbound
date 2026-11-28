@@ -1,0 +1,107 @@
+graphical_culture = easterngfx
+color = {
+  195
+  149
+  155
+}
+
+historical_idea_groups = {
+  trade_ideas
+  defensive_ideas
+  offensive_ideas
+  diplomatic_ideas
+  economic_ideas
+  spy_ideas
+  innovativeness_ideas
+  administrative_ideas
+}
+historical_units = {
+  bardiche_infantry
+  eastern_knights
+  slavic_stradioti
+  eastern_militia
+  hungarian_hussar
+  polish_musketeer
+  polish_hussar
+  polish_tercio
+  polish_winged_hussar
+  russian_lancer
+  russian_cuirassier
+  eastern_skirmisher
+  eastern_uhlan
+  eastern_carabinier
+  russian_mass
+}
+monarch_names = {
+  "Patryk #0" = 0
+  "Radoslaw #0" = 0
+  "Anatola #0" = -1
+  "Jadzia #0" = -1
+  "Michalina #0" = -1
+  "PüKQVÃëyr #0" = 0  # Zygfryd #0
+  "ÙuKQXb #0" = 0  # Wiktor #0
+  "^ôÑ #0" = 0  # Szymon #0
+  "^XSÊóØeyr #0" = 0  # Sylwester #0
+  "…b’lS #0" = 0  # Rafal #0
+  "eYØeaS #0" = 0  # Oskar #0
+  "s|WØe…b+Y #0" = 0  # Miroslaw #0
+  "Öh¿N—y #0" = 0  # Mieszko #0
+  "löÃëLN¿N #0" = 0  # Mariusz #0
+  "löKQâ∆Y #0" = 0  # Maksym #0
+  "ÔçaS¿N #0" = 0  # Lukasz #0
+  "Ôç∑VÙuKQ #0" = 0  # Ludwik #0
+  "bS(É2S¿N #0" = 0  # Lucjusz #0
+  "Rkç #0" = 0  # Lech #0
+  "KQÃëØeÇÑâR #0" = 0  # Krystian #0
+  "∑^ØefWÇÑ #0" = 0  # Konstanty #0
+  "ON #0" = 0  # Iwan #0
+  "ObS #0" = 0  # Igor #0
+  "‰SØeTX+Y #0" = 0  # Gustaw #0
+  "<hÌpbÂe #0" = 0  # Grzegorz #0
+  "9çÍèWS #0" = 0  # Ferdynand #0
+  "'k9h™RØe #0" = 0  # Eugeniusz #0
+  "√Ws|S #0" = 0  # Emil #0
+  "Ys|<SKQ #0" = 0  # Dominik #0
+  "'YkS #0" = 0  # Dawid #0
+  "^W<SØe…b+Y #0" = 0  # Bronislaw #0
+  "ZS<hs|S #0" = 0  # Bogumil #0
+  "ÙTyrmÖh6w #0" = 0  # Bartlomiej #0
+  "âRpgO #0" = 0  # Andrzej #0
+  "?ñRKQ0å #0" = 0  # Aleksy #0
+  "?ñS=Oyr #0" = 0  # Albert #0
+  "yrWOâv #2" = 10  # Trojden #2
+  "pg´ÉÙuyr #6" = 10  # Ziemowit #6
+  "aSPüs|Âe #2" = 15  # Kazimierz #2
+  "ØefW<SØeÊt+Y #0" = 20  # Stanislaw #0
+  "∑^…b∑V #2" = 20  # Konrad #2
+  "‚l±ÉØeÊt+Y #3" = 20  # Boleslaw #3
+  "≈ñ™R¿N #0" = 40  # Janusz #0
+}
+leader_names = {
+  "Jagiellon"
+  "Kedzierzawy"
+  "±É¿N4tØe˙W"  # Leszczynski
+  "bSZSs|SØe˙W"  # Lubomirski
+  "Piast"
+  "‚l<SöNXb+YØe˙W"  # Poniatowski
+  "Premyslid"
+  "…bPüÙuLN"  # Radziwill
+  "Sapieha"
+  "Ùu¿N<SÙuØe˙W"  # Wisniowiecki
+}
+ship_names = {
+  "Narew"
+  "Wkra"
+  "Wisla"
+  "Bzura"
+  "Pilica"
+  "Radomka"
+  "Bug"
+  "Liwiec"
+  "Biebrza"
+  "Warszawa"
+  "Lowicz"
+  "Mlawa"
+  "Kolno"
+  "Wizna"
+}

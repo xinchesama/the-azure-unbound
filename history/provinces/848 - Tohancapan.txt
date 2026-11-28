@@ -1,0 +1,14 @@
+﻿#848 - Tohancapan
+owner = TOT
+controller = TOT
+culture = totonac
+religion = nahuatl
+trade_goods = spices
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Tohancapan"
+add_core = TOT
+hre = no

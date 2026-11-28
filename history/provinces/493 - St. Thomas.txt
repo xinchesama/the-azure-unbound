@@ -1,0 +1,8 @@
+﻿#493 - St. Thomas
+culture = arawak
+religion = animism
+trade_goods = unknown
+base_tax = 4
+base_production = 4
+base_manpower = 2
+hre = no

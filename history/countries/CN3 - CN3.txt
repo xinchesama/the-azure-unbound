@@ -1,0 +1,43 @@
+government = tribal 
+add_government_reform = menggu_zhubu
+government_rank = 1
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana 
+# religious_school = zhuzi_school
+# add_harmonized_religion = vajrayana
+# add_harmonized_religion = tengri_pagan_reformed
+primary_culture = mongol
+capital = 709
+
+1444.4.18 = {
+	monarch = {
+		name = "英"
+		dynasty = "¿曾"
+		culture = xibei
+		birth_date = 1421.1.1
+		death_date = 1447.12.1
+		adm = 2
+		dip = 3
+		mil = 3
+		leader = {
+			name = "曾英"
+			type = general
+			fire = 3
+			shock = 4
+			manuever = 3
+			siege = 1
+			personality = defensive_planner_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = kind_hearted_personality
+	#add_ruler_personality = incorruptible_personality
+	#add_ruler_personality = inspiring_leader_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}
+1645.2.1 = { capital = 680 }
+

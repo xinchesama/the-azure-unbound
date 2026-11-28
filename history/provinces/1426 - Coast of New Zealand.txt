@@ -1,0 +1,2 @@
+﻿#1426 - Coast of New Zealand
+discovered_by = polynesian_tech

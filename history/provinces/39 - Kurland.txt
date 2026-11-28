@@ -1,0 +1,17 @@
+﻿#39 - Kurland
+owner = LIV
+controller = LIV
+culture = latvian
+religion = catholic
+trade_goods = naval_supplies
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Goldingen"
+add_core = LIV
+hre = no

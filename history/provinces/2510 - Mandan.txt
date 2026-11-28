@@ -1,0 +1,14 @@
+﻿#2510 - Mandan
+owner = KIO
+controller = KIO
+culture = kiowa
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Ashshipite"
+add_core = KIO
+hre = no

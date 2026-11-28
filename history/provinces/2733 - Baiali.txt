@@ -1,0 +1,9 @@
+﻿#2733 - Baiali
+culture = paman
+religion = dreamtime
+trade_goods = unknown
+discovered_by = aboriginal_tech
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no

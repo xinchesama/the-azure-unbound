@@ -1,0 +1,2 @@
+﻿#1562 - Kuskowim Bay
+discovered_by = north_american

@@ -1,0 +1,110 @@
+# NYN - 温火卫（自动补齐人名表，模板来自 DNE）
+graphical_culture = asiangfx
+color = { 85 102 130 }
+
+monarch_names = {
+	"游 #0" = -5
+	"念 #0" = -5
+	"温 #0" = -5
+	"楠 #0" = -5
+	"梓 #0" = -5
+	"白 #0" = -5
+	"竹 #0" = -5
+	"音 #0" = -5
+	"柔 #0" = -5
+	"鸾 #0" = -5
+	"飒 #0" = -5
+	"舞 #0" = -5
+	"绣 #0" = -5
+	"琳 #0" = -5
+	"风 #0" = -5
+	"岚 #0" = -5
+	"昙 #0" = -5
+	"骍 #0" = -5
+	"依 #0" = -5
+	"馨 #0" = -5
+	"琬 #0" = -5
+	"遥 #0" = -5
+	"素 #0" = -5
+	"燕 #0" = -5
+	"骕 #0" = -5
+	"琴 #0" = -5
+	"芦 #0" = -5
+	"茉 #0" = -5
+	"绫 #0" = -5
+	"海 #0" = -5
+}
+
+leader_names = {
+	"爱新觉罗"  # Aisin Gioro  # 来源:模组A
+	"瑷珲"  # Aihui  # 来源:模组A
+	"阿拉克塔"  # Arakta  # 来源:模组A
+	"拜察"  # Baica  # 来源:模组A
+	"博都哩"  # Boduri  # 来源:模组A
+	"彻穆衮"  # Cemgun  # 来源:模组A
+	"齐布齐努特"  # Cibukinut  # 来源:模组A
+	"达佳"  # Dagiya  # 来源:模组A
+	"佟佳"  # Donggiya  # 来源:模组A
+	"鄂绰罗"  # Ecolo  # 来源:模组A
+	"额尔吉"  # Ergi  # 来源:模组A
+	"费雅"  # Feiya  # 来源:模组A
+	"富塔"  # Futa  # 来源:模组A
+	"吉悌"  # Git  # 来源:模组A
+	"赫佳"  # Hegiya  # 来源:模组A
+	"赫舍里"  # Heseri  # 来源:模组A
+	"洛"  # Io  # 来源:模组A
+	"伊尔根觉罗"  # Irgen Gioro  # 来源:模组A
+	"查库塔"  # Jakuta  # 来源:模组A
+	"朱尔克"  # Jurk  # 来源:模组A
+	"奎车里克"  # Kuicelik  # 来源:模组A
+	"勒第"  # Ledi  # 来源:模组A
+	"陆"  # Lu  # 来源:模组A
+	"谟克拖"  # Moketo  # 来源:模组A
+	"那木图"  # Namutu  # 来源:模组A
+	"钮祜禄"  # Niohuru  # 来源:模组A
+	"潘"  # Pan  # 来源:模组A
+	"婆"  # Po  # 来源:模组A
+	"饶"  # Rao  # 来源:模组A
+	"鲁布哩"  # Ruburi  # 来源:模组A
+}
+
+ship_names = {
+	"岱清固伦"  # Daicing Gurun
+	"定远"  # Dingyuan  # 来源:原版
+	"镇远"  # Zhenyuan  # 来源:原版
+	"经远"  # Jingyuan  # 来源:原版
+	"来远"  # Laiyuan  # 来源:原版
+	"致远"  # Zhiyuan  # 来源:原版
+	"经远"  # Jingyuan  # 来源:原版
+	"济远"  # Jiyuan  # 来源:原版
+	"平远"  # Pingyuan  # 来源:原版
+	"超勇"  # Chaoyong  # 来源:原版
+	"扬威"  # Yangwei  # 来源:原版
+	"广甲"  # Guangjia  # 来源:原版
+	"广乙"  # Guangyi  # 来源:原版
+	"广丙"  # Guangbing  # 来源:原版
+	"镇东"  # Zhendong  # 来源:原版
+	"镇南"  # Zhennan  # 来源:原版
+	"镇西"  # Zhenxi  # 来源:原版
+	"镇北"  # Zhenbei  # 来源:原版
+	"镇中"  # Zhenzhong  # 来源:原版
+	"镇边"  # Zhenbian  # 来源:原版
+	"威远"  # Weiyuan  # 来源:原版
+	"康济"  # Kangji  # 来源:原版
+	"敏捷"  # Minjie  # 来源:原版
+	"镇海"  # Zhenhai  # 来源:原版
+	"泰安"  # Tai'an  # 来源:原版
+	"操江"  # Caojiang  # 来源:原版
+	"湄云"  # Meiyun  # 来源:原版
+	"福龙"  # Fulong  # 来源:原版
+	"捷顺"  # Jieshun  # 来源:原版
+	"振武"  # Zhenwu  # 来源:原版
+}
+
+army_names = {
+	"正黄旗" "正白旗" "正红旗" "正蓝旗" "镶黄旗" "镶白旗" "镶红旗" "镶蓝旗" "$PROVINCE$绿营" "$PROVINCE$团练"
+}
+
+fleet_names = {
+	"$PROVINCE$水师" "$PROVINCE$船队"
+}

@@ -1,0 +1,95 @@
+# under_capacity_1 = {
+#     local_unrest = -0.0625
+#     # local_development_cost = -0.01
+#     # imperial_mandate = 0.0025
+# }
+# under_capacity_2 = {
+#     local_unrest = -0.125
+#     # local_development_cost = -0.02
+#     # imperial_mandate = 0.0025
+# }
+# under_capacity_4 = {
+#     local_unrest = -0.25
+#     # local_development_cost = -0.04
+#     # imperial_mandate = 0.005
+# }
+# under_capacity_8 = {
+#     local_unrest = -0.5
+#     # local_development_cost = -0.08
+#     # imperial_mandate = 0.01
+# }
+over_capacity_1 = {
+    local_unrest = 1
+    local_monthly_devastation = 0.02
+}
+over_capacity_2 = {
+    local_unrest = 2
+    local_monthly_devastation = 0.04
+}
+over_capacity_3 = {
+    local_unrest = 3
+    local_monthly_devastation = 0.06
+}
+over_capacity_4 = {
+    local_unrest = 4
+    local_monthly_devastation = 0.08
+}
+over_capacity_5 = {
+    local_unrest = 5
+    local_monthly_devastation = 0.1
+}
+over_capacity_6 = {
+    local_unrest = 6
+    local_monthly_devastation = 0.12
+}
+over_capacity_7 = {
+    local_unrest = 7
+    local_monthly_devastation = 0.14
+}
+over_capacity_8 = {
+    local_unrest = 8
+    local_monthly_devastation = 0.16
+}
+over_capacity_9 = {
+    local_unrest = 9
+    local_monthly_devastation = 0.18
+}
+over_capacity_10 = {
+    local_unrest = 10
+    local_monthly_devastation = 0.20
+}
+# over_capacity_11 = {
+#     # local_monthly_devastation = 1.1
+#     trade_goods_size = -2.75
+#     tax_income = -13.2
+#     local_manpower = -2.75
+#     land_forcelimit = -1.375
+# }
+# over_capacity_12 = {
+#     # local_monthly_devastation = 1.2
+#     trade_goods_size = -3
+#     tax_income = -14.4
+#     local_manpower = -3
+#     land_forcelimit = -1.5
+# }
+# over_capacity_13 = {
+#     # local_monthly_devastation = 1.3
+#     trade_goods_size = -3.25
+#     tax_income = -15.6
+#     local_manpower = -3.25
+#     land_forcelimit = -1.625
+# }
+# over_capacity_14 = {
+#     # local_monthly_devastation = 1.4
+#     trade_goods_size = -3.5
+#     tax_income = -16.8
+#     local_manpower = -3.5
+#     land_forcelimit = -1.75
+# }
+# over_capacity_15 = {
+#     # local_monthly_devastation = 1.5
+#     trade_goods_size = -3.75
+#     tax_income = -18.0
+#     local_manpower = -3.75
+#     land_forcelimit = -1.875
+# }

@@ -1,0 +1,14 @@
+﻿#2246 - Baghena
+owner = TMB
+controller = TMB
+culture = soninke
+religion = sunni
+trade_goods = wool
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Koumbi"
+add_core = TMB
+hre = no

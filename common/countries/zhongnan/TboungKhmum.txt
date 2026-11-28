@@ -1,0 +1,213 @@
+#Country Name: Please see filename.
+graphical_culture = asiangfx
+special_unit_culture = south_east_asian_special
+color = { 127 180 167 }
+revolutionary_colors = { 13 5 13 }
+historical_idea_groups = {
+  defensive_ideas
+  offensive_ideas
+  spy_ideas
+  trade_ideas
+  economic_ideas
+  administrative_ideas
+  innovativeness_ideas
+  religious_ideas
+}
+historical_units = {
+  east_asian_spearmen
+  eastern_bow
+  asian_arquebusier
+  asian_charge_cavalry
+  asian_mass_infantry
+  asian_musketeer
+  reformed_asian_musketeer
+  reformed_asian_cavalry
+}
+monarch_names = {
+  "ôT†– Éb	V #2" = 45 	# Barom Reachea #2
+  "ú‹Ì‘ WidÁ”éƒĞc #0" = 20 	# Noreay Ramathipatei #0
+  "0tÌ‘¦u*Y #1" = 20 	# Soriyotei #1
+  "Xbid Éb	V #0" = 35 	# Thommo Reachea #0
+  "¯e÷– 0tzzXb #0" = 20 	# Srey Sukonthor #0
+  "‰R^ #0" = 15 	# Ang Chan #0
+  "Éb	V WidÁ”éƒĞc #0" = 20 	# Reachea Ramathipatei #0
+  "ôT†– Éb	V #0" = 20 	# Barom Reachea #0
+  "	T òTTX #0" = 40 	# Chey Chettha #0
+  "CN NW #0" = 20 	# Ney Khan #0
+  "Wid #0" = 25 	# Preah Ram #0
+  "vNS #0" = 30 	# Keo Hua #0
+  "LNí Éb	V #0" = 35 	# Outey Reachea #0
+  "Ê‘)R ¾idW– #0" = 30 	# Sri Dharmaraja #0
+  "FZN–idW– #0" = 30 	# Padumaraja #0
+  "WidÁ”éƒĞc #0" = 30 	# Ramathipadi #0
+  "(„TX #1" = 20 	# Satha #1
+  "WidÉb	V #0" = 20 	# Ream Reachea #0
+  "±WMˆ±W– #1" = 20 	# Narayanaraja #1
+  "TYÈT šN #0" = 5 	# Ponhea Yat #0
+  "±WMˆ±W– #0" = 5 	# Narayanaraja #0
+  "Ê‘)RW– #0" = 5 	# Sri Raja #0
+  "W–•^W– #0" = 5 	# Rajadhiraja #0
+  "¾idW–^W– #0" = 5 	# Dharmarajadhiraja #0
+  "¾idÃ‹ 0tzzXb #0" = 5 	# Damkhat Sukonthor #0
+  "TiO #0" = 5 	# Reamea Chungprey #0
+  "vísÁ #0" = 5 	# Keo Ban On #0
+  "TYÈT ¦u #0" = 5 	# Ponhea Yor #0
+  "TYÈT ‰R #0" = 5 	# Ponhea An #0
+  "TYÈT i`*m #0" = 10 	# Ponhea Nhom #0
+  "¯e÷– 0tÌ‘¦uiO #0" = 5 	# Srei Soriyopear #0
+  "LNN–6wW– #0" = 5 	# Udayaraja #0
+  "TYÈT Xb #0" = 5 	# Ponhea To #0
+  "‰R¬O #0" = 10 	# Ang Non #0
+  "TYÈT ^ #0" = 5 	# Ponhea Chan #0
+  "‰RÏ‚ #0" = 5 	# Ang Sur #0
+  "‰RòT #0" = 5 	# Ang Chea #0
+  "‰RWS #0" = 5 	# Ang Nan #0
+  "‰R0t #0" = 5 	# Ang Sor #0
+  "‰R8l #0" = 5 	# Ang Yong #0
+  "‰Ri` #0" = 10 	# Ang Em #0
+  "?SÆv #0" = 5 	# Ang Tham #0
+  "‰R.tm` #0" = 5 	# Ang Sngoun #0
+  "‰RT #0" = 5 	# Ang Tong #0
+  "‰Råz #0" = 5 	# Ang Ton #0
+  "‰Rñ‚ #0" = 5 	# Ang Eng #0
+  "‰RN #0" = 5 	# Ang Duong #0
+  "^^ #0" = -1 	# Boupha #0
+  "™l	T #0" = -1 	# Sakngea #0
+  "‰R	w #0" = -1 	# Ang Mey #0
+  "‰R±KQ «ƒ±f KQÉbîT #0" = -1 	# Anak Moneang Krachap #0
+  "Rfm #0" = -1 	# Neang Pou #0
+}
+leader_names = {
+  "‰R" 	# Ann
+  "âlTY" 	# Bopha
+  "îT" 	# Chak
+  "^	w" 	# Charny
+  "òT" 	# Chea
+  "s" 	# Chhay
+  "N" 	# Chhoub
+  "`S" 	# Chim
+  "w" 	# Choeun
+  "ky" 	# Chop
+  "TXÉb" 	# Dara
+  "¾W" 	# Daro
+  "i`" 	# Em
+  "tQ" 	# Heang
+  "áw" 	# Hout
+  "*m" 	# Houy
+  "‰" 	# Hoy
+  "wm" 	# Huy
+  "àV" 	# In
+  khai
+  "NW" 	# Khan
+  "Ã‹W" 	# Khlot
+  "¯w" 	# Khoeun
+  "f" 	# Khoun
+  khun
+  "“^" 	# Khuth
+  "—g" 	# Lim
+  "g" 	# Lorn
+  "o‚" 	# Loun
+  "lš" 	# Mak
+  "f" 	# Meang
+  "ÆR" 	# Meas
+  "mR" 	# Meng
+  "«ƒ" 	# Mok
+  "™„" 	# Mon
+  "*" 	# Moul
+  "±" 	# Nak
+  "`i" 	# Nam
+  "³uÌ‘" 	# Nary
+  "CN" 	# Neak
+  "<S«ƒ" 	# Nimol
+  "ú‹Wfe" 	# Norodom
+  "œQ" 	# Noung
+  "ú‹Á" 	# Nourn
+  "ªR" 	# Nout
+  ")n" 	# Oeun
+  "Á" 	# On
+  "HS" 	# Or
+  "4T" 	# Ou
+  Ouk
+  "^" 	# Pang
+  "Æv" 	# Pen
+  "ì„" 	# Phann
+  Phaul
+  Pheng
+  Phon
+  Pichenda
+  Prak
+  Preap
+  Prum
+  Rangsey
+  Rath
+  Rithy
+  Rous
+  Saluk
+  "îh" 	# Sam
+  San
+  "îhXo" 	# Samphan
+  "(„<S" 	# Sarith
+  "(„)R" 	# Sary
+  "îh" 	# Sem
+  "Ûv" 	# Sen
+  "›" 	# Sim
+  "áO" 	# Sin
+  "‰)n" 	# Sivorn
+  "0tPŸ" 	# Soch
+  "0t" 	# Sok
+  "0t·^" 	# Sokal
+  "‹R" 	# Som
+  "Íu" 	# Sorm
+  "z˜" 	# Sun
+  "Ğc" 	# Thith
+  "åz" 	# Thong
+  "2X" 	# Thy
+  "jg" 	# Touch
+  "TX(g" 	# Tum
+  "‡e" 	# Van
+  "O<S" 	# Vanneth
+  "ZîT" 	# Vichea
+  "‡e" 	# Voeum
+  "fkğl" 	# Vuthy
+  "ôu" 	# Vy
+}
+ship_names = {
+  "4TåT" 	# Angkor
+  "4TåT" 	# Angkor Thom
+  "4TåTúR" 	# Angkor Wat
+  "ôTbúR" 	# Bayon
+  "ôT¹eúR" 	# Baphuon
+  "ôT‚„úR" 	# Bati
+  "sY‹s«R" 	# Banteay Srei
+  "‘eÛU‚„úR" 	# Banteay Kdei
+  "‘eÛGYlšúR" 	# Banteay Chmar
+  ")TÆRR" 	# Beng Melea
+  "OO±eˆW" 	# Isanapura
+  "!V" 	# Koh Ker
+  "KQÉb0WáS" 	# Kra Isthmus
+  "ÅxB" 	# Kompong Svay
+  "!åT" 	# Koh Kor
+  "DnlQ" 	# Mekong
+  "’‚°e" 	# Muang Sing
+  "mRmoúR" 	# Muang Tam
+  "™Ÿà‡úR" 	# Neak Pean
+  "«bÈ" 	# Phimai
+  "^yir" 	# Preah Ko
+  "ôT¯wqS" 	# Phnom Bakheng
+  "	NğSTX" 	# Phra Phang Sam Yod
+  "pQKOqS" 	# Phnom Rung
+  "GY³hqS" 	# Phnom Chisor
+  "ÏgZY" 	# Preah Vihear
+  "Prasat Kamphaeng Yai"
+  "Roy Et"
+  "=faSÉb0" 	# Sikhoraphum
+  "Srah Srang"
+  "Ta Keo"
+  "Ta Prohm"
+  "mÌ‘(„Vn" 	# Tonle Sap
+  Vyadhapura
+  "Vat Banon"
+  "Vat Nokor"
+  "ætnfúR" 	# Vat Phu
+  "wJ" 	# Zhenla
+}

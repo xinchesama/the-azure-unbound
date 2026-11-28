@@ -1,0 +1,10 @@
+﻿#705 - 柴达木
+# controller 必须先于 owner 清空。原版 705 - Gyegu.txt 与本文件异名，EU4 按键合并后
+# 原版的 controller = KAM 依然生效；若先写 owner = ---，会留下「有 controller 无 owner」
+# 的中间态，触发 provincehistory.cpp:832 警告。
+controller = ---
+owner = ---
+remove_core = KAM
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group

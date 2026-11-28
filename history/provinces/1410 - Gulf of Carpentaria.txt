@@ -1,0 +1,2 @@
+﻿#1410 - Gulf of Carpentaria
+discovered_by = aboriginal_tech

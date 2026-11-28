@@ -1,0 +1,9 @@
+﻿#4087 - Kumbana
+culture = bemba
+religion = shamanism
+trade_goods = unknown
+discovered_by = central_african
+base_tax = 1
+base_production = 1
+base_manpower = 1
+hre = no

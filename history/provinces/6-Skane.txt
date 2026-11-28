@@ -1,0 +1,22 @@
+﻿#6 - Sk?ne
+owner = DAN
+controller = DAN
+culture = danish
+religion = catholic
+trade_goods = fish
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 4
+is_city = yes
+capital = "Lund"
+add_core = DAN
+hre = no
+fort_15th = yes
+add_permanent_province_modifier = {
+	name = skanemarket
+	duration = -1
+}

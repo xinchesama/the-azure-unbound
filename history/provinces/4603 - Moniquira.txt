@@ -1,0 +1,15 @@
+﻿#4603 - Moniquira
+owner = MCA
+controller = MCA
+culture = muisca
+religion = inti
+trade_goods = salt
+discovered_by = south_american
+discovered_by = andean
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Moniquira"
+add_core = MCA
+hre = no

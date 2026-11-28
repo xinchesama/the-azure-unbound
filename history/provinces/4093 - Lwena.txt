@@ -1,0 +1,14 @@
+﻿#4093 - Lwena
+owner = LND
+controller = LND
+culture = lunda
+religion = shamanism
+trade_goods = ivory
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Lwena"
+add_core = LND
+hre = no

@@ -1,0 +1,4 @@
+﻿#1618 - Indian Ocean #3
+discovered_by = east_african
+discovered_by = indian
+discovered_by = muslim

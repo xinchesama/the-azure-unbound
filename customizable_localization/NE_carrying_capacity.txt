@@ -1,0 +1,460 @@
+﻿
+
+defined_text = {	#发展压力
+    name = local_diff_value_text
+    random = no
+    text = {
+        localisation_key = local_diff_value_text_0
+        trigger = {
+            check_variable = {
+                which = diff
+                value = 1
+            }
+        }
+    }
+    text = {
+        localisation_key = local_diff_value_text_1
+        trigger = {
+            not = {
+                check_variable = {
+                    which = diff
+                    value = 1
+                }
+            }
+        }
+    }
+    text = {
+        localisation_key = local_diff_value_text_2
+        trigger = {
+            check_variable = {
+                which = diff
+                value = 0
+            }
+        }
+    }
+
+}
+defined_text = {	#发展承载
+    name = local_dev_capacity_value_text
+    random = no
+    text = {
+        localisation_key = local_dev_capacity_value_text_3
+        trigger = {
+            check_variable = {
+                which = dev_capacity
+                value = 30
+            }
+        }
+    }
+    text = {
+        localisation_key = local_dev_capacity_value_text_2
+        trigger = {
+            check_variable = {
+                which = dev_capacity
+                value = 20
+            }
+        }
+    }
+    text = {
+        localisation_key = local_dev_capacity_value_text_1
+        trigger = {
+            check_variable = {
+                which = dev_capacity
+                value = 10
+            }
+        }
+    }
+    text = {
+        localisation_key = local_dev_capacity_value_text_0
+        trigger = {
+            check_variable = {
+                which = dev_capacity
+                value = 0
+            }
+        }
+    }
+}
+
+# 区域
+# defined_text = {
+#     name = local_cc_region_text
+#     random = no
+#     text = {
+#         localisation_key = local_cc_region_1
+#         trigger = { OR = { superregion = china_superregion superregion = india_superregion } }
+#     }
+#     text = { localisation_key = local_cc_region_0 }
+# }
+
+# # 边界
+# defined_text = {
+#     name = local_cc_has_border_with_enemy_text
+#     random = no
+#     text = {
+#         localisation_key = local_cc_has_border_with_enemy
+#         trigger = {
+#             any_neighbor_province = {
+#                 not = {
+#                     country_or_non_sovereign_subject_holds = ROOT
+#                 }
+#                 or = {
+#                     not = {
+#                         has_opinion = {
+#                             who = ROOT
+#                             value = 0
+#                         }
+#                     }
+#                     is_enemy = ROOT
+#                     is_rival = root
+#                 }
+#             }
+#         }
+#     }
+# }
+# 贸易中心
+defined_text = {
+    name = local_cc_trade_center_text
+    random = no
+    text = { localisation_key = local_cc_trade_center_3 trigger = { province_has_center_of_trade_of_level = 3 } }
+    text = { localisation_key = local_cc_trade_center_2 trigger = { province_has_center_of_trade_of_level = 2 } }
+    text = { localisation_key = local_cc_trade_center_1 trigger = { province_has_center_of_trade_of_level = 1 } }
+}
+#区域中心
+defined_text = {
+    name = local_cc_regional_center_text
+    random = no
+    text = { localisation_key = local_cc_regional_center_4 trigger = { has_province_modifier = largest_city_world_modifier } }
+    text = { localisation_key = local_cc_regional_center_3 trigger = { has_province_modifier = largest_city_continent_modifier } }
+    text = { localisation_key = local_cc_regional_center_2 trigger = { has_province_modifier = largest_city_superregion_modifier } }
+    text = { localisation_key = local_cc_regional_center_1 trigger = { has_province_modifier = largest_city_region_modifier } }
+}
+# 文化
+defined_text = {
+    name = local_cc_culture_text
+    random = no
+    text = {
+        localisation_key = local_cc_culture_1
+        trigger = {
+            has_owner_culture = yes
+            check_variable = {
+                which = development_cost_dev
+                value = 0
+            }
+        }
+    }
+    text = {
+        localisation_key = local_cc_culture_2
+        trigger = {
+            has_owner_culture = yes
+        }
+    }
+    # text = { localisation_key = local_cc_culture_0 trigger = { has_owner_accepted_culture = yes } }
+    # text = { localisation_key = local_cc_culture_m1 }
+}
+
+# 首都
+defined_text = {
+    name = local_cc_capital_text
+    random = no
+    text = { localisation_key = local_cc_capital_rank_3 trigger = { is_capital = yes owner = { government_rank = 3 } } }
+    text = { localisation_key = local_cc_capital_rank_2 trigger = { is_capital = yes owner = { government_rank = 2 } } }
+    text = { localisation_key = local_cc_capital_rank_1 trigger = { is_capital = yes } }
+}
+
+defined_text = {#
+    name = local_cc_development_cost_dev_text
+    random = no
+    text = {
+        localisation_key = local_cc_development_cost_dev_1
+        trigger = {
+            check_variable = {
+                which = development_cost_dev
+                value = 0
+            }
+        }
+    }
+    text = {
+        localisation_key = local_cc_development_cost_dev_2
+    }
+}
+# 省份数量
+# defined_text = {
+#     name = local_cc_province_count_text
+#     random = no
+#     text = { localisation_key = local_cc_province_count_m3 trigger = { NOT = { owner = { num_of_cities = 5 } } } }
+#     text = { localisation_key = local_cc_province_count_m2 trigger = { owner = { num_of_cities = 5 } NOT = { owner = { num_of_cities = 10 } } } }
+#     text = { localisation_key = local_cc_province_count_m1 trigger = { owner = { num_of_cities = 10 } NOT = { owner = { num_of_cities = 15 } } } }
+#     text = { localisation_key = local_cc_province_count_0  trigger = { owner = { num_of_cities = 15 } } }
+# }
+
+# 邻近食物
+defined_text = {
+    name = local_cc_neighbor_food_text
+    random = no
+    text = {
+        localisation_key = local_cc_neighbor_food_2
+        trigger = {
+            NOT = { trade_goods = grain }
+            any_neighbor_province = { trade_goods = grain country_or_non_sovereign_subject_holds = ROOT }
+        }
+    }
+    text = {
+        localisation_key = local_cc_neighbor_food_3
+        trigger = {
+            not = { trade_goods = grain }
+            owner = {
+                production_leader = {
+                    trade_goods = grain
+                }
+            }
+            any_neighbor_province = {
+                has_province_flag = neighbor_grain_1
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+        }
+    }
+    text = {
+        localisation_key = local_cc_neighbor_food_1
+        trigger = {
+            NOT = { trade_goods = fish }
+            NOT = { trade_goods = grain }
+            any_neighbor_province = { trade_goods = fish country_or_non_sovereign_subject_holds = ROOT }
+        }
+    }
+    text = {
+        localisation_key = local_cc_neighbor_food_0
+        trigger = {
+            NOT = { trade_goods = fish }
+            NOT = { trade_goods = grain }
+            NOT = { trade_goods = livestock }
+            any_neighbor_province = {
+                trade_goods = livestock
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+        }
+    }
+}
+
+# 本地商品（按商品类型显示）
+defined_text = {
+    name = local_cc_goods_text
+    random = no
+    # 食物
+    # 谷物 - 生产领导者
+    text = { localisation_key = local_cc_goods_grain_leader trigger = { trade_goods = grain owner = { production_leader = { trade_goods = grain } } } }
+    # 谷物 - 普通
+    text = { localisation_key = local_cc_goods_grain         trigger = { trade_goods = grain } }
+    # 鱼 - 生产领导者
+    text = { localisation_key = local_cc_goods_fish_leader   trigger = { trade_goods = fish owner = { production_leader = { trade_goods = fish } } } }
+    # 鱼 - 普通
+    text = { localisation_key = local_cc_goods_fish          trigger = { trade_goods = fish } }
+    # 牲畜 - 生产领导者
+    text = { localisation_key = local_cc_goods_livestock_leader trigger = { trade_goods = livestock owner = { production_leader = { trade_goods = livestock } } } }
+    # 牲畜 - 普通
+    text = { localisation_key = local_cc_goods_livestock     trigger = { trade_goods = livestock } }
+
+    # 制成品
+    # 丝绸 - 生产领导者
+    text = { localisation_key = local_cc_goods_silk_leader    trigger = { trade_goods = silk owner = { production_leader = { trade_goods = silk } } } }
+    text = { localisation_key = local_cc_goods_silk          trigger = { trade_goods = silk } }
+    # 布料 - 生产领导者
+    text = { localisation_key = local_cc_goods_cloth_leader   trigger = { trade_goods = cloth owner = { production_leader = { trade_goods = cloth } } } }
+    text = { localisation_key = local_cc_goods_cloth         trigger = { trade_goods = cloth } }
+    # 纸张 - 生产领导者
+    text = { localisation_key = local_cc_goods_paper_leader   trigger = { trade_goods = paper owner = { production_leader = { trade_goods = paper } } } }
+    text = { localisation_key = local_cc_goods_paper         trigger = { trade_goods = paper } }
+    # 瓷器 - 生产领导者
+    text = { localisation_key = local_cc_goods_chinaware_leader trigger = { trade_goods = chinaware owner = { production_leader = { trade_goods = chinaware } } } }
+    text = { localisation_key = local_cc_goods_chinaware     trigger = { trade_goods = chinaware } }
+    # 玻璃 - 生产领导者
+    text = { localisation_key = local_cc_goods_glass_leader   trigger = { trade_goods = glass owner = { production_leader = { trade_goods = glass } } } }
+    text = { localisation_key = local_cc_goods_glass         trigger = { trade_goods = glass } }
+    # 宝石 - 生产领导者
+    text = { localisation_key = local_cc_goods_gems_leader    trigger = { trade_goods = gems owner = { production_leader = { trade_goods = gems } } } }
+    text = { localisation_key = local_cc_goods_gems          trigger = { trade_goods = gems } }
+    # 棉花 - 生产领导者
+    text = { localisation_key = local_cc_goods_cotton_leader  trigger = { trade_goods = cotton owner = { production_leader = { trade_goods = cotton } } } }
+    text = { localisation_key = local_cc_goods_cotton        trigger = { trade_goods = cotton } }
+    # 染料 - 生产领导者
+    text = { localisation_key = local_cc_goods_dyes_leader    trigger = { trade_goods = dyes owner = { production_leader = { trade_goods = dyes } } } }
+    text = { localisation_key = local_cc_goods_dyes          trigger = { trade_goods = dyes } }
+    # 酒 - 生产领导者
+    text = { localisation_key = local_cc_goods_wine_leader    trigger = { trade_goods = wine owner = { production_leader = { trade_goods = wine } } } }
+    text = { localisation_key = local_cc_goods_wine          trigger = { trade_goods = wine } }
+    # 羊毛 - 生产领导者
+    text = { localisation_key = local_cc_goods_wool_leader    trigger = { trade_goods = wool owner = { production_leader = { trade_goods = wool } } } }
+    text = { localisation_key = local_cc_goods_wool          trigger = { trade_goods = wool } }
+    # 海军物资 - 生产领导者
+    text = { localisation_key = local_cc_goods_naval_supplies_leader trigger = { trade_goods = naval_supplies owner = { production_leader = { trade_goods = naval_supplies } } } }
+    text = { localisation_key = local_cc_goods_naval_supplies trigger = { trade_goods = naval_supplies } }
+    # 熏香 - 生产领导者
+    text = { localisation_key = local_cc_goods_incense_leader trigger = { trade_goods = incense owner = { production_leader = { trade_goods = incense } } } }
+    text = { localisation_key = local_cc_goods_incense       trigger = { trade_goods = incense } }
+
+    # 原产物
+    # 黄金 - 生产领导者
+    text = { localisation_key = local_cc_goods_gold_leader    trigger = { trade_goods = gold owner = { production_leader = { trade_goods = gold } } } }
+    text = { localisation_key = local_cc_goods_gold          trigger = { trade_goods = gold } }
+    # 煤炭 - 生产领导者
+    text = { localisation_key = local_cc_goods_coal_leader    trigger = { trade_goods = coal owner = { production_leader = { trade_goods = coal } } } }
+    text = { localisation_key = local_cc_goods_coal          trigger = { trade_goods = coal } }
+    # 盐 - 生产领导者
+    text = { localisation_key = local_cc_goods_salt_leader    trigger = { trade_goods = salt owner = { production_leader = { trade_goods = salt } } } }
+    text = { localisation_key = local_cc_goods_salt          trigger = { trade_goods = salt } }
+    # 糖 - 生产领导者
+    text = { localisation_key = local_cc_goods_sugar_leader   trigger = { trade_goods = sugar owner = { production_leader = { trade_goods = sugar } } } }
+    text = { localisation_key = local_cc_goods_sugar         trigger = { trade_goods = sugar } }
+    # 铁 - 生产领导者
+    text = { localisation_key = local_cc_goods_iron_leader    trigger = { trade_goods = iron owner = { production_leader = { trade_goods = iron } } } }
+    text = { localisation_key = local_cc_goods_iron          trigger = { trade_goods = iron } }
+    # 铜 - 生产领导者
+    text = { localisation_key = local_cc_goods_copper_leader  trigger = { trade_goods = copper owner = { production_leader = { trade_goods = copper } } } }
+    text = { localisation_key = local_cc_goods_copper        trigger = { trade_goods = copper } }
+    # 咖啡 - 生产领导者
+    text = { localisation_key = local_cc_goods_coffee_leader  trigger = { trade_goods = coffee owner = { production_leader = { trade_goods = coffee } } } }
+    text = { localisation_key = local_cc_goods_coffee        trigger = { trade_goods = coffee } }
+    # 茶 - 生产领导者
+    text = { localisation_key = local_cc_goods_tea_leader     trigger = { trade_goods = tea owner = { production_leader = { trade_goods = tea } } } }
+    text = { localisation_key = local_cc_goods_tea           trigger = { trade_goods = tea } }
+    # 香料 - 生产领导者
+    text = { localisation_key = local_cc_goods_spices_leader  trigger = { trade_goods = spices owner = { production_leader = { trade_goods = spices } } } }
+    text = { localisation_key = local_cc_goods_spices        trigger = { trade_goods = spices } }
+    # 丁香 - 生产领导者
+    text = { localisation_key = local_cc_goods_cloves_leader  trigger = { trade_goods = cloves owner = { production_leader = { trade_goods = cloves } } } }
+    text = { localisation_key = local_cc_goods_cloves        trigger = { trade_goods = cloves } }
+    # 象牙 - 生产领导者
+    text = { localisation_key = local_cc_goods_ivory_leader   trigger = { trade_goods = ivory owner = { production_leader = { trade_goods = ivory } } } }
+    text = { localisation_key = local_cc_goods_ivory         trigger = { trade_goods = ivory } }
+    # 烟草 - 生产领导者
+    text = { localisation_key = local_cc_goods_tobacco_leader trigger = { trade_goods = tobacco owner = { production_leader = { trade_goods = tobacco } } } }
+    text = { localisation_key = local_cc_goods_tobacco       trigger = { trade_goods = tobacco } }
+    # 毛皮 - 生产领导者
+    text = { localisation_key = local_cc_goods_fur_leader     trigger = { trade_goods = fur owner = { production_leader = { trade_goods = fur } } } }
+    text = { localisation_key = local_cc_goods_fur           trigger = { trade_goods = fur } }
+    # 热带木材 - 生产领导者
+    text = { localisation_key = local_cc_goods_tropical_wood_leader trigger = { trade_goods = tropical_wood owner = { production_leader = { trade_goods = tropical_wood } } } }
+    text = { localisation_key = local_cc_goods_tropical_wood trigger = { trade_goods = tropical_wood } }
+    # 奴隶 - 生产领导者
+    text = { localisation_key = local_cc_goods_slaves_leader  trigger = { trade_goods = slaves owner = { production_leader = { trade_goods = slaves } } } }
+    text = { localisation_key = local_cc_goods_slaves        trigger = { trade_goods = slaves } }
+    # 可可 - 生产领导者
+    text = { localisation_key = local_cc_goods_cocoa_leader   trigger = { trade_goods = cocoa owner = { production_leader = { trade_goods = cocoa } } } }
+    text = { localisation_key = local_cc_goods_cocoa         trigger = { trade_goods = cocoa } }
+
+    # 默认 fallback（没有匹配到任何商品时）
+    text = { localisation_key = local_cc_goods_none          trigger = {  }}
+}
+# 气候
+defined_text = {
+    name = local_cc_climate_text
+    random = no
+    text = { localisation_key = local_cc_climate_tropical trigger = { has_climate = tropical } }
+    text = { localisation_key = local_cc_climate_arid     trigger = { has_climate = arid } }
+    text = { localisation_key = local_cc_climate_arctic   trigger = { has_climate = arctic } }
+    text = { localisation_key = local_cc_climate_temperate }
+}
+
+# 地形乘数（不读变量，直接匹配地形）
+defined_text = {
+    name = local_cc_terrain_text
+    random = no
+    text = { localisation_key = local_cc_terrain_farmlands      trigger = { has_terrain = farmlands } }
+# [融合修复]     text = { localisation_key = local_cc_terrain_shuitian      trigger = { has_terrain = shuitian } }
+    text = { localisation_key = local_cc_terrain_grasslands     trigger = { has_terrain = grasslands } }
+    text = { localisation_key = local_cc_terrain_drylands       trigger = { has_terrain = drylands } }
+    text = { localisation_key = local_cc_terrain_savannah       trigger = { has_terrain = savannah } }
+    text = { localisation_key = local_cc_terrain_woods          trigger = { has_terrain = woods } }
+    text = { localisation_key = local_cc_terrain_coastline      trigger = { has_terrain = coastline } }
+    text = { localisation_key = local_cc_terrain_steppe         trigger = { has_terrain = steppe } }
+    text = { localisation_key = local_cc_terrain_forest         trigger = { has_terrain = forest } }
+    text = { localisation_key = local_cc_terrain_hills          trigger = { has_terrain = hills } }
+    text = { localisation_key = local_cc_terrain_jungle         trigger = { has_terrain = jungle } }
+    text = { localisation_key = local_cc_terrain_marsh          trigger = { has_terrain = marsh } }
+    text = { localisation_key = local_cc_terrain_highlands      trigger = { has_terrain = highlands } }
+    text = { localisation_key = local_cc_terrain_coastal_desert trigger = { has_terrain = coastal_desert } }
+    text = { localisation_key = local_cc_terrain_desert         trigger = { has_terrain = desert } }
+    text = { localisation_key = local_cc_terrain_mountain       trigger = { has_terrain = mountain } }
+    text = { localisation_key = local_cc_terrain_glacier        trigger = { has_terrain = glacier } }
+}
+
+# 基础设施
+# defined_text = {
+#     name = local_cc_infra_text
+#     random = no
+#     text = { localisation_key = local_cc_infra_5 trigger = { num_of_times_expanded_infrastructure = 5 } }
+#     text = { localisation_key = local_cc_infra_4 trigger = { num_of_times_expanded_infrastructure = 4 } }
+#     text = { localisation_key = local_cc_infra_3 trigger = { num_of_times_expanded_infrastructure = 3 } }
+#     text = { localisation_key = local_cc_infra_2 trigger = { num_of_times_expanded_infrastructure = 2 } }
+#     text = { localisation_key = local_cc_infra_1 trigger = { num_of_times_expanded_infrastructure = 1 } }
+#     text = { localisation_key = local_cc_infra_0 }
+# }
+
+# 思潮
+# defined_text = {
+#     name = local_cc_institution_feudalism_text
+#     random = no
+#     text = { localisation_key = local_cc_institution_feudalism    trigger = { feudalism = 99 } }
+# }
+# defined_text = {
+#     name = local_cc_institution_xuanxian_text
+#     random = no
+#     text = { localisation_key = local_cc_institution_xuanxian     trigger = { xuanxian_renneng = 99 } }
+# }
+# defined_text = {
+#     name = local_cc_institution_new_world_text
+#     random = no
+#     text = {
+#         localisation_key = local_cc_institution_new_world_owner
+#         trigger = {
+#             new_world_i = 99
+#             owner = {
+#                 has_institution = new_world_i
+#             }
+#         }
+#     }
+#     text = { localisation_key = local_cc_institution_new_world    trigger = { new_world_i = 99 } }
+# }
+
+# 最终承载力数值（你已有 local_dev_capacity_value_text 可以直接使用）
+
+#发展成本
+defined_text = {
+    name = local_shown_development_cost_text
+    random = no
+    text = { localisation_key = local_shown_development_cost    trigger = { always = yes } }
+}
+defined_text = {
+    name = local_tax_progress_text
+    random = no
+    text = { localisation_key = local_tax_progress    trigger = { always = yes } }
+}
+
+defined_text = {
+    name = local_production_progress_text
+    random = no
+    text = { localisation_key = local_production_progress    trigger = { always = yes } }
+}
+
+defined_text = {
+    name = local_manpower_progress_text
+    random = no
+    text = { localisation_key = local_manpower_progress    trigger = { always = yes } }
+}
+
+defined_text = {
+    name = local_years_tax_progress_text
+    random = no
+    text = { localisation_key = local_years_tax_progress    trigger = { always = yes } }
+}
+
+defined_text = {
+    name = local_years_production_progress_text
+    random = no
+    text = { localisation_key = local_years_production_progress    trigger = { always = yes } }
+}
+
+defined_text = {
+    name = local_years_manpower_progress_text
+    random = no
+    text = { localisation_key = local_years_manpower_progress    trigger = { always = yes } }
+}

@@ -1,0 +1,18 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+primary_culture = oirats
+capital = 2116
+
+
+1434.1.1 = {
+	monarch = {
+		name = "土谢图"
+		dynasty = "察珲多尔济"
+		adm = 2
+		dip = 2
+		mil = 4
+	}
+}
+

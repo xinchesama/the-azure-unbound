@@ -1,0 +1,18 @@
+﻿#994 - Stadacona
+owner = STA
+controller = STA
+culture = laurentian
+religion = totemism
+trade_goods = fish
+discovered_by = north_american
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Stadacona"
+add_core = STA
+hre = no
+add_permanent_province_modifier = {
+	name = saint_lawrence_estuary_modifier
+	duration = -1
+}

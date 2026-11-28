@@ -1,0 +1,88 @@
+#Country Name: Please see filename.
+
+graphical_culture = easterngfx
+
+color = { 168 165 6 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	trade_ideas
+	religious_ideas
+	diplomatic_ideas
+	economic_ideas
+	innovativeness_ideas
+	spy_ideas
+}
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	swiss_landsknechten
+	dutch_maurician
+	french_caracolle
+	anglofrench_line
+	french_dragoon
+	french_bluecoat
+	french_cuirassier
+	french_impulse
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+monarch_names = {
+	"Francesco #0" = 0
+	"Giacomo #0" = 0
+	"Niccolò #0" = 0
+	"Dorino #0" = 0
+
+	"Sappho #0" = -100
+	"Chloe #0" = -70
+	"Maxine #0" = -70
+	"Thelma #0" = -70
+	"Louiza #0" = -70
+	"Loukia #0" = -70
+	"Korra #0" = -70
+	"Asami #0" = -70
+	"Mina #0" = -70
+	"Emma #0" = -70
+	"Adele #0" = -70
+	"Dorothea #0" = -10
+	"Ariadne #0" = -10
+	"Katina #0" = -10
+	"Eletheria #0" = -10
+	"Alexandra #0" = -10
+	"Antonia #0" = -10
+	"Anna #0" = -10
+	"Artemisia #0" = -10
+	"Eirene #0" = -10
+	"Euphrosyne #0" = -10
+	"Laskarina #0" = -10
+	"Manto #0" = -10
+	"Thalia #0" = -10
+	"Sevasti #0" = -10
+	"Sophia #0" = -10
+	"Theodora #0" = -10
+	"Zoe #0" = -10
+	"Sibylla #0" = -00
+	"Xenia #0" = -10
+	"Helene #0" = -10
+	"Maria #0" = -10
+}
+
+leader_names = { 
+	Gattilusi Ghisi Kechiche Stoker
+	Maraval Chioua Exarchopoulos
+	Fani Maroh Toubkis Lastera Westenra
+	Harkos Alma Tadema Andros Mytelini
+}
+
+ship_names = {
+	Pricefield Marshfield "Maximum Victory" Elsanna
+	Emmadele Lumina Punzanna Korrasami Tallow
+	Billow Barla Scamantha Sceyes Chiaan Bellice
+	Aeryna Kayara Janeven Jadzira Deaverly
+	Jazri Lumity Boschlow Catradora Bubbline
+}

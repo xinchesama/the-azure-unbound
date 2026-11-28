@@ -1,0 +1,2 @@
+﻿#4918 - Huhkpapha
+discovered_by = north_american

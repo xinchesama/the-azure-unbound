@@ -1,0 +1,96 @@
+﻿l_english: 
+
+ jingdian_lixue:0 "经典力学"
+ desc_jingdian_lixue:0 "经典力学诞生于17世纪，以牛顿《自然哲学的数学原理》为标志。它统一了天上与地上的运动规律，确立了用数学公式描述世界的研究范式。其意义在于开启了科学革命，深刻影响了工业革命进程，并奠定近代科学基础，使人类从神学束缚中解放出来，建立起理性的自然观。"
+ tooltip_any_friendly_coast_border_province_has_embraced_jingdian_lixue:0 "相邻友好省份拥有§Y经典力学§!思潮"
+ tooltip_any_neighbor_has_embraced_jingdian_lixue:0 "相邻省份拥有§Y经典力学§!思潮"
+
+
+
+ feudalism_date:0 "早期"
+ printing_press_date:0 "十五世纪中期"
+ new_world_i_date:0 "十五世纪末期"
+ renaissance_date:0 "十六世纪中期"
+ global_trade_date:0 "十七世纪早期"
+ manufactories_date:0 "十七世纪中期"
+ jingdian_lixue_date:0 "十七世纪末期" 
+ enlightenment_date:0 "十八世纪中期"
+ industrialization_date:0 "十九世纪早期"
+
+ 
+ xuanxian_renneng:0 "集权主义"
+ desc_xuanxian_renneng:0 "以郡县制为代表的中央集权制度确立于秦朝，打破分封割据，通过官僚任免实现中央对地方的直接控制。其意义在于打通政令上传下达，为统一多民族国家提供制度保障，并将用人权收归中央以加强集权。其以官僚科层替代世袭分封的取向，也为近代欧洲绝对君主制时期的中央集权改革提供了东方参照，成为世界政治制度史上中央集权类型的重要范例。"
+
+ xuanxian_renneng_date:0 "前221年" 
+
+  tooltip_any_neighbor_has_embraced_xuanxian_renneng:0 "相邻省份拥有§Y集权主义§!思潮"
+ tooltip_any_neighbor_culture:0 "是主流文化，且拥有者接纳了§Y集权主义§!思潮"
+ tooltip_colonial_overlord_xuanxian_renneng:0 "是殖民国的港口或首都，且宗主国接纳了§Y集权主义§!思潮"
+ tooltip_xuanxian_renneng_embraced:1 "不是贸易公司，且拥有者接纳了§Y集权主义§!思潮"
+ tooltip_neighbor_port_province_xuanxian_renneng:0 "是港口，且相邻省份拥有§Y集权主义§!思潮"
+ tooltip_any_friendly_coast_border_province_has_embraced_xuanxian_renneng:0 "相邻的友好省份拥有§Y集权主义§!思潮"
+
+ tooltip_xuanxian_renneng_crown_land_30: "§Y王冠领地§!低于§R20%§!"
+ tooltip_xuanxian_renneng_crown_land_40: "§Y王冠领地§!低于§R40%§!"
+ tooltip_xuanxian_renneng_crown_land_60: "§Y王冠领地§!达到§G60%§!"
+ tooltip_xuanxian_renneng_crown_land_80: "§Y王冠领地§!达到§G80%§!"
+
+
+ huoyao_yunyong:0 "火药应用"
+
+ desc_huoyao_yunyong:0 "火药是中国四大发明之一，从宋朝时期开始，火药武器进入了急速发展的阶段，并在13世纪左右在欧亚大陆广为传播。随着火药被大规模应用在军事上，战争的规则被彻底改写，火药帝国从硝烟中兴起，而属于刀剑的时代正逐渐远去……"
+
+ huoyao_yunyong_date:0 "1300 年" 
+
+ tooltip_any_neighbor_has_embraced_huoyao_yunyong:0 "相邻省份拥有§Y火药应用§!思潮"
+ tooltip_colonial_overlord_huoyao_yunyong:0 "是殖民国的港口或首都，且宗主国接纳了§Y火药应用§!思潮"
+ tooltip_huoyao_yunyong_embraced:1 "不是贸易公司，且拥有者接纳了§Y火药应用§!思潮"
+ tooltip_neighbor_port_province_huoyao_yunyong:0 "是港口，且相邻省份拥有§Y火药应用§!思潮"
+ tooltip_any_friendly_coast_border_province_has_embraced_huoyao_yunyong:0 "相邻的友好省份拥有§Y火药应用§!思潮"
+ 
+ new_world_i:0 "美洲作物"
+ desc_new_world_i:0 "不同大陆之间的大交换，预兆着一个新时代的到来。原材料与科技迅速传播，人们对于世界边际的认识也迅速扩大。随着许多动物，农作物，白银，当然还有各类疾病开始穿梭在大西洋两岸的世界，人类终于向经济全球化迈出了第一步。当陌生的土地出现在地图上，当陌生的民族被记载下来，我们的理念，我们的宗教与哲学之辩也越来越受到这些远洋社会的影响。一些伟人开始思考那些人们一度确信的真理是否存伪，于是，从巴利亚多利德至法塔赫布尔西格里，思想家们纷纷开始讨论起世界的本质。"
+ tooltip_any_neighbor_has_embraced_colonialism:0 "相邻省份拥有§Y美洲作物§!思潮"
+ tooltip_colonial_overlord_new_world_i:0 "是殖民国的港口或首都，且宗主国接纳了§Y美洲作物§!思潮"
+ tooltip_new_world_i_embraced:1 "不是贸易公司，且拥有者接纳了§Y美洲作物§!思潮"
+ tooltip_neighbor_port_province_new_world:0 "是港口，且相邻省份拥有§Y美洲作物§!思潮"
+ tooltip_any_friendly_coast_border_province_has_embraced_colonialism:0 "相邻的友好省份拥有§Y美洲作物§!思潮"
+ 
+ institution_events.3.t:0 "大交换的开始"
+ institution_events.3.a.tt:0 "§Y接纳大交换§!思潮对未来的§Y科技§!发展至关重要。"
+
+
+
+ feudalism:0 "政府机构"
+ renaissance:0 "科学方法"
+ printing_press:0 "金属活字"
+ global_trade:0 "金融系统"
+ manufactories:0 "线列步兵"
+ enlightenment:0 "工业革命"
+ industrialization:0 "交通革命"
+
+ desc_feudalism:0 "早期政府机构诞生于古埃及、古巴比伦、古印度、中国等古代文明，为治理大型水利工程、组织农业生产和维护社会秩序而建立。它标志着权力从氏族向国家的集中，通过官僚体系与强制力整合资源。其意义在于使大规模协作成为可能，推动了文字与法律诞生，是人类从部落走向文明、构建复杂社会的关键制度起点。"
+
+ desc_renaissance:0 "16世纪确立了科学方法论，倡导通过系统观察、实验验证和数学分析来探究自然规律。它摒弃了盲目依赖权威和纯粹思辨的传统，使知识建立在可重复验证的经验证据之上。其意义在于奠定了近代科学的基础，开启了科学革命，推动了技术的飞跃，深刻改变了人类对世界的认知方式和文明进程。"
+
+ desc_printing_press:1 "活字印刷术诞生于中国宋代，最早用于印制纸币以解决防伪编号问题。其意义在于开创了机械化批量印刷的先河。15世纪德国古登堡在此基础上革新合金与印刷机，其技术推动了欧洲知识普及与文艺复兴。其意义在于打破了教会与贵族对知识的垄断，推动文艺复兴与宗教改革，促进了科学革命与民族语言的形成，为现代大众传播和知识民主化奠定了技术基础。"
+ 
+ desc_global_trade:0 "金融制度创新将分散的财富汇集为巨额资本，为远洋贸易、殖民开拓和工业前夜的规模化生产提供了强大的经济引擎，塑造了现代企业组织与全球资本市场的原型。"
+
+ desc_manufactories:0 "线列步兵是一种以严格的线性战术队列进行齐射与机动的步兵作战形式。它强调纪律、统一行动与火力密度，要求士兵在正面战场排成横列，通过排枪齐射击溃敌军。其意义在于将战争从个人勇武转向组织化与纪律性，确立了近代正规战的雏形，并深刻影响了军事制度与士兵精神的塑造。"
+
+ desc_enlightenment:0 "工业革命是以机器取代手工劳动、以工厂制取代手工作坊的生产方式与社会结构大变革。它实现了动力的机械化和生产的规模化，极大地解放了生产力。其核心意义在于开启了现代工业文明，深刻改变了社会阶级结构、生活方式和国际格局，为后续的科技发展和经济全球化奠定了决定性基础。"
+
+ desc_industrialization:0 "交通革命以蒸汽火车和轮船为核心，实现了大规模、高效率的陆地与跨海长途运输。它极大地压缩了时空距离，使人员和物资以前所未有的速度流动。其意义在于彻底打破地方封闭状态，推动了全球贸易体系的形成与内陆地区的开发，深刻重塑了世界经济格局与人类的地理观念。"
+
+ gaolu_zutie:0 "高炉铸铁"
+ desc_gaolu_zutie:0 "高炉铸铁技术，能够获得铁水并浇铸成器。使人们可以获得廉价、高效的生产材料，为大规模制造农具、武器和建筑构件提供了可能。其意义在于打破了此前昂贵钢铁材料的局限，为后来各国的军事扩张和工业崛起奠定了关键的物质与技术基础。"
+
+ yuanying_hanghai:0 "远洋航行"
+ desc_yuanying_hanghai:0 "15世纪初，以中国宝船为代表的远洋航行技术，集成了水密隔舱、巨型舵轮、指南针与三角帆等技术，证明了人类具备组织庞大舰队安全横渡大洋的能力。它打破了海洋的阻隔，为后续全球范围的物种交换、文化交融与贸易往来开辟了技术路径，深刻预示了全球化时代的到来。"
+
+#  guiwen_yundong:0 "古文运动"
+#  desc_guiwen_yundong:0 "明末的经学古文运动以回归经典本义、批判空疏学风为核心标志，倾向于通过实证考据与经世致用重构儒家学术体系。\n虽然尊经复古的思想在中国学术史上屡见不鲜，但具体以"复古为解放"为方法论，有意识地通过训诂考据打破理学垄断，这个学术转向是在明末正式形成的。顾炎武、黄宗羲等学者通过系统的经典考辨、音韵训诂工作，推翻宋明理学的曲解，使重视实证、强调实践的朴学精神成为学术主流。\n14世纪中叶以来，杨慎、焦竑等学者已开始批判理学空疏，主张回归汉唐注疏。至15世纪天启、崇祯年间，经世文编的编纂与实学思潮的兴起，为运动奠定基础。明清鼎革后，顾炎武提出"经学即理学"的主张，黄宗羲开创浙东史学学派，王夫之完成体系性批判，共同推动经学古文运动走向高潮。随着乾嘉学派的形成，考据学方法日趋成熟，最终发展成为学术的主流范式。"
+#  tooltip_any_friendly_coast_border_province_has_embraced_guiwen_yundong:0 "相邻友好省份拥有§Y古文运动§!思潮"
+#  tooltip_any_neighbor_has_embraced_guiwen_yundong:0 "相邻省份拥有§Y古文运动§!思潮"
+#  guiwen_yundong_date:0 "1450 年" 

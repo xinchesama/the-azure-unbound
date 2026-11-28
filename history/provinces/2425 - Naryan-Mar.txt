@@ -1,0 +1,3 @@
+﻿#2425 - Naryan-Mar
+discovered_by = western
+discovered_by = eastern

@@ -1,0 +1,15 @@
+﻿#2759 - Gambela
+owner = KAF
+controller = KAF
+culture = sidamo
+religion = shamanism
+trade_goods = slaves
+discovered_by = east_african
+discovered_by = muslim
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Gambela"
+add_core = KAF
+hre = no

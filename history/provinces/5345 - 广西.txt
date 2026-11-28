@@ -1,0 +1,16 @@
+﻿#5345 - 广西
+add_core = MUU
+owner = MUU
+controller = MUU
+culture = bai
+religion = buddhism
+trade_goods = gold
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Guangnan"
+hre = no

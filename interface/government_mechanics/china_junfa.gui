@@ -1,0 +1,31 @@
+guiTypes = {
+	windowType = { # Copied and adjusted from government_interaction_type
+		name = "NE_china_junfa_gui"
+		size = { x = 300 y = 100 }	#{ x = 300 y = 20 }
+		moveable = 0
+		
+		# bar and frame for the power type associated with this interaction (if it's unique to the interaction - if not, these will be hidden)
+		iconType = { 
+			name = "government_power_bar"
+			spriteType = "GFX_NE_china_junfa_bar"
+			position = { x = 23 y = 15 }
+		}	
+
+		# Frame
+		iconType = {
+			name = "government_power_bar_frame"
+			spriteType = "GFX_NE_china_junfa_frame"
+			position = { x = 21 y = 15 }
+			alwaystransparent = yes
+		}
+		
+		guiButtonType = {
+			name = "government_interaction_button"
+			quadTextureSprite = "GFX_NE_china_junfa_button"
+			position = { x = 65 y = 70 }
+			buttonFont = "vic_18"
+			clicksound = back_click
+		}
+	}
+	
+}

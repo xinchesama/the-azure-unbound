@@ -1,0 +1,21 @@
+﻿#167 - Caux
+owner = ENG
+controller = ENG
+culture = normand
+religion = catholic
+trade_goods = glass
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Rouen"
+add_core = ENG
+hre = no
+add_permanent_province_modifier = {
+	name = seine_estuary_modifier
+	duration = -1
+}

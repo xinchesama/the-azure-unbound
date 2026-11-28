@@ -1,0 +1,2 @@
+﻿#1431 - Gilbert Sea
+discovered_by = polynesian_tech

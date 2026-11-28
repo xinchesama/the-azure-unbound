@@ -1,0 +1,14 @@
+﻿#2651 - Ah Canul
+owner = XIU
+controller = XIU
+culture = yucatec
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Ah"
+add_core = XIU
+hre = no

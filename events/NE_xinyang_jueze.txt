@@ -1,0 +1,339 @@
+
+namespace = xinyang_jueze
+country_event = {
+    id = xinyang_jueze.1
+    title = xinyang_jueze.1.t
+    desc = xinyang_jueze.1.d
+    picture = MYSTIC_IN_PRAYER_eventPicture
+
+    trigger = {
+        religion = confucianism
+        or = {
+            and = {
+                religious_school = {
+                    group = eastern
+                    school = shixue_school
+                }
+                or = {
+                    has_church_aspect = jingshi_zhiyong_aspect
+                    has_church_aspect = gulichuagnxin_aspect
+                }
+            }
+            and = {
+                or = {
+                    religious_school = {
+                        group = eastern
+                        school = yeru_school
+                    }
+                    religious_school = {
+                        group = eastern
+                        school = shixue_school
+                    }
+                }
+                or = {
+                    has_church_aspect = zongjiao_kuanrong_aspect
+                    has_church_aspect = dizhangzi_jicheng_aspect
+
+                }
+            }
+            and = {
+                religion = confucianism
+                or = {
+                    religious_school = {
+                        group = eastern
+                        school = guru_school
+                    }
+                    religious_school = {
+                        group = eastern
+                        school = yangming_school
+                    }
+
+                }
+                or = {
+                    has_church_aspect = huai_rou_aspect
+                    has_church_aspect = sishu_wujing_aspect
+                    has_church_aspect = mysticism_belief_aspect
+                }
+            }
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    # is_triggered_only = yes
+
+    option = {
+        name = xinyang_jueze.1.a
+        trigger = {
+            ai = yes
+        }
+        if = { #Shafii in East Africa and East Indies
+            limit = {
+                religion = confucianism
+                religious_school = {
+                    group = eastern
+                    school = shixue_school
+                }
+                or = {
+                    has_church_aspect = jingshi_zhiyong_aspect
+                    has_church_aspect = gulichuagnxin_aspect
+                }
+            }
+            add_prestige = -100
+            change_religion = shixue_religion
+            if = {
+                limit = {#判断有无改革中心
+                    NOT = {
+                        calc_true_if = {
+                            all_province = {
+                                religion = shixue_religion
+                                is_reformation_center = yes
+                            }
+                            amount = 3
+                        }
+                    }
+                }
+                hidden_effect = {
+                    random_owned_province = {
+                        limit = {
+                            can_have_center_of_reformation_trigger = {
+                                RELIGION = shixue_religion
+                            }
+                        }
+                        change_religion = shixue_religion
+                        add_reform_center = shixue_religion
+                    }
+                }
+                custom_tooltip = CENTER_OF_REFORMATION_POSSIBLE
+            }
+            add_country_modifier = {
+                name = "conversion_zeal"
+                duration = 3650
+            }
+        }
+        else_if = { #Shafii in East Africa and East Indies
+            limit = {
+                religion = confucianism
+                or = {
+                    religious_school = {
+                        group = eastern
+                        school = guru_school
+                    }
+                    religious_school = {
+                        group = eastern
+                        school = yangming_school
+                    }
+
+                }
+                or = {
+                    has_church_aspect = huai_rou_aspect
+                    has_church_aspect = sishu_wujing_aspect
+                    has_church_aspect = mysticism_belief_aspect
+                }
+            }
+            add_prestige = -100
+            change_religion = jingxue
+            if = {
+                limit = {#判断有无改革中心
+                    NOT = {
+                        calc_true_if = {
+                            all_province = {
+                                religion = jingxue
+                                is_reformation_center = yes
+                            }
+                            amount = 3
+                        }
+                    }
+                }
+                hidden_effect = {
+                    random_owned_province = {
+                        limit = {
+                            can_have_center_of_reformation_trigger = {
+                                RELIGION = jingxue
+                            }
+                        }
+                        change_religion = jingxue
+                        add_reform_center = jingxue
+                    }
+                }
+                custom_tooltip = CENTER_OF_REFORMATION_POSSIBLE
+            }
+            add_country_modifier = {
+                name = "conversion_zeal"
+                duration = 3650
+            }
+        }
+        else_if = { #Shafii in East Africa and East Indies
+            limit = {
+                religion = confucianism
+                or = {
+                    religious_school = {
+                        group = eastern
+                        school = yeru_school
+                    }
+                    religious_school = {
+                        group = eastern
+                        school = shixue_school
+                    }
+                }
+                or = {
+                    has_church_aspect = zongjiao_kuanrong_aspect
+                    has_church_aspect = dizhangzi_jicheng_aspect
+
+                }
+            }
+            add_prestige = -100
+            change_religion = jing_xue_religion
+            if = {
+                limit = {#判断有无改革中心
+                    NOT = {
+                        calc_true_if = {
+                            all_province = {
+                                religion = jing_xue_religion
+                                is_reformation_center = yes
+                            }
+                            amount = 3
+                        }
+                    }
+                }
+                hidden_effect = {
+                    random_owned_province = {
+                        limit = {
+                            can_have_center_of_reformation_trigger = {
+                                RELIGION = jing_xue_religion
+                            }
+                        }
+                        change_religion = jing_xue_religion
+                        add_reform_center = jing_xue_religion
+                    }
+                }
+                custom_tooltip = CENTER_OF_REFORMATION_POSSIBLE
+            }
+            add_country_modifier = {
+                name = "conversion_zeal"
+                duration = 3650
+            }
+        }
+        else = {
+            add_prestige = 5
+        }
+    }
+    option = {
+        name = xinyang_jueze.1.b #Hanafi
+        trigger = {
+            ai = no
+        }
+        add_prestige = -100
+        change_religion = shixue_religion
+        if = {
+            limit = {#判断有无改革中心
+                NOT = {
+                    calc_true_if = {
+                        all_province = {
+                            religion = shixue_religion
+                            is_reformation_center = yes
+                        }
+                        amount = 3
+                    }
+                }
+            }
+            hidden_effect = {
+                random_owned_province = {
+                    limit = {
+                        can_have_center_of_reformation_trigger = {
+                            RELIGION = shixue_religion
+                        }
+                    }
+                    change_religion = shixue_religion
+                    add_reform_center = shixue_religion
+                }
+            }
+            custom_tooltip = CENTER_OF_REFORMATION_POSSIBLE
+        }
+        add_country_modifier = {
+            name = "conversion_zeal"
+            duration = 3650
+        }
+    }
+    option = {
+        name = xinyang_jueze.1.c #Hanafi
+        trigger = {
+            ai = no
+        }
+        add_prestige = -100
+        change_religion = jingxue
+        if = {
+            limit = {#判断有无改革中心
+                NOT = {
+                    calc_true_if = {
+                        all_province = {
+                            religion = jingxue
+                            is_reformation_center = yes
+                        }
+                        amount = 3
+                    }
+                }
+            }
+            hidden_effect = {
+                random_owned_province = {
+                    limit = {
+                        can_have_center_of_reformation_trigger = {
+                            RELIGION = jingxue
+                        }
+                    }
+                    change_religion = jingxue
+                    add_reform_center = jingxue
+                }
+            }
+            custom_tooltip = CENTER_OF_REFORMATION_POSSIBLE
+        }
+        add_country_modifier = {
+            name = "conversion_zeal"
+            duration = 3650
+        }
+    }
+    option = {
+        name = xinyang_jueze.1.e #Hanafi
+        trigger = {
+            ai = no
+        }
+        add_prestige = -100
+        change_religion = jing_xue_religion
+        if = {
+            limit = {#判断有无改革中心
+                NOT = {
+                    calc_true_if = {
+                        all_province = {
+                            religion = jing_xue_religion
+                            is_reformation_center = yes
+                        }
+                        amount = 3
+                    }
+                }
+            }
+            hidden_effect = {
+                random_owned_province = {
+                    limit = {
+                        can_have_center_of_reformation_trigger = {
+                            RELIGION = jing_xue_religion
+                        }
+                    }
+                    change_religion = jing_xue_religion
+                    add_reform_center = jing_xue_religion
+                }
+            }
+            custom_tooltip = CENTER_OF_REFORMATION_POSSIBLE
+        }
+        add_country_modifier = {
+            name = "conversion_zeal"
+            duration = 3650
+        }
+    }
+    option = {
+        name = xinyang_jueze.1.f #Hanafi
+        trigger = {
+            ai = no
+        }
+        add_prestige = 5
+    }
+}

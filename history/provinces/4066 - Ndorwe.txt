@@ -1,0 +1,14 @@
+﻿#4066 - Ndorwe
+owner = NKO
+controller = NKO
+culture = ganda
+religion = shamanism
+trade_goods = grain
+discovered_by = central_african
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Nkore"
+add_core = NKO
+hre = no

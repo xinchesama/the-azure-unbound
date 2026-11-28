@@ -1,0 +1,8 @@
+﻿#5103 - 伍斯特
+culture = khoisan
+religion = shamanism
+trade_goods = unknown
+base_tax = 4
+base_production = 4
+base_manpower = 2
+hre = no

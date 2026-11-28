@@ -1,0 +1,2 @@
+﻿#5485 - 蒂纳山
+discovered_by = north_american

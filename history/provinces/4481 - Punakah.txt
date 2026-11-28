@@ -1,0 +1,16 @@
+﻿#4481 - Punakah
+add_core = BT1
+owner = BT1
+controller = BT1
+culture = phunaka
+religion = vajrayana
+trade_goods = wool
+discovered_by = indian
+discovered_by = nomad_group
+discovered_by = chinese
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Punakha"
+hre = no

@@ -1,0 +1,14 @@
+﻿#2529 - Natchez
+owner = NTZ
+controller = NTZ
+culture = natchez
+religion = totemism
+trade_goods = cotton
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Natchez"
+add_core = NTZ
+hre = no

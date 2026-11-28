@@ -1,0 +1,15 @@
+﻿#612 - Khorat
+owner = AYU
+controller = AYU
+culture = khmer
+religion = buddhism
+trade_goods = silk
+discovered_by = chinese
+discovered_by = indian
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Khorat"
+add_core = AYU
+hre = no

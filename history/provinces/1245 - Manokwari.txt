@@ -1,0 +1,8 @@
+﻿#1245 - Irian
+culture = papuan
+religion = animism
+trade_goods = unknown
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no

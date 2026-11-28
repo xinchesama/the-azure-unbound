@@ -1,0 +1,15 @@
+﻿#4677 - East Govi
+owner = OIR
+controller = OIR
+culture = khalkha
+religion = tengri_pagan_reformed
+trade_goods = cloth
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Qaraqorum"
+add_core = OIR
+hre = no

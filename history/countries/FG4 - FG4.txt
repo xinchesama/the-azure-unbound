@@ -1,0 +1,54 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = xiang
+capital = 664
+
+
+1444.11.11 = {
+    primary_culture = zhuang
+    #add_government_reform = chinese_warlord
+    monarch = {
+        name = "翰"
+        dynasty = "赵"
+        birth_date = 1418.1.1
+        death_date = 1444.11.13
+        adm = 6
+        dip = 5
+        mil = 6
+    }
+    #clear_scripted_personalities = yes
+    add_ruler_personality = just_personality
+    queen = {
+        country_of_origin = NNG
+        name = "如兰"
+        monarch_name = "如兰"
+        dynasty = "费"
+        birth_date = 1415.1.1
+        death_date = 1444.11.13
+        adm = 3
+        dip = 6
+        mil = 2
+        female = yes
+    }
+    add_queen_personality = just_personality
+		leader = {
+        name = "赵翰"
+        type = general
+        fire = 6
+        shock = 4
+        manuever = 1
+        siege = 4
+        personality = siege_specialist_personality
+    } 
+}
+1444.11.13 = {
+	capital = 671
+	primary_culture = xiang
+	#add_government_reform = chinese_warlord
+}

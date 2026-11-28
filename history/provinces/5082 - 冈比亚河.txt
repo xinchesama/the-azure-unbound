@@ -1,0 +1,14 @@
+﻿#5082 - 冈比亚河
+owner = JOL
+controller = JOL
+culture = senegambian
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Mbissel"
+add_core = JOL
+hre = no

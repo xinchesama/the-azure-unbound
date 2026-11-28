@@ -1,0 +1,17 @@
+﻿#56 - Osnabr¨¹ck
+owner = MUN
+controller = MUN
+culture = hannoverian
+religion = catholic
+trade_goods = cloth
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Meppen"
+add_core = MUN
+hre = yes

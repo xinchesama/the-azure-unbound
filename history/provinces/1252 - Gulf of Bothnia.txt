@@ -1,0 +1,3 @@
+﻿#1252 - Gulf of Bothnia
+discovered_by = western
+discovered_by = eastern

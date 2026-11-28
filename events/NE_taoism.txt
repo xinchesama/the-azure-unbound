@@ -1,0 +1,56 @@
+
+namespace = ne_taoismrealm
+country_event = {
+    id = ne_taoismrealm.1
+    title = "ne_taoismrealm.1.t"
+    desc = "ne_taoismrealm.1.d"
+    picture = BUDDHISM_MONASTERY_eventPicture
+    major = no
+    hidden = yes
+    # is_triggered_only = yes
+    trigger = {
+        religion = taoism
+            AND = {
+                NOT = { has_personal_deity = taoismyi }
+                NOT = { has_personal_deity = taoismer }
+                NOT = { has_personal_deity = taoismsan }
+                NOT = { has_personal_deity = taoismsi }
+                NOT = { has_personal_deity = taoismwu }
+            }
+        }
+
+    mean_time_to_happen = {
+        days = 1
+    }
+
+    option = { #
+        name = "ne_taoismrealm.1.a"
+            lose_taoism_realm_effect = { amount = 500 }
+            change_personal_deity = taoismyi
+    }
+}
+
+country_event = {
+    id = ne_taoismrealm.0
+    title = ne_taoismrealm.0.t
+    desc = ne_taoismrealm.0.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+
+    is_triggered_only = yes
+    hidden = yes
+
+    trigger = {
+        religion = taoism
+    }
+
+    immediate = {
+        set_variable = {
+            which = Taoismrealm
+            value = 0
+        }
+    }
+    option = { #
+        name = "ne_taoismrealm.0.a"
+        change_personal_deity = taoismyi
+    }
+}

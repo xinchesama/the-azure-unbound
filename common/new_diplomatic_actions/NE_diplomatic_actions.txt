@@ -1,0 +1,1510 @@
+
+ask_for_dahan_zhuwang = {  #册封诸王
+    category = influence
+    alert_tooltip = ask_for_dahan_zhuwang_tooltip
+    alert_index = 30
+    require_acceptance = yes
+
+    is_visible = {
+        is_subject = no
+        num_federation_advancements = 7
+        has_reform = dahan
+        FROM = {
+            is_nomad = yes
+            NOT = { is_subject_of_type = dahan_zhuwang }
+        }
+    }
+    is_allowed =  {
+        has_reform = dahan
+        or = {
+            is_at_war = no
+            war_score_against = {
+                who = FROM
+                value = 90
+            }
+        }
+        FROM = {
+            or = {
+                and = {
+                    is_at_war = no
+                    or = {
+                        and = {
+                            not = { horde_unity = 50 }
+                            has_opinion = {
+                                who = ROOT
+                                value = 150
+                            }
+                        }
+                        and = {
+                            is_subject_of = ROOT
+                            is_subject_of_type = vassal
+                        }
+                    }
+                }
+                war_with = root
+            }
+        }
+    }
+    on_accept = {
+        if = {
+            limit = {
+                from = {
+                    war_with = root
+                }
+            }
+            white_peace = root
+        }
+        create_subject = {
+            subject = FROM
+            subject_type = dahan_zhuwang
+        }
+    }
+    ai_acceptance  = {
+        add_entry = { # 关系*0.1
+            name = OPINION
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion
+                who = FROM
+                with = ROOT
+            }
+            multiply_variable = { which = ai_value value = 0.15 }
+        }
+        add_entry = { # 距离*0.5
+            name = DISTANCE
+            export_to_variable = {
+                variable_name = ai_value
+                value = capital_distance
+                who = FROM
+                with = ROOT
+            }
+            multiply_variable = { which = ai_value value = -0.5 }
+        }
+        add_entry = { # 属国发展度*0.5
+            name = DEVELOPMENTTHEIR
+            export_to_variable = {
+                variable_name = ai_value
+                value = total_development
+                who = FROM
+            }
+            multiply_variable = { which = ai_value value = -0.5 }
+        }
+        add_entry = {#（信任-50）*0.5
+            name = TRUST
+            export_to_variable = {
+                variable_name = ai_value
+                value = trust
+                who = FROM
+                with = ROOT
+            }
+            subtract_variable = { which = ai_value value = 50 }
+            multiply_variable = { which = ai_value value = 0.4 }
+        }
+        add_entry = { # 统治者外交能力 （X-3）*10
+            name = RULER_DIP
+            limit = { government = monarchy }
+            export_to_variable = {
+                variable_name = ai_value
+                value = DIP
+                who = ROOT
+            }
+            subtract_variable = { which = ai_value value = 3 }
+            multiply_variable = { which = ai_value value = 8 }
+        }
+        add_entry = {#陆军规模差距
+            name =ARMYSIZE
+            export_to_variable = {
+                variable_name = ai_value
+                value = army_size
+                who = ROOT
+            }
+            export_to_variable = {
+                variable_name = army_size_2
+                value = army_size
+                who = FROM
+            }
+            change_variable = { which = army_size_2 value = 10 }
+            divide_variable = {
+                which = ai_value
+                which = army_size_2
+            }
+            subtract_variable = { which = ai_value value = 1 }
+            multiply_variable = { which = ai_value value = 3 }
+        }
+        add_entry = {#行政科技差距
+            name = TECHDIF
+            export_to_variable = {
+                variable_name = ai_value
+                value = adm_tech
+                who = ROOT
+            }
+            export_to_variable = {
+                variable_name = adm_tech_2
+                value = adm_tech
+                who = FROM
+            }
+            subtract_variable = {
+                which = ai_value
+                which = adm_tech_2
+            }
+            multiply_variable = { which = ai_value value = 10 }
+        }
+        add_entry = {#外交声誉*3
+            name = DIPREP
+            export_to_variable = {
+                variable_name = ai_value
+                value = trigger_value:diplomatic_reputation
+            }
+            multiply_variable = { which = ai_value value = 5 }
+        }
+        add_entry = {#天命
+            name = MANDAT
+            export_to_variable = {
+                variable_name = ai_value
+                value = trigger_value:imperial_mandate
+            }
+            subtract_variable = { which = ai_value value = 50 }
+            multiply_variable = { which = ai_value value = 0.33 }
+        }
+    }
+    ai_will_do = {
+        always = yes
+    }
+}
+
+
+
+
+enci_fanshu_guo = { # 勒令内附	羁縻=>藩王
+    category = influence
+    alert_index = 41
+    alert_tooltip = fanshu_guo_tooltip
+    require_acceptance = yes
+    is_visible = {
+        is_subject = no
+        culture_group = east_asian
+        FROM = {
+            not = { is_subject_of_type = fanshu }
+            not = { is_subject_of_type = duhu }
+        }
+        FROM = {
+            culture_group = east_asian
+        }
+        or = {
+            and = {
+                # government_rank = 3
+                FROM = {
+                is_subject_of = root
+                    or = {
+                        is_subject_of_type = jimi_zhou
+                        is_vassal = yes
+                    }
+                }
+            }
+            # and = {
+            #     has_reform = celestial_empire
+            #     FROM = {
+            #         is_neighbor_of = root
+            #     }
+            # }
+            and = {
+                is_emperor_of_china = yes
+                capital_scope = { superregion = china_superregion }
+                FROM = {
+                    culture_group = east_asian
+                }
+            }
+
+        }
+    }
+    is_allowed = {
+        is_at_war = no
+        FROM = { is_at_war = no }
+        if = {
+            limit = {
+                is_emperor_of_china = no
+                from = {
+                    is_vassal = yes
+                }
+            }
+            from = {
+                has_opinion = {
+                    who = ROOT
+                    value = 190
+                }
+                NOT = { liberty_desire = 50 } 
+            }
+        }
+        else_if = {
+            limit = {
+                is_emperor_of_china = no
+                from = {
+                    is_subject_of_type = jimi_zhou
+                    culture_group = east_asian
+                }
+            }
+            from = {
+                has_opinion = {
+                    who = ROOT
+                    value = 190
+                }
+                NOT = { liberty_desire = 50 }
+                    custom_trigger_tooltip = {
+                        tooltip = tooltip_jimi_fifty
+                        had_country_flag = {
+                            flag = become_jimi_flag
+                            days = 18250
+                        }
+                    }
+                    trust = { who = root value = 100 }
+            }
+        }
+        else_if = {
+            limit = {
+                is_emperor_of_china = yes
+                from = {
+                    is_subject_of = root
+                        is_vassal = yes
+                }
+            }
+            from = {
+                NOT = { liberty_desire = 50 }
+            }
+        }
+        else_if = {
+            limit = {
+                is_emperor_of_china = yes
+                from = {
+                    is_subject_of = root
+                        is_subject_of_type = jimi_zhou
+                        culture_group = east_asian
+                }
+            }
+            from = {
+                NOT = { liberty_desire = 50 }
+            }
+        }
+        else_if = {
+            limit = {
+                is_emperor_of_china = yes
+                from = {
+                    capital_scope = { superregion = china_superregion }
+                    culture_group = east_asian
+                }
+            }
+            has_government_power = {
+                mechanic_type = tianzi_mechanic
+                power_type = NE_tianzi_dip_power
+                value = 50
+            }
+            from = {
+                capital_scope = { superregion = china_superregion }
+                culture_group = east_asian
+            }
+        }
+        else = {
+            limit = {
+                has_reform = celestial_empire
+                from = {
+                    capital_scope = { superregion = china_superregion }
+                    culture_group = east_asian
+                }
+            }
+            has_government_power = {
+                mechanic_type = tianzi_mechanic
+                power_type = NE_tianzi_dip_power
+                value = 75
+            }
+            from = {
+                capital_scope = { superregion = china_superregion }
+                culture_group = east_asian
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject_type = fanshu
+            subject = FROM
+        }
+    }
+    on_decline = {
+        declare_war_with_cb = {
+            who = from
+            casus_belli = cb_chinese_unification
+        }
+        # add_trust = {
+        #     who = FROM
+        #     value = 10
+        # }
+        # add_opinion = {
+        #     who = FROM
+        #     modifier = successful_diplomacy
+        # }
+        # FROM = {
+        #     add_trust = {
+        #         who = ROOT
+        #         value = -10
+        #     }
+        #     add_opinion = {
+        #         who = ROOT
+        #         modifier = elector_voted_for_us
+        #     }
+        # }
+    }
+    ai_acceptance = {
+        # 增加一条AI因子记录
+
+        add_entry = { # 距离*0.5
+            name = DISTANCE
+            export_to_variable = {
+                variable_name = ai_value
+                value = capital_distance
+                who = FROM
+                with = ROOT
+            }
+            multiply_variable = { which = ai_value value = -0.5 }
+        }
+        add_entry = { # 属国发展度*0.5
+            name = DEVELOPMENTTHEIR
+            export_to_variable = {
+                variable_name = ai_value
+                value = total_development
+                who = FROM
+            }
+            multiply_variable = { which = ai_value value = -0.5 }
+        }
+        add_entry = {
+            name = OPINION    # 要给这个因子显示的本地化关键字
+            # ai_value “必须” 总是首先被创建在一条记录内部
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion      # 要导出哪个可导出的值
+                who = FROM                      # 该数值导出自谁
+                with = ROOT                     # 该 ai_value 是给谁的
+            }
+            # 然后你能用效果指令改变 ai_value 诸如 multiply_variable，等等
+
+            subtract_variable = { which = ai_value value = 150 }
+            multiply_variable = { which = ai_value value = 0.5 }#一点关系=0.1AI点数
+        }
+        add_entry = {
+            name = TRUST
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = trust
+                who = FROM
+                with = ROOT
+            }
+
+            subtract_variable = { which = ai_value value = 50 }
+            multiply_variable = { which = ai_value value = 0.25 }#一点信任=0.1AI点数
+        }
+        add_entry = { #军队规模
+            name = DIPLO_ARMY_SIZE
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = army_size
+                who = FROM
+            }
+            export_to_variable = {
+                variable_name = army_size_root
+                value = army_size
+                who = ROOT
+            }
+
+            subtract_variable = {
+                which = ai_value
+                which = army_size_root#
+            }
+            multiply_variable = { which = ai_value value = -0.5 }#相差一队兵=0.5AI点数
+        }
+        add_entry = {
+            name = prestige #威望
+
+            limit = { prestige = 0 }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = prestige
+                who = ROOT
+            }
+
+            multiply_variable = { which = ai_value value = 0.1 }#每点威望=0.25AI点数
+        }
+        add_entry = {
+            name = AGGRESSIVE_EXPANSION_PENALTY_NOTONCONTINENT #首都不在同一大陆
+
+            limit = {
+                NOT = {
+                    capital_scope = { continent = FROM }
+                }
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -25 }
+        }
+        add_entry = {
+            name = DISLOYAL #不忠的
+
+            limit = {
+                FROM = {
+                    is_subject_of = ROOT
+                    OR = {
+                        ai_attitude = {
+                            who = ROOT
+                            attitude = attitude_disloyal
+                        }
+                        ai_attitude = {
+                            who = ROOT
+                            attitude = attitude_rebellious
+                        }
+                    }
+                }
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -1000 }
+        }
+        add_entry = {
+            name = positive_mandate #正天命
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = trigger_value:imperial_mandate
+            }
+
+            multiply_variable = { which = ai_value value = 0.1 }
+        }
+        add_entry = { # 统治者外交能力 （X-3）*10
+            name = RULER_DIP
+
+            limit = { government = monarchy }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = DIP
+                who = ROOT
+            }
+
+            subtract_variable = { which = ai_value value = 3 }
+            multiply_variable = { which = ai_value value = 5 }
+        }
+        add_entry = { # 破产 -1000
+            name = DIPLO_BANKRUPT
+
+            limit = {
+                is_bankrupt = yes
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -1000 }
+        }
+        add_entry = { # 首都沦陷 -1000
+            name = CE_ENEMY_CONTROLLED_CAPITAL
+
+            limit = {
+                capital_scope = {
+                    NOT = { controlled_by = ROOT }
+                }
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -1000 }
+        }
+    }
+    ai_will_do = {
+        always = yes
+    }
+}
+
+
+
+
+xuefan = { #削藩
+    category = influence
+    alert_index = 20
+    alert_tooltip = xuefan_tooltip
+    require_acceptance = yes
+    is_visible = {
+        is_subject = no
+        FROM = {
+            is_subject_of = ROOT
+            is_subject_of_type = fanshu
+            not = { has_country_modifier = NE_had_xuefan_modifier }
+        }
+    }
+    is_allowed = {
+        or = {
+            any_neighbor_province = {
+                owned_by = from
+                is_capital = no
+            }
+            from = {
+                any_owned_province = {
+                    is_in_capital_area = no
+                }
+            }
+        }
+        if = {
+            limit = {
+                FROM = {
+                    culture_group = east_asian
+                }
+            }
+            FROM = { NOT = { liberty_desire = 25 } }
+        }
+        if = {
+            limit = {
+                FROM = {
+                    not = { culture_group = east_asian }
+                }
+            }
+            FROM = { NOT = { truce_with = ROOT } }
+            FROM = { is_neighbor_of = ROOT }
+            FROM = { NOT = { liberty_desire = 25 } }
+            prestige = 75
+            num_of_cities = FROM
+            is_at_war = no
+            FROM = { is_at_war = no }
+        }
+        if = {
+            limit = {
+                has_government_mechanic = tianchao_mechanic
+            }
+            has_government_power = {
+                mechanic_type = tianchao_mechanic
+                power_type = NE_tianchao_jianbing_power
+                value = 0
+            }
+        }
+        if = {
+            limit = {
+                is_emperor_of_china = yes
+                imperial_mandate = 75
+            }
+            imperial_mandate = 75
+        }
+        # if = {
+        #     limit = {
+        #         is_emperor_of_china = yes
+        #         not = { imperial_mandate = 75 }
+        #     }
+        #     empire_of_china_reform_level = 5#不可用
+        #     imperial_mandate = 25
+        # }
+        if = {
+            limit = {
+                is_emperor_of_china = no
+            }
+            has_government_power = {
+                mechanic_type = tianchao_mechanic
+                power_type = NE_tianchao_jianbing_power
+                value = 25
+            }
+        }
+    }
+    on_accept = {
+        every_neighbor_province = {
+            limit = {
+                owned_by = from
+                is_capital = no
+            }
+            cede_province = root
+            add_territorial_core = root
+        }
+        from = {
+            every_owned_province = {
+                limit = {
+                    is_in_capital_area = no
+                }
+                cede_province = root
+                add_territorial_core = root
+            }
+            add_country_modifier = {
+                name = NE_had_xuefan_modifier
+                duration = -1
+            }
+        }
+        if = {
+            limit = {
+                is_emperor_of_china = yes
+                imperial_mandate = 75
+            }
+            add_mandate = -25
+        }
+        # else_if = {
+        #     limit = {
+        #         is_emperor_of_china = yes
+        #         not = { imperial_mandate = 75 }
+        #         empire_of_china_reform_level = 5
+        #     }
+        #     add_mandate = -25
+        # }
+        else_if = {
+            limit = { is_emperor_of_china = no }
+            add_government_power = {
+                mechanic_type = tianchao_mechanic
+                power_type = NE_tianchao_jianbing_power
+                value = -25
+            }
+        }
+    }
+    on_decline = {
+        root = {
+            declare_war_with_cb = {
+                who = from
+                casus_belli = cb_annex
+            }
+        }
+    }
+    ai_acceptance = {
+        # 增加一条AI因子记录
+
+        add_entry = {
+            name = OPINION    # 要给这个因子显示的本地化关键字
+            # ai_value “必须” 总是首先被创建在一条记录内部
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion      # 要导出哪个可导出的值
+                who = FROM                      # 该数值导出自谁
+                with = ROOT                     # 该 ai_value 是给谁的
+            }
+            # 然后你能用效果指令改变 ai_value 诸如 multiply_variable，等等
+
+            subtract_variable = { which = ai_value value = 150 }
+            multiply_variable = { which = ai_value value = 0.25 }#一点关系=0.1AI点数
+        }
+        add_entry = {
+            name = TRUST
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = trust
+                who = FROM
+                with = ROOT
+            }
+
+            subtract_variable = { which = ai_value value = 50 }
+            multiply_variable = { which = ai_value value = 0.25 }#一点信任=0.1AI点数
+        }
+        add_entry = { #军队规模
+            name = DIPLO_ARMY_SIZE
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = army_size
+                who = FROM
+            }
+            export_to_variable = {
+                variable_name = army_size_root
+                value = army_size
+                who = ROOT
+            }
+
+            subtract_variable = {
+                which = ai_value
+                which = army_size_root#
+            }
+            multiply_variable = { which = ai_value value = -0.5 }#相差一队兵=0.5AI点数
+        }
+        add_entry = {
+            name = prestige #威望
+
+            limit = { prestige = 0 }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = prestige
+                who = ROOT
+            }
+
+            multiply_variable = { which = ai_value value = 0.25 }#每点威望=0.25AI点数
+        }
+        add_entry = {
+            name = AGGRESSIVE_EXPANSION_PENALTY_NOTONCONTINENT #首都不在同一大陆
+
+            limit = {
+                NOT = {
+                    capital_scope = { continent = FROM }
+                }
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -25 }
+        }
+        add_entry = {
+            name = DISLOYAL #不忠的
+
+            limit = {
+                FROM = {
+                    is_subject_of = ROOT
+                    OR = {
+                        ai_attitude = {
+                            who = ROOT
+                            attitude = attitude_disloyal
+                        }
+                        ai_attitude = {
+                            who = ROOT
+                            attitude = attitude_rebellious
+                        }
+                    }
+                }
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -1000 }
+        }
+        add_entry = {
+            name = positive_mandate #正天命
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = trigger_value:imperial_mandate
+            }
+
+            multiply_variable = { which = ai_value value = 0.5 }
+        }
+        add_entry = { # 统治者外交能力 （X-3）*10
+            name = CE_DIP_RULER
+
+            limit = { government = monarchy }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = DIP
+                who = ROOT
+            }
+
+            subtract_variable = { which = ai_value value = 3 }
+            multiply_variable = { which = ai_value value = 10 }
+        }
+        add_entry = { # 破产 -1000
+            name = DIPLO_BANKRUPT
+
+            limit = {
+                is_bankrupt = yes
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -1000 }
+        }
+        add_entry = { # 首都沦陷 -1000
+            name = CE_ENEMY_CONTROLLED_CAPITAL
+
+            limit = {
+                capital_scope = {
+                    NOT = { controlled_by = ROOT }
+                }
+            }
+
+            export_to_variable = {
+                variable_name = ai_value # Each "add_entry" must create one variable called "ai_value", the value of which will be extracted after executing all effects
+                value = 1
+            }
+
+            multiply_variable = { which = ai_value value = -1000 }
+        }
+    }
+    ai_will_do = {
+        if = {
+            limit = {
+                any_owned_province = {
+                    superregion = china_superregion
+                }
+            }
+            always = yes
+        }
+        else_if = {
+            manpower_percentage = 0.7
+            imperial_mandate = 30
+            OR = {
+                is_emperor_of_china = yes
+                NOT = {
+                    is_emperor_of_china = yes
+                    any_country = {
+                        is_emperor_of_china = yes
+                        num_of_owned_provinces_with = {
+                            superregion = china_superregion
+                            value = 72
+                        }
+                    }
+                }
+            }
+
+            NOT = {
+                FROM = {
+                    ai_attitude = {
+                        who = ROOT
+                        attitude = attitude_disloyal
+                    }
+                }
+            }
+            ai_attitude = {
+                who = FROM
+                attitude = attitude_overlord
+            }
+            FROM = {
+                years_in_vassalage_under = {
+                    who = ROOT
+                    years = 25
+                }
+                NOT = { army_size = ROOT }
+                OR = {
+                    AND = {
+                        treasury = ROOT
+                        NOT = { manpower_percentage = 0.25 }
+                        ai_attitude = {
+                            who = ROOT
+                            attitude = attitude_rebellious
+                        }
+                    }
+                    AND = {
+                        NOT = {
+                            manpower_percentage = 0.05
+                            army_size = 25
+                        }
+                        ai_attitude = {
+                            who = ROOT
+                            attitude = attitude_rebellious
+                        }
+                    }
+                    AND = {
+                        ai_attitude = {
+                            who = ROOT
+                            attitude = attitude_loyal
+                        }
+                    }
+                    years_in_vassalage_under = {
+                        who = ROOT
+                        years = 50
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+yongzhen_shoutu = { # 册封镇守 永镇司土
+    category = influence
+    alert_index = 41
+    alert_tooltip = fanshu_guo_tooltip
+    require_acceptance = no
+    is_visible = {
+        is_subject = no
+        culture_group = east_asian
+        has_reform = celestial_empire
+        capital_scope = {
+            superregion = china_superregion
+        }
+        FROM = {
+            is_subject_of = ROOT
+            is_subject_of_type = duhu
+            capital_scope = {
+                not = { superregion = china_superregion }
+            }
+        }
+        from = {
+            not = { has_country_modifier = NE_weiguo_shubian }
+        }
+        from = {
+            not = { has_country_modifier = NE_nancheng_daren }
+        }
+        from = {
+            not = { has_country_modifier = NE_bingqiang_mazhuang }
+        }
+    }
+    is_allowed = {
+        culture_group = east_asian
+        government_rank = 3
+        FROM = {
+            is_subject_of = ROOT
+            capital_scope = {
+                not = { superregion = china_superregion }
+            }
+        }
+    }
+    on_accept = {
+        from = {
+            country_event = {
+                id = yongzhen_shoutu.1
+            }
+        }
+    }
+    ai_will_do = {
+        always = yes
+    }
+}
+
+
+
+ask_for_jimi_zhou = {
+    category = influence
+    alert_tooltip = ask_for_jimi_zhou_tooltip
+    alert_index = 30
+    require_acceptance = yes
+
+    is_visible = {
+        is_subject = no
+        or = {
+            and = {
+                culture_group = east_asian
+                FROM = {
+                    is_subject_of_type = tributary_state
+                    is_subject_of = ROOT
+                }
+            }
+            # and = {
+            #     is_emperor_of_china = yes
+            #     FROM = {
+            #         or = {
+            #             capital_scope = { superregion = china_superregion }
+            #             is_neighbor_of = root
+            #         }
+            #         not = { is_subject_of = root }
+            #     }
+            # }
+        }
+    }
+    is_allowed =  {
+        is_at_war = no
+        FROM = { is_at_war = no }
+        if = {
+            limit = {
+                is_emperor_of_china = no
+            }
+            FROM = {
+                NOT = {
+                    liberty_desire = 50
+                }
+                has_opinion = {
+                    who = ROOT
+                    value = 190
+                }
+            }
+        }
+        else_if = {
+            limit = {
+                is_emperor_of_china = yes
+                FROM = {
+                    is_subject_of_type = tributary_state
+                    is_subject_of = ROOT
+                }
+            }
+            FROM = {
+                NOT = {
+                    liberty_desire = 50
+                }
+            }
+        }
+        # else = {
+        #     limit = {
+        #         is_emperor_of_china = yes
+        #     }
+        #     has_government_power = {
+        #         mechanic_type = tianzi_mechanic
+        #         power_type = NE_tianzi_dip_power
+        #         value = 50
+        #     }
+        #     army_strength = {
+        #         who = from
+        #         value = 2
+        #     }
+        # }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = jimi_zhou
+        }
+        FROM = {
+            set_country_flag = become_jimi_flag
+        }
+    }
+    # ========== 修改开始 ==========
+    # 目标：增加建立羁縻的难度，使其比朝贡更难被AI接受
+    ai_acceptance  = {
+        # 1. 关系 (Opinion) - 影响大幅降低，且需要更高关系才能有正面效果
+        add_entry = {
+            name = OPINION
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion
+                who = FROM
+                with = ROOT
+            }
+            # 阈值从 (无) 提高到 150，低于150关系会变成负面修正
+            subtract_variable = { which = ai_value value = 150 }
+            # 乘数从 0.15 降低到 0.1，每点关系的影响更小
+            multiply_variable = { which = ai_value value = 0.1 }
+        }
+        # 2. 距离 (Distance) - 惩罚略微增加
+        add_entry = {
+            name = DISTANCE
+            export_to_variable = {
+                variable_name = ai_value
+                value = capital_distance
+                who = FROM
+                with = ROOT
+            }
+            # 乘数从 -0.5 降低到 -0.75，距离远的惩罚更重
+            multiply_variable = { which = ai_value value = -0.75 }
+        }
+        # 3. 属国发展度 (Development) - 惩罚略微增加
+        add_entry = {
+            name = DEVELOPMENTTHEIR
+            export_to_variable = {
+                variable_name = ai_value
+                value = total_development
+                who = FROM
+            }
+            # 乘数从 -0.5 降低到 -0.6，大国更不愿意成为羁縻
+            multiply_variable = { which = ai_value value = -1 }
+        }
+        # 4. 信任 (Trust) - 影响降低
+        add_entry = {
+            name = TRUST
+            export_to_variable = {
+                variable_name = ai_value
+                value = trust
+                who = FROM
+                with = ROOT
+            }
+            subtract_variable = { which = ai_value value = 50 }
+            # 乘数从 0.4 降低到 0.2，信任的影响减半
+            multiply_variable = { which = ai_value value = 0.2 }
+        }
+        # 5. 统治者外交能力 (Ruler Diplomatic Skill) - 影响降低
+        add_entry = {
+            name = RULER_DIP
+            limit = { government = monarchy }
+            export_to_variable = {
+                variable_name = ai_value
+                value = DIP
+                who = ROOT
+            }
+            subtract_variable = { which = ai_value value = 3 }
+            # 乘数从 8 降低到 5，外交能力的影响降低
+            multiply_variable = { which = ai_value value = 4 }
+        }
+        # 6. 陆军规模差距 (Army Size Difference) - 需要更大优势才能有正面效果
+        # add_entry = {
+        #     name = ARMYSIZE
+        #     export_to_variable = {
+        #         variable_name = ai_value
+        #         value = army_size
+        #         who = ROOT
+        #     }
+        #     export_to_variable = {
+        #         variable_name = army_size_2
+        #         value = army_size
+        #         who = FROM
+        #     }
+        #     # 将FROM方陆军规模增加20 (原为10)，需要更大优势
+        #     change_variable = { which = army_size_2 value = 20 }
+        #     divide_variable = {
+        #         which = ai_value
+        #         which = army_size_2
+        #     }
+        #     subtract_variable = { which = ai_value value = 1 }
+        #     # 乘数从 3 降低到 2，优势带来的影响降低
+        #     multiply_variable = { which = ai_value value = 2 }
+        # }
+        add_entry = {#陆军规模差距
+            name =ARMYSIZE
+            export_to_variable = {
+                variable_name = ai_value
+                value = army_size
+                who = ROOT
+            }
+            export_to_variable = {
+                variable_name = army_size_2
+                value = army_size
+                who = FROM
+            }
+            change_variable = { which = army_size_2 value = 10 }
+            divide_variable = {
+                which = ai_value
+                which = army_size_2
+            }
+            subtract_variable = { which = ai_value value = 1 }
+            multiply_variable = { which = ai_value value = 3 }
+        }
+        # 7. 行政科技差距 (Tech Difference) - 影响略微降低
+        add_entry = {
+            name = TECHDIF
+            export_to_variable = {
+                variable_name = ai_value
+                value = adm_tech
+                who = ROOT
+            }
+            export_to_variable = {
+                variable_name = adm_tech_2
+                value = adm_tech
+                who = FROM
+            }
+            subtract_variable = {
+                which = ai_value
+                which = adm_tech_2
+            }
+            # 乘数从 10 降低到 8，科技优势影响降低
+            multiply_variable = { which = ai_value value = 5 }
+        }
+        # 8. 外交声誉 (Diplomatic Reputation) - 影响大幅降低
+        add_entry = {
+            name = DIPREP
+            export_to_variable = {
+                variable_name = ai_value
+                value = trigger_value:diplomatic_reputation
+            }
+            # 乘数从 5 降低到 2，外交声誉影响大幅降低
+            multiply_variable = { which = ai_value value = 5 }
+        }
+        # 9. 天命 (Imperial Mandate) - 惩罚增加
+        add_entry = {
+            name = MANDAT
+            export_to_variable = {
+                variable_name = ai_value
+                value = trigger_value:imperial_mandate
+            }
+            subtract_variable = { which = ai_value value = 50 }
+            # 乘数从 0.33 降低到 0.25，低天命带来的惩罚更大，高天命带来的增益更小
+            multiply_variable = { which = ai_value value = 0.33 }
+        }
+        # ========== 新增: 以下为额外增加的难度修正 ==========
+        # 10. 新增: 威望 (Prestige) - 只有高威望才有轻微正面影响
+        add_entry = {
+            name = PRESTIGE
+            export_to_variable = {
+                variable_name = ai_value
+                value = prestige
+                who = ROOT
+            }
+            subtract_variable = { which = ai_value value = 50 }
+            multiply_variable = { which = ai_value value = 0.1 }
+        }
+        # 11. 新增: 稳定度 (Stability) - 低稳定度惩罚
+        add_entry = {
+            name = STABILITY
+            export_to_variable = {
+                variable_name = ai_value
+                value = stability
+                who = ROOT
+            }
+            subtract_variable = { which = ai_value value = 1 }
+            multiply_variable = { which = ai_value value = 10 }
+        }
+        # 13. 新增: 腐败度 (Corruption) - 惩罚
+        # add_entry = {
+        #     name = CORRUPTION
+        #     export_to_variable = {
+        #         variable_name = ai_value
+        #         value = corruption
+        #         who = ROOT
+        #     }
+        #     multiply_variable = { which = ai_value value = -2 }
+        # }
+        # 17. 新增: 非邻国 - 惩罚
+        add_entry = {
+            name = NON_EAST_ASIAN_CULTURE
+            limit = {
+                FROM = { not = { is_neighbor_of = ROOT } }
+            }
+            export_to_variable = {
+                variable_name = ai_value
+                value = 1
+            }
+            multiply_variable = { which = ai_value value = -100 }
+        }
+        #首都
+        add_entry = {
+            name = NOT_CAPITAL_CHINA
+            limit = {
+                FROM = { not = { capital_scope = { superregion = china_superregion } } }
+            }
+            export_to_variable = {
+                variable_name = ai_value
+                value = 1
+            }
+            multiply_variable = { which = ai_value value = -10 }
+        }
+    }
+    # ========== 修改结束 ==========
+    ai_will_do = {
+        always = yes
+    }
+}
+revoke_jimi_zhou = {
+    category = influence
+    alert_tooltip = revoke_jimi_zhou_tooltip
+    require_acceptance = no
+
+    is_visible = {
+        FROM = {
+            is_subject_of_type = jimi_zhou
+            is_subject_of = ROOT
+        }
+    }
+    is_allowed =  {
+        FROM = {
+            is_subject_of_type = jimi_zhou
+            is_subject_of = ROOT
+        }
+    }
+    on_accept = {
+        FROM = {
+            grant_independence = yes
+        }
+    }
+    ai_will_do = {
+        # [FIX] add_prestige is an effect, not a trigger; moved out of ai_will_do
+        FROM = {
+            liberty_desire = 75
+        }
+    }
+}
+ask_for_duhu = {
+    category = influence
+    alert_tooltip = ask_for_duhu_tooltip
+    alert_index = 30
+    require_acceptance = no
+
+    is_visible = {
+        is_emperor_of_china = yes
+        FROM = {
+            is_subject_of = ROOT
+            not = { is_subject_of_type = fanshu }
+            not = { is_subject_of_type = jimi_zhou }
+            not = { is_subject_of_type = tributary_state }
+            not = { is_subject_of_type = duhu }
+            not = { capital_scope = { superregion = china_superregion } }
+        }
+    }
+    is_allowed =  {
+        num_of_free_diplomatic_relations = 1
+        is_at_war = no
+        FROM = {
+            NOT = {
+                liberty_desire = 50
+            }
+        }
+        FROM = {
+            is_at_war = no
+        }
+        FROM = {
+            has_opinion = {
+                who = ROOT
+                value = 190
+            }
+        }
+    }
+    on_accept = {
+        create_subject = {
+            subject = FROM
+            subject_type = duhu
+        }
+        FROM = {
+            set_country_flag = become_duhu_flag
+        }
+    }
+    ai_will_do = {
+        num_of_free_diplomatic_relations = 1
+        FROM = {
+            army_size = 10
+            # NOT = {
+            #     any_neighbor_country = {
+            #         is_subject_of_type = duhu
+            #     }
+            # }
+        }
+    }
+}
+annex_duhu = {
+    category = influence
+    alert_tooltip = annex_duhu_tooltip
+    require_acceptance = no
+
+    is_visible = {
+        FROM = {
+            is_subject_of = ROOT
+            is_subject_of_type = duhu
+        }
+    }
+    is_allowed = {
+        is_at_war = no
+        FROM = {
+            NOT = {
+                liberty_desire = 10
+            }
+        }
+        FROM = {
+            is_at_war = no
+        }
+        FROM = {
+            has_opinion = {
+                who = ROOT
+                value = 190
+            }
+        }
+        FROM = {
+            custom_trigger_tooltip = {
+                tooltip = tooltip_duhu_two_hundred
+                had_country_flag = {
+                    flag = become_duhu_flag
+                    days = 73000
+                }
+            }
+        }
+    }
+    on_accept = {
+        every_province = {
+            limit = {
+                is_territorial_core = FROM
+            }
+            # remove_territorial_core = FROM
+            add_territorial_core = ROOT
+        }
+        every_province = {
+            limit = {
+                is_state_core = FROM
+            }
+            remove_core = FROM
+            add_core = ROOT
+        }
+        FROM = {
+            every_owned_province = {
+                cede_province = ROOT
+            }
+        }
+    }
+}
+
+ask_for_daddy = {#都护要求临近国家向宗主朝贡
+    category = influence
+    alert_tooltip = ask_for_daddy_tooltip
+    alert_index = 30
+    require_acceptance = yes
+
+    is_visible = {
+        is_neighbor_of = FROM
+        FROM = {
+            is_subject = no
+        }
+        is_subject_of_type = duhu
+    }
+    is_allowed =  {
+        is_at_war = no
+        FROM = {
+            is_at_war = no
+            NOT = {
+                num_of_subjects = 1
+            }
+        }
+    }
+    on_accept = {
+        overlord = {
+            create_subject = {
+                subject = FROM
+                subject_type = tributary_state
+            }
+        }
+    }
+    ai_acceptance  = {
+        add_entry = { # 关系
+            name = OPINION
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion
+                who = FROM
+                with = ROOT
+            }
+            multiply_variable = { which = ai_value value = 0.25 }
+        }
+        add_entry = { # 关系*0.4
+            name = OPINIONOVERLORD
+            export_to_variable = {
+                variable_name = ai_value
+                value = opinion
+                who = FROM
+                with = overlord
+            }
+            multiply_variable = { which = ai_value value = 0.1 }
+        }
+        add_entry = { # 属国发展度*0.5
+            name = DEVELOPMENTTHEIR
+            export_to_variable = {
+                variable_name = ai_value
+                value = total_development
+                who = FROM
+            }
+            multiply_variable = { which = ai_value value = -1 }
+        }
+        add_entry = {#都护发展都+宗主国
+            name = DEVELOPMENTOUR
+            export_to_variable = {
+                variable_name = ai_value
+                value = total_development
+                who = ROOT
+            }
+            export_to_variable = {
+                variable_name = dvl_2
+                value = total_development
+                who = overlord
+            }
+            multiply_variable = {
+                which = ai_value
+                value = 0.25
+            }
+            multiply_variable = {
+                which = dvl_2
+                value = 0.05
+            }
+            change_variable = {
+                which = ai_value
+                which = dvl_2
+            }
+        }
+        add_entry = {#外交声誉*3
+            name = DIPREP
+            export_to_variable = {
+                variable_name = ai_value
+                value = trigger_value:diplomatic_reputation
+                who = overlord
+            }
+            multiply_variable = { which = ai_value value = 5 }
+        }
+    }
+    ai_will_do = {
+        always = yes
+    }
+}

@@ -1,0 +1,61 @@
+﻿# 1742 - Upper Guelders
+owner = ---
+controller = ---
+add_core = GEL
+is_city = no
+capital = "鲁尔蒙德" 	# Roermond
+culture = flemish
+religion = catholic
+hre = yes
+base_tax = 4
+base_production = 4
+trade_goods = cloth
+base_manpower = 3
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+1473.2.23 = {
+  owner = ---
+  controller = ---
+  add_core = BUR
+} 	#  Charles the Bold annexes Gelre
+1477.1.5 = {
+  owner = ---
+  controller = ---
+  add_core = HAB
+  remove_core = BUR
+} 	#  Charles the Bold dies and Gelre goes to the Habsburgs
+1492.1.1 = {
+  owner = ---
+  controller = ---
+} 	#  Karel van Gelre is released from prison and assumes control of Gelre by right of the Egmond family.
+1543.9.7 = {
+  owner = ---
+  controller = ---
+  add_core = SPA
+  remove_core = HAB
+} 	#  Charles V annexes Gelre
+1713.4.11 = {
+  owner = ---
+  controller = ---
+  add_core = PRU
+  capital = "盖尔登" 	# Geldern
+} 	#  Treaty of Utrecht, Spanish Upper Guelders divided between the Dutch, Austria, Prussia and Jülich.
+1797.12.26 = {
+  owner = ---
+  controller = ---
+  add_core = FRA
+  remove_core = HAB
+  capital = "鲁尔蒙德" 	# Roermond
+} 	#  Treaty of Campo Formio
+1806.7.12 = {
+  hre = no
+} 	#  The Holy Roman Empire is dissolved
+1815.3.16 = {
+  owner = ---
+  controller = ---
+  add_core = NED
+  remove_core = FRA
+  capital = "林堡" 	# Limburg
+} 	#  Vienna Congress, most of Upper Guelders now incorporated into the Netherlands and joined with the province of Limburg.

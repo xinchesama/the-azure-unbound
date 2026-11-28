@@ -1,0 +1,15 @@
+﻿#2623 - Cutzamala
+owner = MAT
+controller = MAT
+culture = matlatzinca
+religion = nahuatl
+trade_goods = sugar
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Cutzamala"
+add_core = MAT
+hre = no
+fort_15th = yes

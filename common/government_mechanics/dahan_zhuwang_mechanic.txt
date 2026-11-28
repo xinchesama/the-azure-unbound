@@ -1,0 +1,557 @@
+zhuwang_interaction_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 5
+    available = {
+        has_dlc = "Domination"
+    }
+
+    powers = {
+        zhuwang_adm_power = {
+            max = 100
+            default = 30
+            reset_on_new_ruler = yes
+            # monarch_power = adm
+            base_monthly_growth = -0.4
+            # reverse_scaled_modifier = {
+            #     trigger = {
+            #         has_reform = dahan_zhuwang
+            #     }
+            #     modifier = {
+            #         liberty_desire = 33
+            #         land_morale = 0.05
+            #     }
+            # }
+            scaled_modifier = {
+                trigger = {
+                    not = { has_reform = dahan }
+                }
+                modifier = {
+                    # monthly_dahan_dread_power = -0.1
+                    # liberty_desire = -33
+                    morale_damage_received = -0.1
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    has_reform = dahan
+                }
+                modifier = {
+                    max_absolutism = 20
+                }
+            }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = ADM
+            #         adm = 6
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_adm_power = 0.5
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = ADM
+            #         NOT = {
+            #             adm = 6
+            #         }
+            #         adm = 5
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_adm_power = 0.4
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = ADM
+            #         NOT = {
+            #             adm = 5
+            #         }
+            #         adm = 4
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_adm_power = 0.3
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = ADM
+            #         NOT = {
+            #             adm = 4
+            #         }
+            #         adm = 3
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_adm_power = 0.2
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = ADM
+            #         NOT = {
+            #             adm = 3
+            #         }
+            #         adm = 2
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_adm_power = 0.1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = ADM
+            #         NOT = {
+            #             adm = 2
+            #         }
+            #         adm = 1
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_adm_power = 0
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = ADM
+            #         NOT = {
+            #             adm = 1
+            #         }
+            #         adm = 0
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_adm_power = -0.1
+            #     }
+            # }
+            # on_max_reached = {
+			# 	change_heir_adm = 1
+			# }
+        }
+        zhuwang_dip_power = {
+            max = 100
+			default = 30
+            base_monthly_growth = 0.4
+            scaled_modifier = {
+                trigger = {
+                    not = { has_reform = dahan }
+                }
+                modifier = {
+                    # global_unrest = 5
+                    # years_of_nationalism = 10
+                    # reinforce_cost_modifier = -0.33
+                    land_morale = 0.1
+                    manpower_recovery_speed = -0.5
+                }
+            }
+            reverse_scaled_modifier = {
+                trigger = {
+                    not = { has_reform = dahan }
+                }
+                modifier = {
+                    manpower_recovery_speed = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    has_reform = dahan
+                }
+                modifier = {
+                    # monthly_dahan_dread_power = 0.25
+                    # vassal_income = -0.5
+                    # vassal_manpower_bonus = -0.5
+                    # reinforce_cost_modifier = -0.33
+                    land_morale = 0.1
+                    # global_manpower_modifier = -0.5
+                }
+            }
+            reverse_scaled_modifier = {
+                trigger = {
+                    has_reform = dahan
+                }
+                modifier = {
+                    global_manpower_modifier = 0.5
+                }
+            }
+            # range_modifier = {
+            #     trigger = {
+            #         dip = 6
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.66
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         NOT = {
+            #             dip = 6
+            #         }
+            #         dip = 5
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.5
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         NOT = {
+            #             dip = 5
+            #         }
+            #         dip = 4
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.33
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         NOT = {
+            #             dip = 4
+            #         }
+            #         dip = 3
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.25
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         NOT = {
+            #             dip = 3
+            #         }
+            #         dip = 2
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.2
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         NOT = {
+            #             dip = 2
+            #         }
+            #         dip = 1
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         NOT = {
+            #             dip = 1
+            #         }
+            #         dip = 0
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = 0
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = dip
+            #         dip = 6
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.5
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = dip
+            #         NOT = {
+            #             dip = 6
+            #         }
+            #         dip = 5
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.4
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = dip
+            #         NOT = {
+            #             dip = 5
+            #         }
+            #         dip = 4
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.3
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = dip
+            #         NOT = {
+            #             dip = 4
+            #         }
+            #         dip = 3
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.2
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = dip
+            #         NOT = {
+            #             dip = 3
+            #         }
+            #         dip = 2
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = -0.1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = dip
+            #         NOT = {
+            #             dip = 2
+            #         }
+            #         dip = 1
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = 0
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = dip
+            #         NOT = {
+            #             dip = 2
+            #         }
+            #         dip = 1
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_dip_power = 0.1
+            #     }
+            # }
+            # on_min_reached = {
+            #     change_heir_dip = 1
+            # }
+        }
+        zhuwang_mil_power = {
+            max = 100
+            default = 30
+            reset_on_new_ruler = yes
+            base_monthly_growth = -0.4
+            # monarch_power = mil
+            scaled_modifier = {
+                trigger = {
+                    not = { has_reform = dahan }
+                }
+                modifier = {
+                    manpower_in_culture_group_provinces = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    has_reform = dahan
+                }
+                modifier = {
+                    land_forcelimit_modifier = 0.5
+                }
+            }
+            # range_modifier = {
+            #     trigger = {
+            #     national_focus = mil
+            #         mil = 6
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_mil_power = 0.5
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = mil
+            #         NOT = {
+            #             mil = 6
+            #         }
+            #         mil = 5
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_mil_power = 0.4
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = mil
+            #         NOT = {
+            #             mil = 5
+            #         }
+            #         mil = 4
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_mil_power = 0.3
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = mil
+            #         NOT = {
+            #             mil = 4
+            #         }
+            #         mil = 3
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_mil_power = 0.2
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = mil
+            #         NOT = {
+            #             mil = 3
+            #         }
+            #         mil = 2
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_mil_power = 0.1
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = mil
+            #         NOT = {
+            #             mil = 2
+            #         }
+            #         mil = 1
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_mil_power = 0
+            #     }
+            # }
+            # range_modifier = {
+            #     trigger = {
+            #         national_focus = mil
+            #         NOT = {
+            #             mil = 1
+            #         }
+            #         mil = 0
+            #     }
+            #     modifier = {
+            #         monthly_zhuwang_mil_power = -0.1
+            #     }
+            # }
+            # on_min_reached = {
+            #     change_heir_mil = 1
+            # }
+        }
+    }
+
+    interactions = {
+        qianghua_rentong_interaction = {
+            icon = GFX_zhuwang_adm
+            cost_type = zhuwang_adm_power
+            cost = 0
+            trigger = {
+                or = {
+                    and = {
+                        or = {
+                            and = {
+                                not = { has_reform = dahan }
+                                trust = { who = YUA value = 50 }
+                            }
+                            and = {
+                                not = { has_reform = dahan }
+                                NOT = { exists = YUA }
+                            }
+                        }
+                    }
+                    has_reform = dahan
+                }
+            }
+            effect = {
+                # overlord = {
+                #     add_favors = {
+                #         who = ROOT
+                #         amount = 5
+                #     }
+                # }
+                # hidden_effect = {
+                #     every_owned_province = {
+                #         limit = {
+                #             has_owner_culture = no
+                #         }
+                #         add_nationalism = -10
+                #     }
+                # }
+                add_country_modifier = {
+                    name = NE_rentong
+                    duration = 3650
+                }
+                add_government_power = { #增加<government_power_type_id>进度
+                    mechanic_type = zhuwang_interaction_mechanic
+                    power_type = zhuwang_adm_power
+                    value = 30
+                }
+            }
+            cooldown_years = 20
+            ai_chance = {
+                factor = 100	#Never a reason to say no to this either
+            }
+        }
+        nanxia_qianglue_interaction = {
+            icon = GFX_zhuwang_dip
+            cost_type = zhuwang_dip_power
+            cost = 0
+            trigger = {
+                any_owned_province = {
+                    province_distance = {
+                        who = 1816
+                        distance = 100
+                    }
+                }
+                not = { development_in_provinces = {
+                    value = 75
+                    region = north_china_region
+                }
+            }
+        }
+        effect = {
+            # random_claimed_province = {
+            #     add_base_production = -1
+            # }
+            # random_claimed_province = {
+            #     add_base_tax = -1
+            # }
+            add_years_of_income = 1
+            add_country_modifier = {
+                name = NE_nanxiaqianglue
+                duration = 3650
+            }
+            add_government_power = { #增加<government_power_type_id>进度
+                mechanic_type = zhuwang_interaction_mechanic
+                power_type = zhuwang_dip_power
+                value = -30
+            }
+        }
+        cooldown_years = 20
+        ai_chance = {
+            factor = 100	#There is never a reason to say no to money
+        }
+    }
+    goutong_shenming_interaction = {
+        icon = GFX_zhuwang_mil
+        cost_type = zhuwang_mil_power
+        cost = 0
+        trigger = {
+            has_border_with_religious_enemy = yes
+            has_active_fervor = yes
+        }
+        effect = {
+            add_country_modifier = {
+                name = NE_goutong
+                duration = 3650
+            }
+            add_government_power = { #增加<government_power_type_id>进度
+                mechanic_type = zhuwang_interaction_mechanic
+                power_type = zhuwang_mil_power
+                value = 30
+            }
+        }
+        cooldown_years = 20
+        ai_chance = {
+            factor = 100	#Say yes to manpower
+        }
+    }
+}
+}

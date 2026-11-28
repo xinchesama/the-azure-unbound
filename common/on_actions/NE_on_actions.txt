@@ -1,0 +1,1359 @@
+
+on_startup = {
+    # v8：面板变量兜底 + 人口显示值即时重算（只城市省，约 2935 省）。
+    #
+    # 【v7 的错法】43 个 *_show 一律置 0。置 0 确实消掉了 GetValue 报错，
+    #   但把显示也抹平了：读档 / 暂停 / 刚开局三种路径下人口列全是 0k，
+    #   要等下一次 NE_dev_monthly_full 才恢复。
+    #   存档实证（autosave.eu4, 1445.1.1, AYU, 701 国全带 has_done_proximity_startup）：
+    #     pop_tax = 28.000 / population = 40.250   ← 真值正确
+    #     population_show = 0.000 / years_tax_progress = 0.000  ← 整跑从未发生
+    #
+    # 【v8 的做法】三件事分开，各自只在该做的时候做：
+    #   ① 人口状态缺失才反算（NE_population_init，幂等；与 proximity_namespace.1 的
+    #      auto_dev_effect_startup 重复执行结果相同）
+    #   ② 显示值永远由当前状态重算（NE_population_display）
+    #      → 开局 / 读档 / 暂停瞬间面板即有数，不依赖月度脉冲
+    #   ③ 因子分解变量仍置 0，但用省旗 NE_panel_vars_init 包住：
+    #      新开局时它们不存在，不置 0 会触发 GetValue 报错；
+    #      读档时它们已在存档里有真值，无脑置 0 会把已有值抹掉。
+    every_province = {
+        limit = { is_city = yes }
+
+        # ① 人口状态兜底：税收 n²+3n / 生产 n(n+1)/2 / 人力 n²/4
+        if = {
+            limit = { not = { has_province_flag = has_population_init } }
+            NE_population_init = yes
+            set_province_flag = has_population_init
+        }
+
+        # ② 显示值即时重算：总人口 + 三轨 + 本月净变化（1 位小数）
+        NE_population_display = yes
+
+        # ③ 因子分解变量兜底置 0（仅首次；读档时保留存档真值）
+        if = {
+            limit = { not = { has_province_flag = NE_panel_vars_init } }
+            set_variable = { which = mothly_tax_progress_show value = 0 }
+            set_variable = { which = mothly_production_progress_show value = 0 }
+            set_variable = { which = mothly_manpower_progress_show value = 0 }
+            set_variable = { which = pop_src_growth_show value = 0 }
+            set_variable = { which = pop_src_death_show value = 0 }
+            set_variable = { which = pop_src_other_show value = 0 }
+            set_variable = { which = pop_src_bonus_show value = 0 }
+            set_variable = { which = src_growth_tax value = 0 }
+            set_variable = { which = src_death_tax value = 0 }
+            set_variable = { which = src_other_tax value = 0 }
+            set_variable = { which = src_bonus_tax value = 0 }
+            set_variable = { which = src_growth_production value = 0 }
+            set_variable = { which = src_death_production value = 0 }
+            set_variable = { which = src_other_production value = 0 }
+            set_variable = { which = src_bonus_production value = 0 }
+            set_variable = { which = src_growth_manpower value = 0 }
+            set_variable = { which = src_death_manpower value = 0 }
+            set_variable = { which = src_other_manpower value = 0 }
+            set_variable = { which = src_bonus_manpower value = 0 }
+            set_variable = { which = years_tax_progress value = 0 }
+            set_variable = { which = years_production_progress value = 0 }
+            set_variable = { which = years_manpower_progress value = 0 }
+            set_variable = { which = dev_efficiency_up value = 0 }
+            set_variable = { which = dev_efficiency_down value = 0 }
+            set_variable = { which = years_dev_progress_proximity value = 0 }
+            set_variable = { which = years_dev_progress_global_tax_modifier_tax value = 0 }
+            set_variable = { which = years_dev_progress_church_loyalty_modifier value = 0 }
+            set_variable = { which = years_dev_progress_church_influence_modifier value = 0 }
+            set_variable = { which = years_dev_progress_all_estate_influence_modifier value = 0 }
+            set_variable = { which = years_dev_progress_all_estate_loyalty_equilibrium value = 0 }
+            set_variable = { which = years_production_progress_province_trade_power value = 0 }
+            set_variable = { which = years_dev_progress_burghers_loyalty_modifier value = 0 }
+            set_variable = { which = years_dev_progress_burghers_influence_modifier value = 0 }
+            set_variable = { which = years_dev_progress_sailors_recovery_speed value = 0 }
+            set_variable = { which = years_dev_progress_global_sailors_modifier value = 0 }
+            set_variable = { which = years_dev_progress_nobles_loyalty_modifier value = 0 }
+            set_variable = { which = years_dev_progress_nobles_influence_modifier value = 0 }
+            set_variable = { which = years_dev_progress_local_autonomy value = 0 }
+            set_province_flag = NE_panel_vars_init
+        }
+    }
+    if = {
+        limit = {
+            NOT = { has_global_flag = trade_of_palace }
+        }
+        # every_province = {
+        #     limit = {
+        #         superregion = china_superregion
+        #         province_has_center_of_trade_of_level = 3
+        #     }
+        #     add_building = NE_admin_1
+        # }
+        every_province = {
+            limit = {
+                superregion = china_superregion
+                province_has_center_of_trade_of_level = 2
+            }
+            add_building = NE_admin_2
+        }
+        every_province = {
+            limit = {
+                superregion = china_superregion
+                not = { province_has_center_of_trade_of_level = 2 }
+                province_has_center_of_trade_of_level = 1
+            }
+            add_building = NE_admin_1
+        }
+        every_province = {
+            limit = {
+                superregion = persia_superregion
+                province_has_center_of_trade_of_level = 2
+            }
+            add_building = NE_admin_1
+        }
+        every_province = {
+            limit = {
+                superregion = near_east_superregion
+                province_has_center_of_trade_of_level = 2
+            }
+            add_building = NE_admin_1
+        }
+        every_province = {
+            limit = {
+                region = balkan_region
+                province_has_center_of_trade_of_level = 2
+            }
+            add_building = NE_admin_1
+        }
+        every_province = {
+            limit = {
+                region = iberia_region
+                province_has_center_of_trade_of_level = 2
+            }
+            add_building = NE_admin_1
+        }
+        every_province = {
+            limit = {
+                region = maghreb_region
+                province_has_center_of_trade_of_level = 2
+            }
+            add_building = NE_admin_1
+        }
+        # every_province = {
+        #     limit = {
+        #         superregion = china_superregion
+        #         not = { province_has_center_of_trade_of_level = 2 }
+        #         province_has_center_of_trade_of_level = 1
+        #     }
+        #     add_building = palace_1
+        # }
+        set_global_flag = trade_of_palace
+    }
+    
+    events = {
+        eastern_school_events.20 #Pick School
+    }
+    # if = {
+    #     limit = {
+    #         not = { start_date = 1444.11.12 }
+    #         # not = { army_professionalism = 0.5 }
+    #         not = {
+    #             has_country_modifier = lujun_shangxian_xiuzheng_5
+    #         }
+    #     }
+    #     add_country_modifier = {
+    #         name = lujun_shangxian_xiuzheng_1#早期征兆兵以抵消自治度生效慢导致的开局高陆军上限
+    #         duration = 1825
+    #     }
+    #     add_country_modifier = {
+    #         name = lujun_shangxian_xiuzheng_2#早期征兆兵以抵消自治度生效慢导致的开局高陆军上限
+    #         duration = 3650
+    #     }
+    #     add_country_modifier = {
+    #         name = lujun_shangxian_xiuzheng_3#早期征兆兵以抵消自治度生效慢导致的开局高陆军上限
+    #         duration = 7300
+    #     }
+    #     add_country_modifier = {
+    #         name = lujun_shangxian_xiuzheng_4#早期征兆兵以抵消自治度生效慢导致的开局高陆军上限
+    #         duration = 10950
+    #     }
+    #     add_country_modifier = {
+    #         name = lujun_shangxian_xiuzheng_5#早期征兆兵以抵消自治度生效慢导致的开局高陆军上限
+    #         duration = 14600
+    #     }
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_church
+    #         not = { has_estate_privilege = estate_church_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_church_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_nobles
+    #         not = { has_estate_privilege = estate_nobles_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_nobles_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_burghers
+    #         not = { has_estate_privilege = estate_burghers_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_burghers_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_cossacks
+    #         not = { has_estate_privilege = estate_cossacks_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_cossacks_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_nomadic_tribes
+    #         not = { has_estate_privilege = estate_nomadic_tribes_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_nomadic_tribes_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_dhimmi
+    #         not = { has_estate_privilege = estate_dhimmi_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_dhimmi_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_jains
+    #         not = { has_estate_privilege = estate_jains_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_jains_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_brahmins
+    #         not = { has_estate_privilege = estate_brahmins_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_brahmins_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_maratha
+    #         not = { has_estate_privilege = estate_maratha_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_maratha_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_rajput
+    #         not = { has_estate_privilege = estate_rajput_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_rajput_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         has_estate = estate_vaisyas
+    #         not = { has_estate_privilege = estate_vaisyas_land_rights }
+    #         start_date = 1444.11.11
+    #     }
+    #     set_estate_privilege = estate_vaisyas_land_rights
+    # }
+    # if = {
+    #     limit = {
+    #         not = {
+    #         has_country_modifier = has_on_startup_add_corruption
+    #         }
+    # }
+    # add_country_modifier = {
+    #     name = has_on_startup_add_corruption
+    #     duration = -1
+    #     hidden = yes
+    # }
+    # }
+    # if = {
+    #     limit = {
+    #         not = {
+    #         has_global_flag = has_on_startup_add_corruption
+    #         }
+    #         tag = YUA
+    #     }
+    #     YUA = {
+    #     add_corruption = 10
+    #     add_country_modifier = {
+    #         name = NE_jiazi_gongbian
+    #         duration = -1
+    #     }
+    #     add_government_power = {
+    #         mechanic_type = dahan_dread
+    #         power_type = dahan_dread_power
+    #         value = -50
+    #     }
+    # }
+    # }
+
+    # if = {
+    #     limit = {
+    #     not = {
+    #         has_global_flag = has_on_startup_add_corruption
+    #     }
+    #         # not = { has_institution = feudalism }
+    #     }
+    #     set_global_flag = has_on_startup_add_corruption
+    #     every_country = {
+    #     add_corruption = 50
+    #     add_absolutism = 30
+    # }
+    # }
+    # if = {
+    #     limit = {
+    #     not = {
+    #         has_country_modifier = has_on_startup_add_corruption
+    #     }
+    #         not = { has_institution = xuanxian_renneng }
+    #     }
+    #     add_corruption = 20
+    #     add_absolutism = -10
+    # }
+    # every_province = {
+    #     limit = {
+    #         owner = {
+    #         not = {
+    #             has_country_modifier = has_on_startup_add_corruption
+    #         }
+    #     }
+    #         superregion = china_superregion
+    #         not = { has_province_modifier = NE_huanquna_bu_xiaxiang }
+    #     }
+    #     add_permanent_province_modifier = {
+    #         name = NE_huanquna_bu_xiaxiang
+    #         duration = -1
+    #     }
+    #     # add_permanent_province_modifier = {
+    #     #     name =
+    #     #     duration = -1
+    #     # }
+    # }
+}
+on_province_owner_change = {
+    # 省份
+    # FROM = 旧拥有者
+    # 2026-10-23：换主时引擎会清除 add_province_modifier 施加的 auto_* / 同化文化修正，
+    # 但 NE_sig_last（省份变量）会存活 → 统治基础门控会误判「已应用」而永不补回。
+    # 置 -1 使本省下次进入 set_autonomy_from_proximity 时必然重算。
+    set_variable = { which = NE_sig_last value = -1 }
+    if = { #华夏核心机制
+        limit = {
+            owner = {
+                culture_group = east_asian
+                has_government_attribute = has_unify_china_cb
+            }
+            culture_group = east_asian
+            NOT = { is_core = owner }
+        }
+        add_territorial_core = owner
+    }
+    if = { #
+        limit = {
+            has_building = courthouse
+        }
+        remove_building = courthouse
+    }
+    if = { #
+        limit = {
+            has_building = town_hall
+        }
+        remove_building = town_hall
+    }
+}
+on_peace_actor = {
+    if = { #华夏核心机制
+        limit = {
+            culture_group = east_asian
+            has_government_attribute = has_unify_china_cb
+        }
+        every_owned_province = {
+            limit = {
+                culture_group = east_asian
+                NOT = { is_core = ROOT }
+            }
+            add_territorial_core = ROOT
+        }
+    }
+}
+
+# 省份在失守时，root = 位置， from = 胜利的国家
+on_siege_lost_province =  {
+    if = {#临近省份占领后自动吞并
+        limit = {
+            is_capital = no
+            culture_group = east_asian
+            any_neighbor_province = {
+                owned_by = from
+            }
+            local_autonomy = 50
+            from = {
+                culture_group = east_asian
+                # has_country_modifier = NE_badao_modifier_3
+                OR = {
+                    is_in_war = {
+                        attacker_leader = this
+                        casus_belli = cb_chinese_unification
+                    }
+                    is_in_war = {
+                        attacker_leader = this
+                        casus_belli = cb_take_mandate
+                    }
+                    is_in_war = {
+                        defender_leader = this
+                        casus_belli = cb_chinese_unification
+                    }
+                    is_in_war = {
+                        defender_leader = this
+                        casus_belli = cb_take_mandate
+                    }
+                }
+            }
+        }
+        # country_event = {
+        #     id = celestial_empire_events.2
+        #     days = 1825
+        # }
+        cede_province = from
+    }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            is_capital = no
+            culture_group = east_asian
+            # any_neighbor_province = {
+            #     owned_by = from
+            # }
+            # local_autonomy = 50
+            or = {
+                from = {
+                    has_country_modifier = NE_badao_modifier_3
+                }
+                owner = {
+                    has_country_modifier = NE_badao_modifier_3
+                }
+            }
+            from = {
+                culture_group = east_asian
+                OR = {
+                    is_in_war = {
+                        attacker_leader = this
+                        casus_belli = cb_chinese_unification
+                    }
+                    is_in_war = {
+                        attacker_leader = this
+                        casus_belli = cb_take_mandate
+                    }
+                    is_in_war = {
+                        defender_leader = this
+                        casus_belli = cb_chinese_unification
+                    }
+                    is_in_war = {
+                        defender_leader = this
+                        casus_belli = cb_take_mandate
+                    }
+                }
+            }
+        }
+        cede_province = from
+    }
+    # or = {
+    #     culture_group = altaic
+    #     culture_group = tibetan_group
+    #     culture_group = evenks
+    # }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            is_capital = no
+            culture = from
+            from = {
+                culture_group = altaic
+            }
+            owner = {
+                not = {
+                    culture_group = altaic
+                }
+            }
+        }
+        cede_province = from
+    }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            is_capital = no
+            culture = from
+            from = {
+                culture_group = tibetan_group
+            }
+            owner = {
+                not = {
+                    culture_group = tibetan_group
+                }
+            }
+        }
+        cede_province = from
+    }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            is_capital = no
+            culture = from
+            from = {
+                culture_group = evenks
+            }
+            owner = {
+                not = {
+                    culture_group = evenks
+                }
+            }
+        }
+        cede_province = from
+    }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            is_capital = no
+            local_autonomy = 50
+            has_owner_accepted_culture = no
+            has_owner_culture = no
+            or = {
+            is_core = from
+            culture = from
+            }
+        }
+        cede_province = from
+    }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            owner = {
+                not = {
+                    stability = 0
+                }
+            }
+            is_capital = no
+            local_autonomy = 90
+            has_owner_accepted_culture = no
+            has_owner_culture = no
+            any_neighbor_province = {
+                country_or_non_sovereign_subject_holds  = from
+            }
+            # is_core = from
+        }
+        cede_province = from
+    }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            owner = {
+                not = {
+                    stability = -1
+                }
+            }
+            is_capital = no
+            local_autonomy = 50
+            has_owner_accepted_culture = no
+            has_owner_culture = no
+            any_neighbor_province = {
+                country_or_non_sovereign_subject_holds  = from
+            }
+            # is_core = from
+        }
+        cede_province = from
+    }
+    if = {#临近省份占领后自动吞并
+        limit = {
+            owner = {
+                not = {
+                    stability = -2
+                }
+            }
+            is_capital = no
+            # local_autonomy = 50
+            has_owner_accepted_culture = no
+            has_owner_culture = no
+            any_neighbor_province = {
+                country_or_non_sovereign_subject_holds  = from
+            }
+            # is_core = from
+        }
+        cede_province = from
+    }
+    # if = {#临近省份占领后自动吞并
+    #     limit = {
+    #         is_capital = no
+    #         # any_neighbor_province = {
+    #         #     owned_by = from
+    #         # }
+    #         local_autonomy = 90
+    #         controlled_by = REB
+    #     }
+    #     cede_province = REB
+    # }
+}
+# ＃ root = 位置， from = 失利的国家
+on_siege_won_province = {
+    if = {#临近省份占领后自动获得核心
+        limit = {
+            culture_group = east_asian
+            controller = {
+                culture_group = east_asian
+                has_government_attribute = has_unify_china_cb
+                OR = {
+                    is_in_war = {
+                        attacker_leader = this
+                        casus_belli = cb_chinese_unification
+                    }
+                    is_in_war = {
+                        attacker_leader = this
+                        casus_belli = cb_take_mandate
+                    }
+                    is_in_war = {
+                        defender_leader = this
+                        casus_belli = cb_chinese_unification
+                    }
+                    is_in_war = {
+                        defender_leader = this
+                        casus_belli = cb_take_mandate
+                    }
+                }
+                NOT = { is_core = ROOT }
+            }
+            # any_neighbor_province = {
+            #     or = {
+            #         owned_by = controller
+            #         is_territorial_core = controller
+            #         is_core = controller
+            #     }
+            # }
+        }
+        controller = {
+            add_territorial_core = ROOT
+            if = {
+                limit = { is_claim = ROOT }
+                remove_claim = ROOT
+            }
+        }
+    }
+    # if = {#临近不与首都相连省份占领后自动吞并
+    #     limit = {
+    #         culture_group = east_asian
+    #         any_neighbor_province = {
+    #             owned_by = controller
+    #         }
+    #         is_in_capital_area = no
+    #         superregion = china_superregion
+    #                 not = {
+    #                     check_variable = {
+    #                     which = proximity
+    #                     value = 10
+    #                     }
+    #                 }
+    #         controller = {
+    #             culture_group = east_asian
+    #             OR = {
+    #                 is_in_war = {
+    #                     attacker_leader = this
+    #                     casus_belli = cb_chinese_unification
+    #                 }
+    #                 is_in_war = {
+    #                     attacker_leader = this
+    #                     casus_belli = cb_take_mandate
+    #                 }
+    #                 is_in_war = {
+    #                     defender_leader = this
+    #                     casus_belli = cb_chinese_unification
+    #                 }
+    #                 is_in_war = {
+    #                     defender_leader = this
+    #                     casus_belli = cb_take_mandate
+    #                 }
+    #             }
+    #         }
+    #     }
+    #     # add_province_triggered_modifier = NE_capital_china_superregion
+    #     cede_province = controller
+    # }
+}
+
+on_mandate_of_heaven_gained = {
+    if = {
+        limit = {
+            is_subject = no
+        }
+        save_global_event_target_as = EmperorOfChina
+        if = {
+            limit = {
+                technology_group = nomad_group
+            }
+            change_technology_group = chinese
+            change_unit_type = chinese
+        }
+        if = {
+            limit = {
+                has_dlc = "Domination"
+                NOT = { primary_culture = mongol }
+                NOT = { primary_culture = chahar }
+                NOT = { primary_culture = khorchin }
+                NOT = { primary_culture = khalkha }
+                NOT = { primary_culture = oirats }
+                has_domination_eoc_missions_available = yes
+            }
+            swap_non_generic_missions = yes
+        }
+        if = {
+            limit = {
+                OR = {
+                    NOT = { government = monarchy }
+                    government = tribal
+                }
+            }
+            change_government_to_monarchy = yes
+        }
+        add_government_reform = celestial_empire
+        set_mandate = 100
+        # set_meritocracy = 50
+        add_country_modifier = {
+            name = new_mandate_holder
+            duration = 9125
+        }
+        1816 = {
+            if = {
+                limit = {
+                    NOT = { owned_by = root }
+                    NOT = { is_core = root }
+                }
+                add_core = root
+            }
+        }
+        1821 = {
+            if = {
+                limit = {
+                    NOT = { owned_by = root }
+                    NOT = { is_core = root }
+                }
+                add_core = root
+            }
+        }
+        667 = {
+            if = {
+                limit = {
+                    NOT = { owned_by = root }
+                    NOT = { is_core = root }
+                }
+                add_core = root
+            }
+        }
+        china_superregion = {
+            limit = {
+                NOT = { is_core = ROOT }
+            }
+            add_permanent_claim = ROOT
+        }
+        # if = {
+        # 	limit = {
+        # 		has_dlc = "Mandate of Heaven"
+        # 	}
+        # 	remove_faction = temples
+        # 	remove_faction = enuchs
+        # 	remove_faction = bureaucrats
+        # }
+        if = {
+            limit = {
+                has_country_modifier = lost_mandate_of_heaven
+            }
+            remove_country_modifier = lost_mandate_of_heaven
+        }
+        country_event = { #Reforming the Bureaucracy
+            id = china_events.31
+            days = 365
+        }
+        country_event = {
+            id = china_events.32 #Records of the last Empire
+            days = 183
+        }
+        country_event = {
+            id = celestial_empire_events.2
+            days = 1825
+        }
+    }
+    else_if = {
+        limit = {
+            is_subject = yes
+        }
+        set_emperor_of_china = overlord
+    }
+}
+
+
+# When a nation loses the Mandate of Heaven
+# FROM = New Emperor, ROOT = Old Emperor
+on_mandate_of_heaven_lost = {
+    # remove_government_reform = celestial_empire
+    # set_government_rank = 2
+    add_country_modifier = {
+        name = lost_mandate_of_heaven
+        duration = 7300	# 20 years
+    }
+    if = {
+        limit = { has_dlc = "Mandate of Heaven" }
+        swap_non_generic_missions = yes
+    }
+    add_stability = -2
+    # china_superregion = {
+    # 	limit = {
+    # 		is_permanent_claim = ROOT
+    # 	}
+    # 	if = {
+    # 		limit = { is_claim = ROOT}
+    # 		remove_claim = ROOT
+    # 	}
+    # }
+    if = {
+        limit = {
+            has_country_modifier = new_mandate_holder
+        }
+        remove_country_modifier = new_mandate_holder
+    }
+    if = {
+        limit = { has_country_modifier = jap_era_tranquil_sun_modifier }
+        remove_country_modifier = jap_era_tranquil_sun_modifier
+    }
+}
+
+# root = location, from = winning country
+# on_siege_lost_province =  {
+#     if = {
+#         limit = {
+#             culture_group = east_asian
+#             from = {
+#                 culture_group = east_asian
+#                 has_government_attribute = has_unify_china_cb
+#                 OR = {
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                 }
+#                 NOT = { is_core = from }
+#             }
+#         }
+#         root = {
+#             add_territorial_core = from
+#         }
+#     }
+#     if = {
+#         limit = {
+#             culture_group = east_asian
+#             from = {
+#                 culture_group = east_asian
+#                 has_government_attribute = has_unify_china_cb
+#                 OR = {
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                 }
+#                 is_territorial_core = from
+#             }
+#             local_autonomy = 75
+#             any_neighbor_province = {
+#                 owned_by = from
+#                 not = { local_autonomy = 75 }
+#             }
+#         }
+#         ROOT = {
+#             add_core = from
+#             add_province_modifier = {
+#                 name = local_autonomy_75_province
+#                 duration = 3650
+#             }
+#         }
+#     }
+#     if = {
+#         limit = {
+#             culture_group = east_asian
+#             culture = from
+#             from = {
+#                 culture_group = east_asian
+#                 has_government_attribute = has_unify_china_cb
+#                 OR = {
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                 }
+#             }
+#             NOT = { is_core = from }
+#         }
+#         ROOT = {
+#             add_core = from
+#             add_province_modifier = {
+#                 name = primary_culture_province
+#                 duration = 3650
+#             }
+#         }
+#     }
+#     if = {
+#         limit = {
+#             culture_group = east_asian
+#             from = {
+#                 culture_group = east_asian
+#                 has_government_attribute = has_unify_china_cb
+#                 OR = {
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         attacker_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                     is_in_war = {
+#                         defender_leader = from
+#                         casus_belli = cb_take_mandate
+#                     }
+#                 }
+#                 is_territorial_core = from
+#             }
+#             check_variable = {
+#                 which = distance
+#                 value = 9999
+#             }
+#             any_neighbor_province = {
+#                 owned_by = from
+#                 not = {
+#                 check_variable = {
+#                     which = distance
+#                     value = 101
+#                 }
+#             }
+#             }
+#         }
+#         ROOT = {
+#             add_core = from
+#             add_province_modifier = {
+#                 name = distance_10000_province
+#                 duration = 3650
+#             }
+#         }
+#     }
+#     # if = {
+#     #     limit = {
+#     #         has_province_modifier = panluan_duli_province
+#     #         or = {
+#     #             is_core = from
+#     #             is_territorial_core = from
+#     #         }
+#     #     }
+#     #     cede_province = from
+#     #     remove_province_modifier = panluan_duli_province
+#     # }
+# }
+
+on_bi_yearly_pulse_3 = {
+    events = {
+        eastern_school_events.20 #Pick School
+    }
+}
+
+on_religion_change = {
+    events = {
+        eastern_school_events.20 #Pick School
+    }
+}
+on_new_monarch = {
+    events = {
+        eastern_school_events.20 #Pick School
+    }
+}
+on_monarch_death = {
+    if = {
+        limit = {
+            or = {
+                has_church_aspect = linzhen_yingbian_aspect#"§R武举§!:临阵应变"
+                has_church_aspect = shenxian_shizu_aspect#"§R武举§!:身先士卒"
+                has_church_aspect = shiru_pozhu_aspect#"§R武举§!:势如破竹"
+                has_church_aspect = jingzhon_baoguo_aspect#"§R武举§!:精忠报国"
+                has_church_aspect = binggui_shenshu_aspect#"§R武举§!:兵贵神速"
+                has_church_aspect = wuju_kuozhao_aspect#"§R武举§!:勇冠三军"
+                has_church_aspect = sunzi_bingfa_aspect#"§R武举§!:孙子兵法"
+                has_church_aspect = shengdao_zhiguo_aspect#"§O策论§!:圣道治国"
+                has_church_aspect = wangdao_zhiguo_aspect#"§O策论§!:王道治国"
+                has_church_aspect = badao_zhiguo_aspect#"§O策论§!:霸道治国"
+                has_church_aspect = shinonggongshang_aspect#"§O策论§!:士农工商"
+                has_church_aspect = jingshi_zhiyong_aspect#"§O策论§!:经世致用"
+                has_church_aspect = cangfu_yumin_aspect#"§O策论§!:经世致用"
+                has_church_aspect = gulichuagnxin_aspect#"§O策论§!:选贤任能"
+                has_church_aspect = gewu_zhizhi_aspect#"§O策论§!:格物致知"
+                has_church_aspect = dizhangzi_jicheng_aspect#"§O策论§!:四民平等"
+                has_church_aspect = shutongwen_aspect#"§O策论§!中央集权"
+                has_church_aspect = buyiyanhuozui_aspect#"§O策论§!言者无罪"
+                has_church_aspect = junzi_liuyi_aspect#"§P察举§!:君子六艺"
+                has_church_aspect = only_books_aspect#§P察举§!:诗词歌赋
+                has_church_aspect = liufang_zhidu_aspect#"§P察举§!达于教化"
+                has_church_aspect = zongjiao_kuanrong_aspect#"§P察举§!天文历法"
+                has_church_aspect = chengzhu_lixue_aspect#"§G明经§!:四书集注"
+                has_church_aspect = sishu_wujing_aspect#"§G明经§!:学究五经"
+                has_church_aspect = chongwenyanwu_aspect#§B修养§!:直言极谏"
+                has_church_aspect = demilitarization_belief_aspect#§B修养§!:以和为贵"
+                has_church_aspect = mysticism_belief_aspect#"§B修养§!:君子固穷"
+                has_church_aspect = huai_rou_aspect#"§B修养§!:克己复礼"
+            }
+        }
+        remove_church_aspect = linzhen_yingbian_aspect#"§R武举§!:临阵应变"
+        remove_church_aspect = shenxian_shizu_aspect#"§R武举§!:身先士卒"
+        remove_church_aspect = shiru_pozhu_aspect#"§R武举§!:势如破竹"
+        remove_church_aspect = jingzhon_baoguo_aspect#"§R武举§!:精忠报国"
+        remove_church_aspect = binggui_shenshu_aspect#"§R武举§!:兵贵神速"
+        remove_church_aspect = wuju_kuozhao_aspect#"§R武举§!:勇冠三军"
+        remove_church_aspect = sunzi_bingfa_aspect#"§R武举§!:孙子兵法"
+        remove_church_aspect = shengdao_zhiguo_aspect#"§O策论§!:圣道治国"
+        remove_church_aspect = wangdao_zhiguo_aspect#"§O策论§!:王道治国"
+        remove_church_aspect = badao_zhiguo_aspect#"§O策论§!:霸道治国"
+        remove_church_aspect = shinonggongshang_aspect#"§O策论§!:士农工商"
+        remove_church_aspect = jingshi_zhiyong_aspect#"§O策论§!:经世致用"
+        remove_church_aspect = cangfu_yumin_aspect#"§O策论§!:经世致用"
+        remove_church_aspect = gulichuagnxin_aspect#"§O策论§!:选贤任能"
+        remove_church_aspect = gewu_zhizhi_aspect#"§O策论§!:格物致知"
+        remove_church_aspect = dizhangzi_jicheng_aspect#"§O策论§!:四民平等"
+        remove_church_aspect = shutongwen_aspect#"§O策论§!中央集权"
+        remove_church_aspect = buyiyanhuozui_aspect#"§O策论§!言者无罪"
+        remove_church_aspect = junzi_liuyi_aspect#"§P察举§!:君子六艺"
+        remove_church_aspect = only_books_aspect#§P察举§!:诗词歌赋
+        remove_church_aspect = liufang_zhidu_aspect#"§P察举§!达于教化"
+        remove_church_aspect = zongjiao_kuanrong_aspect#"§P察举§!天文历法"
+        remove_church_aspect = chengzhu_lixue_aspect#"§G明经§!:四书集注"
+        remove_church_aspect = sishu_wujing_aspect#"§G明经§!:学究五经"
+        remove_church_aspect = chongwenyanwu_aspect#§B修养§!:直言极谏"
+        remove_church_aspect = demilitarization_belief_aspect#§B修养§!:以和为贵"
+        remove_church_aspect = mysticism_belief_aspect#"§B修养§!:君子固穷"
+        remove_church_aspect = huai_rou_aspect#"§B修养§!:克己复礼"
+    }
+    if = {
+        limit = {
+            any_owned_province = {
+                local_autonomy = 50
+                unrest = 10
+                can_spawn_rebels = nationalist_rebels
+                has_owner_accepted_culture = no
+                has_owner_culture = no
+            }
+        }
+        random_owned_province = {
+            limit = {
+                local_autonomy = 50
+                unrest = 10
+                can_spawn_rebels = nationalist_rebels
+                has_owner_accepted_culture = no
+                has_owner_culture = no
+            }
+            if = {
+                limit = {
+                    owner = {
+                        not = { adm = 6 }
+                        not = { dip = 6 }
+                        not = { mil = 6 }
+                        adm = 3
+                        dip = 3
+                        mil = 3
+                    }
+                }
+                add_nationalism = 10
+            }
+            else_if = {
+                add_nationalism = 10
+                nationalist_rebels = 1
+            }
+        }
+    }
+    # if = {
+    #     limit = {
+    #         has_country_modifier = NE_badao_modifier_3
+    #     }
+    #     remove_country_modifier = NE_badao_modifier_3
+    # }
+}
+# on_battle_won_country = {
+#     if = {
+#         limit = {
+#             root = {
+#                 has_government_mechanic = dahan_dread
+#                 has_country_modifier = NE_qiangpao_jingong_modifier
+#             }
+#         }
+#         root = {
+#             add_government_power = {
+#                 mechanic_type = dahan_dread
+#                 power_type = dahan_dread_power
+#                 value = 0.5
+#             }
+#         }
+#     }
+#     if = {
+#         limit = {
+#             root = {
+#                 has_government_mechanic = tianzi_mechanic
+#                 has_country_modifier = NE_badao_modifier_1
+#             }
+#         }
+#         root = {
+#             add_government_power = {
+#                 mechanic_type = tianchao_mechanic
+#                 power_type = NE_tianchao_jianbing_power
+#                 value = 1
+#             }
+#         }
+#     }
+# }
+
+
+
+# # province
+# on_adm_development = {
+#     if = {
+#         limit = {
+#             owner = {
+#                 has_government_mechanic = tianzi_mechanic
+#                 has_country_modifier = NE_shengdao_modifier_1
+#             }
+#         }
+#         owner = {
+#             add_government_power = {
+#                 mechanic_type = tianchao_mechanic
+#                 power_type = NE_tianchao_jianbing_power
+#                 value = 0.5
+#             }
+#         }
+#     }
+# }
+
+# # province
+# on_dip_development = {
+#     if = {
+#         limit = {
+#             owner = {
+#                 has_government_mechanic = tianzi_mechanic
+#                 has_country_modifier = NE_shengdao_modifier_1
+#             }
+#         }
+#         owner = {
+#             add_government_power = {
+#                 mechanic_type = tianchao_mechanic
+#                 power_type = NE_tianchao_jianbing_power
+#                 value = 0.5
+#             }
+#         }
+#     }
+# }
+
+# # province
+# on_mil_development = {
+#     if = {
+#         limit = {
+#             owner = {
+#                 has_government_mechanic = tianzi_mechanic
+#                 has_country_modifier = NE_shengdao_modifier_1
+#             }
+#         }
+#         owner = {
+#             add_government_power = {
+#                 mechanic_type = tianchao_mechanic
+#                 power_type = NE_tianchao_jianbing_power
+#                 value = 0.5
+#             }
+#         }
+#     }
+# }
+
+# on_loan_repaid = {
+#     if = {
+#         limit = {
+#             this = {
+#                 has_government_mechanic = tianzi_mechanic
+#                 has_country_modifier = NE_wangdao_modifier_1
+#             }
+#         }
+#         this = { add_government_power = {
+#             mechanic_type = tianchao_mechanic
+#             power_type = NE_tianchao_jianbing_power
+#             value = 1
+#         }
+#     }
+# }
+# }
+
+# on_mandate_of_heaven_gained = {
+#     set_country_flag = huoqu_tianming
+# }
+
+# on_new_monarch = {
+#     if = {
+#         limit = {
+#             had_country_flag = {
+#                 flag = huoqu_tianming
+#                 days = 36500
+#             }
+#             not = { has_province_flag = huoqu_tianming_1 }
+#         }
+#         add_government_power = {
+#             mechanic_type = tianchao_mechanic
+#             power_type = NE_tianchao_jianbing_power
+#             value = -333
+#         }
+#         set_country_flag = huoqu_tianming_1
+#     }
+#     if = {
+#         limit = {
+#             had_country_flag = {
+#                 flag = huoqu_tianming
+#                 days = 73000
+#             }
+#             not = { has_province_flag = huoqu_tianming_2 }
+#         }
+#         add_government_power = {
+#             mechanic_type = tianchao_mechanic
+#             power_type = NE_tianchao_jianbing_power
+#             value = -333
+#         }
+#         set_country_flag = huoqu_tianming_2
+#     }
+# }
+# ---------------------------------------------------------------------------
+# 小冰期（on_new_age -> age_of_absolutism）已于 2026-10-24 停用，原文整块保留在下方。
+# 停用原因：该段依赖 mild/normal/severe_winter_group 与 *_monsoon_group 共六个省份组，
+#           而这六个组在 02226441 整表覆盖 map/provincegroup.txt 时被静默删除，
+#           导致它实际只命中 not_winter_group 分支，全境统一挂同一个修正。
+# 现状：六个组已由 tools/gen_climate_groups.py 从 map/climate.txt 重新生成，
+#       组数据是齐的；要恢复本段，取消下面整块的注释即可。
+# 关联：common/event_modifiers/NE_province.txt 里的 *_groupage_of_absolutism 定义保留未删。
+# ---------------------------------------------------------------------------
+#on_new_age = {
+#	if = {
+#		limit = {
+#			current_age = age_of_absolutism
+#		}
+#		every_owned_province = {
+#            limit = {
+#                not = { province_group = mild_winter_group }
+#                not = { province_group = normal_winter_group }
+#                not = { province_group = severe_winter_group }
+#            }
+#            add_permanent_province_modifier = {#
+#                name = not_winter_groupage_of_absolutism#小冰期
+#                duration = 18250
+#            }
+#        }
+#		every_owned_province = {
+#            limit = {
+#                province_group = mild_winter_group
+#            }
+#            add_permanent_province_modifier = {#
+#                name = mild_winter_groupage_of_absolutism#小冰期
+#                duration = 18250
+#            }
+#        }
+#        every_owned_province = {
+#            limit = {
+#                province_group = normal_winter_group
+#            }
+#            add_permanent_province_modifier = {#
+#                name = normal_winter_groupage_of_absolutism#小冰期
+#                duration = 18250
+#            }
+#        }
+#        every_owned_province = {
+#            limit = {
+#                province_group = severe_winter_group
+#            }
+#            add_permanent_province_modifier = {#
+#                name = severe_winter_groupage_of_absolutism#小冰期
+#                duration = 18250
+#            }
+#        }
+        # every_owned_province = {
+        #     limit = {
+        #         not = { province_group = mild_monsoon_group }
+        #         not = { province_group = normal_monsoon_group }
+        #         not = { province_group = severe_monsoon_group }
+        #     }
+        #     add_permanent_province_modifier = {#
+        #         name = not_monsoon_groupage_of_absolutism#小冰期
+        #         duration = 18250
+        #     }
+        # }
+#		every_owned_province = {
+#            limit = {
+#                province_group = mild_monsoon_group
+#            }
+#            add_permanent_province_modifier = {#
+#                name = mild_monsoon_groupage_of_absolutism#小冰期
+#                duration = 18250
+#            }
+#        }
+#        every_owned_province = {
+#            limit = {
+#                province_group = normal_monsoon_group
+#            }
+#            add_permanent_province_modifier = {#
+#                name = normal_monsoon_groupage_of_absolutism#小冰期
+#                duration = 18250
+#            }
+#        }
+#        every_owned_province = {
+#            limit = {
+#                province_group = severe_monsoon_group
+#            }
+#            add_permanent_province_modifier = {#
+#                name = severe_monsoon_groupage_of_absolutism#小冰期
+#                duration = 18250
+#            }
+#        }
+#	}
+#}

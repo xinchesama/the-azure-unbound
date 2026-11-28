@@ -1,0 +1,2 @@
+﻿#1429 - New Caledonian Sea
+discovered_by = polynesian_tech

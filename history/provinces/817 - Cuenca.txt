@@ -1,0 +1,15 @@
+﻿#817 - Cuenca
+owner = QTO
+controller = QTO
+culture = cara
+religion = inti
+trade_goods = wool
+discovered_by = south_american
+discovered_by = andean
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Surampalli"
+add_core = QTO
+hre = no

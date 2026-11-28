@@ -1,0 +1,2 @@
+﻿#1552 - Mazatlan Bay
+discovered_by = mesoamerican

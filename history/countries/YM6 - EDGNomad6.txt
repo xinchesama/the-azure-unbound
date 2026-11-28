@@ -1,0 +1,10 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+government_rank = 1
+technology_group = nomad_group
+religion = mingjiao
+religious_school = kongzi_school
+primary_culture = oirats
+capital = 5211 #Chimgi-Tura
+
+#YM6

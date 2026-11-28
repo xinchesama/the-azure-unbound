@@ -1,0 +1,2 @@
+﻿#1556 - Santa Catalina Islands
+discovered_by = north_american

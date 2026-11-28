@@ -1,0 +1,16 @@
+﻿#1134 - Jenne
+owner = JNN
+controller = JNN
+culture = bozo
+religion = shamanism
+trade_goods = cloth
+discovered_by = sub_saharan
+base_tax = 7
+base_production = 7
+base_manpower = 4
+is_city = yes
+capital = "Jenne"
+add_core = JNN
+hre = no
+fort_15th = yes
+center_of_trade = 2

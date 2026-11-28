@@ -1,0 +1,43 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = zhongyuan
+#capital = 5225
+
+1444.11.11 = {
+	capital = 688
+	primary_culture = zhongyuan
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "登"
+		dynasty = "¿郭"
+		death_date = 1472.6.6
+		adm = 3
+		dip = 3
+		mil = 5
+		leader = {
+			name = "郭登"
+			type = general
+			fire = 3
+			shock = 5
+			manuever = 4
+			siege = 1
+			personality = cruel_tactician_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = charismatic_negotiator_personality #能言善辩
+	#add_ruler_personality = tactical_genius_personality #良将
+	#add_ruler_personality = scholar_personality #学者
+}
+1444.11.13 = {
+	#capital = 5225
+	primary_culture = shandong_culture
+	add_government_reform = chinese_warlord
+}

@@ -1,0 +1,21 @@
+﻿#249 - Ayrshire
+owner = SCO
+controller = SCO
+culture = scottish
+religion = catholic
+trade_goods = wool
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Ayr"
+add_core = SCO
+hre = no
+center_of_trade = 1
+latent_trade_goods = {
+	coal
+}

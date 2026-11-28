@@ -1,0 +1,86 @@
+spriteTypes = {
+    #东方 学派
+    spriteType = {
+        name = "GFX_icon_school_kongzi"
+        texturefile = "gfx/interface/icon/school/icon_school_kongzi.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_zhuzi"
+        texturefile = "gfx/interface/icon/school/icon_school_zhuzi.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_yangming"
+        texturefile = "gfx/interface/icon/school/icon_school_yangming.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_guru"
+        texturefile = "gfx/interface/icon/school/icon_school_guru.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_laozi"
+        texturefile = "gfx/interface/icon/school/icon_school_laozi.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_shixue"
+        texturefile = "gfx/interface/icon/school/icon_school_shixue.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_faru"
+        texturefile = "gfx/interface/icon/school/icon_school_faru.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_yeru"
+        texturefile = "gfx/interface/icon/school/icon_school_yeru.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_huiru"
+        texturefile = "gfx/interface/icon/school/icon_school_huiru.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_school_shiru"
+        texturefile = "gfx/interface/icon/school/icon_school_shiru.dds"
+    }
+    #儒教
+    spriteType = {
+        name = "GFX_sobpr_bgbg"
+        texturefile = "gfx/interface/sob_conf_background.dds"
+    }
+    spriteType = {
+        name = "GFX_sobpr_bg"
+        texturefile = "gfx/interface/sob_conf_background_1.dds"
+    }
+
+
+	
+    #道教
+	spriteType = {
+        name = "taoism_realm_desc"
+        texturefile = "gfx//interface//custom_gui//taoism_realm_desc.dds"    
+    }
+    #道教地方组织
+    spriteType = {
+        name = "GFX_holy_order_CE_taoism_danding"
+        texturefile = "gfx/interface/holy_orders/CE_taoism_danding.dds"
+        noOfFrames = 4
+    }
+    spriteType = {
+        name = "GFX_holy_order_CE_taoism_zhanyan"
+        texturefile = "gfx/interface/holy_orders/CE_taoism_zhanyan.dds"
+        noOfFrames = 4
+    }
+
+    spriteType = {
+        name = "GFX_holy_order_CE_taoism_fulu"
+        texturefile = "gfx/interface/holy_orders/CE_taoism_fulu.dds"
+        noOfFrames = 4
+    }
+    #东正教
+    spriteType = {
+        name = "GFX_orthodox_tradition_button"
+        texturefile = "gfx//interface//custom_gui//orthodox_tradition_button.dds"    
+    }
+    spriteType = {
+        name = "GFX_innovation_diverse_button"
+        texturefile = "gfx//interface//custom_gui//innovation_diverse_button.dds"
+    }
+}

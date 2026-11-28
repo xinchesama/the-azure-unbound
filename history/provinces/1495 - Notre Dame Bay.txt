@@ -1,0 +1,2 @@
+﻿#1495 - Notre Dame Bay
+discovered_by = north_american

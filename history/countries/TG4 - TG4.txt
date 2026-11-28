@@ -1,0 +1,23 @@
+government = monarchy
+
+add_government_reform = celestial_empire
+technology_group = chinese
+religion = confucianism
+add_harmonized_religion = mahayana
+add_harmonized_religion = taoism
+religious_school = zhuzi_school
+
+primary_culture = gan
+capital = 683
+set_country_flag = chengdai_flag
+
+1444.11.11 = {
+    monarch = {
+        name = "晓昌"
+        dynasty = "¿赵"
+        birth_date = 1420.4.1
+        adm = 6
+        dip = 6
+        mil = 4
+    }
+}

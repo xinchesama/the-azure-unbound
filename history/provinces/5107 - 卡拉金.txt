@@ -1,0 +1,13 @@
+﻿#5107 - 卡拉金
+owner = CHU
+controller = CHU
+culture = kamchatkan
+religion = tengri_pagan_reformed
+trade_goods = fish
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Penzhinsky"
+add_core = CHU
+hre = no

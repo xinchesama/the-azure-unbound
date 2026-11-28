@@ -1,0 +1,917 @@
+#Country Name: Please see filename.
+graphical_culture = asiangfx
+color = { 38 101 255 }
+revolutionary_colors = { 16 8 13 }
+historical_idea_groups = {
+  religious_ideas
+  offensive_ideas
+  trade_ideas
+  defensive_ideas
+  economic_ideas
+  spy_ideas
+  diplomatic_ideas
+  administrative_ideas
+}
+historical_units = {
+  east_asian_spearmen
+  eastern_bow
+  asian_arquebusier
+  asian_charge_cavalry
+  asian_mass_infantry
+  asian_musketeer
+  reformed_asian_musketeer
+  reformed_asian_cavalry
+}
+monarch_names = {
+    "根敦朱巴 #0" = 1  # 来源:原版
+    "札巴迥乃 #0" = 1  # 来源:原版
+    "桑结坚赞桑布 #0" = 1  # 来源:原版
+    "Dön-yö Dorje #0" = 1
+    "阿旺南杰 #0" = 1  # 来源:原版
+    "Töndup Tseten #0" = 1
+    "Phüntso Namgye #0" = 1
+    "噶玛才旦 #0" = 1  # 来源:原版
+    "拉旺多杰 #0" = 1  # 来源:原版
+    "噶玛 丹迥旺波 #0" = 1  # 来源:原版
+    "丹增 达赖 #0" = 1  # 来源:原版
+    "颇罗鼐 索南多杰 #0" = 1  # 来源:原版
+    "居美南杰 #0" = 1  # 来源:原版
+    "罗桑嘉措 #0" = 1  # 来源:原版
+    "仓央嘉措 #0" = 1  # 来源:原版
+    "格桑嘉措 #0" = 1  # 来源:原版
+    "强白嘉措 #0" = 1  # 来源:原版
+    "隆朵嘉措 #0" = 1  # 来源:原版
+    "楚臣嘉措 #0" = 1  # 来源:原版
+    "Gendun Gyastro #0 	#	2nd Dalai Llama #0" = 10
+    "Sonam Gyastro #0 	#	3rd & 4th Dalai Llama #0" = 10
+    "Desi Sangay Gyatso #0 	#	Regent between 5th & 6th Dalai Llama #0" = 5
+    "Ngwaang Yeshi Gyatso #0 	#	Attempted Mongolian coup over 6th Dalai Llama #0" = 5
+    "绛曲" = 1  # 来源:原版
+    "萨迦坚赞" = 1  # 来源:原版
+    "札巴仁钦" = 1  # 来源:原版
+    "札巴绛曲" = 1  # 来源:原版
+    "札巴迥乃" = 1  # 来源:原版
+    "Dangraskya #0" = 1
+    "Datserhim #0" = 1
+    "Dirotiga #0" = 1
+    "Dudlutsen #0" = 1
+    "Krasnetse #0" = 1
+    "Kunhritse #0" = 1
+    "Litsakra #0" = 1
+    "Ljonlji #0" = 1
+    "Mangpu #0" = 1
+    "Martaskra #0" = 1
+    "Molingzan #0" = 1
+    "Muba #0" = 1
+    "Muguni #0" = 1
+    "Mugunpu #0" = 1
+    "Murkya #0" = 1
+    "Nejini #0" = 1
+    "Nerkya #0" = 1
+    "Nyagdod #0" = 1
+    "Nyilni #0" = 1
+    "Pantihritse #0" = 1
+    "Pantimatso #0" = 1
+    "Rangskya #0" = 1
+    "Rangwerro #0" = 1
+    "Rawerni #0" = 1
+    "Rtseni #0" = 1
+    "Sadslungse #0" = 1
+    "Sadsrung #0" = 1
+    "Shimwerro #0" = 1
+    "Skyartse #0" = 1
+    "Talsnetse #0" = 1
+    "Talwerni #0" = 1
+    "Thatseseto #0" = 1
+    "Thetsedar #0" = 1
+    "Thungni #0" = 1
+    "Tigrali #0" = 1
+    "Tigratinsho #0" = 1
+    "Tigunyiri #0" = 1
+    "Timinrang #0" = 1
+    "Tisrang #0" = 1
+    "Tsakrani #0" = 1
+    "Xinuoluo #0" = 1
+    "Zarani #0" = 1
+    "Zlaririm #0" = 1
+    "Aglen #0" = 1
+    "Balpo #0" = 1
+    "Chakna #0" = 1
+    "Changchub #0" = 1
+    "Chatri #0" = 1
+    "Chokey #0" = 1
+    "Chögyal #0" = 1
+    "Chukpo #0" = 1
+    "Daktri #0" = 1
+    "Degyal #0" = 1
+    "Denöl #0" = 1
+    "Desho #0" = 1
+    "Detrin #0" = 1
+    "Detsen #0" = 1
+    "Detrul #0" = 1
+    "Deu #0" = 1
+    "答剌麻八剌 #0" = 1  # 来源:原版
+    "Dickey #0" = 1
+    "Dingtri #0" = 1
+    "Dompu #0" = 1
+    "Dondup #0" = 1
+    "Donyö #0" = 1
+    "Dorje #0" = 1
+    "Drag #0" = 1
+    "Dragpa #0" = 1
+    "Dranga #0" = 1
+    "Drigum #0" = 1
+    "Drogön #0" = 1
+    "Drongnyen #0" = 1
+    "Dusong #0" = 1
+    "Dzamling #0" = 1
+    "Esho #0" = 1
+    "干布 #0" = 1  # 来源:原版
+    "Gangkarwa #0" = 1
+    "Gesar_Caesar #0" = 1
+    "Getong #0" = 1
+    "Gön #0" = 1
+    "Gongpa #0" = 1
+    "Gongru #0" = 1
+    "Gunggyal #0" = 1
+    "Gungsong #0" = 1
+    "Gungtsen #0" = 1
+    "Gyagar #0" = 1
+    "Gyal #0" = 1
+    "杰布 #0" = 1  # 来源:原版
+    "Gyaltore #0" = 1
+    "Gyaltsen #0" = 1
+    "Gyeltsen #0" = 1
+    "Isho #0" = 1
+    "加央 #0" = 1  # 来源:原版
+    "Jekundag #0" = 1
+    "Jetsun #0" = 1
+    "Könchok #0" = 1
+    "Kyidé #0" = 1
+    "Kunga #0" = 1
+    "Langdarma #0" = 1
+    "Lek #0" = 1
+    "Lekpa #0" = 1
+    "Lha #0" = 1
+    "Lhanang #0" = 1
+    "Lingpa #0" = 1
+    "Lodrö #0" = 1
+    "Longtsen #0" = 1
+    "Löntsen #0" = 1
+    "Lotsen #0" = 1
+    "Lukhong #0" = 1
+    "Mangban #0" = 1
+    "Mangnyen #0" = 1
+    "Mangpoje #0" = 1
+    "Mangsham #0" = 1
+    "Mangsong #0" = 1
+    "Mangtsen #0" = 1
+    "Mertri #0" = 1
+    "Muné_Muné #0" = 1
+    "Mutik #0" = 1
+    "Mutri #0" = 1
+    "Muzu #0" = 1
+    "楠府 #0" = 1  # 来源:原版
+    "Namdé #0" = 1
+    "南喀 #0" = 1  # 来源:原版
+    "Namri #0" = 1
+    "Namzhungtsen #0" = 1
+    "Ngawang #0" = 1
+    "Nyantsen #0" = 1
+    "Nyasig #0" = 1
+    "Nyigön #0" = 1
+    "尼玛 #0" = 1  # 来源:原版
+    "Nyingpo #0" = 1
+    "Nytari #0" = 1
+    "Omade #0" = 1
+    "Öpoche #0" = 1
+    "Orgyen #0" = 1
+    "Ösung #0" = 1
+    "保罗 #0" = 1  # 来源:原版
+    "班丹 #0" = 1  # 来源:原版
+    "Palchen #0" = 1
+    "Pälkhortsän #0" = 1
+    "Palkye #0" = 1
+    "Phagpa #0" = 1
+    "婆 #0" = 1  # 来源:原版
+    "Podé #0" = 1
+    "Pude #0" = 1
+    "Pungse #0" = 1
+    "Pungtsen #0" = 1
+    "Raksita #0" = 1
+    "Ramsha #0" = 1
+    "Ralpacan #0" = 1
+    "Rapsel #0" = 1
+    "Rinchen #0" = 1
+    "Sachen #0" = 1
+    "Sadnalegs #0" = 1
+    "Sambhota #0" = 1
+    "Selbar #0" = 1
+    "Senöl #0" = 1
+    "Shakya #0" = 1
+    "尚 #0" = 1  # 来源:原版
+    "Shanglon #0" = 1
+    "Shangnang #0" = 1
+    "Siptri #0" = 1
+    "Sönam #0" = 1
+    "Songtsen #0" = 1
+    "Sotri #0" = 1
+    "Sumnang #0" = 1
+    "Sutse #0" = 1
+    "Tagbu #0" = 1
+    "Takdra #0" = 1
+    "Taknang #0" = 1
+    "Taknye #0" = 1
+    "Taktsab #0" = 1
+    "Tawen #0" = 1
+    "Thönmi #0" = 1
+    "Thothori #0" = 1
+    "Thrikhyiding #0" = 1
+    "Tingngezin #0" = 1
+    "Tisho #0" = 1
+    "Tongtsen #0" = 1
+    "Tori #0" = 1
+    "Trashi #0" = 1
+    "Tridé #0" = 1
+    "Tridra #0" = 1
+    "Tridu #0" = 1
+    "Trimang #0" = 1
+    "Trinring #0" = 1
+    "Trinyen #0" = 1
+    "Trisong #0" = 1
+    "Trisu #0" = 1
+    "Trisumje #0" = 1
+    "Tritog #0" = 1
+    "Tritsen #0" = 1
+    "Tritsuk #0" = 1
+    "Tromo #0" = 1
+    "Trongzhi #0" = 1
+    "Tsangma #0" = 1
+    "Tsemo #0" = 1
+    "Tsen #0" = 1
+    "Tsendro #0" = 1
+    "Tsenpo #0" = 1
+    "Tsensong #0" = 1
+    "Tsentsän #0" = 1
+    "Tsenye #0" = 1
+    "Tsugru #0" = 1
+    "Tsuktsen #0" = 1
+    "Udumtsen #0" = 1
+    "旺楚克 #0" = 1  # 来源:原版
+    "Wangdu #0" = 1
+    "Yongten #0" = 1
+    "Yontan #0" = 1
+    "Yülsung #0" = 1
+    "Yumtän #0" = 1
+    "Zanam #0" = 1
+    "Zangtsa #0" = 1
+    "Zhangtsun #0" = 1
+    "Zhonnu #0" = 1
+    "Zimun #0" = 1
+    "Zindé #0" = 1
+    "Zungtsen #0" = 1
+    "奥博 #0" = 1  # 来源:原版
+    "Abugu #0" = 1
+    "Aguo #0" = 1
+    "Aguzhi #0" = 1
+    "阿拉 #0" = 1  # 来源:原版
+    "Dorjee #0" = 1
+    "Kalden #0" = 1
+    "Karma #0" = 1
+    "Lobsang #0" = 1
+    "Mingma #0" = 1
+    "Nawang #0" = 1
+    "Nima #0" = 1
+    "Chodak #0" = 1
+    "Changyuan #0" = 1
+    "Chucai #0" = 1
+    "椿 #0" = 1  # 来源:原版
+    "Chunyou #0" = 1
+    "Chuzhi #0" = 1
+    "Ci #0" = 1
+    "Cite #0" = 1
+    "Ciwang #0" = 1
+    "达利 #0" = 1  # 来源:原版
+    "陶 #0" = 1  # 来源:原版
+    "Daoyin #0" = 1
+    "大士 #0" = 1  # 来源:原版
+    "Deguang #0" = 1
+    "Deming #0" = 1
+    "Dewang #0" = 1
+    "Deyuan #0" = 1
+    "Di #0" = 1
+    "Diela #0" = 1
+    "Dilie #0" = 1
+    "Dilu #0" = 1
+    "Dorlipun #0" = 1
+    "度 #0" = 1  # 来源:原版
+    "Duolubu #0" = 1
+    "Duoluo #0" = 1
+    "Duomi #0" = 1
+    "Fangde #0" = 1
+    "Fuguzhi #0" = 1
+    "Fuliu #0" = 1
+    "福宜 #0" = 1  # 来源:原版
+    "Gan #0" = 1
+    "棡 #0" = 1  # 来源:原版
+    "Gaoligu #0" = 1
+    "Gongmao #0" = 1
+    "Gongzao #0" = 1
+    "灌 #0" = 1  # 来源:原版
+    "Guang #0" = 1
+    "Guangbi #0" = 1
+    "桂 #0" = 1  # 来源:原版
+    "国昌 #0" = 1  # 来源:原版
+    "Guozhe #0" = 1
+    "郝 #0" = 1  # 来源:原版
+    "何 #0" = 1  # 来源:原版
+    "Hechen #0" = 1
+    "Hongben #0" = 1
+    "弘道 #0" = 1  # 来源:原版
+    "Hongfan #0" = 1
+    "Hongji #0" = 1
+    "Hongyong #0" = 1
+    "Hongzhen #0" = 1
+    "Hougu #0" = 1
+    "Huaijie #0" = 1
+    "Huaixiu #0" = 1
+    "Hudujin #0" = 1
+    "橞 #0" = 1  # 来源:原版
+    "Huiyuan #0" = 1
+    "Hunhe #0" = 1
+    "杰 #0" = 1  # 来源:原版
+    "谨 #0" = 1  # 来源:原版
+    "桱 #0" = 1  # 来源:原版
+    "Jingtang #0" = 1
+    "Jinzhong #0" = 1
+    "Jiqian #0" = 1
+    "Jiuli #0" = 1
+    "Jiushao #0" = 1
+    "济远 #0" = 1  # 来源:原版
+    "Jue #0" = 1
+    "濬 #0" = 1  # 来源:原版
+    "Junshi #0" = 1
+    "Kaigu #0" = 1
+    "Kailuo #0" = 1
+    "毛田 #0" = 1  # 来源:原版
+    "Keling #0" = 1
+    "Kenagan #0" = 1
+    "Ketuyu #0" = 1
+    "Keyong #0" = 1
+    "Kuan #0" = 1
+    "Kuge #0" = 1
+    "Kui #0" = 1
+    "Kuo #0" = 1
+    "Liangzuo #0" = 1
+    "Lihu #0" = 1
+    "林 #0" = 1  # 来源:原版
+    "Linggong #0" = 1
+    "Lishan #0" = 1
+    "Liuge #0" = 1
+    "Loguo #0" = 1
+    "Longqing #0" = 1
+    "Longxian #0" = 1
+    "Longxu #0" = 1
+    "Longyou #0" = 1
+    "Louguo #0" = 1
+    "陆 #0" = 1  # 来源:原版
+    "Luju #0" = 1
+    "Luzhi #0" = 1
+    "Mada #0" = 1
+    "梅 #0" = 1  # 来源:原版
+    "Maozhen #0" = 1
+    "旻 #0" = 1  # 来源:原版
+    "Ming #0" = 1
+    "Mingyi #0" = 1
+    "Mohui #0" = 1
+    "Naihe #0" = 1
+    "Nieli #0" = 1
+    "Nielieji #0" = 1
+    "Noulisi #0" = 1
+    "Nu #0" = 1
+    "Paolu #0" = 1
+    "Pedie #0" = 1
+    "Pusuwan #0" = 1
+    "杞 #0" = 1  # 来源:原版
+    "Qianshun #0" = 1
+    "Qinde #0" = 1
+    "Quchulu #0" = 1
+    "Quju #0" = 1
+    "Qulie #0" = 1
+    "Qulu #0" = 1
+    "Renxian #0" = 1
+    "Renxiao #0" = 1
+    "阮 #0" = 1  # 来源:原版
+    "睿智 #0" = 1  # 来源:原版
+    "Salade #0" = 1
+    "Saladi #0" = 1
+    "Sha #0" = 1
+    "Shao #0" = 1
+    "Sheng #0" = 1
+    "Shenmi #0" = 1
+    "施 #0" = 1  # 来源:原版
+    "Shihuo #0" = 1
+    "Shilu #0" = 1
+    "Shinan #0" = 1
+    "Shizhong #0" = 1
+    "周 #0" = 1  # 来源:原版
+    "Shulu #0" = 1
+    "司 #0" = 1  # 来源:原版
+    "Sicheng #0" = 1
+    "Sidao #0" = 1
+    "Side #0" = 1
+    "松 #0" = 1  # 来源:原版
+    "Songrui #0" = 1
+    "Suogu #0" = 1
+    "Tabuyan #0" = 1
+    "Tadun #0" = 1
+    "泰 #0" = 1  # 来源:原版
+    "Taishan #0" = 1
+    "Taishi #0" = 1
+    "Taiyi #0" = 1
+    "Temei #0" = 1
+    "Tianxiang #0" = 1
+    "Tingjian #0" = 1
+    "彤 #0" = 1  # 来源:原版
+    "Tuguci #0" = 1
+    "Tuyu #0" = 1
+    "Waihe #0" = 1
+    "Wangrong #0" = 1
+    "Wansi #0" = 1
+    "Wanxin #0" = 1
+    "韦 #0" = 1  # 来源:原版
+    "温 #0" = 1  # 来源:原版
+    "Wenshunu #0" = 1
+    "Wenzao #0" = 1
+    "Wolila #0" = 1
+    "Wotela #0" = 1
+    "Wuge #0" = 1
+    "Wujun #0" = 1
+    "Wumo #0" = 1
+    "Wuyi #0" = 1
+    "Wuyu #0" = 1
+    "Wuzheng #0" = 1
+    "Xi #0" = 1
+    "李 #0" = 1  # 来源:原版
+    "Xiangwen #0" = 1
+    "Xiaozheng #0" = 1
+    "Xiaozhong #0" = 1
+    "Xiazhen #0" = 1
+    "Xidi #0" = 1
+    "Xinie #0" = 1
+    "Xiu #0" = 1
+    "Xiuge #0" = 1
+    "Xunning #0" = 1
+    "Yali #0" = 1
+    "菼 #0" = 1  # 来源:原版
+    "Yangxi #0" = 1
+    "Yanxi #0" = 1
+    "Yanzhang #0" = 1
+    "Yaogu #0" = 1
+    "Yaoshinu #0" = 1
+    "李 #0" = 1  # 来源:原版
+    "Yilie #0" = 1
+    "翊镠 #0" = 1  # 来源:原版
+    "Yixinning #0" = 1
+    "Yongning #0" = 1
+    "Yougui #0" = 1
+    "Youqing #0" = 1
+    "Youyu #0" = 1
+    "济 #0" = 1  # 来源:原版
+    "Yuanhao #0" = 1
+    "Yunching #0" = 1
+    "Yundeshi #0" = 1
+    "Yuyu #0" = 1
+    "Zanhua #0" = 1
+    "Zao #0" = 1
+    "Zeduan #0" = 1
+    "Zengbo #0" = 1
+    "Zhangyuan #0" = 1
+    "Zhaosan #0" = 1
+    "桢 #0" = 1  # 来源:原版
+    "Zhengchang #0" = 1
+    "Zhengyan #0" = 1
+    "Zhibuwu #0" = 1
+    "Zhigu #0" = 1
+    "Zhilugu #0" = 1
+    "Zhixian #0" = 1
+    "致远 #0" = 1  # 来源:原版
+    "豫 #0" = 1  # 来源:原版
+    "Zhonggong #0" = 1
+    "Zhongji #0" = 1
+    "钟铉 #0" = 1  # 来源:原版
+    "Zhongyan #0" = 1
+    "Zhongyuan #0" = 1
+    "Zhulie #0" = 1
+    "Zongjiao #0" = 1
+    "Zongzhen #0" = 1
+    "Zuli #0" = 1
+    "Zunxu #0" = 1
+    "Zuqian #0" = 1
+    "Xjwa #0" = 1
+    "Khej #0" = 1
+    "Xwej #0" = 1
+    "Thjij-po #0" = 1
+    "Changyun #0" = 1
+    "程 #0" = 1  # 来源:原版
+    "承钧 #0" = 1  # 来源:原版
+    "Chixin #0" = 1
+    "Chonggui #0" = 1
+    "Chongrong #0" = 1
+    "Atimuwer #0" = 1
+    "Berkya #0" = 1
+    "Bonchung #0" = 1
+    "Chimetsukphü #0" = 1
+    "Chirum #0" = 1
+    "Chunmardang #0" = 1
+    "Dakhor #0" = 1
+    "Damitheke #0" = 1
+    "Damshe #0" = 1
+    "Dangwa #0" = 1
+    "Demdruk #0" = 1
+    "Denpar #0" = 1
+    "Dokchen #0" = 1
+    "Donla #0" = 1
+    "Draktsen #0" = 1
+    "Draktsubkye #0" = 1
+    "Drenpa #0" = 1
+    "Dud #0" = 1
+    "Duddul #0" = 1
+    "Durshen #0" = 1
+    "Dzomar #0" = 1
+    "Gawagye #0" = 1
+    "Gekhö #0" = 1
+    "Göwar #0" = 1
+    "Gurser #0" = 1
+    "Guwer #0" = 1
+    "Gyalwa #0" = 1
+    "Gyer #0" = 1
+    "Gyerme #0" = 1
+    "Gyerpung #0" = 1
+    "Gyung #0" = 1
+    "Gyungyar #0" = 1
+    "Harachipar #0" = 1
+    "Hrido #0" = 1
+    "Hripa #0" = 1
+    "Hrista #0" = 1
+    "Jönwa #0" = 1
+    "Kalarasa #0" = 1
+    "Khyabpa #0" = 1
+    "Kuchi #0" = 1
+    "Kunla #0" = 1
+    "Kyabpai #0" = 1
+    "Kyeshe #0" = 1
+    "Kyichuk #0" = 1
+    "Kyile #0" = 1
+    "Labchen #0" = 1
+    "Lakring #0" = 1
+    "Lampa #0" = 1
+    "Langboche #0" = 1
+    "Larje #0" = 1
+    "Likmigyal #0" = 1
+    "Likmikya #0" = 1
+    "Likmur #0" = 1
+    "Liknyashur #0" = 1
+    "Liknyikya #0" = 1
+    "Liknyirhya #0" = 1
+    "Liwergyer #0" = 1
+    "Lokpai #0" = 1
+    "Löpo #0" = 1
+    "Lopön #0" = 1
+    "Ludrub #0" = 1
+    "Luje #0" = 1
+    "Lurab #0" = 1
+    "Lutsen #0" = 1
+    "Mabu #0" = 1
+    "Mangke #0" = 1
+    "Marpo #0" = 1
+    "Martang #0" = 1
+    "Mebar #0" = 1
+    "梅噶 #0" = 1  # 来源:原版
+    "Meri #0" = 1
+    "Merutse #0" = 1
+    "Milüsamlek #0" = 1
+    "Mikmar #0" = 1
+    "Milwo #0" = 1
+    "Mra #0" = 1
+    "Mrabon #0" = 1
+    "Mranyite #0" = 1
+    "Mrawa #0" = 1
+    "Mucho #0" = 1
+    "Mukhö #0" = 1
+    "Mukhung #0" = 1
+    "Mulakhung #0" = 1
+    "Mumar #0" = 1
+    "Muwer #0" = 1
+    "Muwernor #0" = 1
+    "Namdak #0" = 1
+    "Namje #0" = 1
+    "Namse #0" = 1
+    "Nangwa #0" = 1
+    "Nangzher #0" = 1
+    "Naro #0" = 1
+    "狭海 #0" = 1  # 来源:原版
+    "Norgyi #0" = 1
+    "Ökar #0" = 1
+    "Ösel #0" = 1
+    "Pebon #0" = 1
+    "Pholha #0" = 1
+    "Pung #0" = 1
+    "Rabtson #0" = 1
+    "Rakhuk #0" = 1
+    "Salwa #0" = 1
+    "Sangjo #0" = 1
+    "Sangpo #0" = 1
+    "Sangto #0" = 1
+    "Sehrigyer #0" = 1
+    "Senggetram #0" = 1
+    "Shebu #0" = 1
+    "Shele #0" = 1
+    "Shelgyung #0" = 1
+    "Shenlha #0" = 1
+    "Shenpa #0" = 1
+    "Shenrab #0" = 1
+    "Sridpa #0" = 1
+    "Takla #0" = 1
+    "Takma #0" = 1
+    "Tenzin #0" = 1
+    "Thenwa #0" = 1
+    "Thipang #0" = 1
+    "Thokgö #0" = 1
+    "Thoktse #0" = 1
+    "Thuchen #0" = 1
+    "Tobchen #0" = 1
+    "Tonggyung #0" = 1
+    "Tönpa #0" = 1
+    "Traphü #0" = 1
+    "Trideiöpo #0" = 1
+    "Tridem #0" = 1
+    "Tridü #0" = 1
+    "Trimen #0" = 1
+    "Triwer #0" = 1
+    "Troto #0" = 1
+    "Tsepo #0" = 1
+    "Wal #0" = 1
+    "Werya #0" = 1
+    "Yangje #0" = 1
+    "Yidring #0" = 1
+    "Zache #0" = 1
+    "Zijid #0" = 1
+    "Zingkye #0" = 1
+    "Zingpa #0" = 1
+    "Zutse #0" = 1
+    "桑杰嘉措 #0" = 1  # 来源:原版
+    "洛桑 益西 #0" = 1  # 来源:原版
+    "班丹 益西 #0" = 1  # 来源:原版
+    "阿沛达那 #0" = 1  # 来源:原版
+    "晋美 旺杰 #0" = 1  # 来源:原版
+    "扎西群培 #0" = 1  # 来源:原版
+    "巴普 格敦 #0" = 1  # 来源:原版
+    "迦摩罗 #0" = -1  # 来源:原版
+    "英迪拉 #0" = -1  # 来源:原版
+    "苏拉 巴里涅 #0" = -1  # 来源:原版
+    "贡桑 #0" = -1  # 来源:原版
+    "德吉 曲登 #0" = -1  # 来源:原版
+}
+leader_names = {
+    "干布"  # 来源:原版
+    "松"  # 来源:原版
+    "色格"  # 来源:原版
+    "特钦"  # 来源:原版
+    "索南"  # 来源:原版
+    "扎西"  # 来源:原版
+    "次旺"  # 来源:原版
+    "旺堆"  # 来源:原版
+    "旺扎"  # 来源:原版
+    "平措"  # 来源:原版
+    "Tsongkha"
+    "Jyekundo"
+    "Sepla"
+    "Itanager"
+    "尼玛"  # 来源:原版
+    "Doendrub"
+    "Hungrel"
+    "Kyichu"
+    "Jambay"
+    "Trongsa"
+    "Skardu"
+    "Huldi"
+    "Lhoyu"
+    "Anini"
+    "Khon"
+    "Purgyal"
+    "Namgyal"
+    "Glo"
+    "察哈尔"  # 来源:原版
+    "Lhomon"
+    "Monyul"
+    "Tsepong"
+    "Zhangzhung"
+    "李"  # 来源:原版
+    "Ngülkhar"
+    "Mang"
+    "Ruyong"
+    "吞弥"  # 来源:原版
+    "Myang"
+    "Gnyal"
+    "Gar"
+    "Murong"
+    "'Damgyi"
+    "Chimza"
+    "Nanam"
+    "蒙"  # 来源:原版
+    "Karchen"
+    "Lharig"
+    "巴哩"  # 来源:原版
+    "Machig"
+    "Sharpa"
+    "Palrin"
+    "Khangsarpa"
+    "朗"  # 来源:原版
+    "Tong"
+    "Shambhala"
+    "Löntsän"
+    "噶尔"  # 来源:原版
+    "Camakakhura"
+    "Kekadhunama"
+    "Miwoche"
+    "托姆比亚"  # 来源:原版
+    "Hunza"
+    "Weiming"
+    "Weimu"
+    "Yangmi"
+    "Zhuli"
+    "Yeli"
+    "Meiyi"
+    "Mozang"
+    "Duola"
+    "Mikemote"
+    "Momu"
+    "Tuoba"
+    "Xifeng"
+    "Feiting"
+    "Wangli"
+    "Pochao"
+    "Yeci"
+    "Fangdang"
+    "Miqin"
+    "Tangwu"
+    "Qitai"
+    "Wumi"
+    "Pochou"
+    "Phug"
+    "Pung"
+    "Brusha"
+    "Samtho"
+    "Nagchu"
+    "Qangtang"
+    "Gurib"
+    "穆"  # 来源:原版
+    "Triwer"
+    "Khyung"
+    "Tsepang"
+    "Mra"
+    "Chakpa"
+    "乌钵"  # 来源:原版
+    "Hö"
+    "Draktsa"
+    "Dro"
+    "Namthuk"
+    "恩兰"  # 来源:原版
+    "Pa"
+    "朱"  # 来源:原版
+    "Meu"
+    "布鲁"  # 来源:原版
+    "孔"  # 来源:原版
+    "Dak"
+    "娘"  # 来源:原版
+    "Tridun"
+    "尚"  # 来源:原版
+    "Phacho"
+    "Rawa"
+    "Chuktshang"
+    "Namru"
+    "色"  # 来源:原版
+    "Ra"
+    "Sumpa"
+    "Supiya"
+    "Sunpo"
+    "Supi"
+    "Suvarnagotra"
+    "Dongkar"
+    "Magyal"
+    "Ge"
+    "Belpa"
+    "Sekhor"
+    "Kye"
+    "Namra"
+    "Rigö"
+    "Chudmar"
+    "南"  # 来源:原版
+    "Ngam"
+    "Rme'u"
+    "Spa"
+    "贝尔"  # 来源:原版
+    "We"
+    "Gos"
+    "Chimshang"
+    "Broza"
+    "Khyungpo"
+    "Omade"
+    "张"  # 来源:原版
+    "库"  # 来源:原版
+    "Nge"
+    "Zhungpa"
+    "Gotsang"
+    "Drampagyang"
+    "Qangma"
+    "Riwoqê"
+    "Yümai"
+    "Tamu"
+    "Namsai"
+    "Joram"
+    "Poyul"
+    "萨迦"  # 来源:原版
+    "Khön"
+    "Pakmodru"
+    "Yarlung"
+    "Taktse"
+    "Dege"
+    "Fuqi"
+    "Gê'gyai"
+    "安多"  # 来源:原版
+    "Pangong"
+    "Palola"
+    "Bumthang"
+    "Paro"
+    "却白"  # 来源:原版
+    "次仁"  # 来源:原版
+    "拉布杰"  # 来源:原版
+    "嘉措"  # 来源:原版
+    "旺格波"  # 来源:原版
+    "彭焦尔"  # 来源:原版
+    "嘉晨"  # 来源:原版
+    "旺楚克"  # 来源:原版
+    "彭措"  # 来源:原版
+    "洛皮"  # 来源:原版
+    "穆"  # 来源:原版
+    "董"  # 来源:原版
+    "东"  # 来源:原版
+    "扎"  # 来源:原版
+    "竹"  # 来源:原版
+    "巴思"  # 来源:原版
+    "农"  # 来源:原版
+    "蔡彭"  # 来源:原版
+    "布里"  # 来源:原版
+    "孟"  # 来源:原版
+    "秦"  # 来源:原版
+    "巴尔"  # 来源:原版
+    "属庐"  # 来源:原版
+    "庐"  # 来源:原版
+    "八思"  # 来源:原版
+    "许布"  # 来源:原版
+    "尼牙"  # 来源:原版
+    "古思"  # 来源:原版
+    "绛"  # 来源:原版
+    "侬"  # 来源:原版
+    "卓"  # 来源:原版
+    "玛"  # 来源:原版
+    "聂巴"  # 来源:原版
+    "昆"  # 来源:原版
+    "卡"  # 来源:原版
+    "郎"  # 来源:原版
+    "仁蚌"  # 来源:原版
+    "辛厦巴"  # 来源:原版
+    "绛贾"  # 来源:原版
+    "巴"  # 来源:原版
+    "琼波"  # 来源:原版
+    "年美"  # 来源:原版
+    "克伯卢"  # 来源:原版
+    "希格尔"  # 来源:原版
+    "巴尔蒂"  # 来源:原版
+    "拉普苏"  # 来源:原版
+    "康次"  # 来源:原版
+    "普里"  # 来源:原版
+}
+ship_names = {
+    "马尔康"  # 来源:原版
+    "打箭炉"  # 来源:原版
+    "江孜"  # 来源:原版
+    "甘孜"  # 来源:原版
+    "拉萨"  # 来源:原版
+    "洛子"  # 来源:原版
+    "马卡鲁"  # 来源:原版
+    "那曲"  # 来源:原版
+    "林芝"  # 来源:原版
+    "乃东"  # 来源:原版
+    "般巴"  # 来源:原版
+    "昌都"  # 来源:原版
+    "日喀则"  # 来源:原版
+    "萨迦"  # 来源:原版
+    "定日"  # 来源:原版
+}
+
+army_names = {
+}
+fleet_names = {
+}

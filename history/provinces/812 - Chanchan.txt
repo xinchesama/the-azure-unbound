@@ -1,0 +1,17 @@
+﻿#812 - Chanchan
+owner = CHM
+controller = CHM
+culture = chimuan
+religion = inti
+trade_goods = cocoa
+discovered_by = south_american
+discovered_by = andean
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+capital = "Chanchan"
+add_core = CHM
+hre = no
+fort_15th = yes
+center_of_trade = 1

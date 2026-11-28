@@ -1,0 +1,2 @@
+﻿#1726 - Southern Pacifc #10
+discovered_by = polynesian_tech

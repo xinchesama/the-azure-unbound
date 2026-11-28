@@ -1,0 +1,129 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = chihan
+capital = 5393
+
+# 1402.6.6 = { 
+# 	capital = 2478
+# 	primary_culture = chimin
+# 	technology_group = high_american
+# #	add_government_reform = celestial_empire_kaituotuan
+# 	monarch = {
+# 		name = "乃特「瀚汉大将军」"
+# 		dynasty = "¿高"
+# 		birth_date = 1376.7.23
+# 		death_date = 1402.6.7
+# 		adm = 1
+#         dip = 3
+#         mil = 6
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = zealot_personality #狂热
+# 	#add_ruler_personality = industrious_personality #勤政
+# 	#add_ruler_personality = expansionist_personality #进取
+# 	leader = {	
+# 		name = "董墨"		
+# 		type = general			
+# 		fire = 4	
+# 		shock = 5
+# 		manuever = 1	
+# 		siege = 1
+# 		birth_date = 1380.1.1
+# 		death_date = 1402.6.7
+# 		personality = frontline_holder_personality
+# 	}
+# }
+# 1402.6.7 = { 
+# 	capital = 2180
+# 	primary_culture = xibei
+# 	technology_group = chinese
+# 	add_government_reform = chinese_warlord
+# }
+1444.11.11 = {
+	capital = 5393
+	add_government_reform = chinese_warlord
+   	monarch = {
+		name = "江龙"
+		dynasty = "¿高"
+		birth_date = 1402.1.1
+		death_date = 1444.11.13
+		adm = 2
+		dip = 1
+		mil = 4
+	} 
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = fertile_personality
+	#add_ruler_personality = strict_personality
+	#add_ruler_personality = bold_fighter_personality
+	queen = { 
+		country_of_origin = ZH3
+		name = "菊"
+		monarch_name = "菊"
+		dynasty = "¿白"
+		birth_date = 1401.1.1
+		death_date = 1444.11.13
+		adm = 1
+		dip = 3
+		mil = 0
+		female = yes
+	}
+	add_queen_personality = drunkard_personality
+}
+# 1444.11.13 = {
+# 	capital = 2180
+# 	add_government_reform = chinese_warlord
+# }
+# 1643.1.1 = {
+# 	monarch = {
+# 		name = "如砺"
+# 		dynasty = "¿高"
+# 		death_date = 1646.1.1
+# 		adm = 0
+# 		dip = 3
+# 		mil = 2
+# 		leader = {
+# 			name = "高如砺" 
+# 			type = general
+# 			fire = 2
+# 			shock = 2
+# 			manuever = 4
+# 			siege = 1
+# 			personality = glory_seeker_personality
+# 		}
+# 	}
+# 	#clear_scripted_personalities = yes
+# #	add_country_modifier = {
+# #		name = "junfa_regime_of_china"
+# #		duration = -1
+# #	}
+# }
+# 1658.4.25 = {
+# 	capital = 4212
+# 	monarch = {
+# 		name = "承恩"
+# 		dynasty = "¿高"
+# 		death_date = 1659.10.4
+# 		adm = 1
+# 		dip = 2
+# 		mil = 3
+# 		leader = {
+# 			name = "高承恩" 
+# 			type = general
+# 			fire = 2
+# 			shock = 3
+# 			manuever = 4
+# 			siege = 1
+# 			personality = born_to_the_saddle_personality
+# 		}
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = cruel_personality
+# 	#add_ruler_personality = bold_fighter_personality
+# 	#add_ruler_personality = well_connected_personality
+# }

@@ -1,0 +1,502 @@
+country_decisions = {
+
+    establish_chinese_cultural_circle_on = {
+        major = yes
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            NOT = {
+                has_country_flag = establish_chinese_cultural_circle
+            }
+            any_owned_province = {
+                OR = {
+                    culture = vietnamese
+                    culture_group = korean_g
+                    culture_group = tibetan_group
+                    culture = mongol
+                    culture = chahar
+                    culture = khorchin
+                    culture = khalkha
+                    culture = oirats
+                    culture = zhuang
+                    culture = manchu
+                    culture = uyghur
+                    culture_group = japanese_g
+                }
+            }
+        }
+        allow = {
+        }
+        effect = {
+            set_country_flag = establish_chinese_cultural_circle
+        }
+    }
+
+    establish_chinese_cultural_circle_off = {
+        major = yes
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                OR = {
+                    culture = vietnamese
+                    culture_group = korean_g
+                    culture_group = tibetan_group
+                    culture = mongol
+                    culture = chahar
+                    culture = khorchin
+                    culture = khalkha
+                    culture = oirats
+                    culture = zhuang
+                    culture = manchu
+                    culture = uyghur
+                    culture_group = japanese_g
+                }
+            }
+        }
+        allow = {
+        }
+        effect = {
+            clr_country_flag = establish_chinese_cultural_circle
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+
+    sinicized_vietnamese = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = vietnamese
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = military_governors_decision
+            owns_all_provinces = {
+                culture = vietnamese
+            }
+            owns_all_provinces = {
+                culture = vietnamese
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = vietnamese
+                    is_core = ROOT
+                }
+                change_culture = vietnamese_new
+            }
+        }
+    }
+
+    sinicized_korean = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture_group = korean_g
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = military_governors_decision
+            owns_all_provinces = {
+                culture_group = korean_g
+            }
+            owns_all_provinces = {
+                culture_group = korean_g
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture_group = korean_g
+                    is_core = ROOT
+                }
+                change_culture = korean_new
+            }
+        }
+    }
+
+    sinicized_tibetan = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = tibetan
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = military_governors_decision
+            owns_all_provinces = {
+                culture = tibetan
+            }
+            owns_all_provinces = {
+                culture = tibetan
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = tibetan
+                    is_core = ROOT
+                }
+                change_culture = tibetan_new
+            }
+        }
+    }
+
+    sinicized_mongol = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                OR = {
+                    culture = mongol
+                    culture = chahar
+                    culture = khorchin
+                    culture = khalkha
+                    culture = oirats
+                }
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = military_governors_decision
+            owns_all_provinces = {
+                OR = {
+                    culture = mongol
+                    culture = chahar
+                    culture = khorchin
+                    culture = khalkha
+                    culture = oirats
+                }
+            }
+            owns_all_provinces = {
+                OR = {
+                    culture = mongol
+                    culture = chahar
+                    culture = khorchin
+                    culture = khalkha
+                    culture = oirats
+                }
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    OR = {
+                        culture = mongol
+                        culture = chahar
+                        culture = khorchin
+                        culture = khalkha
+                        culture = oirats
+                    }
+                    is_core = ROOT
+                }
+                change_culture = altaic_new
+            }
+        }
+    }
+
+    sinicized_zhuang = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = zhuang
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = establish_gaituguiliu_decision
+            owns_all_provinces = {
+                culture = zhuang
+            }
+            owns_all_provinces = {
+                culture = zhuang
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = zhuang
+                    is_core = ROOT
+                }
+                change_culture = zhuang_new
+            }
+        }
+    }
+
+    sinicized_manchu = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = manchu
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = military_governors_decision
+            owns_all_provinces = {
+                culture = manchu
+            }
+            owns_all_provinces = {
+                culture = manchu
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = manchu
+                    is_core = ROOT
+                }
+                change_culture = manchu_new
+            }
+        }
+    }
+
+    sinicized_liuqiu = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = chongsheng
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = seaban_decision
+            owns_all_provinces = {
+                culture = chongsheng
+            }
+            owns_all_provinces = {
+                culture = chongsheng
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = chongsheng
+                    is_core = ROOT
+                }
+                change_culture = liuqiu
+            }
+        }
+    }
+
+    sinicized_uyghur = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = uyghur
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = military_governors_decision
+            owns_all_provinces = {
+                culture = uyghur
+            }
+            owns_all_provinces = {
+                culture = uyghur
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = uyghur
+                    is_core = ROOT
+                }
+                change_culture = uyghur_new
+            }
+        }
+    }
+
+    sinicized_yi = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = yi
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = establish_gaituguiliu_decision
+            owns_all_provinces = {
+                culture = yi
+            }
+            owns_all_provinces = {
+                culture = yi
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = yi
+                    is_core = ROOT
+                }
+                change_culture = yi_new
+            }
+        }
+    }
+
+    sinicized_bai = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = bai
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = establish_gaituguiliu_decision
+            owns_all_provinces = {
+                culture = bai
+            }
+            owns_all_provinces = {
+                culture = bai
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = bai
+                    is_core = ROOT
+                }
+                change_culture = bai_new
+            }
+        }
+    }
+
+    sinicized_miao = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture = miao
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = establish_gaituguiliu_decision
+            owns_all_provinces = {
+                culture = miao
+            }
+            owns_all_provinces = {
+                culture = miao
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture = miao
+                    is_core = ROOT
+                }
+                change_culture = miao_new
+            }
+        }
+    }
+
+    sinicized_japanese = {
+        major = no
+        potential = {
+            is_emperor_of_china = yes
+            culture_group = east_asian
+            has_country_flag = establish_chinese_cultural_circle
+            any_owned_province = {
+                culture_group = japanese_g
+            }
+        }
+        allow = {
+            empire_of_china_reform_passed = seaban_decision
+            owns_all_provinces = {
+                culture_group = japanese_g
+            }
+            owns_all_provinces = {
+                culture_group = japanese_g
+                has_owner_accepted_culture = yes
+                is_core = ROOT
+            }
+            years_of_income = 1.0
+        }
+        effect = {
+            add_years_of_income = -1.0
+            every_owned_province = {
+                limit = {
+                    culture_group = japanese_g
+                    NOT = {
+                        province_id = 1015
+                    }
+                    is_core = ROOT
+                }
+                change_culture = japanese_new
+            }
+        }
+    }
+}

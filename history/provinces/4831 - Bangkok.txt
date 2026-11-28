@@ -1,0 +1,17 @@
+﻿#4831 - Bangkok
+owner = AYU
+controller = AYU
+culture = central_thai
+religion = buddhism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Bangkok"
+add_core = AYU
+hre = no

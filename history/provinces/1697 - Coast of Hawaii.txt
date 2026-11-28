@@ -1,0 +1,2 @@
+﻿#1697 - Coast of Hawaii
+discovered_by = polynesian_tech

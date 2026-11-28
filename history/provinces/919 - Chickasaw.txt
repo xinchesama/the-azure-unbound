@@ -1,0 +1,14 @@
+﻿#919 - Chickasaw
+owner = CHI
+controller = CHI
+culture = chickasaw
+religion = totemism
+trade_goods = grain
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Chickasaw"
+add_core = CHI
+hre = no

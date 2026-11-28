@@ -1,0 +1,9 @@
+﻿#957 - Delaware
+culture = delaware
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 4
+base_production = 4
+base_manpower = 2
+hre = no

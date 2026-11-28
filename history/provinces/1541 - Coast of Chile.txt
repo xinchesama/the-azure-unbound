@@ -1,0 +1,2 @@
+﻿#1541 - Coast of Chile
+discovered_by = south_american

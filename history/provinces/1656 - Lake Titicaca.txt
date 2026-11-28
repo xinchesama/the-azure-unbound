@@ -1,0 +1,3 @@
+﻿#1656 - Lake Titicaca
+discovered_by = south_american
+discovered_by = andean

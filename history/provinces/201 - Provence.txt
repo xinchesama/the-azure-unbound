@@ -1,0 +1,23 @@
+﻿#201 - Toulon
+owner = PRO
+controller = PRO
+culture = occitain
+religion = catholic
+trade_goods = wine
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 8
+base_production = 8
+base_manpower = 5
+is_city = yes
+capital = "Aix-en-Provence"
+add_core = PRO
+hre = no
+fort_15th = yes
+center_of_trade = 1
+add_permanent_province_modifier = {
+	name = rhone_estuary_modifier
+	duration = -1
+}

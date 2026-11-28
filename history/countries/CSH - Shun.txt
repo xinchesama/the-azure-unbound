@@ -1,0 +1,30 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+primary_culture = qin
+capital = 2179 # Fengyuan
+# set_country_flag = can_select_chinese_dyansty_flag
+
+
+1427.1.1 = {
+	monarch = { 
+		name = "꫃Â成"	
+		dynasty = "李"
+		birth_date = 1406.9.22
+		death_date = 1445.7.26
+		culture = xibei
+		adm = 4
+		dip = 6
+		mil = 5
+		leader = { 
+			name = "李꫃Â成"
+			type = general
+			fire = 0
+			shock = 5
+			manuever = 6
+			siege = 5
+			personality = siege_specialist_personality
+		}
+	}
+}

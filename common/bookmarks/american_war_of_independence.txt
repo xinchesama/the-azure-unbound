@@ -1,0 +1,11 @@
+# [NE] 非 1444 年剧本，已停用（原版内容注释保留，需恢复时去掉行首 # 即可）
+# bookmark =
+# {
+# 	name = "USA_NAME"
+# 	desc = "USA_DESC"
+# 	date = 1776.7.4
+#
+# 	country = USA
+# 	country = GBR
+# 	country = FRA
+# }

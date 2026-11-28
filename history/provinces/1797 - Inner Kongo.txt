@@ -1,0 +1,2 @@
+﻿#1797 - Inner Kongo
+discovered_by = central_african

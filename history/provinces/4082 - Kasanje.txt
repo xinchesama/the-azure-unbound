@@ -1,0 +1,14 @@
+﻿#4082 - Kasanje
+owner = KSJ
+controller = KSJ
+culture = mbangala
+religion = shamanism
+trade_goods = slaves
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Kasanje"
+add_core = KSJ
+hre = no

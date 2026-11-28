@@ -1,0 +1,17 @@
+﻿#600 - Ayutthaya
+discovered_by = chinese
+discovered_by = indian
+owner = AYU
+controller = AYU
+culture = central_thai
+religion = buddhism
+trade_goods = grain
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Lopburi"
+add_core = AYU
+hre = no
+fort_15th = yes
+center_of_trade = 2

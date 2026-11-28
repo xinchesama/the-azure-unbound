@@ -1,0 +1,84 @@
+government = tribal  
+add_government_reform = jiangjun_fu
+technology_group = nomad_group
+religion = mingjiao
+religious_school = kongzi_school
+primary_culture = mongol
+capital = 5205	# Hohhot
+
+1412.1.1 = {
+	monarch = {
+		name = "Bars Boluot"
+		dynasty = "孛儿꫃S늴e"
+		birth_date = 1390.1.1
+		death_Date = 1445.1.1
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+	heir = {
+		name = "Altan"
+		monarch_name = "Altan"
+		dynasty = "孛儿꫃S늴e"
+		birth_date = 1412.1.1
+		death_Date = 1582.1.1
+		claim = 95
+		adm = 5
+		dip = 4
+		mil = 5
+	}
+}
+
+# 1542.1.1 = {
+# 	monarch = {
+# 		name = "Altan"
+# 		dynasty = "孛儿꫃S늴e"
+# 		birth_date = 1507.1.1
+# 		death_Date = 1582.1.1
+# 		adm = 5
+# 		dip = 4
+# 		mil = 5
+# 	}
+# }
+
+# 1551.1.1 = {
+# 	monarch = {
+# 		name = "Qiqingha"
+# 		dynasty = "孛儿꫃S늴e"
+# 		birth_date = 1527.1.1
+# 		death_Date = 1586.1.1
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1586.1.1 = {
+# 	monarch = {
+# 		name = "Chelikesi"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1607.1.1 = {
+# 	monarch = {
+# 		name = "Pushitu"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1627.1.1 = {
+# 	monarch = {
+# 		name = "Emubu"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }

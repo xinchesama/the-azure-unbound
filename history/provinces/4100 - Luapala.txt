@@ -1,0 +1,14 @@
+﻿#4100 - Luapala
+owner = KZB
+controller = KZB
+culture = luba
+religion = shamanism
+trade_goods = copper
+discovered_by = central_african
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Kazembe"
+add_core = KZB
+hre = no

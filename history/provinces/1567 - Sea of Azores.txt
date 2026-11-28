@@ -1,0 +1,2 @@
+﻿#1567 - Sea of Azores
+discovered_by = western

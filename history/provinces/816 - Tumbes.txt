@@ -1,0 +1,16 @@
+﻿#816 - Tumbes
+owner = CHM
+controller = CHM
+culture = chimuan
+religion = inti
+trade_goods = grain
+discovered_by = south_american
+discovered_by = andean
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Tumbes"
+add_core = CHM
+hre = no
+fort_15th = yes

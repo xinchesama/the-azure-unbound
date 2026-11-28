@@ -1,0 +1,36 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = shandong_culture
+capital = 726
+
+1444.4.18 = {
+	monarch = {
+		name = "科"
+		dynasty = "¿马"
+		death_date = 1445.1.1
+		adm = 2
+		dip = 3
+		mil = 4
+		leader = {
+			name = "马科"  
+			type = general
+			fire = 3
+			shock = 4
+			manuever = 4
+			siege = 1
+			personality = born_to_the_saddle_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = inspiring_leader_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}

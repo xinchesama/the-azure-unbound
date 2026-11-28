@@ -1,0 +1,17 @@
+﻿#4811 - Barus
+owner = BRS
+controller = BRS
+culture = sumatran
+religion = hinduism
+trade_goods = spices
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Barus"
+add_core = BRS
+hre = no

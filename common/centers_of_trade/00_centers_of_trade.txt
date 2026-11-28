@@ -1,0 +1,89 @@
+staple_port = {
+    level = 1
+    type = coastal
+    province_modifiers = {
+        local_autonomy = -0.05
+        province_trade_power_value = 5
+        # local_state_maintenance_modifier = 0.5
+    }
+}
+
+entrepot = {
+    level = 2
+	development = 15
+    cost = 500
+    type = coastal
+    province_modifiers = {
+        local_autonomy = -0.05
+        province_trade_power_value = 10
+        local_development_cost = -0.05
+        local_institution_spread = 0.1
+        # local_state_maintenance_modifier = 1
+    }
+}
+
+world_port = {
+    level = 3
+	development = 35
+    cost = 2000
+    type = coastal
+    province_modifiers = {
+        local_autonomy = -0.05
+        province_trade_power_value = 25
+        local_institution_spread = 0.3
+        # local_state_maintenance_modifier = 2
+    }
+    state_modifiers = {
+        local_autonomy = -0.05
+        local_development_cost = -0.1
+        local_sailors_modifier = 1
+        allowed_num_of_buildings = 1
+        # local_state_maintenance_modifier = 1
+    }
+    global_modifiers = {
+        navy_tradition_decay = -0.002
+    }
+}
+
+emporium = {
+    level = 1
+    type = inland
+    province_modifiers = {
+        local_autonomy = -0.05
+        province_trade_power_value = 5
+        # local_state_maintenance_modifier = 0.5
+    }
+}
+
+market_town = {
+    level = 2
+    cost = 500
+	development = 15
+    type = inland
+    province_modifiers = {
+        local_autonomy = -0.05
+        province_trade_power_value = 10
+        local_development_cost = -0.05
+        # local_state_maintenance_modifier = 1
+    }
+}
+
+world_trade_center = {
+    level = 3
+    cost = 2000
+	development = 35
+    type = inland
+    province_modifiers = {
+        local_autonomy = -0.05
+        province_trade_power_value = 25
+        local_institution_spread = 0.3
+        # local_state_maintenance_modifier = 2
+    }
+    state_modifiers = {
+        local_autonomy = -0.05
+        local_development_cost = -0.1
+        local_manpower_modifier = 0.33
+        allowed_num_of_buildings = 1
+        # local_state_maintenance_modifier = 1
+    }
+}

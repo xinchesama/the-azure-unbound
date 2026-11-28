@@ -1,0 +1,15 @@
+﻿#5227 - 归服
+owner = MNG
+controller = MNG
+culture = liaodong
+religion = confucianism
+trade_goods = gems
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Gaizhou"
+add_core = MNG
+hre = no

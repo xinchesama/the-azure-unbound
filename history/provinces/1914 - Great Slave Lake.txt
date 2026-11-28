@@ -1,0 +1,2 @@
+﻿#1914 - Great Slave Lake
+discovered_by = north_american

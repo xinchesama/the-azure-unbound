@@ -1,0 +1,29 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism 
+religious_school = yangming_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = gan
+#capital = 5248
+
+1444.1.22 = {
+    capital = 683
+    monarch = {
+        name = "跃s"
+		dynasty = "Å¼刘"
+        death_date = 1462.1.1
+        adm = 3
+        dip = 4
+        mil = 4
+    }
+    #clear_scripted_personalities = yes
+    #add_ruler_personality = kind_hearted_personality
+    #add_ruler_personality = silver_tongue_personality
+    #add_ruler_personality = inspiring_leader_personality
+    #	add_country_modifier = {
+    #		name = "junfa_regime_of_china"
+    #		duration = -1
+    #	}
+}

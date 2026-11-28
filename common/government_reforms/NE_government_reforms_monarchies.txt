@@ -1,0 +1,659 @@
+celestial_empire = {#天朝
+    icon = "celestial_empire"
+    allow_normal_conversion = yes
+    potential = {
+        has_reform = celestial_empire
+    }
+    legacy_equivalent = celestial_empire_legacy
+    maintain_dynasty = yes
+    allow_force_tributary = no
+    valid_for_nation_designer = yes
+    nation_designer_cost = 10
+    lock_level_when_selected = yes
+    nation_designer_trigger = {
+        culture_group = east_asian
+        technology_group = chinese
+    }
+
+    fixed_rank = 3
+    start_territory_to_estates = 0.9
+
+    modifiers = {
+        max_absolutism = 25
+        development_cost_modifier = -0.05
+        all_estate_loyalty_equilibrium = 0.1
+        governing_capacity = 1500
+    }
+    # factions = {
+    #     hf_monarchists
+    #     hf_advancement
+    #     hf_conservative
+    # }
+
+    ai = {
+        factor = 1000 # should always be picked if available
+    }
+
+    custom_attributes = {
+        locked_government_type = yes
+        has_unify_china_cb = yes
+    }
+
+    conditional = {
+        allow = { has_dlc = "Mandate of Heaven" }
+        has_meritocracy = yes
+        allow_force_tributary = yes
+    }
+    conditional = {
+        allow = { always = yes  }
+        government_abilities = {
+            tianchao_mechanic
+            tianzi_mechanic
+            taoism_daode_mechanic
+            the_three_royal_fires_mechanic
+            china_ruler_mechanic
+            china_zhili_mechanics
+        }
+    }
+}
+
+chinese_warlord = {#战国
+    icon = "samurai"
+    allow_normal_conversion = yes
+    lock_level_when_selected = yes
+    potential = {
+        not = { has_reform = celestial_empire }
+        not = { has_reform = chinese_dynasty }
+        not = { has_reform = edge_chinese_dynasty }
+        or = {
+            has_reform = chinese_warlord
+            culture_group = east_asian
+        }
+    }
+    # trigger = {
+    # }
+    allow_force_tributary = no
+    valid_for_nation_designer = yes
+    nation_designer_cost = 10
+    nation_designer_trigger = {
+    }
+    fixed_rank = 1
+    custom_attributes = {
+        locked_government_type = yes
+        has_unify_china_cb = yes
+        has_meritocracy = yes
+    }
+    modifiers = {
+        # diplomatic_upkeep = -2
+        development_cost_in_primary_culture = -0.05
+        governing_capacity = 250
+        # manpower_recovery_speed = 0.33
+    }
+
+    ai = {
+        factor = 400
+    }
+    conditional = {
+        allow = { always = yes  }
+        government_abilities = {
+            china_junfa_mechanic
+            taoism_daode_mechanic
+            the_three_royal_fires_mechanic
+            china_ruler_mechanic
+            china_zhili_mechanics
+        }
+    }
+}
+
+chinese_dynasty = {#中华朝代
+    icon = "chinese_dynasty_refrom"
+    maintain_dynasty = yes
+    allow_force_tributary = no
+    allow_normal_conversion = yes
+    lock_level_when_selected = yes
+    potential = {
+        has_reform = chinese_dynasty
+    }
+    # trigger = {
+    #     # has_country_flag = can_select_chinese_dyansty_flag
+    #     culture_group = east_asian
+    #     # technology_group = chinese
+    # }
+
+    modifiers = {
+        max_absolutism = 10
+        development_cost = -0.05
+        governing_capacity = 500
+    }
+    custom_attributes = {
+        locked_government_type = yes
+        has_unify_china_cb = yes
+        has_meritocracy = yes
+        # set_country_flag = mng_enable_3_grand_coordinators_offices_flag
+    }
+    ai = {
+        factor = 800
+    }
+    conditional = {
+        allow = { always = yes  }
+        government_abilities = {
+            china_chaodai_mechanic
+            taoism_daode_mechanic
+            the_three_royal_fires_mechanic
+            china_ruler_mechanic
+            china_zhili_mechanics
+        }
+    }
+    # conditional = {
+    #     allow = { religion = taoism }
+    #     government_abilities = {
+    #         taoism_daode_mechanic
+    #     }
+    # }
+    # conditional = {
+    #     allow = { religion = mingjiao }
+    #     government_abilities = {
+    #         the_three_royal_fires_mechanic
+    #     }
+    # }
+    # conditional = {
+    #     allow = { religion = confucianism }
+    #     government_abilities = {
+    #         china_ruler_mechanic
+    #     }
+    # }
+}
+
+edge_chinese_dynasty = {#边缘中华朝代
+    icon = "chinese_dynasty_refrom"
+    maintain_dynasty = yes
+    allow_force_tributary = no
+    allow_normal_conversion = yes
+    lock_level_when_selected = yes
+    raze_province = no
+    potential = {
+        has_reform = edge_chinese_dynasty
+    }
+    modifiers = {
+        global_manpower_modifier = 0.15
+        land_forcelimit_modifier = 0.15
+        reinforce_cost_modifier = -0.15
+        governing_capacity = 450
+    }
+    custom_attributes = {
+        locked_government_type = yes
+        has_unify_china_cb = yes
+        has_meritocracy = yes
+    }
+    ai = {
+        factor = 1000
+    }
+    conditional = {
+        allow = { always = yes  }
+        government_abilities = {
+            # degree_chinization_mechanic
+            china_zhili_mechanics
+            dari_shizi_mechanic
+            taoism_daode_mechanic
+            the_three_royal_fires_mechanic
+            tusi_mechanic
+
+            china_chaodai_mechanic
+        }
+    }
+}
+
+chinization_reform = {
+    icon = "chinese_dynasty_refrom"
+    maintain_dynasty = yes
+    allow_force_tributary = no
+    allow_normal_conversion = yes
+    lock_level_when_selected = yes
+    potential = {
+        or = {
+            any_owned_province = {
+                superregion = china_superregion
+            }
+            any_neighbor_country = {
+                culture_group = east_asian
+            }
+        }
+        or = {
+            culture_group = east_asian
+            primary_culture = togoku
+            primary_culture = kyushuan
+            primary_culture = miao
+            primary_culture = bai
+            primary_culture = yi
+            primary_culture = uyghur
+            primary_culture = japanese
+            primary_culture = manchu
+            primary_culture = zhuang
+            primary_culture = mongol
+            primary_culture = chahar
+            primary_culture = khorchin
+            primary_culture = khalkha
+            primary_culture = oirats
+            primary_culture = tibetan
+            primary_culture = korean
+            primary_culture = vietnamese
+            religion = confucianism
+            religion = shixue_religion
+            religion = jingxue
+            overlord = {
+                culture_group = east_asian
+            }
+        }
+        OR = {
+            AND ={
+                NOT = {has_reform = celestial_empire }
+                NOT = {has_reform = chinese_warlord }
+                NOT = {has_reform = chinese_dynasty }
+                NOT = {has_reform = edge_chinese_dynasty }
+            }
+            NOT = { capital_scope = { superregion = china_superregion } }
+        }
+    }
+    trigger = {
+        or = {
+            any_owned_province = {
+                superregion = china_superregion
+            }
+            any_neighbor_country = {
+                culture_group = east_asian
+            }
+        }
+        or = {
+            culture_group = east_asian
+            primary_culture = togoku
+            primary_culture = kyushuan
+            primary_culture = miao
+            primary_culture = bai
+            primary_culture = yi
+            primary_culture = uyghur
+            primary_culture = japanese
+            primary_culture = manchu
+            primary_culture = zhuang
+            primary_culture = mongol
+            primary_culture = chahar
+            primary_culture = khorchin
+            primary_culture = khalkha
+            primary_culture = oirats
+            primary_culture = tibetan
+            primary_culture = korean
+            primary_culture = vietnamese
+            religion = confucianism
+            religion = shixue_religion
+            religion = jingxue
+            overlord = {
+                culture_group = east_asian
+            }
+        }
+        OR = {
+            AND ={
+                NOT = {has_reform = celestial_empire }
+                NOT = {has_reform = chinese_warlord }
+                NOT = {has_reform = chinese_dynasty }
+                NOT = {has_reform = edge_chinese_dynasty }
+            }
+            NOT = { capital_scope = { superregion = china_superregion } }
+        }
+    }
+
+    modifiers = {
+        # monarch_admin_power = 1
+        monthly_degree_chinization = 0.05
+    }
+    custom_attributes = {
+        locked_government_type = yes
+        has_unify_china_cb = yes
+    }
+    ai = {
+        factor = 100
+    }
+    conditional = {
+        allow = { always = yes  }
+        government_abilities = {
+            degree_chinization_mechanic
+        }
+    }
+}
+
+
+
+dahan = { #大汗
+    icon = "shogunate"
+    allow_normal_conversion = yes
+    potential = {
+        or = {
+            tag = YUA
+            # culture_group = altaic
+            # culture_group = east_asian
+            has_reform = dahan
+        }
+        # OR = {
+        #     tag = YUA
+        #     owns = 4678
+        #     culture_group = altaic
+        #     capital_scope = { #MOD
+        #         superregion = china_superregion
+        #     }
+        # }
+    }
+    # trigger = {
+    #     OR = {
+    #         tag = YUA
+    #         AND = {
+    #             owns = 4678
+    #             culture_group = altaic
+    #         }
+    #         AND = {
+    #             owns = 4678
+    #             capital_scope = { #MOD
+    #                 superregion = china_superregion
+    #             }
+    #         }
+    #     }
+    # }
+    valid_for_nation_designer = yes
+    nation_designer_cost = 50
+    nation_designer_trigger = {
+        culture_group = altaic
+        capital_scope = { superregion = china_superregion }   # [FIX] dajiuzhou_superregion 不存在，大九州以中国超级区域代替
+        owns = 4678
+    }
+    nomad = yes
+    raze_province = yes
+    fixed_rank = 3
+    maintain_dynasty = yes
+    # allow_vassal_war = yes
+    # allow_vassal_alliance = yes
+    lock_level_when_selected = yes
+    can_change_primary_culture = no
+    allow_force_tributary = yes
+
+    native_mechanic = yes#是否启用土著联盟和土著改革机制
+
+    conditional = {
+        allow = { has_dlc = "Mandate of Heaven" }
+        government_abilities = {
+            dahan_dread
+            zhuwang_interaction_mechanic
+        }
+    }
+
+    modifiers = {
+        max_absolutism = 20
+        land_forcelimit_modifier = 0.5
+        governing_capacity = 200
+        vassal_income = 0.5
+        vassal_manpower_bonus = 0.5
+        reinforce_cost_modifier = -0.5
+    }
+
+    custom_attributes = {
+        enables_horde_idea_group = yes
+        enables_aristocratic_idea_group = no
+        locked_government_type = yes
+    }
+}
+
+dahan_zhuwang = { #大汗诸王
+    icon = "shogunate"
+    allow_normal_conversion = yes
+    potential = {
+        or = {
+            # culture_group = altaic
+            # culture_group = east_asian
+            has_reform = dahan_zhuwang
+            is_subject_of_type = dahan_zhuwang
+        }
+    }
+    # trigger = {
+    #     OR = {
+    #         is_subject_of_type = dahan_zhuwang
+
+    #         capital_scope = {
+    #             OR = {
+    #                 superregion = tartary_superregion
+    #                 superregion = china_superregion
+    #                 superregion = dajiuzhou_superregion
+    #             }
+    #         }
+
+    #         or = {
+    #             culture_group = altaic
+    #             culture_group = east_asian
+    #         }
+    #     }
+    # }
+    valid_for_nation_designer = yes
+    nation_designer_cost = 0
+    nomad = yes
+    raze_province = yes
+    fixed_rank = 2
+    lock_level_when_selected = yes
+    can_change_primary_culture = no
+    allow_force_tributary = yes
+    start_territory_to_estates = 0.5
+
+    native_mechanic = yes#是否启用土著联盟和土著改革机制
+
+    conditional = {
+        allow = { has_dlc = "Mandate of Heaven" }
+        government_abilities = {
+            zhuwang_interaction_mechanic
+        }
+    }
+
+    modifiers = {
+        max_absolutism = 5
+        land_forcelimit_modifier = 0.25
+        governing_capacity = 50
+        global_manpower_modifier = 0.2
+        reinforce_cost_modifier = -0.5
+        # vassal_forcelimit_bonus = 0.5
+        # loot_amount = 0.50
+        # cav_to_inf_ratio = 0.25
+        # global_manpower_modifier = 0.2
+        # land_forcelimit_modifier = 0.2
+        # reinforce_cost_modifier = -0.5
+    }
+    custom_attributes = {
+        enables_horde_idea_group = yes
+        enables_aristocratic_idea_group = no
+        locked_government_type = yes
+    }
+}
+
+
+menggu_zhubu = { #蒙古诸部
+    icon = "shogunate"
+    allow_normal_conversion = yes
+    potential = {
+        has_reform = menggu_zhubu
+    }
+    trigger = {
+        has_reform = menggu_zhubu
+        not = { has_reform = jiangjun_fu }
+        not = { has_reform = dahan_zhuwang }
+        not = { has_reform = dahan }
+    }
+    valid_for_nation_designer = yes
+    nation_designer_cost = 0
+    nomad = yes
+    raze_province = yes
+    fixed_rank = 1
+    lock_level_when_selected = yes
+    can_change_primary_culture = no
+    allow_force_tributary = yes
+    start_territory_to_estates = 0.5
+
+    native_mechanic = yes#是否启用土著联盟和土著改革机制
+
+    conditional = {
+        allow = { has_dlc = "Mandate of Heaven" }
+        government_abilities = {
+            zhuwang_interaction_mechanic
+        }
+    }
+
+    modifiers = {
+        # max_absolutism = 5
+        # land_forcelimit_modifier = 0.1
+        # governing_capacity = 100
+        # global_manpower_modifier = 0.2
+        # years_of_nationalism = -5
+        # loot_amount = 0.50
+        # cav_to_inf_ratio = 0.25
+        global_manpower_modifier = 0.2
+        land_forcelimit_modifier = 0.2
+        reinforce_cost_modifier = -0.5
+    }
+    custom_attributes = {
+        enables_horde_idea_group = yes
+        enables_aristocratic_idea_group = no
+        locked_government_type = yes
+    }
+}
+
+jiangjun_fu = {#将军府
+    icon = "shogunate"
+    allow_normal_conversion = no
+    potential = {
+        has_reform = jiangjun_fu
+    }
+    # legacy_equivalent = imperial_city
+    valid_for_nation_designer = yes
+    lock_level_when_selected = yes
+    nation_designer_cost = 40
+    # nation_designer_trigger = {
+    #     # capital_scope = { is_part_of_hre = yes }
+    #     NOT = { num_custom_nation_provinces = 2 }
+    # }
+
+    # free_city = yes
+    nomad = yes
+    raze_province = yes
+
+    native_mechanic = yes#是否启用土著联盟和土著改革机制
+
+    conditional = {
+        allow = { has_dlc = "Mandate of Heaven" }
+        government_abilities = {
+            zhuwang_interaction_mechanic
+        }
+    }
+    modifiers = {
+        # loot_amount = 0.50
+        # cav_to_inf_ratio = 0.25
+        # global_manpower_modifier = 0.2
+        own_territory_dice_roll_bonus = 1
+        land_forcelimit = 2
+        garrison_size = 0.15
+        global_manpower = 5
+    }
+    fixed_rank = 1
+
+    custom_attributes = {
+        locked_government_type = yes
+        enables_horde_idea_group = yes
+        enables_aristocratic_idea_group = no
+    }
+    # duration = 4
+}
+
+# tusi =
+
+tusi = {
+    icon = "shogunate"
+    allow_normal_conversion = no
+    fixed_rank = 1
+    potential = {
+        has_reform = tusi
+    }
+    nation_designer_trigger = {
+        has_reform = tusi
+    }
+    valid_for_nation_designer = yes
+    can_change_primary_culture = no
+    nation_designer_cost = 10
+    lock_level_when_selected = yes
+    nomad = yes
+    modifiers = {
+        min_autonomy = 10
+        development_cost = 0.25
+        max_absolutism = -5
+        global_manpower_modifier = 0.3
+        manpower_recovery_speed = 0.15
+    }
+    custom_attributes = {
+        locked_government_type = yes
+    }
+    # conditional = {
+    #     allow = { has_dlc = "Mandate of Heaven" }
+    #     government_abilities = {
+    #         zhuwang_interaction_mechanic
+    #     }
+    # }
+
+    native_mechanic = yes#是否启用土著联盟和土著改革机制
+
+    conditional = {
+        allow = { always = yes  }
+        government_abilities = {
+            # degree_chinization_mechanic
+            tusi_mechanic
+            # china_chaodai_mechanic
+        }
+    }
+    ai = {
+        factor = 0.75 #generic
+    }
+}
+
+dari_shizi = {  #大日狮子
+    icon = "chinese_dynasty_refrom"
+    maintain_dynasty = yes
+    allow_force_tributary = no
+    allow_normal_conversion = yes
+    lock_level_when_selected = yes
+    potential = {
+        culture_group = east_asian
+        or = {
+            capital_scope = {
+                superregion = india_superregion
+            }
+            has_country_flag = youlong_ruhai
+        }
+    }
+    trigger = {
+        culture_group = east_asian
+        capital_scope = {
+            superregion = india_superregion
+        }
+    }
+
+    modifiers = {
+        governing_capacity = 350
+        num_accepted_cultures = 2
+        global_missionary_strength = 0.01
+        tolerance_heathen = 1
+        prestige_per_development_from_conversion = 0.5
+    }
+    custom_attributes = {
+        locked_government_type = yes
+        # has_unify_china_cb = yes
+        has_meritocracy = yes
+        # set_country_flag = mng_enable_3_grand_coordinators_offices_flag
+    }
+    ai = {
+        factor = 1000
+    }
+    conditional = {
+        allow = { always = yes  }
+        government_abilities = {
+            dari_shizi_mechanic
+        }
+    }
+}

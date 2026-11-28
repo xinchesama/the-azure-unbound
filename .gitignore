@@ -1,0 +1,15 @@
+# OS / Editor / Temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Rust build artifacts (keep native_engine/dist/winmm.dll)
+native_engine/target/
+*.pdb
+*.exp
+*.lib

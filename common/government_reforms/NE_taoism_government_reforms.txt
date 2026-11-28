@@ -1,0 +1,128 @@
+########################################
+#### 基础政体
+########################################
+
+# #道教神权制
+# taoism_theocracy_mechanic = {
+# 	has_devotion = yes
+# 	has_meritocracy = yes
+# 	royal_marriage = no
+# 	different_religion_acceptance = -20
+# 	different_religion_group_acceptance = -50
+# 	religion = yes
+# 	monarchy = yes
+# 	heir = yes
+# 	can_customise_heir = no
+# 	basic_reform = yes #不可见/不占用插槽
+# 	is_eligible_for_hre_emperor = yes
+# 	valid_for_nation_designer = no
+# 	allow_vassal_alliance = yes
+# 	custom_attributes = {
+# 		enables_divine_idea_group = yes
+# 		enables_aristocratic_idea_group = no
+# 	}
+# 	modifiers = {
+# 		missionaries = 1
+# 		land_morale = 0.1
+# 		religious_unity = 0.25
+# 		global_missionary_strength = 0.03
+# 		missionary_maintenance_cost = -0.5
+# 		taoism_yushi_influence = 0.25
+# 		may_recruit_female_generals = yes
+# 	}
+# }
+
+########################################
+#### 第一级：领导层
+########################################
+
+# #道国
+# taoism_dao = {
+# 	icon = "taoism_dao"
+# 	allow_normal_conversion = yes
+# 	potential = {
+# 		religion = taoism
+# 		NOT = { tag = D0Q }
+# 		NOT = { tag = D0S }
+# 	}
+# 	trigger = {
+# 		religion = taoism
+# 	}
+# 	nation_designer_cost = 20
+# 	nation_designer_trigger = {
+# 		religion = taoism
+# 	}
+# 	valid_for_nation_designer = yes
+# 	factions = { 
+# 		taoism_yushi
+# 		taoism_xinzhong
+# 		taoism_daojun
+# 	}
+# 	modifiers = {
+# 		missionaries = 1
+# 		tolerance_own = 2
+# 		global_missionary_strength = 0.03
+# 		governing_cost = -0.15
+# 		land_morale = 0.1
+# 		monthly_taoism_daode_power = 0.05
+# 	}
+# 	effect = {
+# 		hidden_effect = {
+# 			clr_country_flag = changledao_reform
+# 			clr_country_flag = leitingsijun_reform
+# 			set_country_flag = taoism_dao_reform
+# 			if = {
+# 				limit = {
+# 					NOT = { has_faction = taoism_yushi }
+# 					NOT = { has_faction = taoism_xinzhong }
+# 					NOT = { has_faction = taoism_daojun }
+# 				}
+# 				add_faction = taoism_yushi
+# 				add_faction = taoism_xinzhong
+# 				add_faction = taoism_daojun
+# 			}
+# 		}
+# 	}
+# 	conditional = {
+# 		allow = {}
+# 		government_abilities = {
+# 			taoism_daode_mechanic
+# 		}
+# 		custom_attributes = {
+# 			has_zhuanbianwei_daoguo = yes
+# 		}
+# 	}
+# 	ai = {
+# 		factor = 1000
+# 	}
+# }
+
+
+
+#传道授业
+chuandaoshouye_reform = {
+	icon = "taoism_dao"
+	allow_normal_conversion = yes
+	potential = {
+		religion = taoism
+	}
+	trigger = {
+		religion = taoism
+	}
+	modifiers = {
+		# missionaries = 1
+		tolerance_own = 1
+		global_manpower_modifier = 0.1
+		fire_damage = 0.05
+		# global_missionary_strength = 0.02
+	}
+	conditional = {
+		allow = {}
+		government_abilities = {
+			taoism_daode_mechanic
+		}
+	}
+	ai = {
+		factor = 1000
+	}
+}

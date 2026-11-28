@@ -1,0 +1,14 @@
+﻿#4032 - Fiherana
+owner = SKA
+controller = SKA
+culture = madagasque
+religion = shamanism
+trade_goods = fish
+discovered_by = east_african
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Fiherana"
+add_core = SKA
+hre = no

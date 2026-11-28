@@ -1,0 +1,14 @@
+﻿#1019 - Harima
+owner = YMN
+controller = YMN
+culture = japanese
+religion = shinto
+trade_goods = grain
+discovered_by = chinese
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Himeji"
+add_core = YMN
+hre = no

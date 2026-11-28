@@ -1,0 +1,533 @@
+
+namespace = eastern_school_events
+
+
+#Choosing Madhhab - New Country
+country_event = {
+    id = eastern_school_events.20
+    title = eastern_school_events.20.t
+    desc = eastern_school_events.20.d
+    picture = MYSTIC_IN_PRAYER_eventPicture
+
+    trigger = {
+        # has_dlc = "Cradle of Civilization"
+        religion_group = eastern
+        not = { religion = tengri_pagan_reformed }
+        not = { religion = mahayana }
+        not = { religion = vajrayana }
+        not = { religion = buddhism }
+        # not = { has_country_flag = has_eastern_school }
+        OR = {
+            has_religious_school = no
+            # has_country_modifier = NE_poer_houli
+            and = {
+                has_country_flag = has_eastern_school
+                has_country_modifier = NE_poer_houli
+            }
+        }
+        # AND = {
+        #     religion = shiite
+        #     has_sunni_school_trigger = yes
+    }
+    # }
+
+
+    is_triggered_only = yes
+
+    option = {
+        name = eastern_school_events.20.a #Gives areas historical school of region
+        trigger = {
+            ai = yes
+        }
+        if = { #Shafii in East Africa and East Indies
+            limit = {
+                NOT = { religion = confucianism }
+                not = { religion = taoism }
+                not = { religion = shinto }
+                not = { religion = jingxue }
+                not = { religion = shixue_religion }
+                # capital_scope = {
+                #     OR = {
+                #         region = egypt_region
+                #         region = mashriq_region
+                #         region = horn_of_africa_region
+                #         region = east_africa_region
+                #         superregion = east_indies_superregion
+                #     }
+                # }
+            }
+            set_religious_school = {
+                group = eastern
+                school = kongzi_school
+            }
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                religion = confucianism
+                has_country_modifier = NE_poer_houli
+                or = {
+                    capital_scope = { trade_company_region = trade_company_yunnan }
+                    capital_scope = { trade_company_region = trade_company_shanxi }
+                    capital_scope = { trade_company_region = trade_company_zhongyuan }
+                    capital_scope = { trade_company_region = trade_company_wuchang }
+                    capital_scope = { trade_company_region = trade_company_north_china }
+                }
+            }
+            set_religious_school = {
+                group = eastern
+                school = zhuzi_school
+            }
+        }
+        else_if = { #Maliki in Africa and Western Europe
+            limit = {
+                religion = confucianism
+                has_country_modifier = NE_poer_houli
+                capital_scope = { trade_company_region = trade_company_east_china }
+            }
+            set_religious_school = {
+                group = eastern
+                school = yangming_school
+            }
+        }
+        else_if = { #Hanafi in Asia and Eastern Europe
+            limit = {
+                religion = confucianism
+                has_country_modifier = NE_poer_houli
+                capital_scope = { trade_company_region = trade_company_quanzhou }
+            }
+            set_religious_school = {
+                group = eastern
+                school = guru_school
+            }
+        }
+        else_if = { #Jafari in Iran
+            limit = {
+                religion = confucianism
+                has_country_modifier = NE_poer_houli
+                capital_scope = { trade_company_region = trade_company_chengdu }
+            }
+            set_religious_school = {
+                group = eastern
+                school = laozi_school
+            }
+        }
+        else_if = { #Zaidi in Yemen/East Africa
+            limit = {
+                religion = confucianism
+                has_country_modifier = NE_poer_houli
+                capital_scope = { trade_company_region = trade_company_south_china }
+            }
+            set_religious_school = {
+                group = eastern
+                school = shixue_school
+            }
+            random_owned_province = {
+                limit = {
+                    not = {
+                        religion = shixue_religion
+                    }
+                }
+                change_religion = shixue_religion
+                add_reform_center = shixue_religion
+            }
+        }
+        else_if = { #Final fallbacks
+            limit = {
+                religion = confucianism
+                has_country_modifier = NE_poer_houli
+                capital_scope = { trade_company_region = trade_company_xian }
+            }
+            set_religious_school = {
+                group = eastern
+                school = faru_school
+            }
+        }
+        else_if = { #Final fallbacks
+            limit = {
+                religion = taoism
+            }
+            set_religious_school = {
+                group = eastern
+                school = laozi_school
+            }
+        }
+        else_if = { #Final fallbacks
+            limit = {
+                religion = jingxue
+            }
+            set_religious_school = {
+                group = eastern
+                school = guru_school
+            }
+        }
+        else_if = { #Final fallbacks
+            limit = {
+                religion = jing_xue_religion
+            }
+            set_religious_school = {
+                group = eastern
+                school = yeru_school
+            }
+            random_owned_province = {
+                limit = {
+                    not = {
+                        religion = jing_xue_religion
+                    }
+                }
+                change_religion = jing_xue_religion
+                add_reform_center = jing_xue_religion
+            }
+        }
+        else_if = { #Final fallbacks
+            limit = {
+                religion = huijiao
+            }
+            set_religious_school = {
+                group = eastern
+                school = huiru_school
+            }
+        }
+        else_if = { #Final fallbacks
+            limit = {
+                religion = shixue_religion
+            }
+            set_religious_school = {
+                group = eastern
+                school = shixue_school
+            }
+            random_owned_province = {
+                limit = {
+                    not = {
+                        religion = shixue_religion
+                    }
+                }
+                change_religion = shixue_religion
+                add_reform_center = shixue_religion
+            }
+        }
+        else = { #Remaining Shiites get this:
+            set_religious_school = {
+                group = eastern
+                school = zhuzi_school
+            }
+        }
+    }
+    option = {
+        name = eastern_school_events.20.b #Hanafi
+        trigger = {
+            #religion = confucianism
+            has_country_modifier = NE_poer_houli
+            ai = no
+        }
+        set_religious_school = {
+            group = eastern
+            school = kongzi_school
+        }
+    }
+    option = {
+        name = eastern_school_events.20.c #Hanbali
+        trigger = {
+            #religion = confucianism
+            ai = no
+        }
+        set_religious_school = {
+            group = eastern
+            school = zhuzi_school
+        }
+    }
+    option = {
+        name = eastern_school_events.20.dd #Maliki
+        trigger = {
+            #religion = confucianism
+            has_country_modifier = NE_poer_houli
+            ai = no
+        }
+        set_religious_school = {
+            group = eastern
+            school = yangming_school
+        }
+    }
+    option = {
+        name = eastern_school_events.20.e #Shafi'i
+        trigger = {
+            #religion = confucianism
+            has_country_modifier = NE_poer_houli
+            ai = no
+        }
+        set_religious_school = {
+            group = eastern
+            school = guru_school
+        }
+    }
+    option = {
+        name = eastern_school_events.20.f #Jafari
+        trigger = {
+            #religion = confucianism
+            has_country_modifier = NE_poer_houli
+            ai = no
+        }
+        set_religious_school = {
+            group = eastern
+            school = laozi_school
+        }
+    }
+    option = {
+        name = eastern_school_events.20.g #Ismaili
+        trigger = {
+            #religion = confucianism
+            has_country_modifier = NE_poer_houli
+            ai = no
+        }
+        set_religious_school = {
+            group = eastern
+            school = shixue_school
+        }
+        random_owned_province = {
+            limit = {
+                not = {
+                    religion = shixue_religion
+                }
+            }
+            change_religion = shixue_religion
+            add_reform_center = shixue_religion
+        }
+
+    }
+    option = {
+        name = eastern_school_events.20.h #Zaidi
+        trigger = {
+            #religion = confucianism
+            has_country_modifier = NE_poer_houli
+            ai = no
+        }
+        set_religious_school = {
+            group = eastern
+            school = faru_school
+        }
+    }
+    after = {
+        if = {
+            limit = {
+                has_country_flag = has_eastern_school
+            }
+        }
+        clr_country_flag = has_eastern_school
+    }
+}
+# country_event = {
+#     id = NE_school_events.1
+#     title = NE_school_events.1.t
+#     desc = NE_school_events.1.d
+#     picture = MYSTIC_IN_PRAYER_eventPicture
+
+#     trigger = {
+# 		religion_group = eastern
+# 		NOT = { has_country_flag = has_chinese_school }
+#     }
+
+#     # mean_time_to_happen = { days = 1 }
+
+#     # is_triggered_only = yes
+
+#     immediate = {
+#         set_country_flag = has_chinese_school
+#     }
+
+# 	option = {
+# 		name = NE_religion_events.a #Gives areas historical school of region
+# 		trigger = {
+# 			ai = yes
+# 		}
+
+# 		if = { #Shafii in East Africa and East Indies
+# 			limit = {
+# 					primary_culture = xibei
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = kongzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				primary_culture = shandong_culture
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = kongzi_school
+# 			}
+# 		}
+
+# 		else_if = { #
+# 			limit = {
+# 				primary_culture = sichuanese
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = zhuzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				OR = {
+# 					primary_culture = cantonese
+# 					primary_culture = hakka
+# 				}
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = zhuzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				primary_culture = jin
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = kongzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				OR = {
+# 					primary_culture = chihan
+# 					primary_culture = xiang
+# 				}
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = zhuzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				OR = {
+# 					primary_culture = wu
+# 					primary_culture = chimin
+# 				}
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = zhuzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				primary_culture = zhongyuan
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = zhuzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				primary_culture = jianghuai
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = zhuzi_school
+# 			}
+# 		}
+# 		else_if = { #
+
+#             limit = {
+#                 primary_culture = gan
+#             }
+#             set_religious_school = {
+#                 group = eastern
+#                 school = yangming_school
+#             }
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				capital_scope  = {
+# 					superregion = dajiuzhou_superregion
+# 				}
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = zhuzi_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				capital_scope  = {
+# 					superregion = india_superregion
+# 				}
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = guru_school
+# 			}
+# 		}
+# 		else_if = { #
+# 			limit = {
+# 				not= { capital_scope  = {
+# 					superregion = india_superregion
+# 				}
+# 			    }
+# 				not= { capital_scope  = {
+# 					superregion = dajiuzhou_superregion
+# 				}
+# 			    }
+# 				not= { capital_scope  = {
+# 					superregion = china_superregion
+# 				}
+# 			    }
+# 			}
+# 			set_religious_school = {
+# 				group = eastern
+# 				school = guru_school
+# 			}
+# 		}
+# 	}
+
+#     option = {
+#         name = NE_school_events.1.b #阳明
+#         trigger = {
+#             primary_culture = gan
+# 			ai = no
+#         }
+#         set_religious_school = {
+#             group = eastern
+#             school = yangming_school
+#         }
+#     }
+#     option = {
+#         name = NE_school_events.1.c #朱子
+#         trigger = {
+#             always = yes
+# 			ai = no
+#         }
+#         set_religious_school = {
+#             group = eastern
+#             school = zhuzi_school
+#         }
+#     }
+#     #kongzi
+#     option = {
+#     	name = NE_school_events.1.e #kongzi
+#     	trigger = {
+#     		primary_culture = shandong_culture
+# 			ai = no
+#     	}
+#     	set_religious_school = {
+#     		group = eastern
+#     		school = kongzi_school
+#     	}
+#     }
+#     option = {
+#         name = NE_school_events.1.f #guru
+#         trigger = {
+#             always = yes
+# 			ai = no
+#         }
+#         set_religious_school = {
+#             group = eastern
+#             school = guru_school
+#         }
+#     }
+
+# }

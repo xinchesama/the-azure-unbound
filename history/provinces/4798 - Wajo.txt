@@ -1,0 +1,14 @@
+﻿#4798 - Wajo
+owner = MRA
+controller = MRA
+culture = nyasa
+religion = shamanism
+trade_goods = iron
+discovered_by = central_african
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Manthimba"
+add_core = MRA
+hre = no

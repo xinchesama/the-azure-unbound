@@ -1,0 +1,56 @@
+country_decisions = {
+    change_religion_shixue_religion = {
+        potential = {
+            religion = confucianism
+            any_owned_province = {
+                religion = shixue_religion
+            }
+        }
+        allow = {
+            or = {
+                and = {
+                    not = { meritocracy = 25 }
+                    innovativeness = 33
+                }
+                adm = 6
+            }
+            any_neighbor_country = {
+                tech_difference = 1
+            }
+            religion = confucianism
+            any_owned_province = {
+                religion = shixue_religion
+            }
+            not = { has_harmonized_with = shixue_religion }
+            or = {
+                religious_school = {
+                    group = eastern
+                    school = shixue_school
+                }
+                dominant_religion = shixue_religion
+            }
+        }
+        effect = {
+            change_religion = shixue_religion
+            capital_scope = {
+                change_religion = shixue_religion
+                add_reform_center = shixue_religion
+                add_permanent_province_modifier = {
+                    name = "religious_zeal_at_conv"
+                    duration = 36500
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 1
+            modifier = {
+                factor = 0.1
+                is_lacking_institutions = yes
+            }
+            modifier = {
+                factor = 0.1
+                not = { primary_culture = wu }
+            }
+        }
+    }
+}

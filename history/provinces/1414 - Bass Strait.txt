@@ -1,0 +1,2 @@
+﻿#1414 - Bass Strait
+discovered_by = aboriginal_tech

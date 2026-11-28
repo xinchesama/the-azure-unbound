@@ -1,0 +1,495 @@
+
+NE_aspect_zhiluan_zhidao_1 = { #治乱之道
+    #治乱之道，乃关乎国家兴衰、社会安危之要略。旨在通过一系列政策与举措，消除社会动荡，恢复秩序，实现民生安乐、国家昌盛。其核心在于调整社会关系，化解矛盾冲突，使政治清明、经济繁荣、文化兴盛、民心安定，构建和谐稳定之社会秩序。
+    sprite = "GFX_shixue_religion_1_aspect"
+    cost = 50
+    potential = {
+        not = { has_country_modifier = NE_zhiluan_zhidao_1 }
+        not = { has_country_modifier = NE_zhiluan_zhidao_2 }
+        not = { has_country_modifier = NE_zhiluan_zhidao_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_zhiluan_zhidao_1
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_zhiluan_zhidao_1
+                duration = 1825
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            yearly_corruption_increase = 1
+        }
+    }
+}
+
+NE_aspect_zhiluan_zhidao_2 = { #治乱之道
+    sprite = "GFX_shixue_religion_2_aspect"
+    cost = 100
+    potential = {
+        has_country_modifier = NE_zhiluan_zhidao_1
+        not = { has_country_modifier = NE_zhiluan_zhidao_2 }
+        not = { has_country_modifier = NE_zhiluan_zhidao_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_zhiluan_zhidao_2
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_zhiluan_zhidao_2
+                duration = 3650
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            average_unrest = 5
+        }
+    }
+}
+NE_aspect_zhiluan_zhidao_3 = { #治乱之道
+    sprite = "GFX_shixue_religion_3_aspect"
+    cost = 200
+    potential = {
+        or = {
+            has_country_modifier = NE_zhiluan_zhidao_2
+            has_country_modifier = NE_zhiluan_zhidao_3
+        }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_zhiluan_zhidao_3
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_zhiluan_zhidao_3
+                duration = 7300
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 5
+        # modifier = {
+        #     factor = 10
+        #     # has_administration_efficiency_value = 0.5
+        # }
+    }
+}
+
+NE_aspect_tudi_gaige_1 = {#土地改革
+    #土地改革，系对土地之占有、使用、收益等权利进行重新分配与调整之过程。其核心在于改变不合理之土地所有制，使土地归属于更能有效利用与合理分配之人或群体，以实现土地资源之优化配置，促进农业生产发展，提升农民生活水平，维护社会公平与稳定。
+    sprite = "GFX_shixue_religion_4_aspect"
+    cost = 50
+    potential = {
+        not = { has_country_modifier = NE_tudi_gaige_1 }
+        not = { has_country_modifier = NE_tudi_gaige_2 }
+        not = { has_country_modifier = NE_tudi_gaige_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_tudi_gaige_1
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_tudi_gaige_1
+                duration = 1825
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            not = { treasury = 100 }
+        }
+    }
+}
+
+NE_aspect_tudi_gaige_2 = {
+    sprite = "GFX_shixue_religion_5_aspect"
+    cost = 100
+    potential = {
+        has_country_modifier = NE_tudi_gaige_1
+        not = { has_country_modifier = NE_tudi_gaige_2 }
+        not = { has_country_modifier = NE_tudi_gaige_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_tudi_gaige_2
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_tudi_gaige_2
+                duration = 3650
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            not = { treasury = 100 }
+        }
+    }
+}
+NE_aspect_tudi_gaige_3 = {
+    sprite = "GFX_shixue_religion_6_aspect"
+    cost = 200
+    potential = {
+        or = {
+            has_country_modifier = NE_tudi_gaige_2
+            has_country_modifier = NE_tudi_gaige_3
+        }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_tudi_gaige_3
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_tudi_gaige_3
+                duration = 7300
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            not = { treasury = 100 }
+        }
+    }
+}
+
+NE_aspect_yanyi_guna_1 = {#演绎归纳
+    #归纳者，乃由个别前提推导出一般结论之推理方法也。先列事实，后求其理，此自个别达于一般、探寻事物普遍特征之认知途径。其长在能彰显诸事物根本规律，揭示共性。具二功，一可概括一般情形，二能推测未来结果，然其结论常超前提范畴，故易有不完全归纳之失。
+    #演绎者，是从一般前提推导出个别结论之推理方式。先立假说，再行求证，此乃从一般到个别，推度判断具体事例之认知手段。其优为以定义、规律为始，步步推演，逻辑严密，结论可靠，且能尽显事物特性。然其亦有短，范围趋狭，致根本规律之效用难全展。此三段论之所以用也。
+    #若云归纳论证法乃从特殊至一般，那么演绎论证法即为从一般至特殊。二者于应用时并不相悖，或用归纳，或用演绎，视事而定。更多时候，二者结合运用，收效更佳。归纳为演绎之根基，演绎为归纳明方向。
+    sprite = "GFX_shixue_religion_7_aspect"
+    cost = 50
+    potential = {
+        not = { has_country_modifier = NE_yanyi_guna_1 }
+        not = { has_country_modifier = NE_yanyi_guna_2 }
+        not = { has_country_modifier = NE_yanyi_guna_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_yanyi_guna_1
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_yanyi_guna_1
+                duration = 1825
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            any_neighbor_country = {
+                tech_difference = 3
+            }
+        }
+    }
+}
+
+NE_aspect_yanyi_guna_2 = {
+    sprite = "GFX_shixue_religion_8_aspect"
+    cost = 100
+    potential = {
+        has_country_modifier = NE_yanyi_guna_1
+        not = { has_country_modifier = NE_yanyi_guna_2 }
+        not = { has_country_modifier = NE_yanyi_guna_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_yanyi_guna_2
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_yanyi_guna_2
+                duration = 3650
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            any_neighbor_country = {
+                tech_difference = 3
+            }
+        }
+    }
+}
+
+NE_aspect_yanyi_guna_3 = {
+    sprite = "GFX_shixue_religion_9_aspect"
+    cost = 200
+    potential = {
+        or = {
+            has_country_modifier = NE_yanyi_guna_2
+            has_country_modifier = NE_yanyi_guna_3
+        }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_yanyi_guna_3
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_yanyi_guna_3
+                duration = 7300
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            any_neighbor_country = {
+                tech_difference = 3
+            }
+        }
+    }
+}
+
+NE_aspect_gede_qisuo_1 = {#各得其所
+    #于社会治理之维，“各得其所” 向为治世之鹄的。昔者，为政者欲使百姓各安其业，各乐其居，农者有其田，工者有其器，商者有其市，士者有其途。今之世，按劳分配之制大兴，此乃 “各得其所” 于经济领域之彰显。按劳分配者，谓依个人所付出劳动之数量与质量，以定其所获之报酬。人各凭己力，竭智尽能，于其职分中勤勉劳作。力强者多得，力弱者少得，使劳有所值，劳有所获。
+    sprite = "GFX_shixue_religion_10_aspect"
+    cost = 50
+    potential = {
+        not = { has_country_modifier = NE_gede_qisuo_1 }
+        not = { has_country_modifier = NE_gede_qisuo_2 }
+        not = { has_country_modifier = NE_gede_qisuo_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_gede_qisuo_1
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_gede_qisuo_1
+                duration = 1825
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            any_neighbor_country = {
+                army_strength = {
+                    who = root
+                    value = 0.75
+                }
+            }
+        }
+    }
+}
+
+NE_aspect_gede_qisuo_2 = {
+    sprite = "GFX_shixue_religion_11_aspect"
+    cost = 100
+    potential = {
+        has_country_modifier = NE_gede_qisuo_1
+        not = { has_country_modifier = NE_gede_qisuo_2 }
+        not = { has_country_modifier = NE_gede_qisuo_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_gede_qisuo_2
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_gede_qisuo_2
+                duration = 3650
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            any_neighbor_country = {
+                army_strength = {
+                    who = root
+                    value = 0.75
+                }
+            }
+        }
+    }
+}
+
+NE_aspect_gede_qisuo_3 = {
+    sprite = "GFX_shixue_religion_12_aspect"
+    cost = 200
+    potential = {
+        or = {
+            has_country_modifier = NE_gede_qisuo_2
+            has_country_modifier = NE_gede_qisuo_3
+        }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_gede_qisuo_3
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_gede_qisuo_3
+                duration = 7300
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            any_neighbor_country = {
+                army_strength = {
+                    who = root
+                    value = 0.75
+                }
+            }
+        }
+    }
+}
+
+NE_aspect_zhengdao_dehua_1 = {#正道德化
+    #正道德化者，以导人于正途、养德修身为鹄的之教化活动也。其义深远，关乎个人之成长、社会之治乱与国家之兴衰。
+    #夫正道教育，首重明善恶、辨是非。以道德伦理为基，使受教者知荣辱，晓义利，察公私之分，识正邪之异。授之经典，引以古训，教其遵循天理人伦，使言行举止皆合于正道。
+    sprite = "GFX_shixue_religion_13_aspect"
+    cost = 50
+    potential = {
+        not = { has_country_modifier = NE_zhengdao_dehua_1 }
+        not = { has_country_modifier = NE_zhengdao_dehua_2 }
+        not = { has_country_modifier = NE_zhengdao_dehua_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_zhengdao_dehua_1
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_zhengdao_dehua_1
+                duration = 1825
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            not = { had_recent_war = 10 }
+        }
+    }
+}
+NE_aspect_zhengdao_dehua_2 = {#正道德化
+    sprite = "GFX_shixue_religion_14_aspect"
+    cost = 100
+    potential = {
+        has_country_modifier = NE_zhengdao_dehua_1
+        not = { has_country_modifier = NE_zhengdao_dehua_2 }
+        not = { has_country_modifier = NE_zhengdao_dehua_3 }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_zhengdao_dehua_2
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_zhengdao_dehua_2
+                duration = 3650
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            not = { had_recent_war = 10 }
+        }
+    }
+}
+NE_aspect_zhengdao_dehua_3 = {#正道德化
+    sprite = "GFX_shixue_religion_15_aspect"
+    cost = 200
+    potential = {
+        or = {
+            has_country_modifier = NE_zhengdao_dehua_2
+            has_country_modifier = NE_zhengdao_dehua_3
+        }
+    }
+    trigger = {
+
+    }
+    effect = {
+        custom_tooltip = tooltip_NE_zhengdao_dehua_3
+        #add_years_of_income = -0.15
+        hidden_effect = {
+            add_country_modifier = {
+                name = NE_zhengdao_dehua_3
+                duration = 7300
+                #hidden = yes
+            }
+        }
+    }
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 10
+            not = { had_recent_war = 10 }
+        }
+    }
+}

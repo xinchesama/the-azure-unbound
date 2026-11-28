@@ -1,0 +1,90 @@
+graphical_culture = muslimgfx
+color = {
+  37
+  199
+  146
+}
+revolutionary_colors = {
+  0
+  13
+  10
+}
+historical_idea_groups = {
+  offensive_ideas
+  defensive_ideas
+  trade_ideas
+  spy_ideas
+  economic_ideas
+  diplomatic_ideas
+  administrative_ideas
+  quality_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+monarch_names = {
+  "Akseit #0" = 20
+  "Aplygarim #0" = 20
+  "Asika #0" = 20
+  "Bardak #0" = 20
+  "Bulubay #0" = 20
+  "Byldan #0" = 20
+  "Ermak #0" = 20
+  "Gynda #0" = 20
+  "Luguy #0" = 20
+  "Kikhek #0" = 20
+  "Kolpa #0" = 20
+  "Kyncha #0" = 20
+  "Mamruk #0" = 20
+  "Molik #0" = 20
+  "Pevgaius #0" = 20
+  "Raiduk #0" = 20
+  "Sengep #0" = 20
+  "Sueta #0" = 20
+  "Tagai #0" = 20
+  "Tausei #0" = 20 
+  "Tonya #0" = 20
+  "Tuchabalda #0" = 20
+  "Yumshan #0" = 20  
+  "Yuvan #0" = 20
+  "Yuzor #0" = 20
+  "Uchot #0" = -1
+  "Litta #0" = -1
+  "Luscha #0" = -1
+  "Marpa #0" = -1
+}
+leader_names = {
+  "Uchot"
+  "Litta"
+  "Luscha"
+  "Pelym"
+  "Bardak"
+  "Vogul"
+  "Kazym"
+  "Lyapin"
+  "Sosva"
+  "Konda"
+  "Tabary"  
+}
+ship_names = {
+  "Pelym"
+  "Bardak"
+  "Vogul"
+  "Kazym"
+  "Lyapin"
+  "Sosva"
+  "Konda"
+  "Tabary"  
+  "Lyapin"
+  "Sosva"
+}

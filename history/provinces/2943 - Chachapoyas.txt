@@ -1,0 +1,16 @@
+﻿#2943 - Chachapoyas
+owner = CYA
+controller = CYA
+culture = chachapoyan
+religion = inti
+trade_goods = grain
+discovered_by = south_american
+discovered_by = andean
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Kuelap"
+add_core = CYA
+hre = no
+fort_15th = yes

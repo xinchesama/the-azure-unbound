@@ -1,0 +1,4 @@
+﻿#3602 - RNW
+discovered_by = western
+discovered_by = eastern
+discovered_by = mesoamerican

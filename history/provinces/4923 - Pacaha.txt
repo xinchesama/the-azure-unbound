@@ -1,0 +1,14 @@
+﻿#4923 - Pacaha
+owner = PCH
+controller = PCH
+culture = yoron
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Satsukhdin"
+add_core = PCH
+hre = no

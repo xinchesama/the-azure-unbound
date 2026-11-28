@@ -1,0 +1,30 @@
+government = monarchy
+add_government_reform = edge_chinese_dynasty
+government_rank = 3
+technology_group = chinese
+religion = shixue_religion
+# religion = confucianism
+religious_school = huiru_school
+add_harmonized_religion = hinduism
+
+# secondary_religion = hinduism
+
+add_accepted_culture = kashmiri
+add_accepted_culture = kanauji
+add_accepted_culture = panjabi
+add_accepted_culture = vindhyan
+add_accepted_culture = avadhi
+primary_culture = india_tianzhu
+capital = 522
+
+1444.11.11 = {
+    monarch = {
+        name = "显"
+        dynasty = "?李"
+        birth_date = 656.11.26
+        death_date = 710.7.3
+        adm = 5
+        dip = 1
+        mil = 3
+    }
+}

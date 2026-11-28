@@ -1,0 +1,14 @@
+﻿#2641 - Tziccoac
+owner = HST
+controller = HST
+culture = wastek
+religion = mesoamerican_religion
+trade_goods = sugar
+discovered_by = mesoamerican
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Tziccoac"
+add_core = HST
+hre = no

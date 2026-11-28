@@ -1,0 +1,108 @@
+graphical_culture = northamericagfx
+color = {
+  255
+  255
+  255
+}
+revolutionary_colors = {
+  5
+  0
+  5
+}
+historical_idea_groups = {
+  religious_ideas
+  defensive_ideas
+  offensive_ideas
+  trade_ideas
+  diplomatic_ideas
+  plutocracy_ideas
+  spy_ideas
+  economic_ideas
+}
+historical_units = {
+  native_indian_archer
+  native_indian_tribal_warfare
+  algonkin_tomahawk_charge
+  native_indian_horsemen
+  commanche_swarm
+  native_indian_mountain_warfare
+  sioux_dragoon
+  american_western_franchise_warfare
+}
+monarch_names = {
+  "Skaay #0" = 20
+  "Koya #0" = 20
+  "Cuneah #0" = 20
+  "Masset #0" = 20
+  "Tahaygen #0" = 20
+  "Kwoiyang #0" = -1
+  "Qawk˙na #0" = -1
+  "Nasnan #0" = -1
+  "Sadzea #0" = -1
+  "Sadzi #0" = -1
+  "Sadzyah #0" = -1
+  "fÇÊt #0" = 20  # Cumshewa #0
+}
+leader_names = {
+  "ENØeTX"  # Kiusta
+  "Kung"
+  "Yan"
+  "^6wSpQ"  # Hiellan
+  "Skidegate"
+  "Cha'atl"
+  "wm≥u"  # Haina
+  "Kaisun"
+  "fÇÊt"  # Cumshewa
+  "Skedans"
+  "Tanu"
+  "ÅRØe˜^(É"  # Ninstints
+  "Masset"
+  "Atewaas"
+  "Jaahguhl"
+  "Kayung"
+  "OKQ≈ñkç †ReY†R"  # Hlkyah GaawGa
+  "KQógKQN"  # Klinkwan
+  "œÇKQN"  # Sukkwan
+  "jåNW"  # Howkan
+  "Kasaan"
+}
+ship_names = {
+  "S'gana"
+  "Xa"
+  "Kaat"
+  "Xunts"
+  "Taan"
+  "Xhalkuts"
+  "œÖ"  # Tsang
+  "aS9h"  # Kagan
+  "Ghaltsaakw"
+  "Tsahtsaa"
+  "Tsaak"
+  "Yaahl"
+  "Hlgitun"
+  "Kun"
+  "Xuut"
+  "Chiin"
+  "Sgaal"
+  "ENØeTX"  # Kiusta
+  "Kung"
+  "Yan"
+  "^6wSpQ"  # Hiellan
+  "Skidegate"
+  "Cha'atl"
+  "wm≥u"  # Haina
+  "Kaisun"
+  "fÇÊt"  # Cumshewa
+  "Skedans"
+  "Tanu"
+  "ÅRØe˜^(É"  # Ninstints
+  "Masset"
+  "Atewaas"
+  "Jaahguhl"
+  "Kayung"
+  "OKQ≈ñkç †ReY†R"  # Hlkyah GaawGa
+  "KQógKQN"  # Klinkwan
+  "œÇKQN"  # Sukkwan
+  "jåNW"  # Howkan
+  "Kasaan"
+}

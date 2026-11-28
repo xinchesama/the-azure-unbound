@@ -1,0 +1,15 @@
+﻿#690 - Shandong Bandao
+owner = MNG
+controller = MNG
+culture = shandong_culture
+religion = confucianism
+trade_goods = iron
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Qingzhou"
+add_core = MNG
+hre = no

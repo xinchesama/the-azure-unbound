@@ -1,0 +1,21 @@
+namespace = xyu_form_nation_setup
+
+country_event = {
+	id = xyu_form_nation_setup.1
+	title = xyu_form_nation_setup.1.t
+	desc = xyu_form_nation_setup.1.d
+	picture = COURT_eventPicture
+	
+	is_triggered_only = yes
+
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "xyu_form_nation_setup.1.a"
+		change_government = monarchy
+		add_government_reform = chinese_dynasty
+		set_ruler_culture = uyghur_new
+		}
+}

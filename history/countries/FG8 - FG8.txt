@@ -1,0 +1,43 @@
+government = tribal
+add_government_reform = tusi
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = xiang
+capital = 5285
+
+
+1444.1.1 = {
+    government_rank = 1
+    #add_government_reform = chinese_warlord
+    #	add_government_reform = fanzhen_warlord_government
+    #	add_government_reform = officers_in_charge_rep
+    # remove_country_modifier = zhuhou_regime_of_china
+    monarch = {
+        name = "꧃V"
+        dynasty = "Â¿刘"
+        death_date = 1445.10.3
+        adm = 1
+        dip = 2
+        mil = 2
+        leader = {
+            name = "刘꧃V"
+            type = general
+            fire = 2
+            shock = 3
+            manuever = 3
+            siege = 0
+            personality = glory_seeker_personality
+        }
+    }
+    #clear_scripted_personalities = yes
+    #add_ruler_personality = silver_tongue_personality
+    #add_ruler_personality = well_connected_personality
+    #add_ruler_personality = craven_personality
+    #	add_country_modifier = {
+    #		name = "junfa_regime_of_china"
+    #		duration = -1
+    #	}
+}

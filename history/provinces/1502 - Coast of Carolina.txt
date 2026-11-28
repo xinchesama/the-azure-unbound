@@ -1,0 +1,2 @@
+﻿#1502 - Coast of Carolina
+discovered_by = north_american

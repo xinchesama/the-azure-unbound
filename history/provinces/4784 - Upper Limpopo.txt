@@ -1,0 +1,14 @@
+﻿#4784 - Upper Limpopo
+owner = MAL
+controller = MAL
+culture = fulani
+religion = shamanism
+trade_goods = ivory
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Timbo"
+add_core = MAL
+hre = no

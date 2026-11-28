@@ -1,0 +1,15 @@
+﻿#1960 - Ostrov
+owner = PSK
+controller = PSK
+culture = novgorodian
+religion = orthodox
+trade_goods = naval_supplies
+discovered_by = western
+discovered_by = eastern
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Ostrov"
+add_core = PSK
+hre = no

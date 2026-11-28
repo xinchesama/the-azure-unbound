@@ -1,0 +1,353 @@
+#########################
+# 大汗
+#########################
+
+NE_rentong = {#强化认同
+    global_unrest = -2
+    # reduced_liberty_desire = 10
+    diplomatic_reputation = 1
+    # land_morale_constant = 0.15
+}
+
+NE_nanxiaqianglue = {#南下抢掠
+    # tolerance_own = 1
+    # relation_with_other_culture = -20
+    # reduced_liberty_desire = 5
+    land_morale_constant = 0.15
+    core_creation = -0.1
+}
+
+NE_goutong = {#沟通神明
+    tolerance_own = 1
+    # monthly_zhuwang_mil_power = 0.25
+    # reduced_liberty_desire = 5
+    # core_creation = -0.1
+    # land_morale_constant = 0.15
+    monthly_fervor_increase = 4
+}
+
+NE_qiangpao_jingong_modifier = {
+    land_morale = -0.1
+    global_tax_modifier = 0.1
+}
+
+NE_bei_qiangpao_jingong_modifier = {
+
+}
+
+NE_bei_xuanzhon = {
+    local_autonomy = 0.05
+    local_unrest = 1
+}
+
+#########################
+# 中国
+#########################
+
+
+NE_anfu_liumin_modifier = {#招抚流民
+    state_governing_cost = 0.1
+    land_maintenance_modifier = -0.1
+}
+NE_anfu_liumin = {#招抚流民
+    local_regiment_cost = -0.25
+    local_monthly_devastation = -0.5
+    tax_income = -12
+}
+NE_anfu_liumin_modifier_1 = {}
+
+NE_kaolue_dahu_modifier = {  #拷掠商人
+    burghers_loyalty_modifier = -0.2
+    max_absolutism = 5
+    # global_tax_income = 120
+}
+NE_kaolue_dahu = {  #拷掠商人
+    tax_income = 12
+    trade_goods_size = -0.1
+    local_prosperity_growth = 0.1
+}
+NE_kaolue_dahu_modifier_1 = {}
+
+NE_chengzhi_dizhu_modifier = {  #惩治地主
+    yearly_corruption  = -0.25
+    advisor_cost = 0.25
+}
+
+# NE_chengzhi_dizhu_modifier = {  #惩治地主
+#     min_local_autonomy = -20
+#     local_autonomy = -0.05
+#     local_governing_cost = 0.1
+# }
+NE_chengzhi_dizhu_modifier_1 = {}
+
+
+
+NE_wancheng_wenxian_modifier = {  #完成闻闲
+    discipline = 0.05
+    yearly_army_professionalism = 0.01
+}
+
+#########################
+# 大日狮子
+#########################
+
+
+NE_yichan_zhengshou = {   #遗产征收
+    yearly_corruption  = -0.25
+    global_tax_modifier = 0.1
+}
+
+NE_guihua_diceng = {   #归化底层
+    land_morale = 0.1
+    manpower_recovery_speed = -0.33
+}
+NE_qiangpu_nuyi = {   #强迫奴役
+    yearly_army_professionalism = -0.01
+    land_maintenance_modifier = -0.1
+}
+
+#########################
+# 天朝
+#########################
+
+NE_jibai_tiandi = {#祭拜天地
+    # monthly_tianchao_neisheng_power = 0.1
+    yearly_harmony = 1
+    meritocracy = 1
+    church_power_modifier = 0.25
+    imperial_mandate = 0.25
+    can_not_declare_war = yes
+}
+NE_yizhi_jianbing = {#抑制兼并
+    administrative_efficiency = -0.05
+    tolerance_own = -4
+    all_estate_loyalty_equilibrium = -0.2
+    yearly_corruption  = -0.25
+}
+NE_zhengfa_yidi = {#征伐夷狄
+    morale_damage = 0.1
+    land_morale = 0.1
+    province_warscore_cost = -0.1
+    # monthly_tianchao_waiwang_power = 0.1
+}
+
+#########################
+# 中国朝代
+#########################
+
+NE_china_chaodai_modifier_1 = {
+    monthly_NE_china_chaodai_power = 0.15
+    idea_cost = -0.1
+    yearly_corruption  = -0.3
+    # global_monthly_devastation = -0.25
+}
+NE_china_chaodai_modifier_2 = {
+    monthly_NE_china_chaodai_power = 0.15
+    core_creation = -0.1
+    # global_monthly_devastation = -0.1
+    max_absolutism = 10
+}
+NE_china_chaodai_modifier_3 = {
+    monthly_NE_china_chaodai_power = 0.15
+    tolerance_own = 1
+    land_morale = 0.1
+    # yearly_corruption = 0.2
+}
+NE_china_chaodai_modifier_4 = { }
+NE_china_chaodai_modifier_5 = { }
+NE_china_chaodai_modifier_6 = { }
+#########################
+# 中国军阀
+#########################
+
+NE_yigu_zuoqi_1 = {#一鼓作气
+    land_morale = 0.1
+}
+NE_yigu_zuoqi_2 = {#一鼓作气
+    land_morale = 0.075
+}
+NE_yigu_zuoqi_3 = {#一鼓作气
+    land_morale = 0.05
+}
+NE_yigu_zuoqi_4 = {#一鼓作气
+    land_morale = -0.1
+}
+
+
+#########################
+# 官僚机构
+#########################
+# ai_cooldown = {}
+
+NE_kuozhan_guanliao_modifier = {#仁德垂裳
+    # state_maintenance_modifier = 0.25
+    yearly_absolutism = 0.5
+    country_admin_power = -1
+    monthly_china_ruler_government_power = 0.5
+}
+#########################
+# 天朝
+#########################
+ai_cooldown = {}
+
+NE_shengdao_modifier_1 = {#仁德垂裳
+    all_power_cost = -0.05
+    imperial_mandate = 0.05
+    # monthly_NE_tianzi_adm_power = 0.5
+}
+NE_shengdao_modifier_2 = {#焦点仁德垂裳
+    monarch_admin_power = 1
+    monarch_military_power = -1
+}
+NE_wangdao_modifier_1 = {#九鼎承天
+    governing_cost = -0.25
+    core_creation = -0.1
+    # monthly_NE_tianzi_dip_power = 0.5
+}
+NE_wangdao_modifier_2 = {#焦点九鼎承天
+    monarch_admin_power = -1
+    monarch_diplomatic_power = 2
+    monarch_military_power = -1
+}
+NE_badao_modifier_1 = {#六合征伐
+    # recover_army_morale_speed = 1
+    # land_morale = 0.1
+    siege_ability = 0.2
+    movement_speed = 0.15
+    # monthly_NE_tianzi_mil_power = 0.5
+}
+NE_badao_modifier_2 = {#焦点六合征伐
+    monarch_military_power = 1
+    monarch_admin_power = -1
+}
+NE_badao_modifier_3 = {#焦点六合征伐
+    stability_cost_to_declare_war = -1 
+}
+
+
+
+NE_tianchao_jianbing_on_max_reached = { #兼并危机已经爆发#秩序将要恢复
+    # monthly_tianchao_jianbing_power = -8
+    stability_cost_to_declare_war = -1
+}
+
+NE_shibing_naoxiang = {   #士兵闹响
+    reinforce_cost_modifier = 0.5
+}
+
+NE_junfa_zili = {         #军阀自立
+    garrison_size = -0.5
+}
+
+NE_wangchao_moqi = {     #王朝末期
+    yearly_corruption = 0.5
+}
+
+NE_minzhong_buman = {     #民众不满
+    stability_cost_modifier = 0.5
+}
+
+########中国治理
+
+NE_lingting_ianqi_shenyu = {         #聆听天启神谕
+    imperial_mandate = 0.25
+    # monthly_china_zhili_power = 0.1
+    church_power_modifier = 0.25
+    land_morale = 0.1
+}
+
+NE_zhengfeng_chengwu_daan = {     #整风惩贪大案
+    yearly_corruption  = -0.1
+    # monthly_china_zhili_power = -0.1
+    administrative_efficiency = -0.1
+    advisor_pool = -3
+}
+NE_zhengfeng_chengwu_daan_province_modifier = {     #整风惩贪大案
+    local_autonomy = -0.1
+}
+
+NE_tuijin_jiti_gaizao = {     #推进集体改造
+    global_trade_goods_size_modifier = 0.1
+    # monthly_china_zhili_power = -0.1
+    state_governing_cost = 0.25
+    state_maintenance_modifier = 0.5
+}
+NE_tuijin_jiti_gaizao_province_modifier_1 = {     #推进集体改造
+    min_local_autonomy = -5
+}
+NE_tuijin_jiti_gaizao_province_modifier_2 = {     #推进集体改造
+    min_local_autonomy = -5
+    trade_goods_size_modifier = 0.1
+}
+
+
+NE_estate_church_1 = {
+    monthly_china_zhili_power = 0.05
+}
+NE_estate_church_2 = {
+    monthly_china_zhili_power = 0.1
+}
+NE_estate_church_3 = {
+    monthly_china_zhili_power = 0.15
+}
+NE_estate_church_4 = {
+    monthly_china_zhili_power = 0.2
+}
+NE_estate_church_5 = {
+    monthly_china_zhili_power = 0.25
+}
+NE_estate_church_6 = {
+    monthly_china_zhili_power = 0.3
+}
+NE_estate_church_7 = {
+    monthly_china_zhili_power = 0.35
+}
+NE_estate_nobles_1 = {
+    monthly_china_zhili_power = 0.05
+}
+NE_estate_nobles_2 = {
+    monthly_china_zhili_power = 0.1
+}
+NE_estate_nobles_3 = {
+    monthly_china_zhili_power = 0.15
+}
+NE_estate_nobles_4 = {
+    monthly_china_zhili_power = 0.2
+}
+NE_estate_nobles_5 = {
+    monthly_china_zhili_power = 0.25
+}
+NE_estate_nobles_6 = {
+    monthly_china_zhili_power = 0.3
+}
+NE_estate_nobles_7 = {
+    monthly_china_zhili_power = 0.35
+}
+NE_estate_burghers_1 = {
+    monthly_china_zhili_power = 0.05
+}
+NE_estate_burghers_2 = {
+    monthly_china_zhili_power = 0.1
+}
+NE_estate_burghers_3 = {
+    monthly_china_zhili_power = 0.15
+}
+NE_estate_burghers_4 = {
+    monthly_china_zhili_power = 0.2
+}
+NE_estate_burghers_5 = {
+    monthly_china_zhili_power = 0.25
+}
+NE_estate_burghers_6 = {
+    monthly_china_zhili_power = 0.3
+}
+NE_estate_burghers_7 = {
+    monthly_china_zhili_power = 0.35
+}
+
+# NE_enforce_absolute_rule = {
+#     min_autonomy = -10
+# }
+NE_chubu_zhaomu = {#初步招募
+    manpower_recovery_speed = 0.05
+}

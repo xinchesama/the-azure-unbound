@@ -1,0 +1,770 @@
+
+jing_xue_religion_1_adm_aspect_1 = {#圣库制度[一]
+    cost = 50
+    modifier = {
+        global_tax_modifier = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_1_adm_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_1_adm_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_1_adm_aspect_3 }
+    }
+    effect = {
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_1_adm_aspect_2 = {#圣库制度[2]
+    cost = 100
+    modifier = {
+        global_tax_modifier = 0.2
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_1_adm_aspect_1
+        not = { has_church_aspect = jing_xue_religion_1_adm_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_1_adm_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_1_adm_aspect_1
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_1_adm_aspect_1
+        }
+    }
+}
+jing_xue_religion_1_adm_aspect_3 = {#圣库制度[1]
+    cost = 200
+    modifier = {
+        global_tax_modifier = 0.2
+        administrative_efficiency = 0.05
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_1_adm_aspect_1 }
+        has_church_aspect = jing_xue_religion_1_adm_aspect_2
+        not = { has_church_aspect = jing_xue_religion_1_adm_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_1_adm_aspect_2
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_1_adm_aspect_2
+        }
+    }
+}
+
+
+jing_xue_religion_2_adm_aspect_1 = {#田亩制度
+    cost = 50
+    modifier = {
+        global_manpower_modifier = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_2_adm_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_2_adm_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_2_adm_aspect_3 }
+    }
+    effect = {
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_2_adm_aspect_2 = {#田亩制度
+    cost = 100
+    modifier = {
+        global_manpower_modifier = 0.2
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_2_adm_aspect_1
+        not = { has_church_aspect = jing_xue_religion_2_adm_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_2_adm_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_2_adm_aspect_1
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_2_adm_aspect_1
+        }
+    }
+}
+jing_xue_religion_2_adm_aspect_3 = {#田亩制度
+    cost = 200
+    modifier = {
+        global_manpower_modifier = 0.2
+        land_morale = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_2_adm_aspect_1 }
+        has_church_aspect = jing_xue_religion_2_adm_aspect_2
+        not = { has_church_aspect = jing_xue_religion_2_adm_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_2_adm_aspect_2
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_2_adm_aspect_2
+        }
+    }
+}
+
+jing_xue_religion_3_adm_aspect_1 = {#太平制度
+    cost = 50
+    modifier = {
+        governing_capacity_modifier = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_3_adm_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_3_adm_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_3_adm_aspect_3 }
+    }
+    effect = {
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_3_adm_aspect_2 = {#太平制度
+    cost = 100
+    modifier = {
+        governing_capacity_modifier = 0.2
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_3_adm_aspect_1
+        not = { has_church_aspect = jing_xue_religion_3_adm_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_3_adm_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_3_adm_aspect_1
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_3_adm_aspect_1
+        }
+    }
+}
+jing_xue_religion_3_adm_aspect_3 = {#太平制度
+    cost = 200
+    modifier = {
+        governing_capacity_modifier = 0.2
+        global_autonomy = -0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_3_adm_aspect_1 }
+        has_church_aspect = jing_xue_religion_3_adm_aspect_2
+        not = { has_church_aspect = jing_xue_religion_3_adm_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_3_adm_aspect_2
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_3_adm_aspect_2
+        }
+    }
+}
+
+# jing_xue_religion_2_adm_aspect_1
+# jing_xue_religion_2_adm_aspect_2
+# jing_xue_religion_2_adm_aspect_3
+
+# jing_xue_religion_3_adm_aspect_1
+# jing_xue_religion_3_adm_aspect_2
+# jing_xue_religion_3_adm_aspect_3
+
+jing_xue_religion_1_dip_aspect_1 = {#纵横方略
+    cost = 50
+    modifier = {
+        ae_impact = -0.05
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_1_dip_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_1_dip_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_1_dip_aspect_3 }
+    }
+    effect = {
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+        # has_church_aspect = jing_xue_religion_1_dip_aspect_1
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_1_dip_aspect_2 = {#纵横方略
+    cost = 100
+    modifier = {
+        ae_impact = -0.1
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_1_dip_aspect_1
+        not = { has_church_aspect = jing_xue_religion_1_dip_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_1_dip_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_1_dip_aspect_1
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+        # has_church_aspect = jing_xue_religion_1_dip_aspect_1
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_1_dip_aspect_1
+        }
+    }
+}
+jing_xue_religion_1_dip_aspect_3 = {#纵横方略
+    cost = 200
+    modifier = {
+        ae_impact = -0.1
+        province_warscore_cost = -0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_1_dip_aspect_1 }
+        has_church_aspect = jing_xue_religion_1_dip_aspect_2
+        not = { has_church_aspect = jing_xue_religion_1_dip_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_1_dip_aspect_2
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+        # has_church_aspect = jing_xue_religion_1_dip_aspect_2
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_1_dip_aspect_2
+        }
+    }
+}
+
+
+jing_xue_religion_2_dip_aspect_1 = {#共和方略
+    cost = 50
+    modifier = {
+        max_absolutism = 5
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_2_dip_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_2_dip_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_2_dip_aspect_3 }
+    }
+    effect = {
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_2_dip_aspect_2 = {#共和方略
+    cost = 100
+    modifier = {
+        max_absolutism = 10
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_2_dip_aspect_1
+        not = { has_church_aspect = jing_xue_religion_2_dip_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_2_dip_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_2_dip_aspect_1
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_2_dip_aspect_1
+        }
+    }
+}
+jing_xue_religion_2_dip_aspect_3 = {#共和方略
+    cost = 200
+    modifier = {
+        max_absolutism = 10
+        technology_cost = -0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_2_dip_aspect_1 }
+        has_church_aspect = jing_xue_religion_2_dip_aspect_2
+        not = { has_church_aspect = jing_xue_religion_2_dip_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_2_dip_aspect_2
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_2_dip_aspect_2
+        }
+    }
+}
+
+jing_xue_religion_3_dip_aspect_1 = {#公所方略
+    cost = 50
+    modifier = {
+        church_power_modifier = 0.2
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_3_dip_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_3_dip_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_3_dip_aspect_3 }
+    }
+    effect = {
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_3_dip_aspect_2 = {#公所方略
+    cost = 100
+    modifier = {
+        church_power_modifier = 0.5
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_3_dip_aspect_1
+        not = { has_church_aspect = jing_xue_religion_3_dip_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_3_dip_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_3_dip_aspect_1
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_3_dip_aspect_1
+        }
+    }
+}
+jing_xue_religion_3_dip_aspect_3 = {#公所方略
+    cost = 200
+    modifier = {
+        church_power_modifier = 0.5
+        production_efficiency = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_3_dip_aspect_1 }
+        has_church_aspect = jing_xue_religion_3_dip_aspect_2
+        not = { has_church_aspect = jing_xue_religion_3_dip_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_3_dip_aspect_2
+        }
+        add_government_power = {
+            mechanic_type = china_zhili_mechanics
+            power_type = china_zhili_power
+            value = -5
+        }
+    }
+    trigger = {
+    }
+    monarch_power = dip
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_3_dip_aspect_2
+        }
+    }
+}
+
+# jing_xue_religion_1_dip_aspect_1
+# jing_xue_religion_1_dip_aspect_2
+# jing_xue_religion_1_dip_aspect_3
+
+# jing_xue_religion_2_dip_aspect_1
+# jing_xue_religion_2_dip_aspect_2
+# jing_xue_religion_2_dip_aspect_3
+
+# jing_xue_religion_3_dip_aspect_1
+# jing_xue_religion_3_dip_aspect_2
+# jing_xue_religion_3_dip_aspect_3
+
+jing_xue_religion_1_mil_aspect_1 = {#运动战术
+    cost = 50
+    modifier = {
+        movement_speed = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_1_mil_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_1_mil_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_1_mil_aspect_3 }
+    }
+    effect = {
+        # has_church_aspect = jing_xue_religion_1_mil_aspect_1
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_1_mil_aspect_2 = {#运动战术
+    cost = 100
+    modifier = {
+        movement_speed = 0.2
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_1_mil_aspect_1
+        not = { has_church_aspect = jing_xue_religion_1_mil_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_1_mil_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_1_mil_aspect_1
+        }
+        # has_church_aspect = jing_xue_religion_1_mil_aspect_1
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_1_mil_aspect_1
+        }
+    }
+}
+jing_xue_religion_1_mil_aspect_3 = {#运动战术
+    cost = 200
+    modifier = {
+        movement_speed = 0.2
+        shock_damage = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_1_mil_aspect_1 }
+        has_church_aspect = jing_xue_religion_1_mil_aspect_2
+        not = { has_church_aspect = jing_xue_religion_1_mil_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_1_mil_aspect_2
+        }
+        # has_church_aspect = jing_xue_religion_1_mil_aspect_2
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_1_mil_aspect_2
+        }
+    }
+}
+
+
+jing_xue_religion_2_mil_aspect_1 = {#围点战术
+    cost = 50
+    modifier = {
+        siege_ability = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_2_mil_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_2_mil_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_2_mil_aspect_3 }
+    }
+    effect = {
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_2_mil_aspect_2 = {#围点战术
+    cost = 100
+    modifier = {
+        siege_ability = 0.2
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_2_mil_aspect_1
+        not = { has_church_aspect = jing_xue_religion_2_mil_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_2_mil_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_2_mil_aspect_1
+        }
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_2_mil_aspect_1
+        }
+    }
+}
+jing_xue_religion_2_mil_aspect_3 = {#围点战术
+    cost = 200
+    modifier = {
+        siege_ability = 0.2
+        backrow_artillery_damage = 0.5
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_2_mil_aspect_1 }
+        has_church_aspect = jing_xue_religion_2_mil_aspect_2
+        not = { has_church_aspect = jing_xue_religion_2_mil_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_2_mil_aspect_2
+        }
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_2_mil_aspect_2
+        }
+    }
+}
+
+jing_xue_religion_3_mil_aspect_1 = {#优势战术
+    cost = 50
+    modifier = {
+        fire_damage = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_3_mil_aspect_1 }
+        not = { has_church_aspect = jing_xue_religion_3_mil_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_3_mil_aspect_3 }
+    }
+    effect = {
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+    }
+}
+jing_xue_religion_3_mil_aspect_2 = {#优势战术
+    cost = 100
+    modifier = {
+        fire_damage = 0.2
+    }
+    potential = {
+        has_church_aspect = jing_xue_religion_3_mil_aspect_1
+        not = { has_church_aspect = jing_xue_religion_3_mil_aspect_2 }
+        not = { has_church_aspect = jing_xue_religion_3_mil_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_3_mil_aspect_1
+        }
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_3_mil_aspect_1
+        }
+    }
+}
+jing_xue_religion_3_mil_aspect_3 = {#优势战术
+    cost = 200
+    modifier = {
+        fire_damage = 0.2
+        morale_damage = 0.1
+    }
+    potential = {
+        not = { has_church_aspect = jing_xue_religion_3_mil_aspect_1 }
+        has_church_aspect = jing_xue_religion_3_mil_aspect_2
+        not = { has_church_aspect = jing_xue_religion_3_mil_aspect_3 }
+    }
+    effect = {
+        hidden_effect = {
+            remove_church_aspect = jing_xue_religion_3_mil_aspect_2
+        }
+    }
+    monarch_power = mil
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_church_aspect = jing_xue_religion_3_mil_aspect_2
+        }
+    }
+}
+
+# jing_xue_religion_1_mil_aspect_1
+# jing_xue_religion_1_mil_aspect_2
+# jing_xue_religion_1_mil_aspect_3
+
+# jing_xue_religion_2_mil_aspect_1
+# jing_xue_religion_2_mil_aspect_2
+# jing_xue_religion_2_mil_aspect_3
+
+# jing_xue_religion_3_mil_aspect_1
+# jing_xue_religion_3_mil_aspect_2
+# jing_xue_religion_3_mil_aspect_3

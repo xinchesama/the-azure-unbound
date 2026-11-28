@@ -1,0 +1,18 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+primary_culture = jin
+capital = 693	#Taiyuan
+
+1430.11.1 = { #ꟂR为1635年귂Â封
+    monarch = {
+        name = "ꗃN礼"
+        dynasty = "Å¼李"  
+        birth_date = 1410.1.1
+        death_date = 1508.1.1
+        adm = 0
+        dip = 1
+        mil = 0
+    }
+}

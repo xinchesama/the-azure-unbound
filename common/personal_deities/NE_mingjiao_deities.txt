@@ -1,0 +1,147 @@
+# [FIX duplicate deity, same as 00_hindu_deities.txt] buddha = {
+#     sprite = 6
+#     potential = {
+#         or = {
+#             and = {
+#                 religion = mingjiao
+#                 or = {
+#                     has_harmonized_with = buddhism
+#                     has_harmonized_with = mahayana
+#                     has_harmonized_with = vajrayana
+#                 }
+#             }
+#             and = {
+#                 religion = hinduism
+#                 OR = {
+#                     mission_completed = mnd_maj_candi_shrines
+#                     mission_completed = sun_candi_temples
+#                     mission_completed = mnd_khm_religion
+#                 }
+#             }
+#         }
+#     }
+#     trigger = {}
+#     tolerance_heathen = 2
+#     advisor_cost = -0.1
+#     effect = {}
+#     removed_effect = {}
+#     ai_will_do = {
+#         factor = 1
+#         modifier = {
+#             factor = 3
+#             any_owned_province = {
+#                 OR = {
+#                     religion = buddhism
+#                     religion = mahayana
+#                     religion = vajrayana
+#                 }
+#             }
+#         }
+#     }
+# }
+
+eryuan_sanji_lun = {#二元三际论
+    sprite = 46
+    potential = {
+        religion = mingjiao
+    }
+    trigger = {}
+    harmonization_speed = 0.2
+    tolerance_own = 2
+    effect = {}
+    removed_effect = {}
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 3
+            harmonization_progress = 1
+        }
+        modifier = {
+            factor = 3
+            not = { religious_unity = 0.33 }
+        }
+    }
+}
+
+datong_shehui_lun = {#大同社会论
+    sprite = 43
+    potential = {
+        religion = mingjiao
+        has_harmonized_with = confucianism
+    }
+    trigger = {}
+    development_cost = -0.1
+    build_cost = -0.1
+    effect = {}
+    removed_effect = {}
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 3
+            harmony = 50
+        }
+    }
+}
+
+laozi_huahu_jing = {#老子化胡经
+    sprite = 21
+    potential = {
+        religion = mingjiao
+        has_harmonized_with = taoism
+
+    }
+    trigger = {}
+    cb_on_religious_enemies = yes
+    tolerance_heretic = 2
+    effect = {}
+    removed_effect = {}
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 3
+            harmonization_progress = 1
+        }
+    }
+}
+
+kezhi_lun = {#可知论
+    sprite = 54
+    potential = {
+        religion = mingjiao
+        has_harmonized_with = shixue_religion
+    }
+    trigger = {}
+    technology_cost = -0.1
+    idea_cost = -0.1
+    effect = {}
+    removed_effect = {}
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 3
+            any_neighbor_country = {
+                not = { tech_difference = -1 }
+            }
+        }
+    }
+}
+
+shane_shenghuo_lun = {#善恶圣火
+    sprite = 38
+    potential = {
+        religion = mingjiao
+        has_harmonized_with = zoroastrian_group
+    }
+    trigger = {}
+    fire_damage = 0.1
+    artillery_power = 0.2
+    effect = {}
+    removed_effect = {}
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 3
+            is_at_war = yes
+        }
+    }
+}

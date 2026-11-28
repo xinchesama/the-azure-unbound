@@ -1,0 +1,2 @@
+﻿#1801 - Kalahari
+discovered_by = central_african

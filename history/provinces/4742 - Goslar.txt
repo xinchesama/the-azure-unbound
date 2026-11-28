@@ -1,0 +1,17 @@
+﻿#4742 - Nordhausen
+owner = GOS
+controller = GOS
+culture = saxon
+religion = catholic
+trade_goods = iron
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Goslar"
+add_core = GOS
+hre = yes

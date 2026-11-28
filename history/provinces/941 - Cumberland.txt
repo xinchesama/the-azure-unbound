@@ -1,0 +1,14 @@
+﻿#941 - Cumberland
+owner = CCA
+controller = CCA
+culture = yuchi
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Ouasioto"
+add_core = CCA
+hre = no

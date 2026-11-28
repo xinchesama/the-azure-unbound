@@ -1,0 +1,16 @@
+﻿#4841 - Lamphun
+owner = LNA
+controller = LNA
+culture = northern_thai
+religion = buddhism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Lamphun"
+add_core = LNA
+hre = no

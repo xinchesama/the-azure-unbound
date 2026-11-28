@@ -1,0 +1,102 @@
+# namespace = chinese_unification
+# country_event = {
+#     id = chinese_unification.1 #对邻国宣战
+#     title = "chinese_unification.1.t"
+#     desc = "chinese_unification.1.d"
+#     picture = BUDDHISM_MONASTERY_eventPicture
+#     major = no
+#     is_triggered_only = yes
+#     option = { #
+#         name = "chinese_unification.1.a"
+#         if = {
+#             limit = {
+#                 any_neighbor_country = {
+#                     culture_group = east_asian
+#                 }
+#             }
+#             random_country = {
+#                 limit = {
+#                     is_neighbor_of = root
+#                     culture_group = east_asian
+#                     any_owned_province = { superregion = china_superregion }
+#                     is_free_or_tributary_trigger = yes
+#                 }
+#                 ROOT = {
+#                     declare_war_with_cb = {
+#                         who = PREV
+#                         casus_belli = cb_chinese_unification
+#                     }
+#                 }
+#             }
+#         }
+#     }
+#     option = { #
+#         name = "chinese_unification.1.b"
+#         add_meritocracy = 5
+#         add_harmony = 5
+#         add_prestige = -10
+#         add_mil_power = -50
+#     }
+# }
+
+# # country_event = { #北方治理
+# #     id = chinese_unification.2
+# #     title = chinese_unification.2.t
+# #     desc = chinese_unification.2.d
+# #     picture = ADMINISTRATIVE_event_picture
+# #     hidden = yes
+# #     trigger = {
+# #         culture_group = east_asian
+# #         any_subject_country = { 
+# #             # NOT = { is_subject_of_type = duhu }
+# #             capital_scope = {
+# #                 superregion = damo_superregion
+# #             }
+# #         }
+# #     }
+# #     mean_time_to_happen = {
+# #         months = 1
+# #     }
+# #     option = {
+# #         name = chinese_unification.2.a
+# #         any_subject_country = {
+# #             # NOT = { is_subject_of_type = duhu }
+# #             capital_scope = {
+# #                 superregion = damo_superregion
+# #             }
+# #         }
+# #     }
+# # }
+# # country_event = {
+# #     id = chinese_unification.2  #包围称帝者
+# #     title = "chinese_unification.2.t"
+# #     desc = "chinese_unification.2.d"
+# #     picture = BUDDHISM_MONASTERY_eventPicture
+# #     major = no
+# #     is_triggered_only = yes
+# #     option = { #
+# #         name = "chinese_unification.2.a"
+# #         if = {
+# #             limit = {
+# #                 any_neighbor_country = {
+# #                     culture_group = east_asian
+# #                 }
+# #             }
+# #             random_country = {
+# #                 limit = {
+# #                     is_neighbor_of = root
+# #                     culture_group = east_asian
+# #                     any_owned_province = { superregion = china_superregion }
+# #                     is_free_or_tributary_trigger = yes
+# #                 }
+# #                 ROOT = {
+# #                     declare_war_with_cb = {
+# #                         who = PREV
+# #                         casus_belli = cb_chinese_unification
+# #                     }
+# #                 }
+# #             }
+# #         }
+# #     }
+# # }
+

@@ -1,0 +1,2 @@
+﻿#1418 - Shark Bay
+discovered_by = aboriginal_tech

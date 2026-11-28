@@ -1,0 +1,10 @@
+government = tribal   
+add_government_reform = jiangjun_fu
+government_rank = 1
+technology_group = nomad_group
+religion = mingjiao
+religious_school = kongzi_school
+primary_culture = uyghur
+capital = 4407 #Chimgi-Tura
+
+#OIR #YM1

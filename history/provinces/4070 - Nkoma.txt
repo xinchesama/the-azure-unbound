@@ -1,0 +1,14 @@
+﻿#4070 - Nkoma
+owner = BUU
+controller = BUU
+culture = rwandan
+religion = shamanism
+trade_goods = iron
+discovered_by = central_african
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Nkoma"
+add_core = BUU
+hre = no

@@ -1,0 +1,2 @@
+﻿#1397 - Gulf of Leyte
+discovered_by = chinese

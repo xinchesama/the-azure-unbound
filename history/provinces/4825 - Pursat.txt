@@ -1,0 +1,15 @@
+﻿#4825 - Pursat
+owner = KHM
+controller = KHM
+culture = khmer
+religion = buddhism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Pursat"
+add_core = KHM
+hre = no

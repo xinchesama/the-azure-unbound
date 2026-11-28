@@ -1,0 +1,15 @@
+﻿#2385 - Nongbua Lamphu
+owner = MPH
+controller = MPH
+culture = lao
+religion = buddhism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Muang"
+add_core = MPH
+hre = no

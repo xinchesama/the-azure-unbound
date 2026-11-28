@@ -1,0 +1,11 @@
+spriteTypes = {
+spriteType = {
+    name = "GFX_colony_terrain_shuitian"
+    texturefile = "gfx/interface/colony_terrain_farmlands.dds"
+}
+spriteType = {
+    name = "GFX_combat_terrain_shuitian"
+    texturefile = "gfx//interface//combat_terrain_farmlands.dds"
+}
+
+}

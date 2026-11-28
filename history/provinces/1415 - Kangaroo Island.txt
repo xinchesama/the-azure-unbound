@@ -1,0 +1,2 @@
+﻿#1415 - Kangaroo Island
+discovered_by = aboriginal_tech

@@ -1,0 +1,2 @@
+﻿#1903 - Lake Champlain
+discovered_by = north_american

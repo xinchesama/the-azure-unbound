@@ -1,0 +1,74 @@
+taoismyi = {
+    monarch_lifespan = -0.25
+    tolerance_own = 1
+    fire_damage = 0.05
+
+    potential = {
+        religion = taoism
+    }
+    sprite = 13
+
+    ai_will_do = {
+        factor = 1
+    }
+}
+
+taoismer = {
+    monarch_lifespan = -0.5
+    tolerance_own = 2
+    fire_damage = 0.1
+
+    potential = {
+        religion = taoism
+    }
+    sprite = 14
+
+    ai_will_do = {
+        factor = 1
+    }
+}
+
+taoismsan = {
+    monarch_lifespan = -0.75
+    tolerance_own = 3
+    fire_damage = 0.15
+
+    potential = {
+        religion = taoism
+    }
+    sprite = 15
+
+    ai_will_do = {
+        factor = 1
+    }
+}
+
+taoismsi = {
+    monarch_lifespan = 0.5
+    tolerance_own = 4
+    fire_damage = 0.2
+
+    potential = {
+        religion = taoism
+    }
+    sprite = 16
+
+    ai_will_do = {
+        factor = 1
+    }
+}
+
+taoismwu = {
+    monarch_lifespan = 1
+    tolerance_own = 5
+    fire_damage = 0.3
+
+    potential = {
+        religion = taoism
+    }
+    sprite = 17
+
+    ai_will_do = {
+        factor = 1
+    }
+}

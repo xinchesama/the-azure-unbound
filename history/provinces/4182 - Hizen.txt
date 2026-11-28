@@ -1,0 +1,14 @@
+﻿#4182 - Hizen
+owner = SHN
+controller = SHN
+culture = kyushuan
+religion = shinto
+trade_goods = naval_supplies
+discovered_by = chinese
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Nagasaki"
+add_core = SHN
+hre = no

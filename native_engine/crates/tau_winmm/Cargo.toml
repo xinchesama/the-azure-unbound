@@ -1,0 +1,12 @@
+[package]
+name = "tau_winmm"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "winmm"
+crate-type = ["cdylib"]
+
+[dependencies]
+tau_bridge_api = { path = "../tau_bridge_api" }
+tau_core = { path = "../tau_core" }

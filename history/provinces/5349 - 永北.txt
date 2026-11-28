@@ -1,0 +1,16 @@
+﻿#5349 - 永北
+add_core = CD1
+owner = CD1
+controller = CD1
+culture = bai
+religion = buddhism
+trade_goods = tea
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Lijiang"
+hre = no

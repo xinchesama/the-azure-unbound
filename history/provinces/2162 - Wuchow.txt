@@ -1,0 +1,16 @@
+﻿#2162 - Ngchow
+owner = MNG
+controller = MNG
+culture = cantonese
+religion = mahayana
+trade_goods = naval_supplies
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Ngchow"
+add_core = MNG
+hre = no

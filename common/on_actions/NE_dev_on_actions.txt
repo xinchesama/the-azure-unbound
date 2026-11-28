@@ -1,0 +1,41 @@
+# ============================================================================
+# NE_dev_on_actions.txt — 发展系统月度钩子
+# ----------------------------------------------------------------------------
+# 原触发方式（province_triggered_modifiers 的 on_activation）实测不生效：
+#   该修正只挂在南京一省，且 on_activation 在开局省份尚未归属时触发，
+#   every_country 无省可处理 → auto_dev_effect 从未执行
+#   （实测：最新存档中 tax_progress 出现 0 次）。
+# 改为 on_monthly_pulse（每月、ROOT = 国家，每国触发一次）→ 每国处理自己的省份，
+#   总开销 = 全部省份 × 1 次/月，无嵌套循环。
+# 编码：UTF-8（无 BOM），LF。
+# ============================================================================
+# ----------------------------------------------------------------------------
+# 2026-10-21 性能改造：auto_dev_effect 已是「分发器」——人类国家每月整跑，
+# AI 国家按一次性抽到的 1..12 偏移每 12 个月整跑一次，其余月份只累加人口。
+# 本钩子本身不变（仍每国每月触发），分发逻辑见 NE_development.txt 的
+# auto_dev_effect / NE_dev_monthly_full / NE_dev_monthly_cheap。
+# ----------------------------------------------------------------------------
+on_monthly_pulse = {
+    # TAU native bridge: the Rust shadow engine drives POP birth/death/SoL and
+    # migration monthly (~2ms). Skip the 90k-870k script ops when it is live.
+    if = {
+        limit = { NOT = { 1 = { check_variable = { which = TAU_native_active value = 1 } } } }
+        auto_dev_effect = yes
+    }
+
+    # 2026-10-23 修复：清除 5 年脉冲的最大城市 token（A6 原设计的 bug 修复）。
+    #   原写法 is_month = 1 是 ≥ 语义（0 基，2-12 月都成立），而 on_five_year_pulse
+    #   实测在 12 月底触发（存档实证：NE_lc_chunk_2 旗设置日期 1444.12.27 /
+    #   1445.12.29），12 月的月度脉冲会在五脉冲的各国处理过程中反复清牌
+    #   → 一次脉冲放行多国（存档实测 NE_dev_calls_lc 年增量 150，设计值 0.2）。
+    #   现改为精确 6 月清除（is_month = 5 且 NOT is_month = 6，0 基）：
+    #   远离 12 月底脉冲窗口，对"脉冲在 12 月还是 1 月"的引擎细节不敏感。
+    if = {
+        limit = {
+            is_month = 5
+            NOT = { is_month = 6 }
+        }
+        clr_global_flag = NE_lc_tick_taken
+    }
+}
+

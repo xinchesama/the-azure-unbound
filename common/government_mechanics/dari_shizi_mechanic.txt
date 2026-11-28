@@ -1,0 +1,3084 @@
+
+dari_shizi_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 19
+    available = {
+        religion = jingxue
+    }
+
+    powers = {
+
+        dari_shizi_power = {  #大日荣耀
+            gui = dari_shizi_power_power
+            show_before_interactions = yes
+            min = -100
+            max = 100
+            # monarch_power = mil
+            base_monthly_growth = -0.5
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                modifier = {
+                    prestige_from_land = 1
+                    yearly_patriarch_authority = 0.015
+                    monthly_dari_shizi_power = -0.5
+                }
+            }
+            reverse_scaled_modifier = {
+                end_value = 0
+                start_value = -100
+                modifier = {
+                    land_morale = -0.1
+                    manpower_recovery_speed = -0.5
+                    yearly_patriarch_authority = -0.015
+                    monthly_dari_shizi_power = 0.5
+                }
+            }
+            # scaled_modifier = {
+            # 	trigger = {
+            # 		# has_government_attribute = GER_buff_prussian_militarization
+            # 	}
+            # 	modifier = {
+            # 	    land_morale_constant = 1.0
+            # 		artillery_level_modifier = 1.0
+
+            # 	}
+            # }
+            # scaled_modifier = {
+            # 	trigger = {
+            # 		# has_country_flag = GER_prussian_datuanjie
+            # 	}
+            # 	modifier = {
+            # 	   governing_capacity_modifier = 0.5
+
+            # 	}
+            # }
+            #########
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0
+                }
+                modifier = {
+                    reinforce_speed = 2
+                }
+            }
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.01
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.02
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.03
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.04
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.05
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.06
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.07
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.08
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.09
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.10
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.11
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.12
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.13
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.14
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.15
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.16
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.17
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.18
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.19
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.20
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.21
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.22
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.23
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.24
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.25
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.26
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.27
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.28
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.29
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.30
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.31
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.32
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.33
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.34
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.35
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.36
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.37
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.38
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.39
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.40
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.41
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.42
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.43
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.44
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.45
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.46
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.47
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.48
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.49
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.50
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.51
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.52
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.53
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.54
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.55
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.56
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.57
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.58
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.59
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.60
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.61
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.62
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.63
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.64
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.65
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.66
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.67
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.68
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.69
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.70
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.71
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.72
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.73
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.74
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.75
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.76
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.77
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.78
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.79
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.80
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.81
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.82
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.83
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.84
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.85
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.86
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.87
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.88
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.89
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.90
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.91
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.92
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.93
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.94
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.95
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.96
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.97
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.98
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    army_size_percentage = 0.99
+                }
+                modifier = {
+                    reinforce_speed = -0.02
+                }
+                #start_value = 90
+
+
+            }
+
+            ########人力恢复########
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0
+                }
+                modifier = {
+                    manpower_recovery_speed = 2
+                }
+            }
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.01
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.02
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.03
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.04
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.05
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.06
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.07
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.08
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.09
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.10
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.11
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.12
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.13
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.14
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.15
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.16
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.17
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.18
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.19
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.20
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 10
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.21
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.22
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.23
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.24
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.25
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.26
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.27
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.28
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.29
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.30
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 20
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.31
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.32
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.33
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.34
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.35
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.36
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.37
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.38
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.39
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.40
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 30
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.41
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.42
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.43
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.44
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.45
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.46
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.47
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.48
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.49
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.50
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 40
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.51
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.52
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.53
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.54
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.55
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.56
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.57
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.58
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.59
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.60
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 50
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.61
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.62
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.63
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.64
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.65
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.66
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.67
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.68
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.69
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.70
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 60
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.71
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.72
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.73
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.74
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.75
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.76
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.77
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.78
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.79
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.80
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 70
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.81
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.82
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.83
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.84
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.85
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.86
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.87
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.88
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.89
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.90
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 80
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.91
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.92
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.93
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.94
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.95
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.96
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.97
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.98
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+
+            scaled_modifier = {
+                end_value = 100
+                start_value = 0
+                trigger = {
+                    manpower_percentage = 0.99
+                }
+                modifier = {
+                    #monthly_dari_shizi_power = -0.01
+                    manpower_recovery_speed = -0.04
+                }
+                #start_value = 90
+
+
+            }
+            # on_max_reached = {
+            #     create_general = { tradition = 80 add_fire = 2 culture = india_new }
+            #     add_mil_power = 100
+            # 	add_prestige_or_monarch_power = { amount = 50 }
+            # }
+
+        }
+    }
+
+
+    interactions = {
+
+        guihua_diceng = {  #归化底层
+            gui = dari_shizi_interaction
+            icon = GFX_dari_shizi_1
+            center = yes
+            trigger = {
+                # OR = {
+                # 	AND = {
+                adm_power = 100
+                has_government_power = {
+                    mechanic_type = dari_shizi_mechanic
+                    power_type = dari_shizi_power
+                    value = 10
+                }
+                # 	NOT = { has_country_modifier = pru_thunderous_advance_modifier }
+                # }
+                # AND = {
+                # 	mil_power = 50
+                # 	has_government_power = {
+                # 		mechanic_type = prussian_militarization_mechanic_2
+                # 		power_type = prussian_militarized_society_2
+                # 		value = 100
+                # 	}
+                # }
+                # }
+            }
+            effect = {
+                random_owned_province = {
+                    limit = {
+                        has_owner_accepted_culture = yes #该省份的文化是被其拥有者接受的
+                        has_owner_culture = no #该省份有其拥有者的 主流文化
+                        or = {
+                            culture_group = dravidian
+                            culture_group = central_indic
+                        }
+                        not = { unrest = 0 }
+                        or = {
+                            religion = hinduism
+                            religion = jingxue
+                        }
+                    }
+                    change_culture = root
+                    remove_building = fort_15th
+                }
+                add_adm_power = -100
+                add_government_power = {
+                    mechanic_type = dari_shizi_mechanic
+                    power_type = dari_shizi_power
+                    value = -10
+                }
+                add_country_modifier = {
+                    name = NE_guihua_diceng
+                    duration = 1825
+                }
+                add_estate_influence_modifier = {
+                    estate = estate_vaisyas
+                    influence = 10
+                    duration = 1825
+                }
+                add_yearly_manpower = -4
+            }
+            cooldown_years = 20
+        }
+
+        yichan_zhengshou = {  #遗产征收
+            gui = dari_shizi_interaction
+            icon = GFX_dari_shizi_2
+            center = yes
+            trigger = {
+                dip_power = 100
+                has_government_power = {
+                    mechanic_type = dari_shizi_mechanic
+                    power_type = dari_shizi_power
+                    value = 10
+                }
+                # 	NOT = { has_country_modifier = pru_rewrite_military_manual_modifier }
+                # }
+                # AND = {
+                # 	mil_power = 50
+                # 	has_government_power = {
+                # 		mechanic_type = prussian_militarization_mechanic_2
+                # 		power_type = prussian_militarized_society_2
+                # 		value = 100
+                # 	}
+                # }
+            }
+            effect = {
+                random_owned_province = {
+                    limit = {
+                        has_owner_accepted_culture = yes #该省份的文化是被其拥有者接受的
+                        has_owner_culture = no #该省份有其拥有者的 主流文化
+                        or = {
+                            culture_group = dravidian
+                            culture_group = central_indic
+                        }
+                        not = { local_autonomy = 25 }
+                        is_state = yes
+                        or = {
+                            religion = hinduism
+                            religion = jingxue
+                        }
+                    }
+                    change_culture = root
+                    add_local_autonomy = -10
+                    remove_building = fort_15th
+                }
+                add_dip_power = -100
+                add_government_power = {
+                    mechanic_type = dari_shizi_mechanic
+                    power_type = dari_shizi_power
+                    value = -10
+                }
+                add_absolutism = 10
+                add_corruption = -2
+                add_years_of_owned_provinces_production_income = {
+                    years = 8
+                    trigger = {
+                        development = 10
+                    }
+                }
+                add_country_modifier = {
+                    name = NE_yichan_zhengshou
+                    duration = 1825
+                }
+            }
+            cooldown_years = 20
+        }
+
+        qiangpu_nuyi = {  #强迫奴役
+            gui = dari_shizi_interaction
+            icon = GFX_dari_shizi_3
+            center = yes
+            trigger = {
+
+                # OR = {
+                # AND = {
+                mil_power = 100
+                # has_government_power = {
+                # 	mechanic_type = dari_shizi_mechanic
+                # 	power_type = dari_shizi_power
+                # 	value = 15
+                # }
+                # 	NOT = { has_country_modifier = pru_paobingzuozhan }
+                # }
+                # AND = {
+                # 	mil_power = 50
+                # 	has_government_power = {
+                # 		mechanic_type = prussian_militarization_mechanic_2
+                # 		power_type = prussian_militarized_society_2
+                # 		value = 100
+                # 	}
+
+                # }
+                # }
+            }
+            effect = {
+                random_owned_province = {
+                    limit = {
+                        unrest = 0
+                        is_prosperous = no
+                        or = {
+                            culture_group = dravidian
+                            culture_group = central_indic
+                        }
+                        or = {
+                            religion = hinduism
+                            religion = jingxue
+                        }
+                    }
+                    change_culture = root
+                    create_revolt = 1
+                    remove_building = fort_15th
+                }
+                add_mil_power = -100
+                add_government_power = {
+                    mechanic_type = dari_shizi_mechanic
+                    power_type = dari_shizi_power
+                    value = 10
+                }
+                add_country_modifier = {
+                    name = NE_qiangpu_nuyi
+                    duration = 1825
+                }
+                add_yearly_manpower = 2
+            }
+            cooldown_years = 20
+        }
+    }
+}

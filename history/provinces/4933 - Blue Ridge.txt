@@ -1,0 +1,2 @@
+﻿#4933 - Blue Ridge
+discovered_by = north_american

@@ -1,0 +1,10 @@
+﻿#2702 - Butuan
+culture = filipino
+religion = animism
+trade_goods = unknown
+discovered_by = chinese
+base_tax = 2
+base_production = 1
+base_manpower = 1
+hre = no
+center_of_trade = 1

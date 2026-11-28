@@ -1,0 +1,24 @@
+{
+  "project": "苍龙未缚（The Azure Unbound）",
+  "version": "1.0.0",
+  "features": [
+    {
+      "id": "chinese-core-subrepos-and-worktree",
+      "description": "四大独立子仓全中文化归位 核心应用/，清理重复英文文档并重挂 原生桥接工作树",
+      "steps": ["运行 测试/校验总入口.ps1", "运行工作区体检 0 错误 0 非中文目录警告"],
+      "passes": true
+    },
+    {
+      "id": "post-migration-engine-and-ui-check",
+      "description": "在新路径下复验 native_engine cargo test 与 玩法与界面 静态校验",
+      "steps": ["在 核心应用/原生模拟引擎 运行 cargo test --workspace --offline", "运行 tools/verify_economy_ui.py"],
+      "passes": false
+    },
+    {
+      "id": "merge-shadow-engine-branch",
+      "description": "按需将 feat/native-shadow-engine 合入 核心应用/玩法与界面 main 并清理工作树",
+      "steps": ["人工确认合入时机", "执行 git merge --no-ff 与 worktree remove"],
+      "passes": false
+    }
+  ]
+}

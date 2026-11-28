@@ -1,0 +1,112 @@
+graphical_culture = asiangfx
+color = {
+  135
+  106
+  128
+}
+revolutionary_colors = {
+  8
+  0
+  8
+}
+historical_idea_groups = {
+  religious_ideas
+  trade_ideas
+  quantity_ideas
+  offensive_ideas
+  expansion_ideas
+  economic_ideas
+  defensive_ideas
+  administrative_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+monarch_names = {
+  "Orlök #0" = 0
+  "唆鲁禾帖尼 #0" = -1  # Sorghaghtani #0  # 来源:原版
+  "帖木仑 #0" = -1  # Tamülün #0
+  "诃额仑 #0" = -1  # Hoelun #0  # 来源:原版
+  "咱雅 #0" = 0  # Zaya #0  # 来源:原版
+  "耶律 #0" = 0  # Yelu #0  # 来源:原版
+  "倭和 #0" = 0  # Wehe #0  # 来源:原版
+  "乌兰 #0" = 0  # Ulan #0  # 来源:原版
+  "渥巴锡 #0" = 15  # Ubasi #0  # 来源:原版
+  "秃木 #0" = 0  # Tumu #0  # 来源:原版
+  "图门 #0" = 0  # Tumen #0  # 来源:原版
+  "藤堂 #0" = 0  # Todo #0  # 来源:原版
+  "塔勒满 #0" = 0  # Talman #0  # 来源:原版
+  "剌迪 #0" = 0  # Radi #0  # 来源:原版
+  "彻辰 #0" = 0  # Sechen #0  # 来源:原版
+  "斡里 #0" = 0  # Oori #0  # 来源:原版
+  "摩伦 #0" = 0  # Molon #0  # 来源:原版
+  "哈密 #0" = 0  # Hami #0  # 来源:原版
+  "达延 #0" = 0  # Dayan #0  # 来源:原版
+  "伯颜 #0" = 0  # Bayan #0  # 来源:原版
+  "别乞 #0" = 0  # Bäki #0
+  "阿尔泰 #0" = 0  # Altai #0  # 来源:原版
+  "托克托 #0" = 10  # Toghto #0  # 来源:原版
+  "忽都合 #0" = 10  # Quduqa #0  # 来源:原版
+  "绰巴萨 #0" = 15  # Tsobasa #0  # 来源:原版
+  "苏泰 #0" = 15  # Sutai #0  # 来源:原版
+  "罗卜藏 #0" = 15  # Lobzang #0  # 来源:原版
+  "昆都楞 #0" = 15  # Kundelung #0  # 来源:原版
+  "次旺 #0" = 20  # Tsewang #0  # 来源:原版
+  "策坦 #0" = 20  # Tseten #0  # 来源:原版
+  "僧格 #0" = 20  # Sengge #0  # 来源:原版
+  "和鄂尔勒克 #0" = 20  # Kho #0  # 来源:原版
+  "哈喇忽喇 #0" = 20  # Khara Khula #0  # 来源:原版
+  "拉藏 #0" = 20  # Lha-bzang #0  # 来源:原版
+  "固始 #0" = 20  # Güshi #0
+  "也先" = 20  # Esen #1  # 来源:原版
+  "达瓦 #0" = 20  # Dawa #0  # 来源:原版
+  "绰克图 #0" = 20  # Choghtu #0  # 来源:原版
+  "额尔德尼 #0" = 20  # Erdeni #0  # 来源:原版
+  "阿睦尔撒纳 #0" = 20  # Amursana #0  # 来源:原版
+  "噶尔丹 #0" = 40  # Galdan #0  # 来源:原版
+  "脱欢" = 40  # Toghan #1  # 来源:原版
+  "巴秃剌" = 40  # Batula #1  # 来源:原版
+}
+leader_names = {
+  "扎斯莱"  # Jasray  # 来源:原版
+  "贡巴特"  # 来源:原版
+  "服部"  # Hattori  # 来源:原版
+  "奥兹沃伊"  # 来源:原版
+  "必喇"  # Bira  # 来源:原版
+  "巴图蒙哥"  # Batmunkh  # 来源:原版
+  "钢孛罗惕"  # Ganbold  # 来源:原版
+  "赛汗"  # Saihan  # 来源:原版
+  "瓦齐赉巴勒"  # Ochirbal  # 来源:原版
+  "答巴阿"  # Davaa  # 来源:原版
+  "绰罗斯"  # Choros  # 来源:原版
+  "土尔扈特"  # Torghud  # 来源:原版
+  "辉特"  # Khoid  # 来源:原版
+  "杜尔伯特"  # Dorbed  # 来源:原版
+}
+ship_names = {
+  "巴尔虎"  # Bargut  # 来源:原版
+  "不札夫"  # Buzav  # 来源:原版
+  "克烈"  # Kerait  # 来源:原版
+  "乃蛮"  # Naiman  # 来源:原版
+  "杜尔伯特斡耳朵"  # Dörvn Öörd
+  "和硕特"  # Khoshut  # 来源:原版
+  "斡洛"  # Olo  # 来源:原版
+  "准噶尔"  # Dzungar  # 来源:原版
+  "土尔扈特"  # Torgut  # 来源:原版
+  "杜尔伯特"  # Dorbot  # 来源:原版
+  "安多"  # Amdo  # 来源:原版
+  "俺答汗"  # Altan Khan  # 来源:原版
+  "和硕特"  # Khoshot  # 来源:原版
+  "瓦剌"  # Olöts
+  "固始"  # Güshi
+}

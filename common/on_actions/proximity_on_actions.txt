@@ -1,0 +1,99 @@
+﻿on_startup = {
+	# every_province = {
+    #     limit = {
+    #         not = { has_province_flag = weak_farming_tradition }
+    #         or = {
+    #             area = tumet_area #土默特
+    #             # area = north_hebei_area #北京
+    #             area = yellow_river_bend_area #河套
+    #             # # 甘肃地区（黄土高原西部，农牧交错带）
+    #             # area = east_gansu_area
+    #             # area = gansu_area
+    #             # area = west_gansu_area
+    #             # area = north_east_gansu_area
+    #             # area = south_west_gansu_area
+    #             # area = north_gansu_area
+    #             #鲸海
+    #             region = jinghai_region
+    #             # 大漠（damo_superregion）—— 蒙古高原及满洲地区，传统游牧与渔猎经济
+    #             region = mongolia_region      # 蒙古高原，典型游牧区
+    #             region = manchuria_region     # 满洲地区，历史上以渔猎、游牧为主
+    #             region = menggu_region        # 蒙古地区，同属草原游牧地带
+
+    #             # 青藏与西域（xinan_superregion）—— 高寒牧区及沙漠绿洲
+    #             region = tibet_region         # 青藏高原，高寒牧业，缺乏集约农耕
+    #             region = serindia_region      # 西域（新疆），沙漠与绿洲交错，非典型传统农耕区
+
+    #             # 鞑靼地区（tartary_superregion）—— 西伯利亚及中亚草原
+    #             region = east_siberia_region  # 东西伯利亚，永久冻土与针叶林
+    #             region = west_siberia_region  # 西西伯利亚，沼泽与寒带森林
+    #             region = central_asia_region  # 中亚草原，游牧民族传统活动区域
+
+    #             # 大洋洲（oceania_superregion）—— 原住民狩猎采集，无传统农耕文明
+    #             region = oceanea_region       # 大洋洲岛屿，原始经济
+    #             region = australia_region     # 澳大利亚大陆，原住民非农耕社会
+
+    #             # 其他明显非农耕区域（根据常识补充，可根据实际需求取舍）
+    #             # region = arabia_region        # 阿拉伯半岛，沙漠游牧
+    #             # region = sahel_region         # 萨赫勒地带，半干旱游牧
+    #             region = horn_of_africa_region # 非洲之角，游牧为主（如需启用可取消注释）
+    #             superregion = southern_africa_superregion 
+
+    #             and = {
+    #                 superregion = africa_superregion
+    #                 has_terrain = desert
+    #             }
+    #             and = {
+    #                 superregion = near_east_superregion
+    #                 has_terrain = desert
+    #             }
+
+    #             # 东欧受蒙古影响地区
+    #             # region = ruthenia_region      # 鲁塞尼亚（东欧草原/森林草原过渡带）
+    #             region = crimea_region        # 克里米亚（东欧大草原）
+    #             # region = russia_region        # 俄罗斯（包含大量非农耕的森林与草原地带）
+
+    #             has_terrain = steppe
+    #         }
+    #     }
+    #     set_province_flag = weak_farming_tradition
+	# }
+    events = {
+        proximity_namespace.1
+    }
+}
+
+# 2026-10-22 A5/修订：从 on_yearly_pulse_3 改挂 on_monthly_pulse，把原本挤在 1 月
+# tick 的 701 国重算摊到 12 个月。
+# 修订：原来走 events = { proximity_namespace.2 }，靠事件 trigger 过滤月份；实测
+# 疑似该 trigger 不生效（每月都执行，导致 post-loop 多跑）。现改为直接调脚本效果，
+# 月份门控写在效果内部的 if 里 —— 效果一定会被执行。
+on_monthly_pulse = {
+    NE_prox_annual_tick = yes
+}
+# 2026-10-22 A6：最大城市评选不再挂 1821（南京）的属主。
+#   原写法 1821 = { owner = { ... } } 在南京无主/被烧时 owner = { } 静默失败，
+#   全图 largest_city_* 会永久停更；且观察者模式不该依赖某个特定省份的归属。
+#   改为「本 tick 第一个被处理到的国家抢 token」，与省份归属、国家存续无关。
+#   token 由 NE_dev_on_actions.txt 的 on_monthly_pulse 在 6 月清除（is_month 是 >= 语义）。
+#   频率：每次脉冲只跑 1/4 分块，4 次一轮 = 完整一轮 20 年（用户裁决：允许认知延迟）。
+# 2026-10-29 修订（token 泄漏）：实测纯全局旗方案每次脉冲放行约 5 个国家——
+#   EU4 按批处理国家 on_action，同批内多个国家都看到旗未置位，单靠 set_global_flag
+#   无法保证 exactly-once。现加一条确定性优先路径：人类/观察者国家（is_ai = no）
+#   先跑并置旗；AI 只在旗仍未置位时补位。两条路径都会置旗，
+#   因此不存在「谁都不跑」的静默风险；有玩家时重复次数只会更少。
+on_five_year_pulse = {
+    if = {
+        limit = { is_ai = no }
+        set_global_flag = NE_lc_tick_taken
+        calculate_largest_city_phase = yes
+    }
+    if = {
+        limit = {
+            is_ai = yes
+            NOT = { has_global_flag = NE_lc_tick_taken }
+        }
+        set_global_flag = NE_lc_tick_taken
+        calculate_largest_city_phase = yes
+    }
+}

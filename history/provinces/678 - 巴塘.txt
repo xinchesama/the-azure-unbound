@@ -1,0 +1,16 @@
+﻿#678 - 巴塘
+add_core = BT2
+owner = BT2
+controller = BT2
+culture = kham
+religion = vajrayana
+trade_goods = tea
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Markam"
+hre = no

@@ -1,0 +1,2 @@
+﻿#1367 - South China Sea
+discovered_by = chinese

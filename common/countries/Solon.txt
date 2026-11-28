@@ -1,0 +1,1126 @@
+#Country Name: Please see filename.
+
+graphical_culture = asiangfx
+
+color = { 32  119  115 }
+
+historical_idea_groups = {
+	administrative_ideas
+	religious_ideas
+	trade_ideas
+	quantity_ideas
+	offensive_ideas
+	expansion_ideas
+	economic_ideas
+	defensive_ideas
+}
+
+historical_units = {
+	steppe_riders
+	steppe_lancers
+	steppe_mounted_raiders
+	steppe_cavalry
+	steppe_uhlans
+	steppe_raiders
+	steppe_footmen
+	steppe_musketeers
+	steppe_infantry
+	steppe_rifles
+	reformed_steppe_rifles
+}
+
+monarch_names = {
+"游 #0" = -5  # 
+"庄静 #0" = -5  # Zhuangjing #0  # 来源:原版
+"和孝 #0" = -5  # Hexiao #0  # 来源:原版
+"和嘉 #0" = -5  # Hejia #0  # 来源:原版
+"和静 #0" = -5  # Hejing #0  # 来源:原版
+"阿卜哈 #0" = -5  # Abha
+"阿卜哈 #0" = -5  # Abuha
+"阿赤卜鲁 #0" = -5  # Acïburu
+"阿于马 #0" = -5  # Aihuma
+"阿懒 #0" = -5  # Alan
+"阿里虎 #0" = -5  # Alihu
+"安班剌 #0" = -5  # Ambala
+"谙班 #0" = -5  # Amban
+"按春 #0" = -5  # Ancun
+"阿捏 #0" = -5  # Ania
+"伯羊 #0" = -5  # Baiyang
+"比亚河 #0" = -5  # Bia  # 来源:原版
+"必喇 #0" = -5  # Bira  # 来源:原版
+"卜罗厄林 #0" = -5  # Boroæri
+"卜楚秃吉 #0" = -5  # Buctunggi
+"卜古 #0" = -5  # Bugu
+"背也昧 #0" = -5  # Buiyemei
+"卜勒黑 #0" = -5  # Bulæhei
+"卜勒其 #0" = -5  # Buræki
+"卡喀 #0" = -5  # Caca  # 来源:原版
+"失赤黑 #0" = -5  # Cïcïhei
+"达胡末 #0" = -5  # Dahumo
+"答剌 #0" = -5  # Dala
+"敌本 #0" = -5  # Diben
+"的儿哈剌 #0" = -5  # Dirgara
+"朵和莫 #0" = -5  # Dohomo
+"朵儿欢 #0" = -5  # Dorhon
+"都鲁温 #0" = -5  # Dulun
+"独奴可 #0" = -5  # Dunuke
+"都厄伯 #0" = -5  # Duwæbæ
+"厄恨 #0" = -5  # Eihæn
+"非称 #0" = -5  # Feicen
+"分脱 #0" = -5  # Fonto
+"分脱莫 #0" = -5  # Fontomo
+"弗剌江 #0" = -5  # Fulagiæn
+"加浑温 #0" = -5  # Giahun
+"古鲁麻 #0" = -5  # Gluma
+"戈儿欢 #0" = -5  # Gorhon
+"归法剌 #0" = -5  # Guifala
+"古鲁麻孩 #0" = -5  # Gulmahai
+"革替勒 #0" = -5  # Gætilæ
+"引答洪 #0" = -5  # Indahong
+"一能吉 #0" = -5  # Inænggi
+"扎卜 #0" = -5  # Jabu
+"扎鲁儿 #0" = -5  # Jalur
+"召剌埋 #0" = -5  # Jaolamai
+"朱黑 #0" = -5  # Juhæ
+"者库 #0" = -5  # Jæku
+"只里只黑 #0" = -5  # Jïrijïhæi
+"里袜哈 #0" = -5  # Liwaha
+"勒付 #0" = -5  # Læfu
+"梅黑 #0" = -5  # Meihæ
+"灭黑 #0" = -5  # Miehæ
+"猛安 #0" = -5  # Minggan
+"莫嫩 #0" = -5  # Monon
+"末邻 #0" = -5  # Morin
+"毛睹禄 #0" = -5  # Mudur
+"木杜塞 #0" = -5  # Mudusæ
+"木剌岸 #0" = -5  # Mulan
+"蒙古温 #0" = -5  # Munggan
+"没 #0" = -5  # Muwæ
+"脉出 #0" = -5  # Mæcu
+"脉忒厄林 #0" = -5  # Mædæri
+"脉日蓝 #0" = -5  # Mæjïlæn
+"脉日蓝伯 #0" = -5  # Mæjïlænbæ
+"纳丹 #0" = -5  # Nadan
+"奈刺忽 #0" = -5  # Nailahu
+"纳儿洪 #0" = -5  # Narhun
+"古牙忽 #0" = -5  # Ngauyahu
+"捏年厄林 #0" = -5  # Nienieæri
+"嫩果黑 #0" = -5  # Niogohæ
+"嫩捏哈 #0" = -5  # Nionieha
+"嫩江 #0" = -5  # Nongiæn
+"斡儿和 #0" = -5  # Orho
+"斡儿和答 #0" = -5  # Orhoda
+"倭林 #0" = -5  # Orin
+"斡速 #0" = -5  # Oso
+"斡失哈 #0" = -5  # Oaïha
+"蒲剌 #0" = -5  # Pula
+"蒲鲁胡只 #0" = -5  # Puluhuzhi
+"撒都该 #0" = -5  # Sadugai
+"塞马吉 #0" = -5  # Saimanggi
+"撒卯 #0" = -5  # Samao
+"失别洪 #0" = -5  # Sibiehung
+"失塞里 #0" = -5  # Sisæri
+"琐江 #0" = -5  # Sogiæn
+"琐吉 #0" = -5  # Songgi
+"素岸 #0" = -5  # Suan
+"素法 #0" = -5  # Sufa
+"素黑 #0" = -5  # Suhæ
+"塞克 #0" = -5  # Sækæ
+"塔思哈 #0" = -5  # Tasha
+"秃吉 #0" = -5  # Tugi
+"陀满 #0" = -5  # Tumæn
+"秃吉 #0" = -5  # Tunggi  # 来源:原版
+"秃厄厄林 #0" = -5  # Tuwæri
+"兀鲁兀 #0" = -5  # Ulhu
+"兀里因 #0" = -5  # Ulin
+"乌鲁 #0" = -5  # Ulu  # 来源:原版
+"兀里彦 #0" = -5  # Ulya
+"晚都洪 #0" = -5  # Unduhung
+"兀也温 #0" = -5  # Uyewun
+"兀失因 #0" = -5  # Uaïn
+"晚都洪 #0" = -5  # Wanduhung
+"委罕 #0" = -5  # Weihan
+"兀鲁 #0" = -5  # Wulu
+"也吾巨 #0" = -5  # Yewuju
+"注思版 #0" = -5  # Zhusiban
+"注思灰 #0" = -5  # Zhusihui
+"厄鲁忒 #0" = -5  # Ærdæ
+"莎古里真 #0" = -5  # `agulizhen
+"石哥 #0" = -5  # `igge
+"什古 #0" = -5  # `igu
+"师姑儿 #0" = -5  # `iguer
+"受温 #0" = -5  # `oun
+"舒目 #0" = -5  # `umu
+"顺扎 #0" = -5  # `unja
+"深温 #0" = -5  # `ænun
+"失剌孙 #0" = -5  # `ïlasun
+"失勒温 #0" = -5  # `ïlæun
+"申革 #0" = -5  # `ïngæ
+"失儿哈 #0" = -5  # `ïrha
+"阿保寒 #0" = 5  # Abaohan
+"阿卜兰 #0" = 5  # Abulang
+"阿古 #0" = 5  # Agu
+"阿骨打 #0" = 5  # Aguda
+"阿古廼 #0" = 5  # Agunai
+"阿聒 #0" = 5  # Aguo
+"阿哈 #0" = 5  # Aha
+"阿哈出 #0" = 5  # Ahacu
+"阿海 #0" = 5  # Ahai
+"阿海伯富 #0" = 5  # Ahaibaifu
+"爱实 #0" = 5  # Aiaï
+"矮失哈 #0" = 5  # Aiaïha
+"阿真哈 #0" = 5  # Ajungha
+"阿拉巴塞里 #0" = 5  # Albasæri
+"阿里 #0" = 5  # Ali  # 来源:原版
+"阿里罕 #0" = 5  # Alihan
+"阿离合懑 #0" = 5  # Alihemen
+"阿邻 #0" = 5  # Alin
+"阿鲁 #0" = 5  # Alu
+"阿鲁补 #0" = 5  # Alubu
+"阿鲁带 #0" = 5  # Aludai
+"阿鲁罕 #0" = 5  # Aluhan
+"阿鲁不花 #0" = 5  # Aluobuhua
+"阿鲁绾 #0" = 5  # Aluwan
+"按辰 #0" = 5  # Ancen
+"按出 #0" = 5  # Ancu
+"按答海 #0" = 5  # Andahai
+"奥的 #0" = 5  # Aodi
+"阿素鲁 #0" = 5  # Asur
+"阿申坦 #0" = 5  # Aaentan
+"阿申哈 #0" = 5  # Aaïngha
+"跋海 #0" = 5  # Bahai
+"跋黑 #0" = 5  # Bahei
+"把胡鲁 #0" = 5  # Bahulu
+"伯富 #0" = 5  # Baifu
+"包赤 #0" = 5  # Baoci
+"保活里 #0" = 5  # Baohuoli
+"巴儿哈 #0" = 5  # Barha
+"辈鲁 #0" = 5  # Beilu
+"别伏加 #0" = 5  # Biefoga
+"卜吉 #0" = 5  # Bugil
+"卜罗 #0" = 5  # Bulo
+"不勒革买忽 #0" = 5  # Bulægæmaihu
+"察剌 #0" = 5  # Cala
+"长河 #0" = 5  # Cangho
+"钞合 #0" = 5  # Caoha
+"千忽剌哥 #0" = 5  # Cenhulagæ
+"绰脱牙 #0" = 5  # Cotoya
+"充哥洛 #0" = 5  # Cunggelo
+"扯革 #0" = 5  # Cægæ
+"车住 #0" = 5  # Cæjæ
+"千答番 #0" = 5  # Cændapan
+"千忽剌哥 #0" = 5  # Cænhulagæ
+"台住忽 #0" = 5  # Daijuhu
+"歹素 #0" = 5  # Daisu
+"答笼哈 #0" = 5  # Dalunha
+"得胜 #0" = 5  # Daaïn
+"迪古乃 #0" = 5  # Digunai
+"敌酷 #0" = 5  # Diku
+"迪里 #0" = 5  # Dili
+"的力吉 #0" = 5  # Diligi
+"定哥 #0" = 5  # Dingge
+"丁住 #0" = 5  # Dingju
+"帝舜 #0" = 5  # Diaun
+"朵里必 #0" = 5  # Dorbi
+"阇母 #0" = 5  # Dumu
+"都失 #0" = 5  # Duai
+"庆 #0" = 5  # Dzhin
+"讹出 #0" = 5  # Ecu
+"爱也窟 #0" = 5  # Eiyeku
+"爱厄鲁 #0" = 5  # Eiælu
+"讹里朵 #0" = 5  # Eliduo
+"讹鲁 #0" = 5  # Elu
+"讹鲁不 #0" = 5  # Elubu
+"讹鲁观 #0" = 5  # Eluguan
+"讹论 #0" = 5  # Elun
+"凡察 #0" = 5  # Fanca
+"凡奴 #0" = 5  # Fannu
+"凡失 #0" = 5  # Fænsï
+"甲忽赤 #0" = 5  # Giahucï
+"教化 #0" = 5  # Giohua
+"教里 #0" = 5  # Gioli
+"管秃 #0" = 5  # Guantu
+"鹘懒 #0" = 5  # Gulan
+"鹘沙 #0" = 5  # Guaa
+"额赤卜花 #0" = 5  # Gæcïbuhua
+"革厄者 #0" = 5  # Gæjeæ
+"哈出哈 #0" = 5  # Hacaha
+"哈答儿 #0" = 5  # Hadar
+"函普 #0" = 5  # Hanpu
+"罕失 #0" = 5  # Hanaï
+"合赛厄 #0" = 5  # Hasaiæ
+"哈武 #0" = 5  # Haæu
+"合达 #0" = 5  # Heda
+"海拉 #0" = 5  # Hela  # 来源:原版
+"劾里钵 #0" = 5  # Helibo
+"劾孙 #0" = 5  # Hesun
+"鹤野 #0" = 5  # Heye
+"劾者 #0" = 5  # Hezhe
+"劾真保 #0" = 5  # Hezhenbao
+"纥石 #0" = 5  # Heai
+"纥石坦 #0" = 5  # Heaitan
+"斛孛束 #0" = 5  # Huboau
+"呼敦 #0" = 5  # Hudun
+"挥厚 #0" = 5  # Huihou
+"胡里甲 #0" = 5  # Hulijia
+"胡鲁 #0" = 5  # Hulu
+"斛鲁补 #0" = 5  # Hulubu
+"斛沙虎 #0" = 5  # Hushahu
+"胡失答 #0" = 5  # Hushida
+"胡速鲁改 #0" = 5  # Husurugai
+"胡素鲁改 #0" = 5  # Husurægai
+"忽屯剌 #0" = 5  # Hutunla
+"胡土瓦 #0" = 5  # Hutuwa
+"忽咸奴 #0" = 5  # Huçienu
+"胡沙 #0" = 5  # Huaa
+"亦巴哈 #0" = 5  # Ibaha
+"亦赤哥 #0" = 5  # Icïgæ
+"亦哈剌赤 #0" = 5  # Ihalacï
+"伊挚 #0" = 5  # Iji
+"亦笼哈 #0" = 5  # Ilungha
+"因因嘉 #0" = 5  # Inginggia
+"因只纳 #0" = 5  # Ingjïna
+"伊尔努列兀 #0" = 5  # Irnuræu
+"亦失哈 #0" = 5  # Iaiha
+"扎宾加 #0" = 5  # Jabingia
+"扎忽带 #0" = 5  # Jahodai
+"扎忽带 #0" = 5  # Jahudai
+"劄里吉 #0" = 5  # Jaligi
+"左戈桑 #0" = 5  # Jogosang
+"住兀塔 #0" = 5  # Juguta
+"朱勒 #0" = 5  # Julæ
+"只鲁古素 #0" = 5  # Jïlunggusu
+"库纳哈 #0" = 5  # Kunaha
+"苦奴麻 #0" = 5  # Kunuma
+"苦失奴 #0" = 5  # Kuainu
+"剌卜答 #0" = 5  # Labuda
+"罗罗合 #0" = 5  # Loloho
+"娄室 #0" = 5  # Louai
+"谩都诃 #0" = 5  # Manduhe
+"满答 #0" = 5  # Mangda
+"麻颇 #0" = 5  # Mapo
+"猛安 #0" = 5  # Mengan
+"孟特穆 #0" = 5  # Mentemu
+"灭失奴 #0" = 5  # Mieaïnu
+"没里野 #0" = 5  # Moliye
+"木哈 #0" = 5  # Muha
+"木塔鲁 #0" = 5  # Mutalu
+"木答兀 #0" = 5  # Mutawuta
+"脉忒厄 #0" = 5  # Mædeæ'æ
+"纳都悟失 #0" = 5  # Naduoaï
+"南合 #0" = 5  # Nanhe
+"粘罕 #0" = 5  # Nianhan
+"李卜赤 #0" = 5  # Nibucï
+"李哥 #0" = 5  # Nigæ
+"你真哥 #0" = 5  # Nijængæ
+"宁加 #0" = 5  # Ninggisa
+"宁古挝 #0" = 5  # Ninggujua
+"宁吉 #0" = 5  # Ningji
+"宁甲速 #0" = 5  # Ningjiasu
+"奴特哥 #0" = 5  # Nudægæ
+"奴忽 #0" = 5  # Nuhu
+"奴真哥 #0" = 5  # Nujænge
+"恧里乃 #0" = 5  # Nülinai
+"斡黑捏厄 #0" = 5  # Ohænægæ
+"斡晚 #0" = 5  # Oon
+"盘都 #0" = 5  # Pandu
+"颇剌淑 #0" = 5  # Pociau
+"朴都 #0" = 5  # Pudu
+"蒲剌都 #0" = 5  # Puladu
+"仆里黑 #0" = 5  # Pulihei
+"蒲鲁虎 #0" = 5  # Puluhu
+"蒲速烈 #0" = 5  # Pusulie
+"撒改 #0" = 5  # Sagai
+"撒葛周 #0" = 5  # Sagezhou
+"撒哈连 #0" = 5  # Sahamieæ
+"撒哈泥 #0" = 5  # Sahani
+"赛哈 #0" = 5  # Saiha
+"赛一 #0" = 5  # Sain
+"撒里辇 #0" = 5  # Salinian
+"撒赤 #0" = 5  # Sataï
+"锁力 #0" = 5  # Soli
+"宋葛 #0" = 5  # Songge
+"琐奴 #0" = 5  # Sonu
+"琐兀鲁 #0" = 5  # Souru
+"绥可 #0" = 5  # Suike
+"松吉答 #0" = 5  # Sungida
+"皂哈 #0" = 5  # Sïaoha
+"忒革 #0" = 5  # Tege
+"忒邻 #0" = 5  # Telin
+"秃都 #0" = 5  # Tudu
+"突葛速 #0" = 5  # Tugesu
+"屯湾 #0" = 5  # Tunon
+"秃申哥 #0" = 5  # Tuaïnge
+"察剌 #0" = 5  # Cala
+"赤奴 #0" = 5  # Cïnu
+"兀答 #0" = 5  # Uda
+"兀答温 #0" = 5  # Udaun
+"兀底撒厄 #0" = 5  # Udisa'æ
+"兀忽 #0" = 5  # Uhuwæ
+"乌鲁 #0" = 5  # Ulu  # 来源:原版
+"兀升哈 #0" = 5  # Uaïnha
+"尉忻 #0" = 5  # Weiçin
+"文奴 #0" = 5  # Wennu
+"斡本 #0" = 5  # Woben
+"斡带 #0" = 5  # Wodai
+"斡忽 #0" = 5  # Wohu
+"斡离不 #0" = 5  # Wolibu
+"斡烈 #0" = 5  # Wolie
+"斡里安 #0" = 5  # Wolian
+"斡鲁 #0" = 5  # Wolu
+"斡论 #0" = 5  # Wolun
+"斡赛 #0" = 5  # Wosai
+"斜也 #0" = 5  # Woye
+"斡者 #0" = 5  # Wozhe
+"吴乞买 #0" = 5  # Wucimai
+"吾暏补 #0" = 5  # Wudubu
+"乌古出 #0" = 5  # Wugucu
+"乌古廼 #0" = 5  # Wugunai
+"乌烈 #0" = 5  # Wulie
+"乌雅束 #0" = 5  # Wuyaau
+"兀朮 #0" = 5  # Wuzhu
+"完者 #0" = 5  # Wæuanjæ
+"牙庆加 #0" = 5  # Yacïnggia
+"羊台 #0" = 5  # Yangdai
+"羊哈 #0" = 5  # Yangha
+"杨木答兀 #0" = 5  # Yangmudau
+"燕孙 #0" = 5  # Yansun
+"牙吾塔 #0" = 5  # Yawuta
+"盈歌 #0" = 5  # Yingge
+"银朮可 #0" = 5  # Yinzhuke
+"永济 #0" = 5  # Yongji  # 来源:原版
+"允济 #0" = 5  # Yunji
+"粘没曷 #0" = 5  # Zhanmeihe
+"诸神奴 #0" = 5  # Zhuaennu
+"厄列塞捏 #0" = 5  # Ælijesænæ
+"恩承 #0" = 5  # Æncïæng
+"厄素勒苦 #0" = 5  # Æsuræku
+"厄忒 #0" = 5  # Ætæ
+"沙笼哈 #0" = 5  # `alungha
+"尚古 #0" = 5  # `angnggu
+"绳果 #0" = 5  # `engguo
+"矧思阿补 #0" = 5  # `ensiabu
+"神徒门 #0" = 5  # `entumen
+"斜不出 #0" = 5  # `iebucu
+"谢库德 #0" = 5  # `iekude
+"谢里忽 #0" = 5  # `ielihu
+"斜鲁 #0" = 5  # `ielu
+"谢夷保 #0" = 5  # `ieyibao
+"释加奴 #0" = 5  # `igiyanu
+"石古乃 #0" = 5  # `igunai
+"石家奴 #0" = 5  # `ijianu
+"石鲁 #0" = 5  # `ilu
+"石鲁剌 #0" = 5  # `ilula
+"信德 #0" = 5  # `inde
+"习泥烈 #0" = 5  # `inilie
+"石适欢 #0" = 5  # `iaihuan
+"孰辇 #0" = 5  # `unian
+"舜卿 #0" = 5  # `untçing
+"失卜阿 #0" = 5  # `ïbua
+"失郎哈 #0" = 5  # `ïlangha
+"石鲁 #0" = 5  # `ïlu
+"失笼哈 #0" = 5  # `ïlungha
+"慎思 #0" = 5  # `ïngsï
+"失普你 #0" = 5  # `ïpuni
+"钟毓 #0" = 5  # Zhongyu #0  # 来源:原版
+"仲雍 #0" = 5  # Zhongyong #0  # 来源:原版
+"仲先 #0" = 5  # Zhongxian #0  # 来源:原版
+"仲谦 #0" = 5  # Zongqian #0  # 来源:原版
+"仲珲 #0" = 5  # Zhonghung #0  # 来源:原版
+"仲虎 #0" = 5  # Zhonghu #0  # 来源:原版
+"仲垕 #0" = 5  # Zhongho #0  # 来源:原版
+"仲纯 #0" = 5  # Zhongchun #0  # 来源:原版
+"仲承 #0" = 5  # Zhongcheng #0  # 来源:原版
+"正荣 #0" = 5  # Zhengrong #0  # 来源:原版
+"正琥 #0" = 5  # Zhenghu #0  # 来源:原版
+"章格 #0" = 5  # Zhanhung #0  # 来源:原版
+"永逸 #0" = 5  # Yongyi #0  # 来源:原版
+"耶律 #0" = 5  # Yelu #0  # 来源:原版
+"剌迪 #0" = 5  # Radi #0  # 来源:原版
+"斡里 #0" = 5  # Oori #0  # 来源:原版
+"穆津 #0" = 5  # Mujin #0  # 来源:原版
+"穆都里 #0" = 5  # Muduri #0  # 来源:原版
+"墨尔根 #0" = 5  # Mergen #0  # 来源:原版
+"隆 #0" = 5  # Lung #0  # 来源:原版
+"乐仪 #0" = 5  # Liyi #0  # 来源:原版
+"乐礼 #0" = 5  # Leli #0  # 来源:原版
+"札克丹 #0" = 5  # Jakdan #0  # 来源:原版
+"札布善 #0" = 5  # Jabsan #0  # 来源:原版
+"乎容 #0" = 5  # Hurong #0  # 来源:原版
+"甘瞻 #0" = 5  # Ganzhan #0  # 来源:原版
+"甘勇 #0" = 5  # Ganyong #0  # 来源:原版
+"福禄 #0" = 5  # Fulu #0  # 来源:原版
+"费馨 #0" = 5  # Fisin #0  # 来源:原版
+"恩彻亨 #0" = 5  # Encehen #0  # 来源:原版
+"额哲 #0" = 5  # Eje #0  # 来源:原版
+"多尔济德 #0" = 5  # Dorgide #0  # 来源:原版
+"承钧 #0" = 5  # Chengjun #0  # 来源:原版
+"宝琥 #0" = 5  # Baohu #0  # 来源:原版
+"阿彦 #0" = 5  # Ayan #0  # 来源:原版
+"阿克占 #0" = 5  # Akjan #0  # 来源:原版
+"永琪 #0" = 5  # Yongqi #0  # 来源:原版
+"弘昼 #0" = 5  # Hongzhou #0  # 来源:原版
+"弘时 #0" = 5  # Hongshi #0  # 来源:原版
+"胤禟 #0" = 5  # Yintang #0  # 来源:原版
+"胤禩 #0" = 5  # Yinsi #0  # 来源:原版
+"胤祥 #0" = 5  # Yinxiang #0  # 来源:原版
+"多铎 #0" = 5  # Dodo #0  # 来源:原版
+"阿济格 #0" = 5  # Ajige #0  # 来源:原版
+"阿巴泰 #0" = 5  # Abatai #0  # 来源:原版
+"代善 #0" = 5  # Daisan #0  # 来源:原版
+"胤禵 #0" = 5  # Yinti #0  # 来源:原版
+"胤礽 #0" = 5  # Yinreng #0  # 来源:原版
+"胤祉 #0" = 5  # Yinzhi #0  # 来源:原版
+"豪格尔 #0" = 5  # Hoogle #0  # 来源:原版
+"凡察 #0" = 5  # Fanca #0  # 来源:原版
+"旻宁 #0" = 5  # Min Ning #0  # 来源:原版
+"颙琰 #0" = 5  # Yong Yan #0  # 来源:原版
+"弘历 #0" = 5  # Hung Li #0  # 来源:原版
+"胤禛 #0" = 5  # In Jen #0  # 来源:原版
+"玄烨 #0" = 5  # Hiowan Yei #0  # 来源:原版
+"福临 #0" = 5  # Fulin #0  # 来源:原版
+"豪格 #0" = 5  # Hooge #0  # 来源:原版
+"多尔衮 #0" = 5  # Dorgon #0  # 来源:原版
+"黑还 #0" = 5  # hekan #0
+"努尔哈赤 #0" = 5  # Nurhachi #0  # 来源:原版
+"塔克世 #0" = 5  # Taksi #0  # 来源:原版
+"觉昌安 #0" = 5  # Giocangga #0  # 来源:原版
+"福满 #0" = 5  # Fuman #0  # 来源:原版
+"锡宝齐篇古 #0" = 5  # Sibeoci Fiyanggu #0  # 来源:原版
+"妥罗 #0" = 5  # Tolo #0  # 来源:原版
+"充善 #0" = 5  # Cungsan #0  # 来源:原版
+"都督孟特穆 #0" = 5  # Dudu Mengtemu #0  # 来源:原版
+"布库里雍顺 #0" = 5  # Bukuri Yongson #0  # 来源:原版
+"执中 #0" = 5
+"斛鲁卜 #0" = 5
+"银术可 #0" = 5
+"彝 #0" = 5
+"挞懒 #0" = 5
+"特斯哈 #0" = 5
+"盈歌 #0" = 5
+"阿骨打 #0" = 5
+"吴乞买 #0" = 5
+"旻 #0" = 5
+"奔睹 #0" = 5
+"谋衍 #0" = 5
+"斛懒 #0" = 5
+"黏磨喝 #0" = 5
+"额鲁宽 #0" = 5
+"蒲璐虎 #0" = 5
+"斡离不 #0" = 5
+"讹里朵 #0" = 5
+"撒改 #0" = 5
+"娄室 #0" = 5
+"活女 #0" = 5
+"合剌 #0" = 5
+"乌野 #0" = 5
+"乌古乃 #0" = 5
+"乌雅束 #0" = 5
+"勃堇 #0" = 5
+"兀术 #0" = 5
+"官奴 #0" = 5
+"志宁 #0" = 5
+"倭奴 #0" = 5
+"阿哈旦 #0" = 0  # Ahadan #0  # 来源:原版
+"艾哈纳 #0" = 0  # Aihana #0  # 来源:原版
+"爱星阿 #0" = 0  # Aisingga #0  # 来源:原版
+"阿机达 #0" = 0  # Ajida #0  # 来源:原版
+"阿济格 #0" = 0
+"阿达礼 #0" = 0  # Adali #0  # 来源:原版
+"阿济根 #0" = 0  # Ajigen #0  # 来源:原版
+"阿克敦 #0" = 0  # Akdun #0  # 来源:原版
+"阿兰 #0" = 0  # Alan #0  # 来源:原版
+"阿林 #0" = 0  # Alin #0  # 来源:原版
+"阿纳布 #0" = 0  # Anabu #0  # 来源:原版
+"阿纳库 #0" = 0  # Anaku #0  # 来源:原版
+"阿尔逊 #0" = 0  # Arsun #0  # 来源:原版
+"阿尔萨兰 #0" = 0  # Arsalan #0  # 来源:原版
+"阿思海 #0" = 0  # Ashai #0  # 来源:原版
+"阿苏 #0" = 0  # Asu #0  # 来源:原版
+"阿燕达 #0" = 0  # Ayanda #0  # 来源:原版
+"巴代 #0" = 0  # Badai #0  # 来源:原版
+"巴哈 #0" = 0  # Baha #0  # 来源:原版
+"巴哈布 #0" = 0  # Bahabu #0  # 来源:原版
+"跋海 #0" = 0  # Bahai #0  # 来源:原版
+"拜色 #0" = 0  # Baise #0  # 来源:原版
+"巴渣立 #0" = 0  # Bajar #0  # 来源:原版
+"巴克山 #0" = 0  # Baksan #0  # 来源:原版
+"巴鲁 #0" = 0  # Balu #0  # 来源:原版
+"巴拉 #0" = 0  # Baran #0  # 来源:原版
+"巴山 #0" = 0  # Basan #0  # 来源:原版
+"博和托 #0" = 0  # Bohoto #0  # 来源:原版
+"博吉 #0" = 0  # Boji #0  # 来源:原版
+"保泰 #0" = 0  # Bootai #0  # 来源:原版
+"博洛 #0" = 0  # Boro #0  # 来源:原版
+"布喀 #0" = 0  # Buka #0  # 来源:原版
+"布恕库 #0" = 0  # Busuku #0  # 来源:原版
+"布雅里墨尔根 #0" = 0  # Buyali Mergen #0  # 来源:原版
+"布颜代额附 #0" = 0  # Buyandai Efu #0  # 来源:原版
+"察干 #0" = 0  # Cagan #0  # 来源:原版
+"柴达 #0" = 0  # Caida #0  # 来源:原版
+"常阿岱 #0" = 0  # Canggadai #0  # 来源:原版
+"察尔奇 #0" = 0  # Carki #0  # 来源:原版
+"车克 #0" = 0  # Ceke #0  # 来源:原版
+"陈泰 #0" = 0  # Centai #0  # 来源:原版
+"戚哈喇 #0" = 0  # Cihala #0  # 来源:原版
+"绰罗欢 #0" = 0  # Colhon #0  # 来源:原版
+"绰奇 #0" = 0  # Coki #0  # 来源:原版
+"超哈尔 #0" = 0  # Coohar #0  # 来源:原版
+"褚库巴图鲁 #0" = 0  # Cukuaturu #0  # 来源:原版
+"戴 #0" = 0  # Dai #0  # 来源:原版
+"戴玕 #0" = 0  # Daihan #0  # 来源:原版
+"达兰 #0" = 0  # Dalan #0  # 来源:原版
+"达里 #0" = 0  # Dari #0  # 来源:原版
+"达素 #0" = 0  # Dasu #0  # 来源:原版
+"德福 #0" = 0  # Defu #0  # 来源:原版
+"多哈 #0" = 0  # Doha #0  # 来源:原版
+"多和隆 #0" = 0  # Doholon #0  # 来源:原版
+"道喇 #0" = 0  # Doola #0  # 来源:原版
+"堆齐 #0" = 0  # Duici #0  # 来源:原版
+"都尔巴 #0" = 0  # Dulba #0  # 来源:原版
+"杜雷 #0" = 0  # Dulei #0  # 来源:原版
+"东阿 #0" = 0  # Dungga #0  # 来源:原版
+"遏必隆 #0" = 0  # Ebilun #0  # 来源:原版
+"额尔弼赫 #0" = 0  # Elbihe #0  # 来源:原版
+"法喀 #0" = 0  # Faka #0  # 来源:原版
+"法克进 #0" = 0  # Fakjin #0  # 来源:原版
+"方额 #0" = 0  # Fangge #0  # 来源:原版
+"法特哈 #0" = 0  # Fatha #0  # 来源:原版
+"法谭 #0" = 0  # Fatan #0  # 来源:原版
+"费雅达 #0" = 0  # Fiyada #0  # 来源:原版
+"费扬阿 #0" = 0  # Fiyangga #0  # 来源:原版
+"费雅汉 #0" = 0  # Fiyahan #0  # 来源:原版
+"费雅思哈 #0" = 0  # Fiyasha #0  # 来源:原版
+"噶布喇 #0" = 0  # Gabula #0  # 来源:原版
+"噶布喇巴图鲁 #0" = 0  # Gabula Baturu #0  # 来源:原版
+"噶达浑 #0" = 0  # Gadahun #0  # 来源:原版
+"噶哈 #0" = 0  # Gaha #0  # 来源:原版
+"噶赍台 #0" = 0  # Gajitai #0  # 来源:原版
+"甘珠翰 #0" = 0  # Ganjuhan #0  # 来源:原版
+"噶林 #0" = 0  # Garin #0  # 来源:原版
+"噶思哈 #0" = 0  # Gasha #0  # 来源:原版
+"格布额 #0" = 0  # Gebungge #0  # 来源:原版
+"觉和托 #0" = 0  # Giohoto #0  # 来源:原版
+"吉荪 #0" = 0  # Gisun #0  # 来源:原版
+"郭和 #0" = 0  # Goho #0  # 来源:原版
+"郭浑 #0" = 0  # Gohon #0  # 来源:原版
+"郭科 #0" = 0  # Goko #0  # 来源:原版
+"公格 #0" = 0  # Gungge #0  # 来源:原版
+"哈达 #0" = 0  # Hada #0  # 来源:原版
+"海都 #0" = 0  # Haidu #0  # 来源:原版
+"哈尔汉 #0" = 0  # Halhan #0  # 来源:原版
+"哈礼 #0" = 0  # Hari #0  # 来源:原版
+"哈席里 #0" = 0  # Hasiri #0  # 来源:原版
+"哈谭 #0" = 0  # Hatan #0  # 来源:原版
+"赫臣 #0" = 0  # Hecen #0  # 来源:原版
+"赫都 #0" = 0  # Hedu #0  # 来源:原版
+"赫勒 #0" = 0  # Hele #0  # 来源:原版
+"赫特赫 #0" = 0  # Hethe #0  # 来源:原版
+"赫图 #0" = 0  # Hetu #0  # 来源:原版
+"赫业 #0" = 0  # Heye #0  # 来源:原版
+"席达 #0" = 0  # Hida #0  # 来源:原版
+"希福 #0" = 0  # Hife #0  # 来源:原版
+"希福巴克什 #0" = 0  # Hife Baks #0  # 来源:原版
+"希尔根 #0" = 0  # Hirgen #0  # 来源:原版
+"西里布 #0" = 0  # Hiribu #0  # 来源:原版
+"何和礼 #0" = 0  # Hohori #0  # 来源:原版
+"何和礼额驸 #0" = 0  # Hohori Efu #0  # 来源:原版
+"何克屯 #0" = 0  # Hokton #0  # 来源:原版
+"和罗 #0" = 0  # Holo #0  # 来源:原版
+"和敏 #0" = 0  # Homin #0  # 来源:原版
+"浑托和 #0" = 0  # Hontoho #0  # 来源:原版
+"和伦泰 #0" = 0  # Horontai #0  # 来源:原版
+"霍色 #0" = 0  # Hose #0  # 来源:原版
+"和托 #0" = 0  # Hoto #0  # 来源:原版
+"胡虎 #0" = 0  # Huhu #0  # 来源:原版
+"胡住 #0" = 0  # Huju #0  # 来源:原版
+"胡图 #0" = 0  # Hutu #0  # 来源:原版
+"胡巴 #0" = 0  # Huba #0  # 来源:原版
+"胡班 #0" = 0  # Huban #0  # 来源:原版
+"呼兰 #0" = 0  # Hulan #0  # 来源:原版
+"胡里 #0" = 0  # Huri #0  # 来源:原版
+"祜塞 #0" = 0  # Huse #0  # 来源:原版
+"伊巴汉 #0" = 0  # Ibahan #0  # 来源:原版
+"伊长阿 #0" = 0  # Icangga #0  # 来源:原版
+"伊成额 #0" = 0  # Icengge #0  # 来源:原版
+"宜尔哈 #0" = 0  # Ilha #0  # 来源:原版
+"宜礼布 #0" = 0  # Ilibu #0  # 来源:原版
+"殷达浑 #0" = 0  # Indahun #0  # 来源:原版
+"伊三 #0" = 0  # Isan #0  # 来源:原版
+"伊桑阿 #0" = 0  # Isangga #0  # 来源:原版
+"宜思哈 #0" = 0  # Isha #0  # 来源:原版
+"伊苏 #0" = 0  # Isu #0  # 来源:原版
+"伊图 #0" = 0  # Itu #0  # 来源:原版
+"荆集 #0" = 0  # Jingji #0  # 来源:原版
+"季喇泰 #0" = 0  # Jiratai #0  # 来源:原版
+"卓罗 #0" = 0  # Jolo #0  # 来源:原版
+"卓尔和 #0" = 0  # Jorho #0  # 来源:原版
+"卓尔泰 #0" = 0  # Jortai #0  # 来源:原版
+"朱辙 #0" = 0  # Juce #0  # 来源:原版
+"朱成额巴图鲁 #0" = 0  # Jucengge Baturu #0  # 来源:原版
+"朱玛喇 #0" = 0  # Jumara #0  # 来源:原版
+"准泰 #0" = 0  # Juntai #0  # 来源:原版
+"喀木图 #0" = 0  # Kamtu #0  # 来源:原版
+"喀齐兰 #0" = 0  # Kacilan #0  # 来源:原版
+"卡拉 #0" = 0  # Kara #0  # 来源:原版
+"肯哲 #0" = 0  # Kenje #0  # 来源:原版
+"克什 #0" = 0  # Kesi #0  # 来源:原版
+"克什布 #0" = 0  # Kesibu #0  # 来源:原版
+"奇琳 #0" = 0  # Kilin #0  # 来源:原版
+"库礼 #0" = 0  # Kuri #0  # 来源:原版
+"拉比 #0" = 0  # Labi #0  # 来源:原版
+"喇都 #0" = 0  # Ladu #0  # 来源:原版
+"拉哈礼 #0" = 0  # Lahari #0  # 来源:原版
+"喇珠 #0" = 0  # Laju #0  # 来源:原版
+"喇门 #0" = 0  # Lamun #0  # 来源:原版
+"楞额礼 #0" = 0  # Lenggeri #0  # 来源:原版
+"罗壁 #0" = 0  # Lobi #0  # 来源:原版
+"罗密 #0" = 0  # Lomi #0  # 来源:原版
+"隆古 #0" = 0  # Lunggu #0  # 来源:原版
+"马祜 #0" = 0  # Mahu #0  # 来源:原版
+"迈堪 #0" = 0  # Maikan #0  # 来源:原版
+"麦色 #0" = 0  # Maise #0  # 来源:原版
+"迈图 #0" = 0  # Maitu #0  # 来源:原版
+"马折 #0" = 0  # Majan #0  # 来源:原版
+"马喇 #0" = 0  # Mala #0  # 来源:原版
+"马禄堪 #0" = 0  # Malukan #0  # 来源:原版
+"马喇希 #0" = 0  # Malahi #0  # 来源:原版
+"莽爱 #0" = 0  # Manggai #0  # 来源:原版
+"马禄 #0" = 0  # Malu #0  # 来源:原版
+"莽佳 #0" = 0  # Manggiya #0  # 来源:原版
+"马山 #0" = 0  # Masan #0  # 来源:原版
+"墨古 #0" = 0  # Megu #0  # 来源:原版
+"明安 #0" = 0  # Minggan #0  # 来源:原版
+"明阿图 #0" = 0  # Minggatu #0  # 来源:原版
+"蒙郭 #0" = 0  # Monggo #0  # 来源:原版
+"木臣 #0" = 0  # Mucen #0  # 来源:原版
+"穆赫林 #0" = 0  # Muheliyen #0  # 来源:原版
+"木户 #0" = 0  # Muhu #0  # 来源:原版
+"穆占 #0" = 0  # Mujan #0  # 来源:原版
+"穆鲁 #0" = 0  # Mulu #0  # 来源:原版
+"穆尔查 #0" = 0  # Murca #0  # 来源:原版
+"穆里 #0" = 0  # Muri #0  # 来源:原版
+"穆森 #0" = 0  # Musen #0  # 来源:原版
+"穆西河 #0" = 0  # Musi #0  # 来源:原版
+"纳穆 #0" = 0  # Namu #0  # 来源:原版
+"讷青 #0" = 0  # Nacin #0  # 来源:原版
+"尼堪 #0" = 0  # Nikan #0  # 来源:原版
+"讷勒 #0" = 0  # Nere #0  # 来源:原版
+"尼堪巴图鲁 #0" = 0  # Nikan Baturu #0  # 来源:原版
+"钮钮 #0" = 0  # Nionio #0  # 来源:原版
+"倪什哈 #0" = 0  # Nisiha #0  # 来源:原版
+"倪雅达 #0" = 0  # Niyada #0  # 来源:原版
+"穆舒 #0" = 0  # Musu #0  # 来源:原版
+"鄂齐尔 #0" = 0  # Ocir #0  # 来源:原版
+"鄂福和 #0" = 0  # Ofono #0  # 来源:原版
+"鄂哈 #0" = 0  # Oha #0  # 来源:原版
+"鄂尔博 #0" = 0  # Olbo #0  # 来源:原版
+"鄂克逊 #0" = 0  # Okson #0  # 来源:原版
+"鄂伦 #0" = 0  # Olon #0  # 来源:原版
+"鄂尔和岱 #0" = 0  # Orhodai #0  # 来源:原版
+"翁额洛 #0" = 0  # Ongoro #0  # 来源:原版
+"鄂尔多 #0" = 0  # Ordo #0  # 来源:原版
+"萨布当阿 #0" = 0  # Sabdangga #0  # 来源:原版
+"萨弼 #0" = 0  # Sabi #0  # 来源:原版
+"萨敦 #0" = 0  # Sadun #0  # 来源:原版
+"萨哈 #0" = 0  # Saha #0  # 来源:原版
+"萨哈达 #0" = 0  # Sahada #0  # 来源:原版
+"萨哈连 #0" = 0  # Sahaliyan #0  # 来源:原版
+"萨哈纳 #0" = 0  # Sahana #0  # 来源:原版
+"赛弼甘 #0" = 0  # Saibigan #0  # 来源:原版
+"赛色 #0" = 0  # Saise #0  # 来源:原版
+"萨穆哈 #0" = 0  # Samha #0  # 来源:原版
+"桑阿布 #0" = 0  # Sanggabu #0  # 来源:原版
+"色赫 #0" = 0  # Sehe #0  # 来源:原版
+"色勒 #0" = 0  # Sele #0  # 来源:原版
+"色尔敏 #0" = 0  # Selmin #0  # 来源:原版
+"星格里 #0" = 0  # Singgeri #0  # 来源:原版
+"席锦泰 #0" = 0  # Sijintai #0  # 来源:原版
+"辛泰 #0" = 0  # Sintai #0  # 来源:原版
+"西兰 #0" = 0  # Silan #0  # 来源:原版
+"西特库 #0" = 0  # Siteku #0  # 来源:原版
+"索尔和 #0" = 0  # Solho #0  # 来源:原版
+"梭伦 #0" = 0  # Solon #0  # 来源:原版
+"索额图巴图鲁 #0" = 0  # Songgotu Baturu #0  # 来源:原版
+"索尼巴克什 #0" = 0  # Sonin Baksi #0  # 来源:原版
+"索宁巴图鲁 #0" = 0  # Sonin Baturu #0  # 来源:原版
+"苏布礼 #0" = 0  # Suburi #0  # 来源:原版
+"苏白 #0" = 0  # Sube #0  # 来源:原版
+"苏丹 #0" = 0  # Sudan #0  # 来源:原版
+"苏赫 #0" = 0  # Suhe #0  # 来源:原版
+"苏和臣 #0" = 0  # Suhecen #0  # 来源:原版
+"绥哈 #0" = 0  # Suiha #0  # 来源:原版
+"绥兰 #0" = 0  # Suilan #0  # 来源:原版
+"松科罗巴图鲁 #0" = 0  # Songkoro Baturu #0  # 来源:原版
+"宋吉纳 #0" = 0  # Sunggina #0  # 来源:原版
+"孙塔 #0" = 0  # Sunta #0  # 来源:原版
+"苏雅 #0" = 0  # Suya #0  # 来源:原版
+"沙浑 #0" = 0  # Sahun #0  # 来源:原版
+"萨里 #0" = 0  # Sari #0  # 来源:原版
+"孙札齐 #0" = 0  # Sunjaci #0  # 来源:原版
+"他克图巴图鲁 #0" = 0  # Taktu Baturu #0  # 来源:原版
+"塔勒满 #0" = 0  # Talman #0  # 来源:原版
+"唐古哈 #0" = 0  # Tangguha #0  # 来源:原版
+"谈图 #0" = 0  # Tantu #0  # 来源:原版
+"苏 #0" = 0  # To #0  # 来源:原版
+"托罗 #0" = 0  # Toro #0  # 来源:原版
+"图弼赫 #0" = 0  # Tubihe #0  # 来源:原版
+"图尔浑 #0" = 0  # Tulhun #0  # 来源:原版
+"图门 #0" = 0  # Tumen #0  # 来源:原版
+"图拉 #0" = 0  # Tura #0  # 来源:原版
+"图礼 #0" = 0  # Turi #0  # 来源:原版
+"图萨 #0" = 0  # Tusa #0  # 来源:原版
+"瓦浑 #0" = 0  # Wahun #0  # 来源:原版
+"斡齐玛 #0" = 0  # Wajima #0  # 来源:原版
+"斡色 #0" = 0  # Wase #0  # 来源:原版
+"倭和 #0" = 0  # Wehe #0  # 来源:原版
+"威赫 #0" = 0  # Weihe #0  # 来源:原版
+"吴喀达 #0" = 0  # Ukada #0  # 来源:原版
+"吴库 #0" = 0  # Uku #0  # 来源:原版
+"乌库哩 #0" = 0  # Ukuri #0  # 来源:原版
+"吴勒 #0" = 0  # Ule #0  # 来源:原版
+"吴尔佳齐 #0" = 0  # Ulgiyaci #0  # 来源:原版
+"吴尔护 #0" = 0  # Ulhu #0  # 来源:原版
+"吴礼 #0" = 0  # Uli #0  # 来源:原版
+"吴木笃 #0" = 0  # Umudu #0  # 来源:原版
+"温察 #0" = 0  # Unca #0  # 来源:原版
+"温都礼 #0" = 0  # Unduri #0  # 来源:原版
+"兀孙 #0" = 0  # Usun #0  # 来源:原版
+"吴沙库 #0" = 0  # USaku #0  # 来源:原版
+"雅布 #0" = 0  # Yabu #0  # 来源:原版
+"也拉 #0" = 0  # Yala #0  # 来源:原版
+"雅奇 #0" = 0  # Yaki #0  # 来源:原版
+"雅思哈 #0" = 0  # Yasha #0  # 来源:原版
+"殷泰 #0" = 0  # Yentai #0  # 来源:原版
+"岳丹 #0" = 0  # Yodan #0  # 来源:原版
+"岳乐 #0" = 0  # Yolo #0  # 来源:原版
+"岳洛 #0" = 0  # Yoro #0  # 来源:原版
+"元宝 #0" = 0  # Yuwamboo #0  # 来源:原版
+}
+
+leader_names = {
+"阿穆喇"  # Amura  # 来源:模组A
+"阿颜觉罗"  # Ayan gioro  # 来源:模组A
+"阿苏礼"  # Asuri  # 来源:模组A
+"阿哈觉罗"  # Aha gioro  # 来源:模组A
+"阿克占"  # Akjan  # 来源:模组A
+"爱新"  # Aisin  # 来源:模组A
+"孛儿只斤"  # Borjigin  # 来源:模组A
+"巴耀特"  # Bayot  # 来源:模组A
+"巴雅喇"  # Bayara  # 来源:模组A
+"博赫礼"  # Boheri  # 来源:模组A
+"博"  # Be  # 来源:模组A
+"布济尔根"  # Bugirgen  # 来源:模组A
+"博苏特"  # Besut  # 来源:模组A
+"毕禄"  # Biru  # 来源:模组A
+"布雅齐"  # Buyaci  # 来源:模组A
+"博和哩"  # Bohori  # 来源:模组A
+"布赛"  # Busai  # 来源:模组A
+"布尔查"  # Bulca  # 来源:模组A
+"布萨"  # Busa  # 来源:模组A
+"布希"  # Buhi  # 来源:模组A
+"必喇"  # Bira  # 来源:模组A
+"博提斯"  # Botis  # 来源:模组A
+"博尔济克"  # Borjik  # 来源:模组A
+"拜格"  # Baige  # 来源:模组A
+"伯苏"  # Besu  # 来源:模组A
+"巴哩"  # Bari  # 来源:模组A
+"查喇拉"  # Carala  # 来源:模组A
+"察克钦"  # Cakcin  # 来源:模组A
+"查佳"  # Cygiya  # 来源:模组A
+"彻穆衮"  # Cemgun  # 来源:模组A
+"崔"  # Cui  # 来源:模组A
+"戴佳"  # Daigiya  # 来源:模组A
+"董鄂"  # Donggo  # 来源:模组A
+"佟佳"  # Dunggiya  # 来源:模组A
+"达佳"  # Dagiya  # 来源:模组A
+"多尔衮"  # Dorgun  # 来源:模组A
+"德都哷"  # Dedure  # 来源:模组A
+"都克塔"  # Dukta  # 来源:模组A
+"都克塔哩"  # Duktari  # 来源:模组A
+"鄂尔格"  # Elge  # 来源:模组A
+"额苏哩"  # Esuri  # 来源:模组A
+"额尔图待"  # Ertut  # 来源:模组A
+"富察"  # Fuca  # 来源:模组A
+"费摩"  # Foimo  # 来源:模组A
+"费雅"  # Fiya  # 来源:模组A
+"富珠哩"  # Fujuri  # 来源:模组A
+"瓜尔佳"  # Guwalgiya  # 来源:模组A
+"觉罗"  # Gioro  # 来源:模组A
+"觉尔察"  # Giorca  # 来源:模组A
+"觉罗哈喇"  # Gioro Hala  # 来源:模组A
+"觉尔禅"  # Giorcan  # 来源:模组A
+"格济勒"  # Gejile  # 来源:模组A
+"瓜尔查"  # Guwalca  # 来源:模组A
+"郭尔洛"  # Gorlo  # 来源:模组A
+"济朗吉 瓦尔喀"  # Giranggi Warka  # 来源:模组A
+"格伦觉罗"  # Gerungioro  # 来源:模组A
+"金"  # Gin  # 来源:模组A
+"觉罗宜"  # Gioroi  # 来源:模组A
+"郭尔本"  # Gorben  # 来源:模组A
+"郭齐尔"  # Gocir  # 来源:模组A
+"济礼"  # Giri  # 来源:模组A
+"顾尔"  # Gour  # 来源:模组A
+"吉济勒"  # Gijile  # 来源:模组A
+"光嘉喇"  # Guwanggiyara  # 来源:模组A
+"赫舍里"  # Heseri  # 来源:模组A
+"喜塔腊"  # Hitara  # 来源:模组A
+"弘敖绰"  # Hunggoco  # 来源:模组A
+"弘敖"  # Hunggo  # 来源:模组A
+"何依和"  # Hoiho  # 来源:模组A
+"和尔哈舒"  # Hurhasu  # 来源:模组A
+"哈萨喇"  # Hasara  # 来源:模组A
+"胡尔呼"  # Hulhu  # 来源:模组A
+"呼克沙哈礼"  # Huk Sahari  # 来源:模组A
+"弘吉利"  # Hunggiri  # 来源:模组A
+"兴颜"  # Hinggiyan  # 来源:模组A
+"呼思哈礼"  # Hushari  # 来源:模组A
+"兴佳"  # Hinggiya  # 来源:模组A
+"韩"  # Han  # 来源:模组A
+"虎尔哈"  # Hurha  # 来源:模组A
+"弘罗"  # Hunglo  # 来源:模组A
+"洪果"  # Hoggo  # 来源:模组A
+"呼雅"  # Huya  # 来源:模组A
+"辉罗"  # Huilo  # 来源:模组A
+"赫舒"  # Menu  # 来源:模组A
+"依喇拉"  # Ilara  # 来源:模组A
+"宜喇礼"  # Itari  # 来源:模组A
+"由尔库勒"  # Iork Ule  # 来源:模组A
+"由库礼"  # Iokuri  # 来源:模组A
+"伊尔根觉罗"  # Irgen Gioro  # 来源:模组A
+"伊尔根巴图鲁"  # Irgen Baturu  # 来源:模组A
+"依图玛"  # Ituma  # 来源:模组A
+"依喇"  # Ira  # 来源:模组A
+"赵佳"  # Joogiya  # 来源:模组A
+"札喇理"  # Jalari  # 来源:模组A
+"查库塔"  # Jakuta  # 来源:模组A
+"章佳"  # Janggiya  # 来源:模组A
+"章齐"  # Jangci  # 来源:模组A
+"哲尔德"  # Jerde  # 来源:模组A
+"札特赫"  # Jathe  # 来源:模组A
+"札思呼里"  # Jash Uri  # 来源:模组A
+"哲别"  # Jebe  # 来源:模组A
+"朱佳"  # Jugiya  # 来源:模组A
+"诸苏"  # Jusu  # 来源:模组A
+"景格礼"  # Jinggeri  # 来源:模组A
+"札鲁查"  # Jaruca  # 来源:模组A
+"珠勒根"  # Julgen  # 来源:模组A
+"珠格"  # Juge  # 来源:模组A
+"珠噜"  # Juru  # 来源:模组A
+"卓特"  # Jot  # 来源:模组A
+"卓多穆"  # Jodomu  # 来源:模组A
+"祁"  # Ki  # 来源:模组A
+"克尔德"  # Kerde  # 来源:模组A
+"库雅喇"  # Kuyala  # 来源:模组A
+"科奇礼"  # Kocili  # 来源:模组A
+"喀尔喇"  # Karla  # 来源:模组A
+"喀尔达舒"  # Kardasu  # 来源:模组A
+"库布鲁"  # Kubulu  # 来源:模组A
+"李佳"  # Ligiya  # 来源:模组A
+"赖布"  # Laibu  # 来源:模组A
+"勒第"  # Ledi  # 来源:模组A
+"卢布礼"  # Lumburi  # 来源:模组A
+"雷"  # Lei  # 来源:模组A
+"喇库勒"  # Lak Ule  # 来源:模组A
+"卢布宜"  # Lubui  # 来源:模组A
+"马佳"  # Magiya  # 来源:模组A
+"孟敖礼"  # Monggori  # 来源:模组A
+"穆"  # Mu  # 来源:模组A
+"穆尔禅"  # Murcan  # 来源:模组A
+"蒙哥"  # Monggo  # 来源:模组A
+"孟"  # Meng  # 来源:模组A
+"孟敖劳"  # Menggoro  # 来源:模组A
+"穆尔查"  # Murca  # 来源:模组A
+"穆尔吉勒"  # Muljire  # 来源:模组A
+"满札"  # Manja  # 来源:模组A
+"莫尔齐"  # Morci  # 来源:模组A
+"蒙敖劳"  # Monggoro  # 来源:模组A
+"穆延"  # Muyan  # 来源:模组A
+"钮祜禄"  # Niohuru  # 来源:模组A
+"那拉"  # Nara  # 来源:模组A
+"宁古塔"  # Ningguta  # 来源:模组A
+"尼玛察"  # Nimaca  # 来源:模组A
+"那木都禄"  # Namduru  # 来源:模组A
+"尼奇礼"  # Nikiri  # 来源:模组A
+"尼沙"  # Nisa  # 来源:模组A
+"钮望佳"  # Niowanggiya  # 来源:模组A
+"那颜"  # Noyan  # 来源:模组A
+"纳哈塔"  # Nahata  # 来源:模组A
+"尼玛哈"  # Nimaha  # 来源:模组A
+"纳塔"  # Nata  # 来源:模组A
+"纳雅"  # Naya  # 来源:模组A
+"纳木都鲁"  # Namdolu  # 来源:模组A
+"鄂莫托"  # Omoto  # 来源:模组A
+"鄂吉"  # Oji  # 来源:模组A
+"舒穆禄"  # Sumuru  # 来源:模组A
+"萨克达"  # Sakda  # 来源:模组A
+"西林觉罗"  # Sirin gioro  # 来源:模组A
+"萧贺礼"  # Sioheri  # 来源:模组A
+"萨尔图"  # Sartu  # 来源:模组A
+"色弥喇"  # Semira  # 来源:模组A
+"西克特礼"  # Sikteri  # 来源:模组A
+"萨察"  # Saca  # 来源:模组A
+"萨玛尔吉"  # Samargi  # 来源:模组A
+"萨克达和乐"  # Sakdaholo  # 来源:模组A
+"尚佳"  # Sanggiya  # 来源:模组A
+"喜塔喇"  # Sitara  # 来源:模组A
+"松佳"  # Sunggiya  # 来源:模组A
+"苏佳"  # Sugiya  # 来源:模组A
+"萨马拉"  # Samara  # 来源:模组A
+"绥佳"  # Suigiya  # 来源:模组A
+"西克特礼"  # Sikteli  # 来源:模组A
+"萨克查"  # Sakca  # 来源:模组A
+"索查喇"  # Socara  # 来源:模组A
+"萨哈吉利"  # Sahajiri  # 来源:模组A
+"索绰尔"  # Socor  # 来源:模组A
+"赛弥勒"  # Saimire  # 来源:模组A
+"索尔吉"  # Sorgi  # 来源:模组A
+"索佳"  # Sogiya  # 来源:模组A
+"索尔佳"  # Sorgiya  # 来源:模组A
+"实佳"  # Sigiya  # 来源:模组A
+"赛弥勒"  # Saimire  # 来源:模组A
+"舒尔图"  # Surtu  # 来源:模组A
+"色赫哩"  # Seheri  # 来源:模组A
+"沙达喇"  # Sadara  # 来源:模组A
+"舒噜"  # Suru  # 来源:模组A
+"舒克达"  # Sikda  # 来源:模组A
+"塔塔喇"  # Tatara  # 来源:模组A
+"佟佳"  # Tunggiya  # 来源:模组A
+"塔札觉尔查"  # Tajagiorca  # 来源:模组A
+"托科罗"  # Tokoro  # 来源:模组A
+"仓佳"  # Tsanggiya  # 来源:模组A
+"托莫"  # Tomo  # 来源:模组A
+"陶立"  # Tooli  # 来源:模组A
+"泰储禄"  # Taicuru  # 来源:模组A
+"冈色礼"  # Tuseri  # 来源:模组A
+"托穆"  # Tomu  # 来源:模组A
+"冈克坦"  # Tuktan  # 来源:模组A
+"通吉"  # Tunggi  # 来源:模组A
+"图门"  # Tumen  # 来源:模组A
+"托罗特"  # Tolote  # 来源:模组A
+"泰储禄"  # Taicuru  # 来源:模组A
+"温特赫"  # Untahe  # 来源:模组A
+"乌札拉"  # Ujala  # 来源:模组A
+"乌尔古禅"  # Urgucan  # 来源:模组A
+"吴努呼勤"  # Unuhucin  # 来源:模组A
+"乌新"  # Usin  # 来源:模组A
+"乌鲁"  # Ulu  # 来源:模组A
+"乌苏"  # Usu  # 来源:模组A
+"乌雅"  # Uya  # 来源:模组A
+"温都"  # Undu  # 来源:模组A
+"乌尔古查"  # Urguca  # 来源:模组A
+"乌扎库"  # Ujaku  # 来源:模组A
+"温觉忒"  # Unggiot  # 来源:模组A
+"温彻恒"  # Uncehen  # 来源:模组A
+"翁济尔金"  # Unggirgin  # 来源:模组A
+"乌扎库"  # Ujaku  # 来源:模组A
+"乌尔达"  # Urda  # 来源:模组A
+"乌库哩"  # Ukuri  # 来源:模组A
+"乌凌阿"  # Ulingga  # 来源:模组A
+"乌克逊"  # Uksun  # 来源:模组A
+"乌苏占"  # Usujan  # 来源:模组A
+"乌实拉"  # Usila  # 来源:模组A
+"乌色"  # Use  # 来源:模组A
+"完颜"  # Wanggiya  # 来源:模组A
+"卫库图"  # Weikutu  # 来源:模组A
+"韦"  # Wei  # 来源:模组A
+"韦古特"  # Weigute  # 来源:模组A
+"沃哷"  # Were  # 来源:模组A
+"斡色"  # Wase  # 来源:模组A
+"旺札卜"  # Wangjab  # 来源:模组A
+"斡里"  # Wali  # 来源:模组A
+"岳诺托"  # Yonoto  # 来源:模组A
+"延扎"  # Yanja  # 来源:模组A
+"杨佳"  # Yanggiya  # 来源:模组A
+"叶赫尔"  # Yeher  # 来源:模组A
+"颜吉"  # Yanji  # 来源:模组A
+"于库礼"  # Yukuri  # 来源:模组A
+"允德"  # Yunde  # 来源:模组A
+"裕尔"  # Yur  # 来源:模组A
+"雅苏"  # Yasu  # 来源:模组A
+"佟"  # 
+"爱新觉罗"  # 
+"觉罗"  # 
+"叶赫那拉"  # 
+"完颜"  # Wanyan
+"阿罕把"  # Ahanba
+"爱申"  # Aiaïn
+"奥屯"  # Aotun
+"阿迭"  # Atai
+"孛朮鲁"  # Bujowæ
+"朮虎"  # Juhung
+"斡雷"  # Æluæ
+"裴满"  # Fojomon
+"蒲鲜"  # Fuçian
+"夹谷"  # Giagu
+"交鲁"  # Giaoru
+"会兰"  # Guaiuruan
+"和速嘉"  # Hærsurgia
+"纥石烈"  # Hæaïriæ
+"抹捻"  # Mænin
+"那合"  # Nahu
+"撒合烈"  # Sahala
+"斜卵"  # `aron
+"石盏"  # `ïjan
+"张"  # Jang  # 来源:原版
+"徒单"  # Tukdan
+"僝蠢"  # Cæncun
+"乌古孙"  # Ugueisun
+"兀颜"  # Ulyan
+"温迪罕"  # Undihæn
+"兀撒惹"  # Usaye
+"安煦烈"  # Wangsuræwei
+"完颜"  # Wongian
+"完颜"  # Wangiyyan
+"纳兰"  # Nalan
+"徒单"  # Tushan
+"仆散"  # Pusan
+"朮虎"  # `uhu
+"乌古论"  # Wugulun
+"唐括"  # Tangkuo
+"温迪痕"  # Wendihen
+"乌萨扎"  # Wusazha
+"蒲察"  # Pucha
+"裴满"  # Peiman
+"乌林荅"  # Wulinda
+"徒丹"  # Tudan
+"纥石烈"  # Heailie
+"敌烈"  # Dilie
+"伊克得里"  # Ikderi
+"奥里米"  # Aolimi
+"剖阿里"  # Puali
+"越里笃"  # Yuelidu
+"铁骊"  # Tieli
+"蒲奴里"  # Punuli
+"斡朵里"  # Odoli
+"胡里改"  # Huligai
+"托温"  # Tuowen
+"粘合"  # Nianhe
+"朮要甲"  # `uyaojia
+"独吉"
+}
+
+ship_names = {
+  "爱新觉罗"  # Aisin Gioro  # 来源:原版
+  "钮祜禄"  # Niuhuru  # 来源:原版
+  "叶赫那拉"  # Yehenala  # 来源:原版
+  "赫舍里"  # Heseri  # 来源:模组A
+  "乌雅"  # Uya  # 来源:原版
+  "万琉哈"  # Waliuha  # 来源:原版
+  "章佳"  # Janggiya  # 来源:原版
+  "瓜尔佳"  # Guwalgiya  # 来源:原版
+  "佟佳"  # Tunggiya  # 来源:原版
+  "马佳"  # Magiya  # 来源:原版
+  "波多"  # Hata  # 来源:原版
+  "乌拉"  # Ula  # 来源:原版
+  "辉发"  # Huifa  # 来源:原版
+  "海西"  # Haixi  # 来源:原版
+}
+
+army_names = {
+  "$PROVINCE$甲喇"  # $PROVINCE$ Jalan  # 来源:模组A
+  "$PROVINCE$签军"  # 
+}
+fleet_names = {
+  "$PROVINCE$水师"
+}

@@ -1,0 +1,2 @@
+﻿#1673 - Western Pacific #8
+discovered_by = polynesian_tech

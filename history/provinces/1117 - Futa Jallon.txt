@@ -1,0 +1,14 @@
+﻿#1117 - Futa Jallon
+owner = MAL
+controller = MAL
+culture = fulani
+religion = shamanism
+trade_goods = ivory
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Timbo"
+add_core = MAL
+hre = no

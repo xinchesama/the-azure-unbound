@@ -1,0 +1,14 @@
+﻿#1160 - Bornu
+owner = YAO
+controller = YAO
+culture = kanuri
+religion = sunni
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Kotoko"
+add_core = YAO
+hre = no

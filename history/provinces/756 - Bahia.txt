@@ -1,0 +1,10 @@
+﻿#756 - Bahia
+culture = tupinamba
+religion = animism
+trade_goods = unknown
+discovered_by = south_american
+base_tax = 5
+base_production = 5
+base_manpower = 2
+hre = no
+center_of_trade = 1

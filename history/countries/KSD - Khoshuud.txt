@@ -1,0 +1,101 @@
+﻿government = tribal   
+add_government_reform = menggu_zhubu
+primary_culture = oirats
+religion = tengri_pagan_reformed
+technology_group = nomad_group
+capital = 714	# tsaidam
+
+
+1637.1.1 = {
+	monarch = {
+		name = "固始"
+		dynasty = "和硕特"
+		adm = 2
+		dip = 4
+		mil = 5
+	}
+}
+
+1637.1.1 = {
+	heir = {
+		name = "达延"
+		monarch_name = "达延"
+		dynasty = "和硕特"
+		birth_date = 1620.1.1
+		death_date = 1668.1.1
+		claim = 95
+		adm = 2
+		dip = 1
+		mil = 1
+	}
+}
+
+1655.1.1 = {
+	monarch = {
+		name = "达延"
+		dynasty = "和硕特"
+		adm = 2
+		dip = 1
+		mil = 1
+	}
+}
+
+1655.1.1 = {
+	heir = {
+		name = "达赖"
+		monarch_name = "达赖"
+		dynasty = "和硕特"
+		birth_date = 1640.1.1
+		death_date = 1701.1.1
+		claim = 95
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+
+1668.1.1 = {
+	monarch = {
+		name = "达赖"
+		dynasty = "和硕特"
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+
+1668.1.1 = {
+	heir = {
+		name = "旺札尔"
+		monarch_name = "旺札尔"
+		dynasty = "和硕特"
+		birth_date = 1660.1.1
+		death_date = 1703.1.1 #Poisoned by his brother Lhazang
+		claim = 95
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1701.1.1 = {
+	monarch = {
+		name = "旺札尔"
+		dynasty = "和硕特"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1703.1.1 = {
+	monarch = {
+		name = "拉藏"
+		dynasty = "和硕特"
+		adm = 1
+		dip = 3
+		mil = 3
+	}
+}
+
+ 

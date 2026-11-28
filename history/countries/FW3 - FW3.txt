@@ -1,0 +1,84 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = xibei
+capital = 2181
+
+1402.6.6 = { 
+	capital = 4211
+	primary_culture = sichuanese
+	# technology_group = high_american
+#	add_government_reform = celestial_empire_kaituotuan
+	monarch = {
+		name = "庆国"
+		dynasty = "¿安"
+		adm = 3
+        dip = 4
+        mil = 3
+		birth_date = 1353.6.6
+		death_date = 1452.6.7
+	}
+	queen = { 
+		name = "苒"
+		dynasty = "¿李"
+		birth_date = 1383.1.1
+		death_date = 1452.6.7
+		adm = 1
+		dip = 5
+		mil = 1
+		female = yes
+	}
+}
+# 1402.6.7 = { 
+# 	capital = 2181
+# 	primary_culture = xibei
+# 	technology_group = chinese
+# 	add_government_reform = chinese_warlord
+# }
+# 1444.11.13 = { add_government_reform = chinese_warlord }
+# 1644.4.18 = {
+# 	#capital = 5350
+# 	primary_culture = xiang
+# 	monarch = {
+# 		name = "承胤"
+# 		dynasty = "¿刘"
+# 		death_date = 1649.1.1
+# 		adm = 0
+# 		dip = 1
+# 		mil = 3
+# 		leader = {
+# 			name = "刘承胤"  
+# 			type = general
+# 			fire = 1
+# 			shock = 4
+# 			manuever = 2
+# 			siege = 1
+# 			personality = defensive_planner_personality
+# 		}
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = cruel_personality
+# 	#add_ruler_personality = greedy_personality
+# 	leader = {
+# 		name = "陈友龙"
+# 		type = general
+# 		fire = 2
+# 		shock = 4
+# 		manuever = 3
+# 		siege = 2
+# 		personality = siege_specialist_personality
+# 		death_date = 1649.1.1
+# 	}
+# #	add_country_modifier = {
+# #		name = "junfa_regime_of_china"
+# #		duration = -1
+# #	}
+# }
+
+
+

@@ -1,0 +1,15 @@
+﻿#2389 - Phra Bang
+owner = SUK
+controller = SUK
+culture = central_thai
+religion = buddhism
+trade_goods = tropical_wood
+discovered_by = chinese
+discovered_by = indian
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Phra"
+add_core = SUK
+hre = no

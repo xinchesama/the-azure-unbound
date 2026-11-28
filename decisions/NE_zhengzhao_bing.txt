@@ -1,0 +1,271 @@
+
+# country_decisions = {
+#     zhaomu_zhengzhao_bing = {#招募常备兵
+#         potential = {
+#             ai = yes
+#         }
+
+#         allow = {
+#             # is_at_war = yes
+#             treasury = 5
+#             current_income_balance = 1
+#             manpower = 1
+#             NOT = { army_size_percentage = 1 }
+#             NOT = { samurai_percentage = 0.25 }
+#         }
+
+#         effect = {
+#             add_treasury = -5
+#             add_manpower = -1
+#             samurai_infantry = capital_scope
+#         }
+
+#         ai_will_do = {
+#             factor = 5
+#             modifier = {
+#                 factor = 0.1
+#                 is_in_deficit = yes
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 negative_balance_in_two_months = yes
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 num_of_loans = 2
+#             }
+#             modifier = {
+#                 factor = 2
+#                 is_in_war = {
+#                     attacker_leader = ROOT
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.5
+#                 war_score = 10
+#             }
+#             modifier = {
+#                 factor = 2
+#                 not = { war_score = 10 }
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 is_in_war = {
+#                     duration = 3650
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 is_in_war = {
+#                     defender_leader = ROOT
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 any_owned_province = {
+#                     has_siege = yes
+#                     is_capital = yes
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.01
+#                 all_owned_province = {
+#                     has_siege = no
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 num_of_owned_provinces_with = {
+#                     value = 2
+#                     or = {
+#                         has_owner_accepted_culture = yes
+#                         culture = root
+#                     }
+#                     not = {
+#                         controller = {
+#                             tag = ROOT
+#                         }
+#                     }
+#                 }
+#             }
+#         }
+#     }
+# }
+# country_decisions = {
+#     zhaomu_zhengzhao_bing_1 = {#招募常备兵
+#         potential = {
+#             ai = yes
+#         }
+
+#         allow = {
+#             # is_at_war = yes
+#             treasury = 10
+#             current_income_balance = 2
+#             manpower = 1
+#             NOT = { army_size_percentage = 1 }
+#             if = {
+#                 limit = {
+#                     livestock = 50
+#                 }
+#                 not = {
+#                     num_of_hussars = 50
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 40
+#                 }
+#                 not = {
+#                     num_of_hussars = 40
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 35
+#                 }
+#                 not = {
+#                     num_of_hussars = 35
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 30
+#                 }
+#                 not = {
+#                     num_of_hussars = 30
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 25
+#                 }
+#                 not = {
+#                     num_of_hussars = 25
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 20
+#                 }
+#                 not = {
+#                     num_of_hussars = 20
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 15
+#                 }
+#                 not = {
+#                     num_of_hussars = 15
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 10
+#                 }
+#                 not = {
+#                     num_of_hussars = 10
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 5
+#                 }
+#                 not = {
+#                     num_of_hussars = 5
+#                 }
+#             }
+#             else_if = {
+#                 limit = {
+#                     livestock = 1
+#                 }
+#                 not = {
+#                     num_of_hussars = 1
+#                 }
+#             }
+#             else = {
+#                 livestock = 1
+#             }
+#         }
+
+#         effect = {
+#             add_treasury = -10
+#             add_manpower = -1
+#             hussars_cavalry = capital_scope
+#         }
+
+#         ai_will_do = {
+#             factor = 5
+#             modifier = {
+#                 factor = 2
+#                 treasury = 500
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 is_in_deficit = yes
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 negative_balance_in_two_months = yes
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 num_of_loans = 2
+#             }
+#             modifier = {
+#                 factor = 2
+#                 is_in_war = {
+#                     attacker_leader = ROOT
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.5
+#                 war_score = 10
+#             }
+#             modifier = {
+#                 factor = 2
+#                 not = { war_score = 10 }
+#             }
+#             modifier = {
+#                 factor = 0.1
+#                 is_in_war = {
+#                     duration = 3650
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 is_in_war = {
+#                     defender_leader = ROOT
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 any_owned_province = {
+#                     has_siege = yes
+#                     is_capital = yes
+#                 }
+#             }
+#             modifier = {
+#                 factor = 0.01
+#                 all_owned_province = {
+#                     has_siege = no
+#                 }
+#             }
+#             modifier = {
+#                 factor = 2
+#                 num_of_owned_provinces_with = {
+#                     value = 2
+#                     or = {
+#                         has_owner_accepted_culture = yes
+#                         culture = root
+#                     }
+#                     not = {
+#                         controller = {
+#                             tag = ROOT
+#                         }
+#                     }
+#                 }
+#             }
+#         }
+#     }
+# }

@@ -1,0 +1,14 @@
+﻿#2528 - Yazoo
+owner = QUI
+controller = QUI
+culture = natchez
+religion = totemism
+trade_goods = cotton
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Yazoo"
+add_core = QUI
+hre = no

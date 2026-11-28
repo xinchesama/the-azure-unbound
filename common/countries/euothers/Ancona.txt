@@ -1,0 +1,88 @@
+graphical_culture = westerngfx
+color = { 226 223 180 }
+preferred_religion = catholic
+
+historical_idea_groups = {
+  trade_ideas
+  defensive_ideas
+  economic_ideas
+  maritime_ideas
+  offensive_ideas
+  innovativeness_ideas
+  quality_ideas
+  quantity_ideas
+}
+historical_units = {
+  western_medieval_infantry
+  western_medieval_knights
+  western_men_at_arms
+  swiss_landsknechten
+  dutch_maurician
+  austrian_tercio
+  austrian_grenzer
+  austrian_hussar
+  austrian_white_coat
+  austrian_jaeger
+  mixed_order_infantry
+  open_order_cavalry
+  napoleonic_square
+  napoleonic_lancers
+}
+
+monarch_names = {
+	"Gerardo #0" = 10
+	"Transberto #0" = 10
+	"Marcellino #0" = 10
+	"Bernardo #0" = 10
+	"Grimaldo #0" = 10
+	"Stefano #0" = 10
+	"Trasone #0" = 10
+	"Erfermario #0" = 10
+	"Bolongerio #0" = 10
+	"Paolo #0" = 10
+	"Leopardo #0" = 10
+	"Tigrino #0" = 10
+	"Natale #0" = 10
+	"Senatore #0" = 10
+	"Giovanni #0" = 10
+	"Mauroso #0" = 10
+	"Sereno #0" = 10
+	"Tommaso #0" = 10
+	"Marco #0" = 10
+	"Ciriaco #0" = 10
+	"Primiano #0" = 10
+
+	"Lucrezia #0" = -10
+	"Isotta #0" = -10
+}
+
+leader_names = {
+	Bono "di Romanuccio" "dal Poggio"
+	"degli Ungari" "dal Muro" Tedeschi
+	Frangipane "de Saliverti" Uliari
+	Dallavigna "degli Atti" Ricci
+	Vigilanti Ferretti Agnesi
+	"de Dominis" Caffarelli Fatati
+	Rustici-Cenci Sacco "d'Arezzo"
+	"de' Benincasa" Accolti Luparo
+	Lucchi Farnese Savelli Conti
+}
+
+ship_names = {
+	Numana Sirolo Camerano Massignano
+	Poggio Varano Bolignano Montesicuro
+	"Torre d'Aspio" Ancona Offagna
+	Sappanico Gallignano Paterno
+	"Castel d'Emilio" Agugliano Polverigi
+	Camerata Cassero Castelferretti
+	Torrette Barcaglione Falconara
+	Fiumesino "Monte San Vito"
+}
+
+army_names = {
+	"Armata di $PROVINCE$"
+}
+
+fleet_names = {
+	"Flotta di $PROVINCE$"
+}

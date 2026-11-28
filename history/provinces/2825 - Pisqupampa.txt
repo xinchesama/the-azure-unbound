@@ -1,0 +1,15 @@
+﻿#2825 - Pisqupampa
+owner = HJA
+controller = HJA
+culture = inca
+religion = inti
+trade_goods = grain
+discovered_by = south_american
+discovered_by = andean
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Pisqupampa"
+add_core = HJA
+hre = no

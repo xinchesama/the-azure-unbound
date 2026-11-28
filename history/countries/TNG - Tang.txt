@@ -1,0 +1,27 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+primary_culture = zhongyuan
+capital = 687	#Nanyang
+
+1444.11.12 = {
+    # capital = 1836
+    monarch = {
+        name = "鋂R냂Â"
+        dynasty = "Å¼鷃Â"
+        birth_date = 1400.8.12
+        adm = 4
+        dip = 4
+        mil = 5
+        leader = {
+            name = "鷃Â鋂R냂Â"
+            type = general
+            fire = 3
+            shock = 4
+            manuever = 4
+            siege = 1
+
+        }
+    }
+}

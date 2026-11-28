@@ -1,0 +1,14 @@
+﻿#4043 - Phangwa
+owner = SON
+controller = SON
+culture = songhai
+religion = sunni
+trade_goods = wool
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Ouallam"
+add_core = SON
+hre = no

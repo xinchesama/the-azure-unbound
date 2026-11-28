@@ -1,0 +1,39 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = hubei
+capital = 682
+
+
+1444.4.18 = {
+    #	add_government_reform = fanzhen_warlord_government
+    #	add_government_reform = officers_in_charge_rep
+    monarch = {
+        name = "胢¡e뿃u"
+        dynasty = "Â¿牟"
+        death_date = 1453.1.1
+        adm = 1
+        dip = 2
+        mil = 4
+        leader = {
+            name = "牟胢¡e뿃u"
+            type = general
+            fire = 3
+            shock = 3
+            manuever = 3
+            siege = 1
+            personality = hardy_warrior_personality
+        }
+    }
+    #clear_scripted_personalities = yes
+    #add_ruler_personality = martial_educator_personality
+    #add_ruler_personality = silver_tongue_personality
+    #	add_country_modifier = {
+    #		name = "junfa_regime_of_china"
+    #		duration = -1
+    #	}
+}

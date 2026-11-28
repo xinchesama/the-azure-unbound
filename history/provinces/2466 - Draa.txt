@@ -1,0 +1,11 @@
+﻿#2466 - Draa
+culture = tuareg
+religion = sunni
+trade_goods = unknown
+discovered_by = sub_saharan
+discovered_by = muslim
+base_tax = 1
+base_production = 1
+base_manpower = 1
+hre = no
+center_of_trade = 1

@@ -1,0 +1,15 @@
+﻿#1776 - Karelia
+owner = NOV
+controller = NOV
+culture = karelian
+religion = orthodox
+trade_goods = salt
+discovered_by = western
+discovered_by = eastern
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Kem"
+add_core = NOV
+hre = no

@@ -1,0 +1,17 @@
+﻿#614 - Vientiane
+owner = LXA
+controller = LXA
+culture = lao
+religion = buddhism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+base_tax = 6
+base_production = 6
+base_manpower = 3
+is_city = yes
+capital = "Vientiane"
+add_core = LXA
+hre = no
+fort_15th = yes
+center_of_trade = 1

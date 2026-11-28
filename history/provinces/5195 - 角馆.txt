@@ -1,0 +1,14 @@
+﻿#5195 - 角馆
+owner = AKT
+controller = AKT
+culture = togoku
+religion = shinto
+trade_goods = fish
+discovered_by = chinese
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Akita"
+add_core = AKT
+hre = no

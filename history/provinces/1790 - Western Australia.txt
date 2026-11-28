@@ -1,0 +1,2 @@
+﻿#1790 - Western Australia
+discovered_by = aboriginal_tech

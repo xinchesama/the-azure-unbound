@@ -1,0 +1,2 @@
+﻿#1561 - Coast of Alaska
+discovered_by = north_american

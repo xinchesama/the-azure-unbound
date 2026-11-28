@@ -1,0 +1,33 @@
+namespace = fanshu_change
+
+
+
+#########################################################
+#	        Submission of the Clergy		#
+#########################################################
+country_event = {
+	id = fanshu_change.1
+	title = "zzz"
+	desc = "zzz"
+	picture = REFORM_eventPicture
+	hidden = yes
+	trigger = {
+		exists = event_target:EmperorOfChina
+		vassal_of = event_target:EmperorOfChina
+		culture_group = east_asian
+	}
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = "zzz1" 
+		event_target:EmperorOfChina = {
+			create_subject = {
+				subject_type = fanshu
+				subject = ROOT
+			}
+		}
+	}
+}

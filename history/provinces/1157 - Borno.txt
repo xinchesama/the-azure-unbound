@@ -1,0 +1,16 @@
+﻿#1157 - Damasak
+owner = KBO
+controller = KBO
+culture = kanuri
+religion = sunni
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Gatiga"
+add_core = KBO
+hre = no
+fort_15th = yes
+center_of_trade = 2

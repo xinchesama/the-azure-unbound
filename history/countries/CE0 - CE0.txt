@@ -1,0 +1,30 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = xiang
+capital = 5281
+
+1438.1.23 = {
+	monarch = {
+		name = "兴"
+		dynasty = "¿孔"
+		death_date = 1469.4.1
+		adm = 1
+		dip = 2
+		mil = 2
+		leader = {
+			name = "孔兴"
+			type = general
+			fire = 2
+			shock = 3
+			manuever = 3
+			siege = 0
+			personality = ruthless_personality
+		}
+	}
+}

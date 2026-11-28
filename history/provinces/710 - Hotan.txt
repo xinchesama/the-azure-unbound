@@ -1,0 +1,16 @@
+﻿#710 - Hotan
+add_core = TUP
+owner = TUP
+controller = TUP
+culture = uyghur
+religion = sunni
+trade_goods = gems
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Hotan"
+hre = no
+center_of_trade = 1

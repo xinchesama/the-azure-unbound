@@ -1,0 +1,14 @@
+﻿#849 - Tlapanec
+owner = TLA
+controller = TLA
+culture = tlapanec
+religion = nahuatl
+trade_goods = gold
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Acapulco"
+add_core = TLA
+hre = no
+center_of_trade = 1

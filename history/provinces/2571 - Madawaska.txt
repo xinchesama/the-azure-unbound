@@ -1,0 +1,14 @@
+﻿#2571 - Madawaska
+owner = MLS
+controller = MLS
+culture = maliseet
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Madawaska"
+add_core = MLS
+hre = no

@@ -1,0 +1,3197 @@
+namespace = gaiyuan_jianhao
+
+country_event = {
+    id = gaiyuan_jianhao.1
+    title = gaiyuan_jianhao.1.t
+    desc = gaiyuan_jianhao.1.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    immediate = {
+        # set_country_flag = can_select_chinese_dyansty_flag
+        set_country_flag = chengdai_flag
+        if = {
+            limit = {
+                NOT = {
+                    or = {
+                        has_reform = chinese_dynasty
+                        has_reform = celestial_empire
+                    }
+                }
+            }
+            add_government_reform = chinese_dynasty
+        }
+        on_change_tag_effect = yes
+        restore_country_name = yes
+        # add_country_modifier = {
+        #     name = "centralization_modifier"
+        #     duration = 3650
+        # }
+        if = {
+            limit = { NOT = { government_rank = 3 } }
+            set_government_rank = 3
+        }
+        # add_country_modifier = {
+        #     name = "gaiyuan_jianhao_2"
+        #     duration = -1
+        # }
+    }
+    option = {
+        name = gaiyuan_jianhao.1.1 #Gives areas historical school of region
+        trigger = {
+            ai = yes
+        }
+    }
+    option = {
+        name = gaiyuan_jianhao.1.ai #Gives areas historical school of region
+        trigger = {
+            OR = {
+                tag = QIC
+                tag = YAN
+                tag = WUU
+                tag = LNG
+                tag = CZH
+                tag = CHC
+                tag = QIN
+                tag = YUE
+                tag = CW2
+                tag = NNG
+                TAG = MF2
+                TAG = MF0
+                tag = JIN
+            }
+            ai = yes
+        }
+        ai_chance = {
+            factor = 500
+        }
+        
+        if = { #Shafii in East Africa and East Indies
+            limit = {
+                tag = QIC
+            }
+            change_tag = CD1
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = YAN
+            }
+            change_tag = CD2
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = WUU
+            }
+            change_tag = CD3
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = LNG
+            }
+            change_tag = CD4
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = CZH
+            }
+            change_tag = CD5
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = CHC
+            }
+            change_tag = CD6
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = QIN
+            }
+            change_tag = CD7
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = YUE
+            }
+            change_tag = CD8
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = CW2
+            }
+            change_tag = CD2
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                tag = NNG
+            }
+            change_tag = TG3
+        }
+        else_if = { #Hanbali in Arabia
+            limit = {
+                OR = {
+                    TAG = MF2
+                    TAG = MF0
+                    tag = JIN
+                }
+            }
+            change_tag = TG6
+        }
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.b0"#"大顺"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CSH
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = qin
+                factor = 5
+            }
+            modifier = {
+                primary_culture = jin
+                factor = 5
+            }
+            modifier = {
+                primary_culture = zhongyuan
+                factor = 5
+            }
+            modifier = {
+                primary_culture = xibei
+                factor = 5
+            }
+        }
+        change_tag = CSH
+        override_country_name = CSH
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.b1"#"大西"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CXI
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = qin
+                factor = 5
+            }
+            modifier = {
+                primary_culture = jin
+                factor = 5
+            }
+            modifier = {
+                primary_culture = hubei
+                factor = 5
+            }
+            modifier = {
+                primary_culture = sichuanese
+                factor = 5
+            }
+        }
+        change_tag = CXI
+        override_country_name = CXI
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c0"#"大济"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD0
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = shandong_culture
+                factor = 5
+            }
+            modifier = {
+                primary_culture = chihan
+                factor = 5
+            }
+        }
+        change_tag = CD0
+        override_country_name = CD0
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c1"#"大济"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD1
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = shandong_culture
+                factor = 5
+            }
+            modifier = {
+                primary_culture = chihan
+                factor = 5
+            }
+        }
+        change_tag = CD1
+        override_country_name = CD1
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c2"#"大衍"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD2
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = zhongyuan#jin
+                factor = 5
+            }
+            modifier = {
+                primary_culture = shandong_culture#chimin
+                factor = 5
+            }
+        }
+        change_tag = CD2
+        override_country_name = CD2
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c3"#"大识"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD3
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = wu#chihan
+                factor = 5
+            }
+            modifier = {
+                primary_culture = chihan
+                factor = 5
+            }
+        }
+        change_tag = CD3
+        override_country_name = CD3
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c4"#"大弘"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD4
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = chihan#wu
+                factor = 5
+            }
+            modifier = {
+                primary_culture = wu
+                factor = 5
+            }
+        }
+        change_tag = CD4
+        override_country_name = CD4
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c5"#"大归"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD5
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = jin#chimin
+                factor = 5
+            }
+            modifier = {
+                primary_culture = xibei
+                factor = 5
+            }
+        }
+        change_tag = CD5
+        override_country_name = CD5
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c6"#大崇"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD6
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = xiang#hakka
+                factor = 5
+            }
+            modifier = {
+                primary_culture = hubei
+                factor = 5
+            }
+        }
+        change_tag = CD6
+        override_country_name = CD6
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c7"#"大渊"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD7
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = chimin#xiang
+                factor = 5
+            }
+            modifier = {
+                primary_culture = hakka
+                factor = 5
+            }
+        }
+        change_tag = CD7
+        override_country_name = CD7
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c8"#"大祐"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD8
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = sichuanese#zhongyuan
+                factor = 5
+            }
+            modifier = {
+                primary_culture = wu#sichuanese
+                factor = 5
+            }
+        }
+        change_tag = CD8
+        override_country_name = CD8
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.c9"#"大枢"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = CD9
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = hubei#sichuanese
+                factor = 5
+            }
+            modifier = {
+                primary_culture = xiang#sichuanese
+                factor = 5
+            }
+        }
+        change_tag = CD9
+        override_country_name = CD9
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t0"#"大行"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG0
+            }
+        }
+        ai_chance = {
+            factor = 2
+            modifier = {
+                primary_culture = jianghuai#shandong_culture
+                factor = 5
+            }
+            modifier = {
+                primary_culture = chihan#shandong_culture
+                factor = 5
+            }
+        }
+        change_tag = TG0
+        override_country_name = TG0
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t1"#"大辰"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG1
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = korean_new
+                factor = 5
+            }
+            modifier = {
+                primary_culture = chihan
+                factor = 5
+            }
+        }
+        change_tag = TG1
+        override_country_name = TG1
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t2"#"大汐"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG2
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = cantonese
+                factor = 5
+            }
+            modifier = {
+                primary_culture = chimin
+                factor = 5
+            }
+        }
+        change_tag = TG2
+        override_country_name = TG2
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t3"#"大宁"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG3
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = xibei
+                factor = 5
+            }
+            modifier = {
+                primary_culture = gan
+                factor = 5
+            }
+        }
+        change_tag = TG3
+        override_country_name = TG3
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t4"#"大赋"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG4
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = hakka
+                factor = 5
+            }
+            modifier = {
+                primary_culture = sichuanese
+                factor = 5
+            }
+        }
+        change_tag = TG4
+        override_country_name = TG4
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t5"#"大翊"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG5
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                or = {
+                    primary_culture = xinan
+                    primary_culture = miao_new
+                    primary_culture = bai_new
+                    primary_culture = yi_new
+                }
+                factor = 5
+            }
+            modifier = {
+                primary_culture = hakka
+                factor = 5
+            }
+        }
+        change_tag = TG5
+        override_country_name = TG5
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t6"#"大同"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG6
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = gan
+                factor = 5
+            }
+            modifier = {
+                primary_culture = jin
+                factor = 5
+            }
+        }
+        change_tag = TG6
+        override_country_name = TG6
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t7"#"大睦"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG7
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = zhongyuan
+                factor = 5
+            }
+            modifier = {
+                primary_culture = qin
+                factor = 5
+            }
+        }
+        change_tag = TG7
+        override_country_name = TG7
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t8"#"大羲"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG8
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = xibei
+                factor = 5
+            }
+            modifier = {
+                primary_culture = zhongyuan
+                factor = 5
+            }
+        }
+        change_tag = TG8
+        override_country_name = TG8
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    option = {
+        name = "gaiyuan_jianhao.1.t9"#"大雍"
+        trigger = {
+            culture_group = east_asian
+            NOT = {
+                exists = TG9
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                primary_culture = qin
+                factor = 5
+            }
+            modifier = {
+                primary_culture = sichuanese
+                factor = 5
+            }
+        }
+        change_tag = TG9
+        override_country_name = TG9
+        add_stability = -3
+        country_event = { id = ideagroups.1 } #Swap Ideas
+    }
+    after = {
+        # hidden_effect = {
+            every_known_country = {
+                limit = {
+                    or = {
+                    is_rival = root
+                    reverse_has_opinion = {
+                        who = root
+                        value = 50
+                    }
+                    humiliated_by = ROOT
+                    is_threat = ROOT
+                    is_enemy = ROOT
+                    }
+                    # is_at_war = no
+                    capital_scope = { superregion = china_superregion }
+                    not = { tag = root }
+                    culture_group = east_asian
+                    or = {
+                        has_reform = celestial_empire
+                        has_reform = chinese_warlord
+                        has_reform = chinese_dynasty
+                        has_reform = edge_chinese_dynasty
+                    }
+                }
+                country_event = { id = gaiyuan_jianhao.2 random = 30 }#
+            }
+        # }
+    }
+}
+
+country_event = {#讨伐逆贼
+    id = gaiyuan_jianhao.2
+    title = "gaiyuan_jianhao.2.t"
+    desc = "gaiyuan_jianhao.2.d"
+    picture = REFORM_eventPicture
+
+    is_triggered_only = yes
+
+
+    option = {
+        name = "gaiyuan_jianhao.2.a"#讨伐逆贼
+        trigger = {
+            culture_group = east_asian
+            all_known_country = {
+                NOT = {
+                    has_country_flag = taofa_nizei_flag
+                }
+            }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                army_strength = {
+                    who = from
+                    value = 0.5
+                }
+            }
+            modifier = {
+                factor = 10
+                army_strength = {
+                    who = from
+                    value = 1
+                }
+            }
+            modifier = {
+                factor = 2
+                manpower_percentage = 0.50
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = from
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 10
+                reverse_has_opinion = {
+                    who = from
+                    value = 100
+                }
+            }
+        }
+        add_aggressive_expansion = {
+            who = from
+            value = 50
+            # apply_calc = yes
+        }
+        declare_war_with_cb = {
+            who = from
+            casus_belli = cb_chinese_unification
+        }
+        add_prestige = 10
+        set_country_flag = taofa_nizei_flag
+        # hidden_effect = {
+            every_known_country = {
+                limit = {
+                    not = { alliance_with = from }
+                    not = { truce_with = from }
+                    not = { marriage_with = from }
+                    is_subject = no
+                    # reverse_has_opinion = {
+                    #     who = from
+                    #     value = 1
+                    # }
+                    capital_scope = { superregion = china_superregion }
+                    not = { tag = root }
+                    not = { tag = from }
+                    culture_group = east_asian
+                    or = {
+                        has_reform = celestial_empire
+                        has_reform = chinese_warlord
+                        has_reform = chinese_dynasty
+                        has_reform = edge_chinese_dynasty
+                    }
+                }
+                country_event = { id = gaiyuan_jianhao.3 random = 30 }
+            }
+        # }
+    }
+    option = {
+        name = "gaiyuan_jianhao.2.b"#再等等
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                not = {
+                    army_strength = {
+                        who = from
+                        value = 0.5
+                    }
+                }
+            }
+            modifier = {
+                factor = 2
+                not = {
+                    army_strength = {
+                        who = from
+                        value = 0.25
+                    }
+                }
+            }
+            modifier = {
+                factor = 2
+                not = { manpower_percentage = 0.50 }
+            }
+            modifier = {
+                factor = 2
+                from = { is_at_war = no }
+            }
+            modifier = {
+                factor = 2
+                from = { manpower_percentage = 0.50 }
+            }
+            modifier = {
+                factor = 10
+                has_opinion = {
+                    who = from
+                    value = 0
+                }
+                not = {
+                    has_opinion = {
+                        who = from
+                        value = 100
+                    }
+                }
+            }
+        }
+        set_country_flag = Wait_little_flag
+    }
+    option = {
+        name = "gaiyuan_jianhao.2.c"#喜迎王师
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                not = {
+                    army_strength = {
+                        who = from
+                        value = 0.25
+                    }
+                }
+            }
+            modifier = {
+                factor = 2
+                not = {
+                    army_strength = {
+                        who = from
+                        value = 0.1
+                    }
+                }
+            }
+            modifier = {
+                factor = 0
+                army_strength = {
+                    who = from
+                    value = 0.25
+                }
+            }
+            modifier = {
+                factor = 2
+                has_opinion = {
+                    who = from
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 3
+                trust = { who = from value = 90 }
+            }
+        }
+        from = {
+            create_subject = {
+                subject_type = fanshu
+                subject = root
+            }
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.2.e"#坐观天下事
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                harmony = 90
+            }
+            modifier = {
+                factor = 2
+                not = { stability = 0 }
+            }
+            modifier = {
+                factor = 100
+                is_subject = yes
+            }
+            modifier = {
+                factor = 2
+                not = { manpower_percentage = 0.50 }
+            }
+            modifier = {
+                factor = 0.5
+                reverse_has_opinion = {
+                    who = from
+                    value = 0
+                }
+            }
+        }
+        add_stability = 1
+        add_prestige = -10
+        set_country_flag = zuoguan_tianxia_shi_flag
+    }
+}
+
+
+country_event = {#加入围攻
+    id = gaiyuan_jianhao.3
+    title = "gaiyuan_jianhao.3.t"
+    desc = "gaiyuan_jianhao.3.d"
+    picture = REFORM_eventPicture
+
+
+    # fire_only_once = yes
+    is_triggered_only = yes
+
+
+    option = {
+        name = "gaiyuan_jianhao.3.a"#加入围攻
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                has_country_flag = Wait_little_flag
+            }
+            modifier = {
+                factor = 0
+                has_country_flag = zuoguan_tianxia_shi_flag
+            }
+            modifier = {
+                factor = 2
+                manpower_percentage = 0.50
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = from
+                    value = 0
+                }
+            }
+        }
+        join_all_offensive_wars_of = FROM
+        clr_global_flag = zuoguan_tianxia_shi_flag
+        clr_global_flag = Wait_little_flag
+    }
+    option = {
+        name = "gaiyuan_jianhao.3.b"#应接不暇#已经处于战争
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                not = { manpower_percentage = 0.50 }
+            }
+            modifier = {
+                factor = 2
+                is_at_war = yes
+            }
+            modifier = {
+                factor = 5
+                not = { war_score = 0 }
+                is_at_war = yes
+            }
+            modifier = {
+                factor = 2
+                has_opinion = {
+                    who = from
+                    value = 0
+                }
+            }
+        }
+        add_war_exhaustion = 2
+        clr_global_flag = zuoguan_tianxia_shi_flag
+        clr_global_flag = Wait_little_flag
+    }
+    option = {
+        name = "gaiyuan_jianhao.3.c"#心生退意
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1.5
+                has_country_flag = Wait_little_flag
+            }
+            modifier = {
+                factor = 2
+                has_country_flag = zuoguan_tianxia_shi_flag
+            }
+            modifier = {
+                factor = 2
+                not = { manpower_percentage = 0.50 }
+            }
+            modifier = {
+                factor = 2
+                has_opinion = {
+                    who = from
+                    value = 0
+                }
+            }
+        }
+        add_prestige = -10
+        clr_global_flag = zuoguan_tianxia_shi_flag
+        clr_global_flag = Wait_little_flag
+    }
+}
+
+
+country_event = {#僭越称帝
+    id = gaiyuan_jianhao.4
+    title = gaiyuan_jianhao.4.t
+    desc = gaiyuan_jianhao.4.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD1
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 10
+                not = { has_country_flag  = chengdai_flag }
+                all_neighbor_country = {
+                    has_country_flag  = chengdai_flag
+                    not = { is_subject_of = root }
+                    any_owned_province = { superregion = china_superregion }
+                    army_strength = {
+                        who = root
+                        value = 1
+                    }
+                }
+            }
+        }
+        add_meritocracy = 5
+        add_harmony = 5
+        add_prestige = -10
+        # add_mil_power = -100
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD0
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD0
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD1
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD1
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD2
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = jin
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD2
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD3
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = chihan
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD3
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD4
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = wu
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD4
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD5
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = chimin
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD5
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD6
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = hakka
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD6
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD7
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = xiang
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD7
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD8
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = zhongyuan
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD8
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = CD9
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = sichuanese
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD9
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG0
+        }
+        ai_chance = {
+            factor = 2
+            # modifier = {
+            #     primary_culture = shandong_culture
+            #     factor = 5
+            # }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG0
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG1
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = korean_new
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG1
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG2
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = cantonese
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG2
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG3
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = jianghuai
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG3
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG4
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = xinan
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG4
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG5
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG5
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG6
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = gan
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG6
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG7
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = hubei
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG7
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG8
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = xibei
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG8
+            casus_belli = cb_chinese_unification
+        }
+    }
+    option = {
+        trigger = {
+            is_neighbor_of = TG9
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = qin
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG9
+            casus_belli = cb_chinese_unification
+        }
+    }
+}
+
+
+country_event = {#夺取天命2
+    id = gaiyuan_jianhao.6
+    title = gaiyuan_jianhao.6.t
+    desc = gaiyuan_jianhao.6.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = "gaiyuan_jianhao.6.a"#交出天命
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 1
+                from = {
+                    not = { army_strength = {
+                        who = root
+                        value = 1
+                    } }
+                }
+            }
+            modifier = {
+                factor = 3
+                from = {
+                    not = { army_strength = {
+                        who = root
+                        value = 3
+                    } }
+                }
+            }
+            modifier = {
+                factor = 5
+                from = {
+                    not = { army_strength = {
+                        who = root
+                        value = 5
+                    } }
+                }
+            }
+        }
+        from = {
+            country_event = { id = empire_of_china.1 }
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.6.b"#强硬到底
+        ai_chance = {
+            factor = 10
+            modifier = {
+                factor = 2
+                from = {
+                    not = { army_strength = {
+                        who = root
+                        value = 0.25
+                    } }
+                }
+            }
+            modifier = {
+                factor = 2
+                from = {
+                    not = { army_strength = {
+                        who = root
+                        value = 0.5
+                    } }
+                }
+            }
+            modifier = {
+                factor = 2
+                from = {
+                    not = { army_strength = {
+                        who = root
+                        value = 1
+                    } }
+                }
+            }
+        }
+        from = {
+        declare_war_with_cb = {
+            who = root
+            casus_belli = cb_take_mandate
+        }
+        }
+    }
+}
+country_event = {#夺取天命1
+    id = gaiyuan_jianhao.5
+    title = gaiyuan_jianhao.5.t
+    desc = gaiyuan_jianhao.5.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = "gaiyuan_jianhao.5.a"#发出威胁
+        trigger = {
+            any_neighbor_country = {
+                is_emperor_of_china = yes
+            }
+        }
+        ai_chance = {
+            factor = 10
+        }
+        random_known_country = {
+            limit = {
+            is_emperor_of_china = yes
+            }
+            country_event = {
+                id = gaiyuan_jianhao.6
+            }
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD0 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD0
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD0
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD1 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD1
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD1
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD2 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = jin
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD2
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD2
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD3 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = chihan
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD3
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD3
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD4 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = wu
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD4
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD4
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD5 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = chimin
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD5
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD5
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD6 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = hakka
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD6
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD6
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD7 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = xiang
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD7
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD7
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD8 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = zhongyuan
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD8
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD8
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            CD9 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = sichuanese
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = CD9
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = CD9
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG0 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 2
+            # modifier = {
+            #     primary_culture = shandong_culture
+            #     factor = 5
+            # }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG0
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG0
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG1 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = korean_new
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG1
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG1
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG2 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = cantonese
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG2
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG2
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG3 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = jianghuai
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG3
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG3
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG4 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = xinan
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG4
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG4
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG5 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG5
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG5
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG6 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = gan
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG6
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG6
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG7 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = hubei
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG7
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG7
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG8 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = xibei
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG8
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG8
+            casus_belli = cb_take_mandate
+        }
+    }
+    option = {
+        name = "gaiyuan_jianhao.5.c"#发出威胁
+        trigger = {
+            TG9 = { is_emperor_of_china = yes }
+        }
+        ai_chance = {
+            factor = 1
+            # modifier = {
+            #     primary_culture = qin
+
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 0
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 50
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 100
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 150
+                }
+            }
+            modifier = {
+                factor = 2
+                reverse_has_opinion = {
+                    who = TG9
+                    value = 200
+                }
+            }
+        }
+        declare_war_with_cb = {
+            who = TG9
+            casus_belli = cb_take_mandate
+        }
+    }
+}

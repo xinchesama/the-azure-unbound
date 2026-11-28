@@ -1,0 +1,15 @@
+﻿#1131 - Massina
+owner = JNN
+controller = JNN
+culture = bambara
+religion = shamanism
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Macina"
+add_core = JNN
+hre = no
+center_of_trade = 1

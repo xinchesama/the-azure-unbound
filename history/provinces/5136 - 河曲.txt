@@ -1,0 +1,16 @@
+﻿#5136 - 河曲
+add_core = LB1
+owner = LB1
+controller = LB1
+culture = qiang
+religion = vajrayana
+trade_goods = wool
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Dege"
+hre = no

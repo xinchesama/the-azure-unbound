@@ -1,0 +1,2 @@
+﻿#1814 - Columbia
+discovered_by = north_american

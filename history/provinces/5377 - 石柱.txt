@@ -1,0 +1,15 @@
+﻿#5377 - 石柱
+add_core = SZ1
+owner = SZ1
+controller = SZ1
+culture = sichuanese
+religion = confucianism
+trade_goods = salt
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Chongqing"
+hre = no

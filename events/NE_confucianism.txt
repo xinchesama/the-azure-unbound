@@ -1,0 +1,543 @@
+
+
+namespace = NE_confucian_events
+country_event = {
+    id = confucian_events.1
+    title = "confucian_events.1.t"
+    desc = "confucian_events.1.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            random_owned_province = {
+                limit = { religion_group = pagan }
+                save_event_target_as = pagan_province
+            }
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.1.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_pagan"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_pagan
+    }
+}
+
+#Christian Harmonization
+country_event = {
+    id = confucian_events.2
+    title = "confucian_events.2.t"
+    desc = "confucian_events.2.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.2.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_christian"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_christian
+    }
+}
+
+#Muslim Harmonization
+country_event = {
+    id = confucian_events.3
+    title = "confucian_events.3.t"
+    desc = "confucian_events.3.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            random_owned_province = {
+                limit = {
+                    religion_group = muslim
+                }
+                save_event_target_as = islamic_province
+            }
+        }
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.3.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_muslim"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_muslim
+    }
+}
+
+#Dharmic Harmonization
+country_event = {
+    id = confucian_events.4
+    title = "confucian_events.4.t"
+    desc = "confucian_events.4.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.4.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_dharmic"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_dharmic
+    }
+}
+
+#Jewish Harmonization
+country_event = {
+    id = confucian_events.5
+    title = "confucian_events.5.t"
+    desc = "confucian_events.5.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.5.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_jewish_group"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_jewish_group
+    }
+}
+
+#Zoroastrian Harmonization
+country_event = {
+    id = confucian_events.6
+    title = "confucian_events.6.t"
+    desc = "confucian_events.6.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+            random_owned_province = {
+                limit = {
+                    religion = zoroastrian
+                }
+                save_event_target_as = zoroastrian_province
+            }
+        }
+    }
+
+    option = {
+        name = "confucian_events.6.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_zoroastrian_group"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_zoroastrian_group
+    }
+}
+
+#Shinto Harmonization
+country_event = {
+    id = confucian_events.7
+    title = "confucian_events.7.t"
+    desc = "confucian_events.7.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.7.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_shinto"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_shinto
+    }
+}
+
+#Theravada Harmonization
+country_event = {
+    id = confucian_events.8
+    title = "confucian_events.8.t"
+    desc = "confucian_events.8.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.8.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_buddhism"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_buddhism
+    }
+}
+
+#Mahayana Harmonization
+country_event = {
+    id = confucian_events.9
+    title = "confucian_events.9.t"
+    desc = "confucian_events.9.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.9.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_mahayana"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_mahayana
+    }
+}
+
+#Vajrayana Harmonization
+country_event = {
+    id = confucian_events.10
+    title = "confucian_events.10.t"
+    desc = "confucian_events.10.d"
+    picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.10.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_vajrayana"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_vajrayana
+    }
+}
+
+country_event = {
+    id = confucian_events.100
+    title = "confucian_events.100.t"
+    desc = "confucian_events.100.d"
+    picture = xuguangqi_culutural_communication
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+    option = {
+        name = "confucian_events.100.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_jingxue"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_jingxue
+    }
+}
+country_event = {
+    id = confucian_events.101
+    title = "confucian_events.101.t"
+    desc = "confucian_events.101.d"
+    picture = celestial_empire_4
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.101.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_taoism"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_taoism
+    }
+}
+country_event = {
+    id = confucian_events.102
+    title = "confucian_events.102.t"
+    desc = "confucian_events.102.d"
+    picture = xuguangqi_culutural_communication
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.102.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_shixue_religion"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_shixue_religion
+    }
+}
+country_event = {
+    id = confucian_events.103
+    title = "confucian_events.103.t"
+    desc = "confucian_events.103.d"
+    picture = xuguangqi_culutural_communication
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.103.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_confucianism"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_confucianism
+    }
+}
+country_event = {
+    id = confucian_events.104
+    title = "confucian_events.104.t"
+    desc = "confucian_events.104.d"
+    picture = xuguangqi_culutural_communication
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.104.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_mingjiao"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_mingjiao
+    }
+}
+country_event = {
+    id = confucian_events.105
+    title = "confucian_events.105.t"
+    desc = "confucian_events.105.d"
+    picture = xuguangqi_culutural_communication
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.105.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_tengri_pagan_reformed"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_tengri_pagan_reformed
+    }
+}
+country_event = {
+    id = confucian_events.106
+    title = "confucian_events.106.t"
+    desc = "confucian_events.106.d"
+    picture = xuguangqi_culutural_communication
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.106.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_huijiao"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_huijiao
+    }
+}
+country_event = {
+    id = confucian_events.107
+    title = "confucian_events.107.t"
+    desc = "confucian_events.107.d"
+    picture = xuguangqi_culutural_communication
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            clr_country_flag = harmonization_shangdi_conflict
+            clr_country_flag = harmonization_han_kitab
+            clr_country_flag = harmonization_fate_of_advisor
+            clr_country_flag = harmonization_empowering_ceremonies
+        }
+    }
+
+    option = {
+        name = "confucian_events.107.a"
+        tooltip = {
+            add_country_modifier = {
+                name = "harmonized_jing_xue_religion"
+                duration = -1
+            }
+        }
+        set_global_flag = has_with_harmonized_jing_xue_religion
+    }
+}

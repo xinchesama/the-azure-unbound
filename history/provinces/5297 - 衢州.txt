@@ -1,0 +1,15 @@
+﻿#5297 - 衢州
+owner = MNG
+controller = MNG
+culture = yue
+religion = taoism
+trade_goods = tea
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Jinhua"
+add_core = MNG
+hre = no

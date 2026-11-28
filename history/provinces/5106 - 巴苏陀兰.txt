@@ -1,0 +1,8 @@
+﻿#5106 - 巴苏陀兰
+culture = nguni
+religion = shamanism
+trade_goods = unknown
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no

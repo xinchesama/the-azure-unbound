@@ -1,0 +1,28 @@
+﻿government = tribal
+add_government_reform = dahan_zhuwang
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+primary_culture = khorchin
+capital = 2109
+
+
+1388.5.1 = {
+  monarch = {
+    name = "海撒男答溪"
+    dynasty = "¿孛儿只斤"
+    adm = 1
+    dip = 2
+    mil = 2
+  }
+}
+
+1388.5.1 = {
+  monarch = {
+    name = "安出"
+    dynasty = "¿乌齐叶特"
+    adm = 1
+    dip = 2
+    mil = 2
+  }
+}

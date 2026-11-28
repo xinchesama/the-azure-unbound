@@ -1,0 +1,17 @@
+﻿#2955 - Ingolstadt
+owner = REG
+controller = REG
+culture = bavarian
+religion = catholic
+trade_goods = cloth
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Regensburg"
+add_core = REG
+hre = yes

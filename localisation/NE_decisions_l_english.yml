@@ -1,0 +1,279 @@
+﻿l_english:
+ # =========================================================
+ # NE 决议本地化 (decisions)
+ # 说明：本 mod 沿用“将中文写入 l_english 槽位”的惯例
+ # 每条决议包含 标题(key) 与 描述(key_desc)
+ # =========================================================
+
+ # ---------- decisions/CCC.txt 中华文化圈与汉化 ----------
+ establish_chinese_cultural_circle_on:0 "推行中华文化圈"
+ establish_chinese_cultural_circle_on_desc:0 "以华夏文明为宗，将周边非华夏文化的臣民纳入汉化改革之列。"
+
+ establish_chinese_cultural_circle_off:0 "废止中华文化圈"
+ establish_chinese_cultural_circle_off_desc:0 "停止推行中华文化圈，不再对周边异文化臣民实施汉化。"
+
+ sinicized_vietnamese:0 "汉化越南"
+ sinicized_vietnamese_desc:0 "将治下的越南文化省份尽数汉化，使交趾之地彻底融入华夏文明。"
+
+ sinicized_korean:0 "汉化朝鲜"
+ sinicized_korean_desc:0 "将治下的朝鲜文化省份尽数汉化，使三韩之地彻底融入华夏文明。"
+
+ sinicized_tibetan:0 "汉化吐蕃"
+ sinicized_tibetan_desc:0 "将治下的吐蕃文化省份尽数汉化，使雪域高原彻底融入华夏文明。"
+
+ sinicized_mongol:0 "汉化蒙古"
+ sinicized_mongol_desc:0 "将治下的蒙古诸部文化省份尽数汉化，使漠北草原彻底融入华夏文明。"
+
+ sinicized_zhuang:0 "汉化僮人"
+ sinicized_zhuang_desc:0 "将治下的僮人文化省份尽数汉化，使岭南之地彻底融入华夏文明。"
+
+ sinicized_manchu:0 "汉化满洲"
+ sinicized_manchu_desc:0 "将治下的满洲文化省份尽数汉化，使白山黑水之间彻底融入华夏文明。"
+
+ sinicized_liuqiu:0 "汉化琉球"
+ sinicized_liuqiu_desc:0 "将治下的琉球文化省份尽数汉化，使东海岛屿彻底融入华夏文明。"
+
+ sinicized_uyghur:0 "汉化维吾尔"
+ sinicized_uyghur_desc:0 "将治下的维吾尔文化省份尽数汉化，使西域回部彻底融入华夏文明。"
+
+ sinicized_yi:0 "汉化彝人"
+ sinicized_yi_desc:0 "将治下的彝人文化省份尽数汉化，使西南山地彻底融入华夏文明。"
+
+ sinicized_bai:0 "汉化白族"
+ sinicized_bai_desc:0 "将治下的白族文化省份尽数汉化，使滇西之地彻底融入华夏文明。"
+
+ sinicized_miao:0 "汉化苗族"
+ sinicized_miao_desc:0 "将治下的苗族文化省份尽数汉化，使湘黔苗疆彻底融入华夏文明。"
+
+ sinicized_japanese:0 "汉化日本"
+ sinicized_japanese_desc:0 "将治下的日本文化省份尽数汉化，使扶桑列岛彻底融入华夏文明。"
+
+ # ---------- decisions/ManchuDecisions.txt 满洲与清 ----------
+ manchu_nation_1:0 "建立满洲"
+ manchu_nation_1_desc:0 "统一女真各部，建立满洲政权，为日后入主中原奠定基业。"
+
+ form_manchu_dynasty:0 "成立大清"
+ form_manchu_dynasty_desc:0 "入主中原、定鼎燕京，建立大清王朝，承继中华天下之正统。"
+
+ # ---------- decisions/NE_Empire_of_China.txt 中华帝国 ----------
+ empire_of_china:0 "问鼎中华"
+ empire_of_china_desc:0 "夺取天命，登临中华帝位，成为天下共主。"
+
+ # ---------- decisions/NE_administration.txt 征募 ----------
+ NE_chubu_zhaomu_descision:0 "初步征募"
+ NE_chubu_zhaomu_descision_desc:0 "以微薄钱粮初步征募武士，组建起我国最早的常备军力。"
+
+ NE_zhaomu_descision:0 "征募武士"
+ NE_zhaomu_descision_desc:0 "征募武士充实军伍，扩充我国可战之兵。"
+
+ # ---------- decisions/NE_change_shixue_religion.txt 改信实学 ----------
+ change_religion_shixue_religion:0 "改信实学"
+ change_religion_shixue_religion_desc:0 "在朝野推行实学，将我国国教改为实学。"
+
+ # ---------- decisions/NE_dahan.txt 大汉子国 ----------
+ dahan_descision_1:0 "受封大汉子国"
+ dahan_descision_1_desc:0 "请封于大汗，受册为大汉子国，以藩屏之姿拱卫汗廷。"
+
+ dahan_descision_2:0 "改行大汉子国制"
+ dahan_descision_2_desc:0 "改行大汉子国制度，确立藩王之位，正式就藩。"
+
+ # ---------- decisions/NE_duhu_kuozhang.txt1 都护扩张 ----------
+ duhu_kuozhang:0 "都护扩张"
+ duhu_kuozhang_desc:0 "以都护之名开疆拓土，将羁縻州纳入直辖，扩展都护府之辖境。"
+
+ # ---------- decisions/NE_gaiyuan_jinahao.txt 改元建号与修史 ----------
+ Consolidate_into_Chinese_Dynasty:0 "改革成为中华朝代"
+ Consolidate_into_Chinese_Dynasty_desc:0 "革新政体，改行中华王朝制度，确立王朝正统之名。"
+
+ gaiyuan_jianhao:0 "改元建号"
+ gaiyuan_jianhao_desc:0 "改元建号、自立为帝，昭告天下新朝肇建。"
+
+ xiushu_zhuanshi:0 "修书撰史"
+ xiushu_zhuanshi_desc:0 "开设史馆、修书撰史，以文治彰显王朝正统。"
+
+ # ---------- decisions/NE_huoqiangjun.txt 火枪军 ----------
+ NE_zhaomu_huoqiang_jun_descision:0 "征募火枪军"
+ NE_zhaomu_huoqiang_jun_descision_desc:0 "招募火枪手、编练新军，充实我国火器兵力。"
+
+ # ---------- decisions/NE_jiangnan_shibian.txt 江南问题 ----------
+ jiejuewenti:0 "解决江南问题"
+ jiejuewenti_desc:0 "整饬江南钱粮与地方豪强，平息东南隐患，安定财赋重地。"
+
+ # ---------- decisions/NE_orthodox_ui.txt 牧首权威 ----------
+ orthodox_tradition_tt:0 "扶助传统"
+ orthodox_tradition_tt_desc:0 "以牧首权威扶助传统，巩固教会根基，然亦延缓革新之势。"
+
+ innovation_diverse_tt:0 "推动革新"
+ innovation_diverse_tt_desc:0 "以牧首权威推动革新，吸纳异质文明之长，然亦损耗传统之基。"
+
+ # ---------- decisions/NE_sinicized.txt 汉化改革（旧版） ----------
+ 1_sinicized_vietnamese:0 "汉化越南"
+ 1_sinicized_vietnamese_desc:0 "将核心领土内的越南文化省份尽数汉化，使交趾彻底融入华夏文明。"
+
+ 1_sinicized_korean:0 "汉化朝鲜"
+ 1_sinicized_korean_desc:0 "将核心领土内的朝鲜文化省份尽数汉化，使三韩之地彻底融入华夏文明。"
+
+ 1_sinicized_tibetan:0 "汉化吐蕃"
+ 1_sinicized_tibetan_desc:0 "将核心领土内的吐蕃文化省份尽数汉化，使雪域高原彻底融入华夏文明。"
+
+ 1_sinicized_mongol:0 "汉化蒙古"
+ 1_sinicized_mongol_desc:0 "将核心领土内的蒙古诸部文化省份尽数汉化，使漠北草原彻底融入华夏文明。"
+
+ 1_sinicized_zhuang:0 "汉化僮人"
+ 1_sinicized_zhuang_desc:0 "将核心领土内的僮人文化省份尽数汉化，使岭南之地彻底融入华夏文明。"
+
+ 1_sinicized_manchu:0 "汉化满洲"
+ 1_sinicized_manchu_desc:0 "将核心领土内的满洲文化省份尽数汉化，使白山黑水之间彻底融入华夏文明。"
+
+ 1_sinicized_liuqiu:0 "汉化琉球"
+ 1_sinicized_liuqiu_desc:0 "将核心领土内的琉球文化省份尽数汉化，使东海岛屿彻底融入华夏文明。"
+
+ 1_sinicized_uyghur:0 "汉化维吾尔"
+ 1_sinicized_uyghur_desc:0 "将核心领土内的维吾尔文化省份尽数汉化，使西域回部彻底融入华夏文明。"
+
+ 1_sinicized_yi:0 "汉化彝人"
+ 1_sinicized_yi_desc:0 "将核心领土内的彝人文化省份尽数汉化，使西南山地彻底融入华夏文明。"
+
+ 1_sinicized_bai:0 "汉化白族"
+ 1_sinicized_bai_desc:0 "将核心领土内的白族文化省份尽数汉化，使滇西之地彻底融入华夏文明。"
+
+ 1_sinicized_miao:0 "汉化苗族"
+ 1_sinicized_miao_desc:0 "将核心领土内的苗族文化省份尽数汉化，使湘黔苗疆彻底融入华夏文明。"
+
+ 1_sinicized_japanese:0 "汉化日本"
+ 1_sinicized_japanese_desc:0 "将核心领土内的日本文化省份尽数汉化，使扶桑列岛彻底融入华夏文明。"
+
+ 1_sinicized_dravidian:0 "汉化达罗毗荼"
+ 1_sinicized_dravidian_desc:0 "将核心领土内的达罗毗荼文化省份尽数汉化，使南天竺之地融入华夏文明。"
+
+ # ---------- decisions/NE_yiyie_buru.txt 西学与殖民 ----------
+ yiyeburu:0 "以耶补儒"
+ yiyeburu_desc:0 "引西学入儒，以耶补儒，兼容西教文明之精义，扩充华夏学术之堂奥。"
+
+ xijiaodongxin:0 "西教东信"
+ xijiaodongxin_desc:0 "将西教信仰东传，在东方沿海设立传教据点，播撒福音。"
+
+ zhiminyindu_1:0 "殖民印度"
+ zhiminyindu_1_desc:0 "派遣殖民者远赴印度，建立殖民据点，攫取东方贸易之利。"
+
+ zhiminyindu_2:0 "殖民印度"
+ zhiminyindu_2_desc:0 "进一步向印度扩张殖民，夺取其沿海要地，巩固殖民成果。"
+
+ # ---------- decisions/RussianNation.txt 成立俄罗斯 ----------
+ russian_nation:0 "成立俄罗斯"
+ russian_nation_desc:0 "统一罗斯诸邦，建立俄罗斯沙皇国，雄踞东欧。"
+
+ # ---------- decisions/SwedishDecisions.txt 瑞典阶层债务 ----------
+ swe_repay_estate_church:0 "偿还教会债务"
+ swe_repay_estate_church_desc:0 "清偿王室对教会欠下的债务，赎回抵押的圣职领地。"
+
+ swe_repay_estate_burghers:0 "偿还市民债务"
+ swe_repay_estate_burghers_desc:0 "清偿王室对市民阶层的债务，取信于城市工商之民。"
+
+ swe_repay_estate_nobles:0 "偿还贵族债务"
+ swe_repay_estate_nobles_desc:0 "清偿王室对贵族欠下的债务，稳固贵族阶层的支持。"
+
+ swe_provoke_religious_leagues_forming_decision:0 "挑起宗教联盟"
+ swe_provoke_religious_leagues_forming_decision_desc:0 "挑动天主教与新教的对立，促使德意志宗教联盟加速形成。"
+
+ # ---------- decisions/age.txt1 时代固定进步 ----------
+ NE_guding_jinbu_guanliao_xingzheng:0 "固定进步：官僚行政"
+ NE_guding_jinbu_guanliao_xingzheng_desc:0 "革除旧弊，建立官僚行政体系，以文书统御四方。"
+
+ NE_guding_jinbu_renkou_tongji:0 "固定进步：人口统计"
+ NE_guding_jinbu_renkou_tongji_desc:0 "清查户口、编定册籍，以掌握天下丁口之数。"
+
+ NE_guding_jinbu_zhijie_shuizhi:0 "固定进步：直接税制"
+ NE_guding_jinbu_zhijie_shuizhi_desc:0 "废除包税旧制，改行直接税制，使财赋直达中枢。"
+
+ NE_guding_jinbu_guoji_zhixu:0 "固定进步：国际秩序"
+ NE_guding_jinbu_guoji_zhixu_desc:0 "确立邦交往来之法，构建以我为尊的国际秩序。"
+
+ NE_guding_jinbu_changzhu_dashi:0 "固定进步：常驻大使"
+ NE_guding_jinbu_changzhu_dashi_desc:0 "设立常驻使节制度，以通好四方、洞悉列国情伪。"
+
+ NE_guding_jinbu_fali_xuancheng:0 "固定进步：法理宣称"
+ NE_guding_jinbu_fali_xuancheng_desc:0 "援引古法，宣示我朝对四方的法理主权。"
+
+ NE_guding_jinbu_banglian_tixi:0 "固定进步：邦联体系"
+ NE_guding_jinbu_banglian_tixi_desc:0 "联络诸邦，建立以我为核心的邦联体系。"
+
+ NE_guding_jinbu_huoyao_wuqi:0 "固定进步：火药武器"
+ NE_guding_jinbu_huoyao_wuqi_desc:0 "推广火药火器，革新军备，以利器制胜。"
+
+ NE_guding_jinbu_changbei_jundui:0 "固定进步：常备军队"
+ NE_guding_jinbu_changbei_jundui_desc:0 "编练常备军队，使国家长备劲旅、有备无患。"
+
+ NE_guding_jinbu_zhuanye_paobing:0 "固定进步：专业炮兵"
+ NE_guding_jinbu_zhuanye_paobing_desc:0 "组建专业炮兵，以重炮攻坚破城。"
+
+ NE_guding_jinbu_yuanyang_haijun:0 "固定进步：远洋海军"
+ NE_guding_jinbu_yuanyang_haijun_desc:0 "兴建远洋海军，扬威于重洋之外。"
+
+ NE_guding_jinbu_zanzhu_jinbu:0 "固定进步：赞助进步"
+ NE_guding_jinbu_zanzhu_jinbu_desc:0 "设立专款赞助学术与技艺，推动国势日进。"
+
+ NE_guding_jinbu_changshe_neige:0 "固定进步：常设内阁"
+ NE_guding_jinbu_changshe_neige_desc:0 "设立常设内阁，统筹政务，提高行政效率。"
+
+ NE_guding_jinbu_xingzheng_gaige:0 "固定进步：行政改革"
+ NE_guding_jinbu_xingzheng_gaige_desc:0 "推行行政改革，精简机构、厘清权责。"
+
+ NE_guding_jinbu_ditu_huizhi:0 "固定进步：地图绘制"
+ NE_guding_jinbu_ditu_huizhi_desc:0 "组织测绘舆图，洞悉山川形胜与海陆要冲。"
+
+ NE_guding_jinbu_waijiao_bumen:0 "固定进步：外交部门"
+ NE_guding_jinbu_waijiao_bumen_desc:0 "设立专司外交的部门，以应对列国交涉。"
+
+ NE_guding_jinbu_yinhang_xitong:0 "固定进步：银行系统"
+ NE_guding_jinbu_yinhang_xitong_desc:0 "建立银行系统，便利汇兑、融通资金。"
+
+ NE_guding_jinbu_zhi_min_jigou:0 "固定进步：殖民机构"
+ NE_guding_jinbu_zhi_min_jigou_desc:0 "设立殖民机构，统筹海外拓殖与移民。"
+
+ NE_guding_jinbu_biaozhun_koujing:0 "固定进步：标准口径"
+ NE_guding_jinbu_biaozhun_koujing_desc:0 "统一度量与火器口径，便于军备生产与补给。"
+
+ NE_guding_jinbu_xianlie_bubing:0 "固定进步：线列步兵"
+ NE_guding_jinbu_xianlie_bubing_desc:0 "训练线列步兵，以整齐排枪制敌。"
+
+ NE_guding_jinbu_fengfan_huopao:0 "固定进步：风帆火炮"
+ NE_guding_jinbu_fengfan_huopao_desc:0 "装备风帆火炮战舰，主宰海上战场。"
+
+ NE_guding_jinbu_quanqiu_maoyi:0 "固定进步：全球贸易"
+ NE_guding_jinbu_quanqiu_maoyi_desc:0 "开辟全球贸易网络，将天下财富汇聚于我。"
+
+ # ---------- 决议引用的自定义 tooltip ----------
+ tooltip_jimi_to_duhu:0 "将羁縻州转为都护直辖，纳入都护府治下。"
+
+ manchu_culture_tt:0 "将女真诸部文化统一为满洲文化。"
+
+ dominant_home_node_reward_tooltip:0 "本国贸易节点内发展度最高的省份将获得「主导贸易枢纽」修正。"
+
+ orthodox_institution:0 "将提升下一个思潮的接纳进度。"
+
+ orthodox_province_modifier:0 "将为治下省份添加相应修正。"
+
+ orthodox_tradition_cooldown_tt:0 "东正教传统调整尚在冷却之中。"
+
+ swe_protestant_sword_bt:0 "拥有新教盟友，且该盟友为选帝侯，或总发展度不低于 100。"
+
+ swe_provoke_religious_leagues_forming_decision_tt:0 "没有符合条件的新教盟友可代为发起宗教联盟。"
+
+ swe_provoke_religious_leagues_forming_decision_ct:0 "德意志宗教联盟将因此加速形成。"
+
+ swe_repay_estate_church_at:0 "教会阶层忠诚，将无偿转让其部分领地份额。"
+
+ swe_repay_estate_church_ct:0 "教会阶层将转让 10% 的领地份额。"
+
+ swe_repay_estate_burghers_at:0 "市民阶层忠诚，将在本国贸易节点获得额外奖励。"
+
+ swe_repay_estate_burghers_ct:0 "市民阶层将转让 10% 的领地份额。"
+
+ swe_repay_estate_nobles_at:0 "贵族阶层忠诚，首都将获得要塞与相应修正。"
+
+ swe_repay_estate_nobles_ct:0 "贵族阶层将转让 10% 的领地份额。"
+
+ zys_lolita_heir_tt:0 "册立储君，指定王朝继承人。"
+
+ zys_zhu_dyn_guilai_tt:0 "重归朱氏，恢复前朝国号。"

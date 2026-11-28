@@ -1,0 +1,17 @@
+﻿#376 - Connaught
+owner = CNN
+controller = CNN
+culture = irish
+religion = catholic
+trade_goods = livestock
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Galway"
+add_core = CNN
+hre = no

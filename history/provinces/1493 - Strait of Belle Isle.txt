@@ -1,0 +1,2 @@
+﻿#1493 - Strait of Belle Isle
+discovered_by = north_american

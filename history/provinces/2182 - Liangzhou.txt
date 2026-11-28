@@ -1,0 +1,16 @@
+﻿#2182 - Liangzhou
+owner = MNG
+controller = MNG
+culture = xibei
+religion = confucianism
+trade_goods = livestock
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 3
+center_of_trade = 1
+is_city = yes
+capital = "Liangzhou"
+add_core = MNG
+hre = no

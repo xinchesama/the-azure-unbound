@@ -1,0 +1,15 @@
+﻿#4230 - Suwon
+owner = KOR
+controller = KOR
+culture = korean
+religion = confucianism
+trade_goods = paper
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 8
+base_production = 8
+base_manpower = 4
+is_city = yes
+capital = "Hanseong"
+add_core = KOR
+hre = no

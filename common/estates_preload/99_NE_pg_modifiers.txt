@@ -1,0 +1,56 @@
+# ============================================================================
+# 99_NE_pg_modifiers.txt — 生产系统修正键注册表
+# ----------------------------------------------------------------------------
+# 挂在 estate_special 下（原版 999_special.txt：trigger = { always = no }，
+# 只为让脚本修正键合法化、不产生任何阶层数值效果）。
+#
+# 读取方式：export_to_variable = { value = modifier:<键> }，返回该作用域上
+#           所有来源之和（建筑 / 省份修正 / 理念 / 政体改革 / 特权 / 事件修正）。
+#
+# 四个键：
+#   NE_goods_output            全局商品产出加成（百分比，加法）
+#   NE_goods_output_necessity  必需品产出加成（百分比，加法）
+#   NE_goods_output_consumer   消费品产出加成（百分比，加法）
+#   NE_goods_output_luxury     奢侈品产出加成（百分比，加法）
+#
+# 注意：原版已有两个相关键，本 mod 不重复注册，直接读取：
+#   trade_goods_size                    省域（原版 manufactory 用它，+1.0）
+#   global_trade_goods_size_modifier    国家域
+#
+# 编码：UTF-8（无 BOM），LF。
+# ============================================================================
+
+estate_special = {
+	# 全局商品产出加成
+	modifier_definition = {
+		type = privileges
+		key = NE_goods_output
+		trigger = {
+			always = yes
+		}
+	}
+	# 必需品产出加成
+	modifier_definition = {
+		type = privileges
+		key = NE_goods_output_necessity
+		trigger = {
+			always = yes
+		}
+	}
+	# 消费品产出加成
+	modifier_definition = {
+		type = privileges
+		key = NE_goods_output_consumer
+		trigger = {
+			always = yes
+		}
+	}
+	# 奢侈品产出加成
+	modifier_definition = {
+		type = privileges
+		key = NE_goods_output_luxury
+		trigger = {
+			always = yes
+		}
+	}
+}

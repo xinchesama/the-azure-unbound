@@ -1,0 +1,3 @@
+﻿#4628 - Nitahende
+discovered_by = north_american
+discovered_by = mesoamerican

@@ -1,0 +1,30 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = cantonese
+capital = 5348
+
+1444.1.1 = {
+	monarch = {
+		name = "鼎铉"
+		dynasty = "¿李"
+		death_date = 1444.12.22
+		adm = 3
+		dip = 1
+		mil = 1
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = martial_educator_personality
+	#add_ruler_personality = bold_fighter_personality
+	#add_ruler_personality = intricate_web_weaver_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}
+

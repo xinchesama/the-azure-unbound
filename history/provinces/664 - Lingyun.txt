@@ -1,0 +1,16 @@
+﻿#664 - Guangxi
+owner = MNG
+controller = MNG
+culture = zhuang
+religion = confucianism
+trade_goods = tea
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Lingyun"
+add_core = MNG
+hre = no

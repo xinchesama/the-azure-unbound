@@ -1,0 +1,15 @@
+﻿#2830 - Quero
+owner = CSU
+controller = CSU
+culture = inca
+religion = inti
+trade_goods = wool
+discovered_by = south_american
+discovered_by = andean
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Quero"
+add_core = CSU
+hre = no

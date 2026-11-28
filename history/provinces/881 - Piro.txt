@@ -1,0 +1,9 @@
+﻿#881 - Piro
+culture = mescalero
+religion = totemism
+trade_goods = grain
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 2
+hre = no

@@ -1,0 +1,46 @@
+﻿government = tribal
+add_government_reform = tusi
+technology_group = nomad_group
+primary_culture = donghai
+religion = tengri_pagan_reformed
+capital = 4662
+
+1444.1.1 = {
+	monarch = {
+		name = "巴哈布"
+		dynasty = "兀狄哈"
+		dip = 1
+		adm = 2
+		mil = 3
+	}
+}
+
+1480.1.1 = {
+	monarch = {
+		name = "伊成额"
+		dynasty = "兀狄哈"
+		dip = 1
+		adm = 2
+		mil = 3
+	}
+}
+
+1520.1.1 = {
+	monarch = {
+		name = "色尔敏"
+		dynasty = "兀狄哈"
+		dip = 1
+		adm = 2
+		mil = 3
+	}
+}
+
+1560.1.1 = {
+	monarch = {
+		name = "岳乐"
+		dynasty = "兀狄哈"
+		dip = 1
+		adm = 2
+		mil = 3
+	}
+}

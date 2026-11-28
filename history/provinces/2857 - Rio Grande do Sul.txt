@@ -1,0 +1,9 @@
+﻿#2857 - Rio Grande do Sul
+culture = guarani
+religion = animism
+trade_goods = unknown
+discovered_by = south_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no

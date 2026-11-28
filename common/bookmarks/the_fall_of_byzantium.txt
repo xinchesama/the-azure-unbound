@@ -1,0 +1,11 @@
+# [NE] 非 1444 年剧本，已停用（原版内容注释保留，需恢复时去掉行首 # 即可）
+# bookmark =
+# {
+# 	name = "FALL_OF_BYZANS_NAME"
+# 	desc = "FALL_OF_BYZANS_DESC"
+# 	date = 1453.5.29
+#
+# 	country = TUR
+# 	country = ENG
+# 	country = FRA
+# }

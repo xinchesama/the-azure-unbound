@@ -1,0 +1,2 @@
+﻿#1557 - Coast of Oregon
+discovered_by = north_american

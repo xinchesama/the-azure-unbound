@@ -1,0 +1,541 @@
+china_ruler_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 20
+    available = {
+        # or = {
+        religion = confucianism
+        #     religion = shixue_religion
+        # }
+        # religion = confucianism
+    }
+    powers = {
+        china_ruler_government_power = {#官僚规模
+            # gui = china_ruler_mechanic_gui
+            max = 100
+            min = 0
+            # default = 0
+            reset_on_new_ruler = no
+            base_monthly_growth = -0.05
+            increases_with_global = no
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        philosopher = 1
+                        natural_scientist = 1
+                        artist = 1
+                        treasurer = 1
+                        theologian = 1
+                        master_of_mint = 1
+                        inquisitor = 1
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    adm_advisor_cost = 1
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        philosopher = 2
+                        natural_scientist = 2
+                        artist = 2
+                        treasurer = 2
+                        theologian = 2
+                        master_of_mint = 2
+                        inquisitor = 2
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    adm_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        philosopher = 3
+                        natural_scientist = 3
+                        artist = 3
+                        treasurer = 3
+                        theologian = 3
+                        master_of_mint = 3
+                        inquisitor = 3
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    adm_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        philosopher = 4
+                        natural_scientist = 4
+                        artist = 4
+                        treasurer = 4
+                        theologian = 4
+                        master_of_mint = 4
+                        inquisitor = 4
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    adm_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        philosopher = 5
+                        natural_scientist = 5
+                        artist = 5
+                        treasurer = 5
+                        theologian = 5
+                        master_of_mint = 5
+                        inquisitor = 5
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    adm_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        statesman = 1
+                        naval_reformer = 1
+                        trader = 1
+                        spymaster = 1
+                        colonial_governor = 1
+                        diplomat = 1
+                        navigator = 1
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    dip_advisor_cost = 1
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        statesman = 2
+                        naval_reformer = 2
+                        trader = 2
+                        spymaster = 2
+                        colonial_governor = 2
+                        diplomat = 2
+                        navigator = 2
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    dip_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        statesman = 3
+                        naval_reformer = 3
+                        trader = 3
+                        spymaster = 3
+                        colonial_governor = 3
+                        diplomat = 3
+                        navigator = 3
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    dip_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        statesman = 4
+                        naval_reformer = 4
+                        trader = 4
+                        spymaster = 4
+                        colonial_governor = 4
+                        diplomat = 4
+                        navigator = 4
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    dip_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        statesman = 5
+                        naval_reformer = 5
+                        trader = 5
+                        spymaster = 5
+                        colonial_governor = 5
+                        diplomat = 5
+                        navigator = 5
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    dip_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        army_reformer = 1
+                        army_organiser = 1
+                        commandant = 1
+                        quartermaster = 1
+                        recruitmaster = 1
+                        fortification_expert = 1
+                        grand_captain = 1
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    mil_advisor_cost = 1
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        army_reformer = 2
+                        army_organiser = 2
+                        commandant = 2
+                        quartermaster = 2
+                        recruitmaster = 2
+                        fortification_expert = 2
+                        grand_captain = 2
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    mil_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        army_reformer = 3
+                        army_organiser = 3
+                        commandant = 3
+                        quartermaster = 3
+                        recruitmaster = 3
+                        fortification_expert = 3
+                        grand_captain = 3
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    mil_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        army_reformer = 4
+                        army_organiser = 4
+                        commandant = 4
+                        quartermaster = 4
+                        recruitmaster = 4
+                        fortification_expert = 4
+                        grand_captain = 4
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    mil_advisor_cost = 0.5
+                }
+            }
+            scaled_modifier = {
+                trigger = {
+                    or = {
+                        army_reformer = 5
+                        army_organiser = 5
+                        commandant = 5
+                        quartermaster = 5
+                        recruitmaster = 5
+                        fortification_expert = 5
+                        grand_captain = 5
+                    }
+                }
+                modifier = {
+                    governing_capacity = 200
+                    mil_advisor_cost = 0.5
+                }
+            }
+        }
+    }
+    interactions = {
+        kuozhan_guanliao = {#扩展官僚
+            gui = china_ruler_mechanic_gui
+            icon = GFX_kuozhan_guanliao_reform
+            cost_type = china_ruler_government_power
+            trigger = {
+                treasury = 50
+                # adm_power = 50
+            }
+            # cooldown_years = 3
+            effect = {
+                add_treasury = -50
+                # add_adm_power = -50
+                add_government_power = {
+                    mechanic_type = china_ruler_mechanic
+                    power_type = china_ruler_government_power
+                    value = 10
+                }
+                # add_country_modifier = {
+                #     name = NE_kuozhan_guanliao_modifier
+                #     duration = 365
+                # }
+                # define_advisor = {
+                #     type = treasurer
+                #     skill = 3
+                #     discount = yes
+                #     religion = confucianism
+                # }
+            }
+
+            ai_chance = {
+                factor = 0.1
+                # modifier = {
+                #     factor = 0.1
+                #     has_country_modifier = NE_kuozhan_guanliao_modifier
+                # }
+                # modifier = {
+                #     factor = 0.5
+                #     not = { adm = 100 }
+                # }
+                # modifier = {
+                #     factor = 2
+                #     adm = 500
+                # }
+                # modifier = {
+                #     factor = 2
+                #     adm = 1000
+                # }
+                modifier = {
+                    factor = 0.5
+                    not = { years_of_income = 0.5 }
+                }
+                modifier = {
+                    factor = 2
+                    years_of_income = 1
+                }
+                modifier = {
+                    factor = 0.1
+                    not = { current_income_balance = 5 }
+                }
+                modifier = {
+                    factor = 0.1
+                    not = { current_income_balance = 1 }
+                }
+                modifier = {
+                    factor = 2
+                    adm = 6
+                }
+                modifier = {
+                    factor = 2
+                    adm = 4
+                }
+                modifier = {
+                    factor = 2
+                    adm = 2
+                }
+                modifier = {
+                    factor = 0
+                    not = { adm = 2 }
+                }
+                # modifier = {
+                #     factor = 0.1
+                #     num_of_loans = 1
+                # }
+                modifier = {
+                    factor = 0.1
+                    num_of_loans = 5
+                }
+                modifier = {
+                    factor = 0.1
+                    num_of_loans = 10
+                }
+                modifier = {
+                    factor = 0.1
+                    has_government_power = {
+                        mechanic_type = china_ruler_mechanic
+                        power_type = china_ruler_government_power
+                        value = 75
+                    }
+                }
+                modifier = {
+                    factor = 0.25
+                    has_government_power = {
+                        mechanic_type = china_ruler_mechanic
+                        power_type = china_ruler_government_power
+                        value = 50
+                    }
+                }
+                # modifier = {
+                #     factor = 0.5
+                #     has_government_power = {
+                #         mechanic_type = china_ruler_mechanic
+                #         power_type = china_ruler_government_power
+                #         value = 25
+                #     }
+                # }
+                modifier = {
+                    factor = 0.05
+                    has_government_power = {
+                        mechanic_type = china_ruler_mechanic
+                        power_type = china_ruler_government_power
+                        value = 90
+                    }
+                }
+                # modifier = {
+                #     factor = 0
+                #     has_country_modifier = NE_chengzhi_dizhu_modifier_1
+                # }
+                # modifier = {
+                #     factor = 0.01
+                #     FROM = { not = { governing_capacity_percentage = 0.25 } }
+                # }
+                # modifier = {
+                #     factor = 0.05
+                #     FROM = { not = { governing_capacity_percentage = 0.5 } }
+                # }
+                modifier = {
+                    factor = 0
+                    FROM = { not = { governing_capacity_percentage = 0.9 } }
+                }
+                modifier = {
+                    factor = 0.25
+                    FROM = { not = { governing_capacity_percentage = 1 } }
+                }
+                modifier = {
+                    factor = 2
+                    FROM = { governing_capacity_percentage = 1.1 }
+                }
+                modifier = {
+                    factor = 4
+                    FROM = { governing_capacity_percentage = 1.2 }
+                }
+                modifier = {
+                    factor = 8
+                    FROM = { governing_capacity_percentage = 1.3 }
+                }
+                modifier = {
+                    factor = 16
+                    FROM = { governing_capacity_percentage = 1.4 }
+                }
+                modifier = {
+                    factor = 32
+                    FROM = { governing_capacity_percentage = 1.5 }
+                }
+            }
+        }
+        # caiche_guanliao = {#拷掠商帮
+        #     gui = china_ruler_mechanic_gui
+        #     icon = GFX_caiche_guanliao_reform
+        #     # cost_type = china_ruler_government_power
+        #     trigger = {
+        #         stability = 1
+        #         adm = 50
+        #     }
+        #     # cooldown_years = 1
+        #     effect = {
+        #         add_stability = -1
+        #         add_adm_power = -50
+        #         add_government_power = {
+        #             mechanic_type = china_ruler_mechanic
+        #             power_type = china_ruler_government_power
+        #             value = -10
+        #         }
+        #     }
+
+
+        #     ai_chance = {
+        #         factor = 0.1
+        #         modifier = {
+        #             factor = 0.5
+        #             not = { years_of_income = 1 }
+        #         }
+        #         modifier = {
+        #             factor = 0
+        #             has_country_modifier = NE_chengzhi_dizhu_modifier_1
+        #         }
+        #         modifier = {
+        #             factor = 2
+        #             dip = 6
+        #         }
+        #         modifier = {
+        #             factor = 2
+        #             dip = 4
+        #         }
+        #         modifier = {
+        #             factor = 2
+        #             dip = 2
+        #         }
+        #         modifier = {
+        #             factor = 0.25
+        #             num_of_loans = 1
+        #         }
+        #         modifier = {
+        #             factor = 0.1
+        #             num_of_loans = 5
+        #         }
+        #         modifier = {
+        #             factor = 0.1
+        #             num_of_loans = 10
+        #         }
+        #         modifier = {
+        #             factor = 0.75
+        #             has_government_power = {
+        #                 mechanic_type = china_ruler_mechanic
+        #                 power_type = china_rule_dip
+        #                 value = 75
+        #             }
+        #         }
+        #         modifier = {
+        #             factor = 0.75
+        #             has_government_power = {
+        #                 mechanic_type = china_ruler_mechanic
+        #                 power_type = china_rule_dip
+        #                 value = 50
+        #             }
+        #         }
+        #         modifier = {
+        #             factor = 0.5
+        #             has_government_power = {
+        #                 mechanic_type = china_ruler_mechanic
+        #                 power_type = china_rule_dip
+        #                 value = 25
+        #             }
+        #         }
+        #         modifier = {
+        #             factor = 0
+        #             has_government_power = {
+        #                 mechanic_type = china_ruler_mechanic
+        #                 power_type = china_rule_dip
+        #                 value = 90
+        #             }
+        #         }
+        #         # modifier = {
+        #         #     factor = 1.25
+        #         #     production_income_percentage = 0.33
+        #         # }
+        #         modifier = {
+        #             factor = 0.5
+        #             trade_income_percentage = 0.33
+        #         }
+        #     }
+        # }
+    }
+
+}

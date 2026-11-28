@@ -1,0 +1,89 @@
+
+
+country_decisions = {
+	jiejuewenti = {#解决江南问题
+    potential = {
+        not = {has_country_flag = jiejuewenti}
+        any_owned_province = {
+            trade_company_region = trade_company_east_china
+        }
+		or = {
+        has_country_flag = increased_autonomy_south_china
+		has_country_flag = increased_revolt_risk_south_china
+		}
+    }
+
+    allow = {
+        not = {has_country_flag = jiejuewenti}
+        owns_all_provinces = {
+            trade_company_region = trade_company_east_china
+        }
+		# has_country_flag = can_select_chinese_dyansty_flag
+		adm = 4
+        stability = 1
+        has_country_flag = increased_autonomy_south_china
+        has_country_flag = increased_revolt_risk_south_china
+    }
+
+    effect = {
+		add_estate_loyalty = {
+        estate = all
+        loyalty = -20
+    }
+		add_corruption = -2
+		add_harmony = -10
+		add_adm_power = -100
+		add_stability = -1
+		kill_advisor = random
+        every_owned_province = {
+            remove_province_modifier = increased_autonomy       
+            remove_province_modifier = increased_revolt_risk
+        }
+        every_owned_province = {
+            limit = {
+                trade_company_region = trade_company_east_china
+            }
+            anti_tax_rebels = 1
+            add_permanent_province_modifier = {
+                name = increased_goods_produced
+                duration = -1
+            }
+        }
+        set_country_flag = jiejuewenti
+    }
+
+    ai_will_do = {
+        factor = 0.25
+        modifier = {
+            factor = 0.5
+			OR = {
+            NOT = { meritocracy = 80 }
+			NOT = { imperial_mandate = 80 }
+			}
+        }
+        modifier = {
+            factor = 2
+            adm = 6
+        }
+        modifier = {
+            factor = 2
+            stability = 3
+        }
+        modifier = {
+            factor = 2
+            not = { num_of_loans = 3 }
+        }
+        modifier = {
+            factor = 0.5
+            num_of_loans = 5
+        }
+        modifier = {
+            factor = 2
+            army_size_percentage = 0.8
+            manpower_percentage = 0.5
+        }
+        }
+    }
+}
+
+

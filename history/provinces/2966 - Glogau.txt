@@ -1,0 +1,17 @@
+﻿#2966 - Glogau
+owner = GLG
+controller = GLG
+culture = schlesian
+religion = catholic
+trade_goods = iron
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Glogau"
+add_core = GLG
+hre = yes

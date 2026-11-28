@@ -1,0 +1,14 @@
+﻿#5085 - 戈雷
+owner = POR
+controller = POR
+culture = senegambian
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+add_core = POR
+hre = no
+center_of_trade = 2

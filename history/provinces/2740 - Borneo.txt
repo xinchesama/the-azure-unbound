@@ -1,0 +1,2 @@
+﻿#2740 - Borneo
+discovered_by = chinese

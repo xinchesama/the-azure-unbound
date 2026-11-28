@@ -1,0 +1,14 @@
+﻿#4021 - Antankara
+owner = BTS
+controller = BTS
+culture = madagasque
+religion = shamanism
+trade_goods = slaves
+discovered_by = east_african
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Ambilobe"
+add_core = BTS
+hre = no

@@ -1,0 +1,1887 @@
+# ============================================================================
+# NE_proximity.txt  —  统治基础（Proximity）系统
+# ----------------------------------------------------------------------------
+# set_autonomy_from_proximity        : 依 proximity 施加 auto_0~auto_10 与同化文化自治修正
+# set_autonomy_change_from_proximity : 依 distance 计算并调整本省自治度
+# calc_proximity                     : 以 Dijkstra 方式计算各省 distance / proximity
+# 原理：首都 distance=0，逐轮取未确定省中 distance 最小者并松弛其陆/海邻居；
+#       最终 proximity = 100 - distance（钳制在 0~100）。
+# 作用域：以「国家」为 ROOT，内部进入省域；distance / proximity / alt / alt_change /
+#         alt_change_modifier 等均存于省域。
+# 编码：UTF-8（无 BOM），CRLF。
+# ============================================================================
+
+# ============================================================================
+#  公共子效果
+# ============================================================================
+
+# 落定本省的 proximity 变化：把 alt_change_modifier 折算进 alt_change，累加到 alt，
+# 再把更小的值写回 distance。（省域作用域调用）
+#   $MIN$ = alt_change_modifier_value 的下限阈值（陆地分支 0.1，海域分支 0）
+NE_proximity_finalize_distance = {
+    change_variable = { which = alt_change_modifier_value which = alt_change_modifier }#循环
+    if = {
+        limit = {
+            not = {
+                check_variable = {
+                    which = alt_change_modifier_value
+                    value = $MIN$
+                }
+            }
+        }
+        set_variable = {
+            which = alt_change_modifier_value
+            value = 0.1
+        }
+    }
+    divide_variable = {
+        which = alt_change
+        which = alt_change_modifier_value
+    }
+    multiply_variable = {
+        which = alt_change_modifier
+        value = 100
+    }
+    integer = { var = alt_change }
+    change_variable = {
+        which = alt
+        which = alt_change
+    }
+    if = {
+        limit = {
+            NOT = {
+                check_variable = {
+                    which = alt
+                    which = event_target:lowest_distance_province
+                }
+            }
+        }
+        set_variable = {
+            which = alt
+            which = event_target:lowest_distance_province
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = distance
+                which = alt
+            }
+        }
+        set_variable = {
+            which = distance
+            which = alt
+        }
+    }
+}
+
+# ============================================================================
+#  自治度：由统治基础施加 / 调整
+# ============================================================================
+
+set_autonomy_from_proximity = {
+    # 2026-10-22 R1 诊断：post-loop 每省调用计数（累计，只增不清，国级）。
+    # 每次调用 = 14 次 remove_province_modifier + 1~2 次 add_province_modifier，
+    # 全部是引擎调用（成本数百倍于变量写）。设计值 ≈ calc_proximity 调用国的
+    # 属省数之和 / 游戏年；R2 门控改造后本计数应大幅下降。
+    ROOT = { change_variable = { which = NE_p_post_calls value = 1 } }
+    # 2026-10-22 R2：post-loop 门控（用户裁决：用计数器证明工作量下降，不靠墙钟）。
+    # 原实现每次调用都做 14 次 remove_province_modifier + 1~2 次 add_province_modifier，
+    # 全是引擎调用（成本数百倍于变量写）。省份的目标档位绝大多数年份不变，故：
+    # 用与下方完全相同的阈值先算出「目标签名」，与上次相同就整段跳过。
+    # 2026-10-23：add_province_modifier 的修正会在省份换主时被引擎清除，而 NE_sig_last
+    # 是省份变量会保留 → 必须由 on_province_owner_change 把它置 -1（见 NE_on_actions.txt）。
+    set_variable = { which = NE_auto_tgt value = 0 }
+    if = { limit = { check_variable = { which = proximity value = 90.1 } }
+           set_variable = { which = NE_auto_tgt value = 10 } }
+    else_if = { limit = { check_variable = { which = proximity value = 80.1 } }
+                set_variable = { which = NE_auto_tgt value = 9 } }
+    else_if = { limit = { check_variable = { which = proximity value = 70.1 } }
+                set_variable = { which = NE_auto_tgt value = 8 } }
+    else_if = { limit = { check_variable = { which = proximity value = 60.1 } }
+                set_variable = { which = NE_auto_tgt value = 7 } }
+    else_if = { limit = { check_variable = { which = proximity value = 50.1 } }
+                set_variable = { which = NE_auto_tgt value = 6 } }
+    else_if = { limit = { check_variable = { which = proximity value = 40.1 } }
+                set_variable = { which = NE_auto_tgt value = 5 } }
+    else_if = { limit = { check_variable = { which = proximity value = 30.1 } }
+                set_variable = { which = NE_auto_tgt value = 4 } }
+    else_if = { limit = { check_variable = { which = proximity value = 20.1 } }
+                set_variable = { which = NE_auto_tgt value = 3 } }
+    else_if = { limit = { check_variable = { which = proximity value = 10.1 } }
+                set_variable = { which = NE_auto_tgt value = 2 } }
+    else_if = { limit = { check_variable = { which = proximity value = 0.1 } }
+                set_variable = { which = NE_auto_tgt value = 1 } }
+
+    set_variable = { which = NE_cult_tgt value = 0 }
+    if = { limit = { culture = variable:From:primary_culture_var }
+           set_variable = { which = NE_cult_tgt value = 1 } }
+    else_if = { limit = { culture_group = owner  has_owner_accepted_culture = yes }
+                set_variable = { which = NE_cult_tgt value = 2 } }
+    else_if = { limit = { has_owner_accepted_culture = yes }
+                set_variable = { which = NE_cult_tgt value = 3 } }
+
+    # 2026-10-23 修复：`value = 变量名` 不复制变量（按 0 处理）→ 旧签名只含文化档，
+    # 统治基础档位变化对门控不可见。改用 which= 复制，并加版本偏移 1000：
+    # 旧存档 NE_sig_last = 0~3 永不匹配新签名（≥1000）→ 现存省份下次入循环即自愈。
+    set_variable = { which = NE_sig which = NE_auto_tgt }
+    multiply_variable = { which = NE_sig value = 10 }
+    change_variable = { which = NE_sig which = NE_cult_tgt }
+    change_variable = { which = NE_sig value = 1000 }
+
+    if = {
+        limit = {
+            # 双 which 比较 = 「≥」语义，两个方向都成立即相等
+            check_variable = { which = NE_sig which = NE_sig_last }
+            check_variable = { which = NE_sig_last which = NE_sig }
+        }
+        ROOT = { change_variable = { which = NE_p_post_skip value = 1 } }
+    }
+    else = {
+
+    remove_province_modifier = auto_0
+    remove_province_modifier = auto_1
+    remove_province_modifier = auto_2
+    remove_province_modifier = auto_3
+    remove_province_modifier = auto_4
+    remove_province_modifier = auto_5
+    remove_province_modifier = auto_6
+    remove_province_modifier = auto_7
+    remove_province_modifier = auto_8
+    remove_province_modifier = auto_9
+    remove_province_modifier = auto_10
+    remove_province_modifier = has_primary_culture
+    remove_province_modifier = same_culture_group_accepted_culture
+    remove_province_modifier = has_accepted_culture
+
+    set_variable = {
+        which = auto_to_give
+        which = proximity
+    }
+
+    # primary culture gets -10% autonomy equilibrium
+    if = {
+        limit = {
+            culture = variable:From:primary_culture_var
+        }
+        add_province_modifier = {
+            name = has_primary_culture
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            culture_group = owner
+            has_owner_accepted_culture = yes
+        }
+        add_province_modifier = {
+            name = same_culture_group_accepted_culture
+            duration = -1
+            hidden = yes
+        }
+    }
+    else_if = {
+        limit = {
+            has_owner_accepted_culture = yes
+        }
+        add_province_modifier = {
+            name = has_accepted_culture
+            duration = -1
+            hidden = yes
+        }
+    }
+
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 90.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_10
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 80.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_9
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 70.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_8
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 60.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_7
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 50.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_6
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 40.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_5
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 30.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_4
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 20.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_3
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 10.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_2
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 0.1
+            }
+        }
+        add_province_modifier = {
+            name = auto_1
+            duration = -1
+        }
+    }
+    else = {
+        add_province_modifier = {
+            name = auto_0
+            duration = -1
+        }
+    }
+        set_variable = { which = NE_sig_last which = NE_sig }
+    }
+}
+
+set_autonomy_change_from_proximity = {
+    export_to_variable = {
+        which = current_auto
+        value = local_autonomy
+    }
+
+    set_variable = {
+        which = distance_div
+        which = distance
+    }
+    multiply_variable = {
+        which = distance_div
+        value = 0.75
+    }
+
+    set_variable = {
+        which = auto_to_give
+        value = 25
+    }
+    change_variable = {
+        which = auto_to_give
+        which = distance_div
+    }
+
+    subtract_variable = {
+        which = auto_to_give
+        which = current_auto
+    }
+
+    # For some reason, checking `modifier:local_autonomy` (i.e. the autonomy change) doesn't work, so have to do manually
+    # These are a good enough approximation for gamestart.
+
+    if = {
+        limit = {
+            owner = {
+                is_at_war = no
+            }
+        }
+        subtract_variable = {
+            which = auto_to_give
+            value = 10
+        }
+    }
+
+    if = {
+        limit = {
+            has_owner_accepted_culture = no
+        }
+        change_variable = {
+            which = auto_to_give
+            value = 10
+        }
+    }
+
+    if = {
+        limit = {
+            has_owner_religion = no
+        }
+        change_variable = {
+            which = auto_to_give
+            value = 5
+        }
+    }
+
+    if = {
+        limit = {
+            culture = variable:From:primary_culture_var
+        }
+        subtract_variable = {
+            which = auto_to_give
+            value = 10
+        }
+    }
+
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 64
+            }
+        }
+        add_local_autonomy = 64
+        subtract_variable = {
+            which = auto_to_give
+            value = 64
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 32
+            }
+        }
+        add_local_autonomy = 32
+        subtract_variable = {
+            which = auto_to_give
+            value = 32
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 16
+            }
+        }
+        add_local_autonomy = 16
+        subtract_variable = {
+            which = auto_to_give
+            value = 16
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 8
+            }
+        }
+        add_local_autonomy = 8
+        subtract_variable = {
+            which = auto_to_give
+            value = 8
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 4
+            }
+        }
+        add_local_autonomy = 4
+        subtract_variable = {
+            which = auto_to_give
+            value = 4
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 2
+            }
+        }
+        add_local_autonomy = 2
+        subtract_variable = {
+            which = auto_to_give
+            value = 2
+        }
+    }
+    if = {
+        limit = {
+            check_variable = {
+                which = auto_to_give
+                value = 1
+            }
+        }
+        add_local_autonomy = 1
+        subtract_variable = {
+            which = auto_to_give
+            value = 1
+        }
+    }
+}
+
+# ============================================================================
+#  年度预扫：省域静态属性缓存 + 国级变化指纹（方案 A1 / A2）
+# ----------------------------------------------------------------------------
+# 在 calc_proximity 顶部、国级作用域运行一次：
+#   ① 省域缓存 NE_s_*：Dijkstra 边权只依赖「目标省及其属主」属性，与扫描国家
+#      无关 → 可按省全局缓存；多国预扫互相覆盖写入亦安全（值相同）。
+#   ② 孪生基线 NE_s_*_prev：本年缓存 ≠ 上年基线即计数；首见省以省旗
+#      NE_prox_prepass_done（只置不清）建基线、不计差异。
+#   ③ 国级指纹 NE_p_*：组件省 Σ发展度/Σbase 三元组/计数、在册端口数、首都
+#      签名 capsig、行政效率、总港口布尔与 RUS-295 特例（按国家存储，无串写）。
+# calc_proximity 据 NE_p_fp_diff 是否为 0 决定跳过/重算 Dijkstra 全图（A2）。
+# 省域 relax 中间量（alt/alt_change 等）跳过年不刷新：跳过年不动 alt_change，
+# 重算年消费的正是上一次 relax 的残留值，与逐年运算是同一输入（方案书 §6）。
+NE_prox_prepass = {
+    # ---------- 国级累加器清零 ----------
+    set_variable = { which = NE_p_fp_diff value = 0 }
+    set_variable = { which = NE_p_fp_dev value = 0 }
+    set_variable = { which = NE_p_fp_bt value = 0 }
+    set_variable = { which = NE_p_fp_bp value = 0 }
+    set_variable = { which = NE_p_fp_bm value = 0 }
+    set_variable = { which = NE_p_fp_cnt value = 0 }
+    set_variable = { which = NE_p_fp_port value = 0 }
+    set_variable = { which = NE_p_fp_flag value = 0 }
+    set_variable = { which = NE_p_capsig value = 0 }
+    set_variable = { which = NE_p_admin_eff value = 0 }
+
+    # ---------- 国级直读缓存 + 布尔指纹 ----------
+    # 行政效率：step3 的 alt_change_modifier_administrative_efficiency_modifier 数据源（原 who = prev 逐省读）
+    export_to_variable = { which = NE_p_admin_eff value = modifier:administrative_efficiency }
+    # 同步写入同名国级变量：step3 省域经 set_variable = { which = <同名> which = ROOT } 同名拷贝
+    # （跨作用域只能同名读；NE_p_admin_eff 保留供指纹孪生比对）
+    set_variable = { which = alt_change_modifier_administrative_efficiency_modifier which = NE_p_admin_eff }
+    # 原播种守卫 num_of_total_ports = 1（国家自有港口总数 ≥ 1）
+    if = {
+        limit = { num_of_total_ports = 1 }
+        change_variable = { which = NE_p_fp_flag value = 100 }
+    }
+    # step3 特例：RUS 持有 295 → distance = 10
+    if = {
+        limit = {
+            tag = RUS
+            owns = 295
+        }
+        change_variable = { which = NE_p_fp_flag value = 10 }
+    }
+
+    # ---------- 组件省单遍：四路小循环替代全图 every_province ----------
+    # 2026-10-22 A3（性能）：原写法 every_province { limit = { 4 分支 OR } } 每国每次重算
+    # 扫全图 5590 省，而循环体本来全部位于 OR 之内 → 拆成「本国 / 附庸 / 宗主 / HRE（仅
+    # 皇帝）」四路小循环是逐字等价，遍历数从 5590 降到本国组件省数（平均 6）。
+    # 与 argmin 的四路收窄（e7b532e5）同一做法；init 同步改造（体见 NE_prox_init_one）。
+    # 皇帝国自有的 HRE 省会同时命中第 1 路与第 4 路 → 用国级 run-id NE_p_run 去重，
+    # 保证累加器（dev / bt / bp / bm / cnt）不重复计数。
+    change_variable = { which = NE_p_run value = 1 }
+    every_owned_province = {
+        NE_prox_prepass_one = yes
+    }
+    every_subject_country = {
+        every_owned_province = {
+            NE_prox_prepass_one = yes
+        }
+    }
+    if = {
+        limit = { exists = overlord }
+        overlord = {
+            every_owned_province = {
+                NE_prox_prepass_one = yes
+            }
+        }
+    }
+    if = {
+        limit = { is_emperor = yes }
+        every_country = {
+            limit = { is_part_of_hre = yes }
+            every_owned_province = {
+                NE_prox_prepass_one = yes
+            }
+        }
+    }
+
+    # ---------- 首都身份签名（Dijkstra 的 distance = 0 源省）----------
+    capital_scope = {
+        ROOT = {
+            export_to_variable = { which = NE_p_cap_bt value = trigger_value:base_tax who = PREV }
+            export_to_variable = { which = NE_p_cap_bp value = trigger_value:base_production who = PREV }
+            export_to_variable = { which = NE_p_cap_bm value = trigger_value:base_manpower who = PREV }
+        }
+        ROOT = {
+            set_variable = { which = NE_p_capsig which = NE_p_cap_bt }
+            multiply_variable = { which = NE_p_capsig value = 10000 }
+            set_variable = { which = NE_p_cap_bpx which = NE_p_cap_bp }
+            multiply_variable = { which = NE_p_cap_bpx value = 100 }
+            change_variable = { which = NE_p_capsig which = NE_p_cap_bpx }
+            change_variable = { which = NE_p_capsig which = NE_p_cap_bm }
+        }
+    }
+
+    # ---------- 国级孪生比对（首年由 NE_prox_fp_ready 守卫，仅建基线）----------
+    if = {
+        limit = {
+            has_country_flag = NE_prox_fp_ready
+            OR = {
+                not = { check_variable = { which = NE_p_fp_dev which = NE_p_fp_dev_prev } }
+                not = { check_variable = { which = NE_p_fp_dev_prev which = NE_p_fp_dev } }
+                not = { check_variable = { which = NE_p_fp_bt which = NE_p_fp_bt_prev } }
+                not = { check_variable = { which = NE_p_fp_bt_prev which = NE_p_fp_bt } }
+                not = { check_variable = { which = NE_p_fp_bp which = NE_p_fp_bp_prev } }
+                not = { check_variable = { which = NE_p_fp_bp_prev which = NE_p_fp_bp } }
+                not = { check_variable = { which = NE_p_fp_bm which = NE_p_fp_bm_prev } }
+                not = { check_variable = { which = NE_p_fp_bm_prev which = NE_p_fp_bm } }
+                not = { check_variable = { which = NE_p_fp_cnt which = NE_p_fp_cnt_prev } }
+                not = { check_variable = { which = NE_p_fp_cnt_prev which = NE_p_fp_cnt } }
+                not = { check_variable = { which = NE_p_fp_port which = NE_p_fp_port_prev } }
+                not = { check_variable = { which = NE_p_fp_port_prev which = NE_p_fp_port } }
+                not = { check_variable = { which = NE_p_fp_flag which = NE_p_fp_flag_prev } }
+                not = { check_variable = { which = NE_p_fp_flag_prev which = NE_p_fp_flag } }
+                not = { check_variable = { which = NE_p_capsig which = NE_p_capsig_prev } }
+                not = { check_variable = { which = NE_p_capsig_prev which = NE_p_capsig } }
+                not = { check_variable = { which = NE_p_admin_eff which = NE_p_admin_eff_prev } }
+                not = { check_variable = { which = NE_p_admin_eff_prev which = NE_p_admin_eff } }
+            }
+        }
+        change_variable = { which = NE_p_fp_diff value = 1 }
+    }
+
+    # ---------- 国级基线恒刷新 ----------
+    set_variable = { which = NE_p_fp_dev_prev which = NE_p_fp_dev }
+    set_variable = { which = NE_p_fp_bt_prev which = NE_p_fp_bt }
+    set_variable = { which = NE_p_fp_bp_prev which = NE_p_fp_bp }
+    set_variable = { which = NE_p_fp_bm_prev which = NE_p_fp_bm }
+    set_variable = { which = NE_p_fp_cnt_prev which = NE_p_fp_cnt }
+    set_variable = { which = NE_p_fp_port_prev which = NE_p_fp_port }
+    set_variable = { which = NE_p_fp_flag_prev which = NE_p_fp_flag }
+    set_variable = { which = NE_p_capsig_prev which = NE_p_capsig }
+    set_variable = { which = NE_p_admin_eff_prev which = NE_p_admin_eff }
+}
+
+# ============================================================================
+#  组件省单遍体（预扫）
+# ----------------------------------------------------------------------------
+# 由 NE_prox_prepass 的四路小循环调用（省域作用域，ROOT = 计算国）。内容与原
+# every_province 循环体逐字一致，只去掉了外层 4 分支 OR 限与「在册港口计数」
+# （后者与属主无关，仍在 NE_prox_prepass 里单跑一遍全图）。
+# ============================================================================
+NE_prox_prepass_one = {
+    # run-id 去重：本省已在本轮处理过就整段跳过（只有皇帝国会重复命中）。
+    # 跨作用域只能同名读 → 省域 NE_p_run 与国家 ROOT 的 NE_p_run 同名比对。
+    if = {
+        limit = {
+            NOT = {
+                check_variable = {
+                    which = NE_p_run
+                    which = ROOT
+                }
+            }
+        }
+        set_variable = {
+            which = NE_p_run
+            which = ROOT
+        }
+                    # ---- 国级 Σ：成员集 + 发展度签名（神罗部分仅皇帝一侧）----
+            ROOT = {
+                export_to_variable = { which = NE_p_dev value = trigger_value:development who = PREV }
+                change_variable = { which = NE_p_fp_dev which = NE_p_dev }
+            }
+            ROOT = {
+                export_to_variable = { which = NE_p_bt value = trigger_value:base_tax who = PREV }
+                change_variable = { which = NE_p_fp_bt which = NE_p_bt }
+            }
+            ROOT = {
+                export_to_variable = { which = NE_p_bp value = trigger_value:base_production who = PREV }
+                change_variable = { which = NE_p_fp_bp which = NE_p_bp }
+            }
+            ROOT = {
+                export_to_variable = { which = NE_p_bm value = trigger_value:base_manpower who = PREV }
+                change_variable = { which = NE_p_fp_bm which = NE_p_bm }
+            }
+            ROOT = {
+                change_variable = { which = NE_p_fp_cnt value = 1 }
+            }
+            # 2026-10-22 Q2-②：港口计数并入组件省体。原判据是 has_port + range = ROOT
+            #（「殖民射程内所有港口」，与属主无关）→ 只能单独跑一遍全图 5590 省；
+            # 现改为 has_port（只数本国组件内的港口），O(本国组件省数)，免费。
+            # 丢失的信号仅「殖民射程扩大到新港口」；「新建 / 失去港口」仍被捕获。
+            # NE_p_fp_flag 里的 num_of_total_ports >= 1（+100）保持不变。
+            if = {
+                limit = { has_port = yes }
+                ROOT = {
+                    change_variable = { which = NE_p_fp_port value = 1 }
+                }
+            }
+
+            # ---- 省域静态缓存（relax 直接读 NE_s_*）----
+            # 发展度（step3 折算出 province_development 供 relax；此处供指纹）
+            set_variable = { which = NE_s_dev value = 0 }
+            export_to_variable = { which = NE_s_dev value = trigger_value:development }
+            # 港口贸易竞争力：port 且 CoT 达 1 级才计入（与 relax 活触发同口径），存原值
+            if = {
+                limit = {
+                    has_port = yes
+                    province_has_center_of_trade_of_level = 1
+                }
+                set_variable = { which = NE_s_tp value = 0 }
+                export_to_variable = { which = NE_s_tp value = province_trade_power }
+            }
+            else = {
+                set_variable = { which = NE_s_tp value = 0 }
+            }
+            # 本地容忍度（属主对本省文化的容忍，存原值）
+            set_variable = { which = NE_s_tol value = 0 }
+            export_to_variable = { which = NE_s_tol value = tolerance_to_this }
+            # 本地友好移动速度（省份修正，存原值；relax 中 ×100 显示、原值累加）
+            set_variable = { which = NE_s_fms value = 0 }
+            export_to_variable = { which = NE_s_fms value = modifier:local_friendly_movement_speed }
+            # 船坞：drydock = 2 / dock = 1 / 无 = 0（陆支查邻居省、海支查源省）
+            if = {
+                limit = { has_building = drydock }
+                set_variable = { which = NE_s_dock value = 2 }
+            }
+            else_if = {
+                limit = { has_building = dock }
+                set_variable = { which = NE_s_dock value = 1 }
+            }
+            else = {
+                set_variable = { which = NE_s_dock value = 0 }
+            }
+            # 州省集权成本（step3 状态距离链读取同一修正；仅 ROOT 直属州省入链，此处供指纹）
+            if = {
+                limit = {
+                    owned_by = ROOT
+                    is_state = yes
+                }
+                set_variable = { which = NE_s_stcost value = 0 }
+                export_to_variable = { which = NE_s_stcost value = modifier:local_centralize_state_cost }
+            }
+            else = {
+                set_variable = { which = NE_s_stcost value = 0 }
+            }
+            # 气候码：clim = 本省冬季组；oclim = 属主首都冬季组（0 无 / 1 温和 / 2 正常 / 3 严寒）
+            if = {
+                limit = { province_group = severe_winter_group }
+                set_variable = { which = NE_s_clim value = 3 }
+            }
+            else_if = {
+                limit = { province_group = normal_winter_group }
+                set_variable = { which = NE_s_clim value = 2 }
+            }
+            else_if = {
+                limit = { province_group = mild_winter_group }
+                set_variable = { which = NE_s_clim value = 1 }
+            }
+            else = {
+                set_variable = { which = NE_s_clim value = 0 }
+            }
+            if = {
+                limit = { owner = { capital_scope = { province_group = severe_winter_group } } }
+                set_variable = { which = NE_s_oclim value = 3 }
+            }
+            else_if = {
+                limit = { owner = { capital_scope = { province_group = normal_winter_group } } }
+                set_variable = { which = NE_s_oclim value = 2 }
+            }
+            else_if = {
+                limit = { owner = { capital_scope = { province_group = mild_winter_group } } }
+                set_variable = { which = NE_s_oclim value = 1 }
+            }
+            else = {
+                set_variable = { which = NE_s_oclim value = 0 }
+            }
+            # 气候差 = |clim − oclim|×10 − 10  →  差0 = −10 / 差1 = 0 / 差2 = +10 / 差3 = +20
+            # 这张表是唯一口径：localisation 的 16 条 winter 文案按它改写，勿再单方面改数值。
+            # 依赖 map/provincegroup.txt 的 *_winter_group；该组由 tools/gen_climate_groups.py
+            # 从 map/climate.txt 生成，改地图后须重跑，否则省份组会与气候表漂移（组缺失时
+            # province_group 恒 false，clim/oclim 全为 0，全图退化成恒 −10）。
+            set_variable = { which = NE_s_clim_delta which = NE_s_clim }
+            subtract_variable = { which = NE_s_clim_delta which = NE_s_oclim }
+            if = {
+                limit = {
+                    not = {
+                        check_variable = {
+                            which = NE_s_clim_delta
+                            value = 0
+                        }
+                    }
+                }
+                multiply_variable = { which = NE_s_clim_delta value = -1 }
+            }
+            multiply_variable = { which = NE_s_clim_delta value = 10 }
+            subtract_variable = { which = NE_s_clim_delta value = 10 }
+            # 地形链缓存：NE_s_t_alt → alt_change（13 地形 + 山地传统 −10）；NE_s_t_mod → alt_change_modifier
+            set_variable = { which = NE_s_t_alt value = 0 }
+            set_variable = { which = NE_s_t_mod value = 0 }
+            if = {
+                limit = { has_terrain = farmlands }
+                change_variable = { which = NE_s_t_mod value = 0.15 }
+            }
+            if = {
+                limit = { has_terrain = grasslands }
+                change_variable = { which = NE_s_t_mod value = 0.1 }
+            }
+            if = {
+                limit = { has_terrain = steppe }
+                change_variable = { which = NE_s_t_mod value = 0.1 }
+            }
+            if = {
+                limit = { has_terrain = drylands }
+                change_variable = { which = NE_s_t_mod value = 0.05 }
+            }
+            if = {
+                limit = { has_terrain = glacier }
+                change_variable = { which = NE_s_t_alt value = 20 }
+            }
+            if = {
+                limit = { has_terrain = forest }
+                change_variable = { which = NE_s_t_alt value = 10 }
+            }
+            if = {
+                limit = { has_terrain = hills }
+                change_variable = { which = NE_s_t_alt value = 5 }
+            }
+            if = {
+                limit = { has_terrain = woods }
+                change_variable = { which = NE_s_t_alt value = 5 }
+            }
+            if = {
+                limit = { has_terrain = mountain }
+                change_variable = { which = NE_s_t_alt value = 20 }
+            }
+            if = {
+                limit = { has_terrain = jungle }
+                change_variable = { which = NE_s_t_alt value = 20 }
+            }
+            if = {
+                limit = { has_terrain = marsh }
+                change_variable = { which = NE_s_t_alt value = 10 }
+            }
+            if = {
+                limit = { has_terrain = desert }
+                change_variable = { which = NE_s_t_alt value = 10 }
+            }
+            if = {
+                limit = { has_terrain = coastal_desert }
+                change_variable = { which = NE_s_t_alt value = 5 }
+            }
+            if = {
+                limit = { has_terrain = coastline }
+                change_variable = { which = NE_s_t_alt value = 5 }
+            }
+            if = {
+                limit = { has_terrain = highlands }
+                change_variable = { which = NE_s_t_alt value = 10 }
+            }
+            # 山地传统：属主文化 ∈ 伊朗/西藏/安第斯/高加索/奥地利/瑞士 且山地 → −10
+            if = {
+                limit = {
+                    owner = {
+                        or = {
+                            culture_group = iranian
+                            culture_group = tibetan_group
+                            culture_group = andean_group
+                            culture_group = caucasian
+                            culture = austrian
+                            culture = swiss
+                        }
+                    }
+                    has_terrain = mountain
+                }
+                change_variable = { which = NE_s_t_alt value = -10 }
+            }
+
+            # ---- 孪生比对：本年缓存 ≠ 上年基线 → 国级 NE_p_fp_diff +1 ----
+            # （check_variable 双 which 仅支持 ≥，≠ 需正反两向取反；首见省仅建基线不计差异）
+            if = {
+                limit = {
+                    has_province_flag = NE_prox_prepass_done
+                    OR = {
+                        not = { check_variable = { which = NE_s_dev which = NE_s_dev_prev } }
+                        not = { check_variable = { which = NE_s_dev_prev which = NE_s_dev } }
+                        not = { check_variable = { which = NE_s_tp which = NE_s_tp_prev } }
+                        not = { check_variable = { which = NE_s_tp_prev which = NE_s_tp } }
+                        not = { check_variable = { which = NE_s_tol which = NE_s_tol_prev } }
+                        not = { check_variable = { which = NE_s_tol_prev which = NE_s_tol } }
+                        not = { check_variable = { which = NE_s_fms which = NE_s_fms_prev } }
+                        not = { check_variable = { which = NE_s_fms_prev which = NE_s_fms } }
+                        not = { check_variable = { which = NE_s_dock which = NE_s_dock_prev } }
+                        not = { check_variable = { which = NE_s_dock_prev which = NE_s_dock } }
+                        not = { check_variable = { which = NE_s_stcost which = NE_s_stcost_prev } }
+                        not = { check_variable = { which = NE_s_stcost_prev which = NE_s_stcost } }
+                        not = { check_variable = { which = NE_s_clim_delta which = NE_s_clim_delta_prev } }
+                        not = { check_variable = { which = NE_s_clim_delta_prev which = NE_s_clim_delta } }
+                        not = { check_variable = { which = NE_s_t_alt which = NE_s_t_alt_prev } }
+                        not = { check_variable = { which = NE_s_t_alt_prev which = NE_s_t_alt } }
+                        not = { check_variable = { which = NE_s_t_mod which = NE_s_t_mod_prev } }
+                        not = { check_variable = { which = NE_s_t_mod_prev which = NE_s_t_mod } }
+                    }
+                }
+                ROOT = {
+                    change_variable = { which = NE_p_fp_diff value = 1 }
+                }
+            }
+            else = {
+                set_province_flag = NE_prox_prepass_done
+            }
+
+            # ---- 基线恒刷新（跳过年 ≡ 无操作：检出变化当年必重算，残余差异由重算钳制吸收）----
+            set_variable = { which = NE_s_dev_prev which = NE_s_dev }
+            set_variable = { which = NE_s_tp_prev which = NE_s_tp }
+            set_variable = { which = NE_s_tol_prev which = NE_s_tol }
+            set_variable = { which = NE_s_fms_prev which = NE_s_fms }
+            set_variable = { which = NE_s_dock_prev which = NE_s_dock }
+            set_variable = { which = NE_s_stcost_prev which = NE_s_stcost }
+            set_variable = { which = NE_s_clim_delta_prev which = NE_s_clim_delta }
+            set_variable = { which = NE_s_t_alt_prev which = NE_s_t_alt }
+            set_variable = { which = NE_s_t_mod_prev which = NE_s_t_mod }
+    }
+}
+
+# ============================================================================
+#  组件省初始化体（Dijkstra 池初始化）
+# ----------------------------------------------------------------------------
+# 由 calc_proximity 的四路小循环调用（省域作用域，ROOT = 计算国）。原为
+# every_province { limit = { 4 分支 OR } }，2026-10-22 A3 收窄；体逐字未改。
+# ============================================================================
+NE_prox_init_one = {
+            set_variable = {
+                which = distance
+                value = 10000
+            }
+            set_province_flag = proximity_not_checked
+            # [FIX] initialise tooltip variables so province panel never references unset variables
+            set_variable = {
+                which = alt_change_modifier
+                value = 0
+            }
+            set_variable = {
+                which = alt_change_modifier_administrative_efficiency
+                value = 0
+            }
+            set_variable = {
+                which = alt_local_friendly_movement_speed
+                value = 0
+            }
+            set_variable = {
+                which = alt_province_tolerance_to_this
+                value = 0
+            }
+            # [FIX] 统治基础 tooltip 引用的两个变量：calc_proximity 只在满足条件时才赋值，
+            # 未赋值的省份会让 local_proximity_value_text 报 Unknown text property 'GetValue]'
+            set_variable = {
+                which = local_centralize_state_cost_distance
+                value = 0
+            }
+            set_variable = {
+                which = local_centralize_state_cost_distance_variable
+                value = 0
+            }
+}
+
+# ============================================================================
+#  统治基础计算（Dijkstra）
+# ============================================================================
+
+calc_proximity = {
+    # 2026-10-22 诊断：本效果实际被调用次数（累计，只增不清）。
+    # 设计值 ≈ 148 次/游戏年（AI 每 5 年一次 ≈140 + 列强 8 个每年）。若明显偏大，说明月度分派在漏。
+    change_variable = { which = NE_p_calls value = 1 }
+
+    # 2026-10-24 降频 K=2：每次调用重置相位，保证本轮首次迭代必跑海路 argmin
+    # （否则跨调用残留的 1/2 会让首轮被跳过，海路起点延迟一轮）。
+    set_variable = { which = NE_p_iter_mod value = 0 }
+
+    # 国家级修正缓存：post-loop 的 NE_local_prox 国家半边经 ROOT 同名读取值（方案 M2）
+    # 2026-10-22 A6：改用 1 键专用缓存（本效果只用 NE_local_proximity，原读 24 键纯属浪费）
+    NE_dev_read_national_prox = yes
+
+    # 跳过年判定：每轮清零，仅重算分支置位（post-loop 据此决定 distance 取新算值或本国备份）
+    clr_country_flag = NE_prox_recomputed
+
+    # 年度预扫：省域静态属性缓存 + 国级变化指纹（方案 A1）；指纹未变则跳过 Dijkstra 全图（A2）
+    NE_prox_prepass = yes
+
+    # 重算判定（德摩根反转，等价于原 if/else：仅「指纹就绪 且 未变」才跳过）：
+    # 指纹首年未就绪（NOT fp_ready）或孪生比对检出变化（NE_p_fp_diff ≥ 0.5，
+    # check_variable 语义为 ≥，故未达 0.5 即整数 0 = 无变化）→ 进重算分支。
+    # 跳过年不执行本分支：init/播种/step3/Dijkstra 全图不动，distance/proximity/
+    # 自治档保持上年值；post-loop 恒执行：NE_local_proximity（本地统治存在，建筑
+    # 加成即时生效）与自治档位仍逐年刷新；distance 经 NE_p_dist 备份恢复为本国
+    # 上次重算值（R13，防他国覆写）。
+    if = {
+        limit = {
+            OR = {
+                NOT = { has_country_flag = NE_prox_fp_ready }
+                check_variable = { which = NE_p_fp_diff value = 0.5 }
+            }
+        }
+        set_country_flag = NE_prox_fp_ready
+        set_country_flag = NE_prox_recomputed
+        # 2026-10-22 A4/A6：本轮状态清理（早退旗标 + 海路 argmin 单轮计数）
+        clr_country_flag = NE_prox_stop
+        set_variable = { which = NE_p_sea_argmin_run value = 0 }
+        # 2026-10-22 A3：init 同样从全图 every_province 收窄为四路小循环；体逐字移入
+        # NE_prox_init_one（全部语句幂等 → 重复访问同一省只是再写一次相同值，无需去重）。
+        every_owned_province = {
+            NE_prox_init_one = yes
+        }
+        every_subject_country = {
+            every_owned_province = {
+                NE_prox_init_one = yes
+            }
+        }
+        if = {
+            limit = { exists = overlord }
+            overlord = {
+                every_owned_province = {
+                    NE_prox_init_one = yes
+                }
+            }
+        }
+        if = {
+            limit = { is_emperor = yes }
+            every_country = {
+                limit = { is_part_of_hre = yes }
+                every_owned_province = {
+                    NE_prox_init_one = yes
+                }
+            }
+        }
+
+        # ---- 海路入池（全海区）----
+        # 旧实现只把「本国港口省紧邻的一圈海区」播种入池（has_port + range = ROOT →
+        # every_neighbor_sea_zone），而海区松弛块（every_neighbor_sea_zone）的 limit 要求
+        # 目标海区已持 proximity_not_checked 旗标 → 需要 ≥2 个海区的航线（远洋/跨洋/
+        # 长距离沿岸）在第二跳就断链。这就是「沿海省份无法通过海洋传播统治存在」的根因。
+        # 现改为：有港口 → 全图所有 is_sea 省无条件重置（不判旧旗标，消除别国/上年
+        # 残留 distance 的跨国跨年污染）并统一入池；无港口国整块跳过（不参与海路，
+        # 也无需清理海区状态）。
+        # 重置与入池合并在同一遍 every_province，省一次全图（5590 省）扫描。
+        # ---- 海路播种（2026-10-21 回滚到 10e0fabd 的可用写法）----
+        # 实测结论：这一版（has_port + range = ROOT → every_neighbor_sea_zone）海路是通的；
+        # 性能重制改成的 is_sea 全量播种 + 剪枝反而把海路弄死了，故原样恢复。
+        if = {
+            limit = {
+                num_of_total_ports = 1
+            }
+            # 2026-10-24 优化（点 B）：海路播种改 ne_sea_zones 组遍历（816 省），替代
+            # every_province{has_port range=ROOT}→every_neighbor_sea_zone 的全图 5590 省扫描。
+            # 语义等价：原实现只播种「射程内港口的邻海区」，但 distance=10000 的海区省
+            # 永远不会被 argmin 选中，故全量播种（所有水域省）与过滤播种行为一致；
+            # 且省掉 every_neighbor_sea_zone 嵌套与「已打旗则跳过」的重复判断
+            # （每轮本来就应从 10000 重新开始，无条件重置更干净）。
+            # 计数器 NE_p_sea_seed：每省 +1，一次调用应 +816（旧版 +5590 量级）。
+            ne_sea_zones = {
+                ROOT = { change_variable = { which = NE_p_sea_seed value = 1 } }
+                set_variable = {
+                    which = distance
+                    value = 10000
+                }
+                set_province_flag = proximity_not_checked
+            }
+        }
+
+        #Make forts work as proximity centre
+
+        every_owned_province = {
+            if = {
+                limit = {
+                    not = {
+                        has_province_flag = has_check_province_flag
+                    }
+                }
+                set_province_flag = has_check_province_flag
+            }
+
+            export_to_variable = {
+                which = alt_province_development
+                value = development
+            }
+            #发展度
+            divide_variable = {
+                which = alt_province_development
+                value = 2
+            }
+            set_variable = {
+                which = province_development
+                which = alt_province_development
+            }
+            divide_variable = {
+                which = province_development
+                value = 100
+            }
+            # 行政效率（国级缓存 NE_prox_prepass 每年一次读取；非本国所属组件省保持 init 的 0）
+            set_variable = {
+                which = alt_change_modifier_administrative_efficiency_modifier
+                which = ROOT
+            }
+            #本地邻近度产生
+            if = {
+                limit = {
+                    is_state = yes
+                }
+                set_variable = {
+                    which = local_centralize_state_cost_distance
+                    value = 0
+                }
+                export_to_variable = {
+                    which = local_centralize_state_cost_distance
+                    value = modifier:local_centralize_state_cost
+                }
+                set_variable = {
+                    which = local_centralize_state_cost_distance_variable
+                    value = 1
+                }
+                change_variable = {
+                    which = local_centralize_state_cost_distance_variable
+                    which = local_centralize_state_cost_distance
+                }
+                if = {
+                    limit = {
+                        not = {
+                            check_variable = {
+                                which = local_centralize_state_cost_distance_variable
+                                value = 0
+                            }
+                        }
+                    }
+                    set_variable = {
+                        which = local_centralize_state_cost_distance_variable
+                        value = 0
+                    }
+                }
+                divide_variable = {
+                    which = local_centralize_state_cost_distance_variable
+                    value = 0.01
+                }
+                change_variable = {
+                    which = local_centralize_state_cost_distance_variable
+                    which = alt_change
+                }
+                set_variable = {
+                    which = distance
+                    which = local_centralize_state_cost_distance_variable
+                }
+            }
+            if = {
+                limit = {
+                    province_id = 295
+                    owner = {
+                        tag = RUS
+                    }
+                }
+                set_variable = {
+                    which = distance
+                    value = 10
+                }
+            }
+        }
+        #Make forts work as proximity centres
+
+        capital_scope = {
+            set_variable = {
+                which = distance
+                value = 0
+            }
+        }
+
+        set_variable = {
+            which = iter
+            value = 0
+        }
+
+        while = {
+            limit = {
+                any_owned_province = {
+                    has_province_flag = proximity_not_checked
+                }
+                NOT = {
+                    check_variable = {
+                        which = iter
+                        value = 5000
+                    }
+                }
+                # 2026-10-22 A4：一旦落定到 distance >= 100（此后候选只会更大、proximity
+                # 必为 0），立刻收工。剩余未定省的 distance 保持 10000，由 post-loop 统一
+                # 钳到 100 —— 与「逐个落定再钳」结果完全相同，但省掉 O(P^2) 的空转落定。
+                NOT = {
+                    has_country_flag = NE_prox_stop
+                }
+            }
+
+            change_variable = {
+                which = iter
+                value = 1
+            }
+            # 2026-10-22 A6（诊断）：累计迭代次数。NE_p_iter_used 只记本轮，跨存档不可比；
+            # 本变量只增不清，两份存档的差值 = 区间内总迭代数，与 NE_p_sea_argmin 差值直接配比。
+            change_variable = {
+                which = NE_p_iter_total
+                value = 1
+            }
+            # 2026-10-24 降频 K=2（用户裁决）：海路 argmin 每 2 次迭代跑一次。
+            # NE_p_iter_mod 在 1..2 循环；仅 ==1 的轮次跑海路（check_variable 是 ≥ 语义，
+            # ==1 用「≥1 且 <2」表达）。首次迭代 mod=1 → 必跑，保证海路起点。
+            change_variable = {
+                which = NE_p_iter_mod
+                value = 1
+            }
+            if = {
+                limit = { check_variable = { which = NE_p_iter_mod value = 3 } }
+                set_variable = { which = NE_p_iter_mod value = 1 }
+            }
+
+            # Find the province with the lowest distance where proximity_not_checked = yes
+            # 2026-10-21 回滚：性能重制把这里的 random_province 改成 every_owned_province，
+            # 并把下面的「港口邻海 argmin」整段删成注释。实测（10e0fabd 可用版）证明这两段
+            # 缺一不可，故原样恢复。
+            # 2026-10-22 A1/A2（性能）：原写法是「全图 any_province 守卫 + 全图
+            # random_province」，每次迭代白扫两遍 5590 省。
+            #   A1：守卫恒真 —— while 的 limit 已经是 any_owned_province 同条件，它是
+            #       any_province 的严格子集，故该 if 永远成立，纯冗余。
+            #   A2：random_province 要建全图候选表才能均匀抽；而循环条件已保证本国必有
+            #       未定省 → 改抽本国省，O(本国省数)。对「初值候选」语义等价（紧随其后的
+            #       陆省 argmin 四路 + 港口邻海 argmin 会再取 min），且不再把别国残留旗标
+            #       的省当候选、白 settle 一轮。
+            random_owned_province = {
+                limit = {
+                    has_province_flag = proximity_not_checked
+                }
+                save_event_target_as = lowest_distance_province
+            }
+
+            # ---- 陆省 argmin：不扫全图，只遍历「本国 + 附庸 + 宗主 +（HRE 成员才遍历 HRE 全体）」----
+            # 覆盖集合与 init/relax 的 OR 条件完全一致；海区由下面的「港口邻海 argmin」负责。
+            every_owned_province = {
+                limit = { has_province_flag = proximity_not_checked }
+                if = {
+                    limit = {
+                        NOT = {
+                            check_variable = {
+                                which = distance
+                                which = event_target:lowest_distance_province
+                            }
+                        }
+                    }
+                    save_event_target_as = lowest_distance_province
+                }
+            }
+            every_subject_country = {
+                every_owned_province = {
+                    limit = { has_province_flag = proximity_not_checked }
+                    if = {
+                        limit = {
+                            NOT = {
+                                check_variable = {
+                                    which = distance
+                                    which = event_target:lowest_distance_province
+                                }
+                            }
+                        }
+                        save_event_target_as = lowest_distance_province
+                    }
+                }
+            }
+            if = {
+                limit = { exists = overlord }
+                overlord = {
+                    every_owned_province = {
+                        limit = { has_province_flag = proximity_not_checked }
+                        if = {
+                            limit = {
+                                NOT = {
+                                    check_variable = {
+                                        which = distance
+                                        which = event_target:lowest_distance_province
+                                    }
+                                }
+                            }
+                            save_event_target_as = lowest_distance_province
+                        }
+                    }
+                }
+            }
+            # HRE 省：只由皇帝一方覆盖（2026-10-21 改动，减少神罗性能消耗）。
+            # 非皇帝的神罗国家不再把全部神罗省纳入自己的 Dijkstra，其覆盖范围退化为
+            # 本国 + 附庸 + 宗主。遍历用 every_country + is_part_of_hre，比 every_province 省约 5 倍。
+            if = {
+                limit = { is_emperor = yes }
+                every_country = {
+                    limit = { is_part_of_hre = yes }
+                    every_owned_province = {
+                        limit = { has_province_flag = proximity_not_checked }
+                        if = {
+                            limit = {
+                                NOT = {
+                                    check_variable = {
+                                        which = distance
+                                        which = event_target:lowest_distance_province
+                                    }
+                                }
+                            }
+                            save_event_target_as = lowest_distance_province
+                        }
+                    }
+                }
+            }
+
+            # 2026-10-24 降频 K=2：仅在 NE_p_iter_mod == 1 的轮次跑海路 argmin（每 2 次迭代一次）。
+            if = {
+                limit = {
+                    num_of_total_ports = 1
+                    check_variable = { which = NE_p_iter_mod value = 1 }
+                    NOT = { check_variable = { which = NE_p_iter_mod value = 2 } }
+                }
+                # 2026-10-22 A6（诊断）：海路 argmin 实际执行次数。存档里比较两个时间点的
+                # NE_p_sea_argmin 差值即可量出「每迭代一次全图扫描」到底值多少，再决定
+                # 要不要为海路冒险（收窄到本国港口 / 增量缓存 / 重写）。
+                change_variable = { which = NE_p_sea_argmin value = 1 }
+                change_variable = { which = NE_p_sea_argmin_run value = 1 }
+                # 2026-10-24 优化：海区省改用 provincegroup（dual scope，效果域 = every 遍历），
+                # 替代 every_province{has_port}→every_neighbor_sea_zone 的全图 5590 省扫描。
+                # 候选集等价：原 = 港口省相邻的海区省中未检查者；新 = 组内所有海区省中
+                # 未检查者（未播种的没有 proximity_not_checked 旗，自动跳过）。
+                # 组定义见 map/provincegroup.txt 的 ne_sea_zones（sea_starts ∪ lakes，816 个）。
+                # 语法依据：wiki Scopes 页 dual scopes 表 <provincegroup>（1.14+ effect 域）。
+                # 注意：NE_p_sea_argmin 语义随之从"全图扫描次数"变为"组遍历次数"（值不变，成本变）。
+                ne_sea_zones = {
+                    limit = {
+                        has_province_flag = proximity_not_checked
+                    }
+                    if = {
+                        limit = {
+                            NOT = {
+                                check_variable = {
+                                    which = distance
+                                    which = event_target:lowest_distance_province
+                                }
+                            }
+                        }
+                        save_event_target_as = lowest_distance_province
+                    }
+                }
+            }
+
+            #         event_target:lowest_distance_province = {
+
+            # relaxing
+            event_target:lowest_distance_province = {
+                clr_province_flag = proximity_not_checked
+                set_variable = {
+                    which = alt
+                    which = distance
+                }
+
+                # 落定即剪：distance ≥ 100 时本省 proximity 必为 0，再往外推只会得到 >100 的值。
+                # Dijkstra 按 distance 升序落定 ⇒ 所有真实 distance < 100 的省都已落定并松弛过邻居，
+                # 所以跳过这两个松弛块不会丢任何合法路径。**本守卫只允许放在落定处**，
+                # 放到松弛处（读到的 distance 是临时值）会剪掉真值。
+                if = {
+                    limit = {
+                        NOT = {
+                            check_variable = {
+                                which = distance
+                                value = 100
+                            }
+                        }
+                    }
+                    every_neighbor_province = {
+                        limit = {
+                            OR = {
+                                owned_by = ROOT
+                                owner = {
+                                    overlord_of = ROOT
+                                }
+                                owner = {
+                                    is_subject_of = ROOT
+                                }
+                                AND = {
+                                    ROOT = {
+                                        is_emperor = yes
+                                    }
+                                    owner = {
+                                        is_part_of_hre = yes
+                                    }
+                                }
+                            }
+                            has_province_flag = proximity_not_checked
+                        }
+
+                        set_variable = {
+                            which = alt
+                            which = event_target:lowest_distance_province
+                        }
+
+                        set_variable = {
+                            which = alt_change
+                            value = 20
+                        }
+                        # 气候差（省域缓存 NE_s_clim_delta = |clim − oclim|×10 − 10，
+                        # 与原 10 分支链 16 格逐格等价，见方案书附表）
+                        change_variable = {
+                            which = alt_change
+                            which = NE_s_clim_delta
+                        }
+                        #####道路
+                        #####大运河
+
+                        #发展压力
+
+                        set_variable = {
+                            which = alt_change_modifier_value  # 统治效率
+                            value = 1
+                        }
+                        set_variable = {
+                            which = alt_change_modifier  # 统治效率
+                            value = 0
+                        }
+
+                        #移动速度
+                        #行政效率
+                        change_variable = {
+                            which = alt_change_modifier
+                            which = alt_change_modifier_administrative_efficiency_modifier
+                        }
+                        set_variable = {#循环
+                            which = alt_change_modifier_administrative_efficiency
+                            which = alt_change_modifier_administrative_efficiency_modifier
+                        }
+                        multiply_variable = {
+                            which = alt_change_modifier_administrative_efficiency
+                            value = 100
+                        }
+                        #沿海省份贸易竞争力
+                        if = {
+                            limit = {#沿海省份贸易竞争力province_trade_power
+                                has_port = yes
+                                province_has_center_of_trade_of_level = 1
+                            }
+                            set_variable = {
+                                which = alt_has_port_province_trade_power
+                                which = NE_s_tp
+                            }
+                            set_variable = {
+                                which = has_port_province_trade_power
+                                which = alt_has_port_province_trade_power
+                            }
+                            divide_variable = {
+                                which = has_port_province_trade_power
+                                value = 100
+                            }
+                            change_variable = {
+                                which = alt_change_modifier
+                                which = has_port_province_trade_power
+                            }
+                        }
+                        #本地容忍度
+                        #本地容忍度（省域缓存 NE_s_tol，原值）
+                        set_variable = {
+                            which = alt_province_tolerance_to_this
+                            which = NE_s_tol
+                        }
+                        set_variable = {#循环
+                            which = province_tolerance_to_this
+                            which = alt_province_tolerance_to_this
+                        }
+                        divide_variable = {
+                            which = province_tolerance_to_this
+                            value = 100
+                        }
+                        change_variable = {
+                            which = alt_change_modifier
+                            which = province_tolerance_to_this
+                        }
+                        change_variable = {
+                            which = alt_change_modifier
+                            which = province_development
+                        }
+
+                        #本地容忍度
+                        #本地容忍度
+                        set_variable = {
+                            which = alt_local_friendly_movement_speed
+                            which = NE_s_fms
+                        }
+                        set_variable = {#循环
+                            which = alt_local_friendly_movement_speed_modifier
+                            which = alt_local_friendly_movement_speed
+                        }
+                        divide_variable = {
+                            which = alt_local_friendly_movement_speed
+                            value = 0.01
+                        }
+                        change_variable = {
+                            which = alt_change_modifier
+                            which = alt_local_friendly_movement_speed_modifier
+                        }
+
+                        #集权传统
+                        #堡垒--道路
+
+                        #####水田
+                        #####农田
+                        # 地形链（省域缓存：NE_s_t_alt → alt_change；NE_s_t_mod → alt_change_modifier）
+                        change_variable = {
+                            which = alt_change
+                            which = NE_s_t_alt
+                        }
+                        change_variable = {
+                            which = alt_change_modifier
+                            which = NE_s_t_mod
+                        }
+
+                        #气候影响
+                        if = {
+                            limit = {
+                                has_climate = tropical
+                            }
+                            subtract_variable = {
+                                which = alt_change_modifier
+                                value = 0.1
+                            }
+                        }
+                        if = {
+                            limit = {
+                                has_climate = arctic
+                            }
+                            subtract_variable = {
+                                which = alt_change_modifier
+                                value = 0.1
+                            }
+                        }
+
+                        # 基础设施
+
+                        #         event_target:lowest_distance_province = {
+                        #         event_target:lowest_distance_province = {
+                        #         event_target:lowest_distance_province = {
+
+                        if = {
+                            limit = {
+                                has_building = dock
+                                event_target:lowest_distance_province = {
+                                    is_sea = yes
+                                }
+                            }
+                            change_variable = {
+                                which = alt_change_modifier
+                                value = 0.5
+                            }
+                        }
+
+                        if = {
+                            limit = {
+                                has_building = drydock
+                                event_target:lowest_distance_province = {
+                                    is_sea = yes
+                                }
+                            }
+                            change_variable = {
+                                which = alt_change_modifier
+                                value = 1
+                            }
+                        }
+
+                        # 落定本省 proximity 变化——抽取为公共子效果 NE_proximity_finalize_distance（陆地分支下限 0.1）
+                        NE_proximity_finalize_distance = { MIN = 0.1 }
+
+                    }
+                    # 海域松弛（2026-10-21 回滚到 10e0fabd 的可用写法：只用 every_neighbor_sea_zone）
+                    every_neighbor_sea_zone = {
+                        limit = {
+                            has_province_flag = proximity_not_checked
+                        }
+                        NE_proximity_relax_sea = yes
+                    }
+                }
+
+                # 2026-10-22 A4：本省 distance >= 100 → 后续候选只会更大，循环收工。
+                # 不用 else：verify_annual 的门禁要求 calc_proximity 内无 else 分支。
+                if = {
+                    limit = {
+                        check_variable = {
+                            which = distance
+                            value = 100
+                        }
+                    }
+                    ROOT = {
+                        set_country_flag = NE_prox_stop
+                    }
+                }
+            }
+        }
+
+        # 本轮 Dijkstra 实际迭代数（诊断用：实测时看是否逼近 5000 上限、评估耗时量级）
+        set_variable = {
+            which = NE_p_iter_used
+            which = iter
+        }
+    }
+
+    # Primary culture check for later
+    export_to_variable = {
+        which = primary_culture_var
+        value = primary_culture
+    }
+
+    every_owned_province = {
+        # 跳过年：distance 可能被他国 Dijkstra 覆写（组件省变量按省全局存储，
+        # 宗主/附庸/HRE 同伴的扫描都会写同一省）→ 恢复本国上次重算值。
+        # NE_p_dist 仅由本国 post-loop 对本省写入，无跨国串写；首年必重算，不会读到未设值。
+        # ⚠ has_country_flag 是国家级触发器：省域裸写会触发
+        #   triggerimplementation.cpp:16491 刷屏，且 NOT 后恒真 → 重算年新值被
+        #   上年备份覆写。every_owned_province 的属主即执行国，owner 包裹语义不变。
+        if = {
+            limit = {
+                owner = {
+                    not = { has_country_flag = NE_prox_recomputed }
+                }
+            }
+            set_variable = {
+                which = distance
+                which = NE_p_dist
+            }
+        }
+        # don't let go above 100 distance
+        if = {
+            limit = {
+                check_variable = {
+                    which = distance
+                    value = 100
+                }
+            }
+            set_variable = {
+                which = distance
+                value = 100
+            }
+        }
+
+        #don't let go below 0 distance
+        if = {
+            limit = {
+                NOT = {
+                    check_variable = {
+                        which = distance
+                        value = 0
+                    }
+                }
+            }
+            set_variable = {
+                which = distance
+                value = 0
+            }
+        }
+
+        set_variable = {
+            which = proximity
+            value = 100
+        }
+        subtract_variable = {
+            which = proximity
+            which = distance
+        }
+        # ---- NE: 本地统治存在（NE_local_proximity，平值）----
+        # 由建筑/省份修正提供，直接加到统治基础上，再钳制到 0~100。
+        NE_dev_read_one = { VAR = NE_local_prox KEY = NE_local_proximity }
+        change_variable = { which = proximity which = NE_local_prox }
+        if = {
+            limit = { not = { check_variable = { which = proximity value = 0 } } }
+            set_variable = { which = proximity value = 0 }
+        }
+        if = {
+            limit = { check_variable = { which = proximity value = 100 } }
+            set_variable = { which = proximity value = 100 }
+        }
+
+        integer_down = { var = proximity }
+
+        set_autonomy_from_proximity = yes
+
+        # 备份本国本次所用 distance（仅本国属省 → 无跨国串写；跳过年据此恢复）
+        set_variable = {
+            which = NE_p_dist
+            which = distance
+        }
+    }
+}
+
+# ==========================================================================
+#  海区松弛（当前作用域 = 待松弛的海区省；event_target:lowest_distance_province = 已落定源省）
+#  由 calc_proximity 的 while 循环调用。抽成独立效果是为了让三条迭代路径共用同一份成本计算：
+#    every_neighbor_province + is_sea 过滤 / every_neighbor_sea_zone / sea_zone 作用域
+#  （every_neighbor_sea_zone 在 vanilla 中零使用，1.37 下疑似不返回任何省，故三路并试取 min）
+# ==========================================================================
+NE_proximity_relax_sea = {
+    # 注意：本效果内不得出现裸 limit —— limit 只对 if/while/迭代器合法，
+    # 直接写在 scripted_effect 顶层会报 persistent.cpp:88「Unknown effect type. Key: limit」
+    # 并让整个效果失效。旗标过滤由各调用点的 limit 负责。
+    set_variable = {
+        which = alt
+        which = event_target:lowest_distance_province
+    }
+
+    set_variable = {
+        which = alt_change
+        value = 10
+    }
+
+    set_variable = {
+        which = alt_change_modifier_value  # 统治效率
+        value = 1
+    }
+    set_variable = {
+        which = alt_change_modifier  # 统治效率
+        value = 0
+    }
+
+
+    # 落定本省 proximity 变化——抽取为公共子效果 NE_proximity_finalize_distance（海域分支下限 0）
+    NE_proximity_finalize_distance = { MIN = 0 }
+
+}
+
+
+# ============================================================================
+#  年度重算的月脉冲入口（2026-10-22 从 proximity_events.txt 的 ns.2 搬来）
+# ----------------------------------------------------------------------------
+# 为什么搬：原先靠 on_actions 触发 is_triggered_only 事件，再由事件 trigger 按
+# NE_prox_month 过滤月份。实测新版比 19:23 全量回档慢 ~30 秒，而 post-loop 两版
+# 代码完全相同 → 只能是 calc_proximity 被调用次数不同，怀疑该 trigger 未生效、
+# immediate 每月都跑。改由脚本效果直接调用，月份门控写在 if 里，效果一定会执行。
+# ⚠ is_month 是 >= 语义（0 基，0 = 1 月），「== N」必须两侧收。
+# ============================================================================
+NE_prox_annual_tick = {
+    # 月份兜底：新成立国家 / 旧存档没有该变量 -> 随机分配 1..12（只执行一次）
+    if = {
+        limit = {
+            NOT = { check_variable = { which = NE_prox_month value = 1 } }
+        }
+        random_list = {
+                    1 = { set_variable = { which = NE_prox_month value = 1 } }
+                    1 = { set_variable = { which = NE_prox_month value = 2 } }
+                    1 = { set_variable = { which = NE_prox_month value = 3 } }
+                    1 = { set_variable = { which = NE_prox_month value = 4 } }
+                    1 = { set_variable = { which = NE_prox_month value = 5 } }
+                    1 = { set_variable = { which = NE_prox_month value = 6 } }
+                    1 = { set_variable = { which = NE_prox_month value = 7 } }
+                    1 = { set_variable = { which = NE_prox_month value = 8 } }
+                    1 = { set_variable = { which = NE_prox_month value = 9 } }
+                    1 = { set_variable = { which = NE_prox_month value = 10 } }
+                    1 = { set_variable = { which = NE_prox_month value = 11 } }
+                    1 = { set_variable = { which = NE_prox_month value = 12 } }
+        }
+    }
+
+    if = {
+        limit = {
+                    is_month = 0
+                    NOT = { is_month = 1 }
+                    check_variable = { which = NE_prox_month value = 1 }
+                    NOT = { check_variable = { which = NE_prox_month value = 1.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 1
+                    NOT = { is_month = 2 }
+                    check_variable = { which = NE_prox_month value = 2 }
+                    NOT = { check_variable = { which = NE_prox_month value = 2.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 2
+                    NOT = { is_month = 3 }
+                    check_variable = { which = NE_prox_month value = 3 }
+                    NOT = { check_variable = { which = NE_prox_month value = 3.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 3
+                    NOT = { is_month = 4 }
+                    check_variable = { which = NE_prox_month value = 4 }
+                    NOT = { check_variable = { which = NE_prox_month value = 4.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 4
+                    NOT = { is_month = 5 }
+                    check_variable = { which = NE_prox_month value = 5 }
+                    NOT = { check_variable = { which = NE_prox_month value = 5.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 5
+                    NOT = { is_month = 6 }
+                    check_variable = { which = NE_prox_month value = 6 }
+                    NOT = { check_variable = { which = NE_prox_month value = 6.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 6
+                    NOT = { is_month = 7 }
+                    check_variable = { which = NE_prox_month value = 7 }
+                    NOT = { check_variable = { which = NE_prox_month value = 7.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 7
+                    NOT = { is_month = 8 }
+                    check_variable = { which = NE_prox_month value = 8 }
+                    NOT = { check_variable = { which = NE_prox_month value = 8.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 8
+                    NOT = { is_month = 9 }
+                    check_variable = { which = NE_prox_month value = 9 }
+                    NOT = { check_variable = { which = NE_prox_month value = 9.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 9
+                    NOT = { is_month = 10 }
+                    check_variable = { which = NE_prox_month value = 10 }
+                    NOT = { check_variable = { which = NE_prox_month value = 10.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 10
+                    NOT = { is_month = 11 }
+                    check_variable = { which = NE_prox_month value = 11 }
+                    NOT = { check_variable = { which = NE_prox_month value = 11.5 } }
+        }
+        NE_prox_annual_work = yes
+    }
+    else_if = {
+        limit = {
+                    is_month = 11
+                    check_variable = { which = NE_prox_month value = 12 }
+        }
+        NE_prox_annual_work = yes
+    }
+}
+
+# 单个国家的年度工作（原 ns.2 的 immediate 内容，逐字搬移）
+NE_prox_annual_work = {
+    # ---- 重算频率门控（2026-10-21）----
+    # 玩家（ai = no）与列强每年重算；其余 AI 每 5 年一次，按 NE_prox_phase 错开。
+    # 不重算的年份连 calc_proximity 都不调用：distance/proximity/alt_change/自治度
+    # 全部保持上年值（distance 在 NE_proximity.txt 之外无任何读取方）。
+    # 相位兜底：新成立国家 / 旧存档没有该变量时置 1，本年即算。
+    if = {
+        limit = {
+            NOT = { check_variable = { which = NE_prox_phase value = 1 } }
+        }
+        set_variable = { which = NE_prox_phase value = 1 }
+    }
+    # check_variable 是 >= 语义，== 1 用「>=1 且 <1.5」表达（相位恒为整数）
+    if = {
+        limit = {
+            OR = {
+                ai = no
+                is_great_power = yes
+                AND = {
+                    check_variable = { which = NE_prox_phase value = 1 }
+                    NOT = { check_variable = { which = NE_prox_phase value = 1.5 } }
+                }
+            }
+        }
+        calc_proximity = yes
+    }
+    # 相位推进 1..5
+    change_variable = { which = NE_prox_phase value = 1 }
+    if = {
+        limit = { check_variable = { which = NE_prox_phase value = 6 } }
+        set_variable = { which = NE_prox_phase value = 1 }
+    }
+    # 发展上限是独立系统，保持每年刷新（它内部会调 NE_dev_read_national_prox 刷新国级缓存）
+    calculate_dev_capacity_effect = yes
+}

@@ -1,0 +1,4 @@
+﻿#3606 - RNW
+discovered_by = nomad_group
+discovered_by = western
+discovered_by = eastern

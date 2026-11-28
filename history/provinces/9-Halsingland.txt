@@ -1,0 +1,15 @@
+﻿#9 - H?lsingland
+owner = SWE
+controller = SWE
+culture = swedish
+religion = catholic
+trade_goods = fish
+discovered_by = eastern
+discovered_by = western
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "G"
+add_core = SWE
+hre = no

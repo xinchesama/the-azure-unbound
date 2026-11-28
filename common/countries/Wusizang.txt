@@ -1,0 +1,106 @@
+#Country Name: Please see filename.
+
+graphical_culture = asiangfx
+
+color = { 177  207  205 }
+revolutionary_colors = { 10  0  10 }
+
+historical_idea_groups = {
+	religious_ideas
+	offensive_ideas
+	trade_ideas
+	defensive_ideas
+	economic_ideas
+	spy_ideas
+	diplomatic_ideas
+	administrative_ideas
+}
+
+historical_units = {
+	east_asian_spearmen
+	eastern_bow
+	asian_arquebusier
+	asian_charge_cavalry
+	asian_mass_infantry
+	asian_musketeer
+	reformed_asian_musketeer
+	reformed_asian_cavalry
+}
+
+monarch_names = {
+	"根敦朱巴 #0" = 20  # 来源:原版
+	"札巴迥乃 #0" = 20  # 来源:原版
+	"桑结坚赞桑布 #0" = 20  # 来源:原版
+	"D鰊-y?Dorje #0" = 20
+	"阿旺南杰 #0" = 20  # 来源:原版
+	"T鰊dup Tseten #0" = 20
+	"Ph黱tso Namgye #0" = 20
+	"噶玛才旦 #0" = 20  # 来源:原版
+	"拉旺多杰 #0" = 20  # 来源:原版
+	"噶玛 丹迥旺波 #0" = 20  # 来源:原版
+	"固始 #0" = 20  # 来源:原版
+	"达延 #0" = 20  # 来源:原版
+	"丹增 达赖 #0" = 20  # 来源:原版
+	"拉藏 #0" = 20  # 来源:原版
+	"策妄阿喇布坦 #0" = 20  # 来源:原版
+	"颇罗鼐 索南多杰 #0" = 20  # 来源:原版
+	"居美南杰 #0" = 20  # 来源:原版
+	"罗桑嘉措 #0" = 20  # 来源:原版
+	"仓央嘉措 #0" = 20  # 来源:原版
+	"格桑嘉措 #0" = 20  # 来源:原版
+	"强白嘉措 #0" = 20  # 来源:原版
+	"隆朵嘉措 #0" = 20  # 来源:原版
+	"楚臣嘉措 #0" = 20  # 来源:原版
+	"根敦嘉措 #0" = 10  # 2nd Dalai Llama  # 来源:原版
+	"索南嘉措 #0" = 10  # 3rd & 4th Dalai Llama  # 来源:原版
+	"第巴桑杰嘉措 #0" = 5  # Regent between 5th & 6th Dalai Llama  # 来源:原版
+	"阿旺伊西嘉措 #0" = 5  # Attempted Mongolian coup over 6th Dalai Llama  # 来源:原版
+	"绛曲" = 1  # 来源:原版
+	"萨迦坚赞" = 1  # 来源:原版
+	"札巴仁钦" = 1  # 来源:原版
+	"札巴绛曲" = 1  # 来源:原版
+	"札巴迥乃" = 1  # 来源:原版
+	"桑杰嘉措 #0" = 0  # 来源:原版
+	"洛桑 益西 #0" = 0  # 来源:原版
+	"班丹 益西 #0" = 0  # 来源:原版
+	"阿沛达那 #0" = 0  # 来源:原版
+	"晋美 旺杰 #0" = 0  # 来源:原版
+	"扎西群培 #0" = 0  # 来源:原版
+	"巴普 格敦 #0" = 0  # 来源:原版
+	"饶登 #0" = 0  # 来源:原版
+	"僧格 #0" = 0  # 来源:原版
+	"噶尔丹 #0" = 0  # 来源:原版
+	"固始 #0" = 0  # 来源:原版
+	
+	"迦摩罗 #0" = -1  # 来源:原版
+	"英迪拉 #0" = -1  # 来源:原版
+	"苏拉 巴里涅 #0" = -1  # 来源:原版
+	"贡桑 #0" = -1  # 来源:原版
+	"德吉 曲登 #0" = -1  # 来源:原版
+}
+
+leader_names = {
+	Gampo
+	Srong
+	Sregs
+	Thekchen
+	Sonam
+	Tashi
+	Tsewang
+	Wangdue
+	Wangdak
+	Phuntsok
+}
+
+ship_names = {
+	Barkam
+	Dartsendo
+	Gyantse Gartse
+	Lhasa Lhotse
+	Makalu 
+	Nagqu Nyingchi Nedong
+	Pelbar
+	Qamdo
+	Shigatse Sakya
+	Tinggri
+}

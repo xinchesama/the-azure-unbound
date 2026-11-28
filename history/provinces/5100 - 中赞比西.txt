@@ -1,0 +1,10 @@
+﻿#5100 - 中赞比西
+culture = lunda
+religion = shamanism
+trade_goods = fur
+discovered_by = central_african
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+hre = no

@@ -1,0 +1,180 @@
+
+
+# 3 = {
+# 	if = {
+# 		limit = {
+# 			ROOT = {
+# 				religion = confucianism
+# 			}
+# 		}
+# 		ROOT = {
+# 			add_harmony = -1
+# 			add_harmonization_progress = 1
+# 			add_mandate = 0.33
+# 			add_meritocracy = -1
+# 			add_manpower = 0.5
+# 			add_army_professionalism = 0.01
+# 		}
+# 	}
+# }
+# on_battle_lost_country = {
+# 	if = {
+# 		limit = {
+# 			ROOT = {
+# 				religion = confucianism
+# 			}
+# 		}
+# 		ROOT = {
+# 			add_harmony = 1
+# 			add_harmonization_progress = -1
+# 			add_mandate = -0.33
+# 			add_meritocracy = 1
+# 			add_manpower = -0.5
+# 			add_army_professionalism = -0.01
+# 		}
+# 	}
+# }
+on_battle_won_country = {
+    if = {
+        limit = {
+            has_country_modifier = NE_jishhi_anguo#济世安国 战斗胜利获得一点贤能值
+            ROOT = {
+                religion = confucianism
+            }
+        }
+        ROOT = {
+            add_meritocracy = 1
+        }
+    }
+}
+on_battle_won_country = {
+    if = {
+        limit = {
+            has_country_modifier = NE_cunxin_anbang#存心安邦 战斗胜利获得一点和谐度
+            ROOT = {
+                religion = confucianism
+            }
+        }
+        ROOT = {
+            add_harmony = 1
+            # add_harmonization_progress = 1
+        }
+    }
+}
+on_battle_won_country = {
+    if = {
+        limit = {
+            has_country_modifier = NE_jishhi_xinggup#济世兴国 战斗胜利失去一点贤能值
+            ROOT = {
+                religion = confucianism
+            }
+        }
+        ROOT = {
+            add_meritocracy = -1
+        }
+    }
+}
+on_battle_won_country = {
+    if = {
+        limit = {
+            has_country_modifier = NE_cunxin_xingbang #存心兴邦 战斗胜利失去一点和谐度
+            ROOT = {
+                religion = confucianism
+            }
+        }
+        ROOT = {
+            add_harmony = -1
+            # add_harmonization_progress = 1
+        }
+    }
+}
+
+on_battle_won_country = {
+    if = {
+        limit = {
+            has_country_modifier = NE_xinchao_huanghuang_yie #新朝煌煌业
+            is_emperor_of_china = yes
+        }
+        ROOT = {
+            add_mandate = 0.33
+        }
+    }
+}
+# on_siege_lost_province = {
+# 		if = {
+# 		limit = {
+# 			ROOT = {
+# 				NOT = {local_autonomy = 50}
+# 				religion = confucianism
+# 				superregion =  china_superregion
+# 			}
+# 		}
+# 		ROOT = {
+# 			add_local_autonomy = 10
+# 		}
+# 	}
+# }
+
+on_battle_won_country = {
+    if = {
+        limit = {
+            has_country_modifier = NE_qiangpao_jingong
+        }
+        ROOT = {
+            add_government_power = { #增加<government_power_type_id>进度
+                mechanic_type = zhuwang_interaction_mechanic
+                power_type = zhuwang_adm_power
+                value = 0.5
+            }
+            add_government_power = { #增加<government_power_type_id>进度
+                mechanic_type = dahan_dread
+                power_type = dahan_dread_power
+                value = 0.5
+            }
+        }
+    }
+}
+on_battle_lost_country = {
+    if = {
+        limit = {
+            has_country_modifier = NE_qiangpao_jingong
+        }
+        ROOT = {
+            add_government_power = { #增加<government_power_type_id>进度
+                mechanic_type = zhuwang_interaction_mechanic
+                power_type = zhuwang_adm_power
+                value = -1
+            }
+            add_government_power = { #增加<government_power_type_id>进度
+                mechanic_type = dahan_dread
+                power_type = dahan_dread_power
+                value = -1
+            }
+            add_prestige = -1
+        }
+    }
+}
+
+# ＃ 省份
+# ＃ root = 位置，from = 失利的国家
+# on_battle_won_province = {
+#     if = {
+#         limit = {
+# 			or = {
+# 				root = {
+#             is_capital_of = from
+# 			}
+# 			and = {
+# 				root = {
+# 				base_manpower = 5
+# 				base_production = 5
+# 				base_tax = 5
+# 		    }
+# 			    }
+# 		    }
+#         }
+#     }
+# 	root = {
+#         add_reform_center = jingxueism
+# 	}
+# }

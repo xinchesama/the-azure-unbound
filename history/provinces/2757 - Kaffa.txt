@@ -1,0 +1,15 @@
+﻿#2757 - Kaffa
+owner = KAF
+controller = KAF
+culture = sidamo
+religion = coptic
+trade_goods = gold
+discovered_by = east_african
+discovered_by = muslim
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Anderaccha"
+add_core = KAF
+hre = no

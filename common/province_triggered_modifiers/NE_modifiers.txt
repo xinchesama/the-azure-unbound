@@ -1,0 +1,16 @@
+# ============================================================================
+# NE_modifiers.txt — 原「月度脉冲」触发修正（已停用）
+# ----------------------------------------------------------------------------
+# 历史：本修正挂在 history/provinces/1821 - Nanjing.txt，靠 on_activation
+#       每 2 个月调用一次 every_country → auto_dev_effect。
+# 实测：on_activation 在开局省份尚未归属时触发，every_country 无省可处理，
+#       导致 auto_dev_effect 从未执行（存档中 tax_progress 出现 0 次）。
+# 现状：已改由 common/on_actions/NE_dev_on_actions.txt 的 on_monthly_pulse 驱动。
+#       本修正保留定义但 trigger 恒假，避免重复触发。
+# ============================================================================
+NYAB_monthly_event_pulse = {
+    potential = { }
+    trigger = { always = no }
+    on_activation = { }
+    on_deactivation = { }
+}

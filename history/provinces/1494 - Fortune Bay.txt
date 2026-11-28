@@ -1,0 +1,2 @@
+﻿#1494 - Fortune Bay
+discovered_by = north_american

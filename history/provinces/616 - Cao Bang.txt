@@ -1,0 +1,15 @@
+﻿#616 - Viet Bac
+owner = DAI
+controller = DAI
+culture = zhuang
+religion = mahayana
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Cao"
+add_core = DAI
+hre = no

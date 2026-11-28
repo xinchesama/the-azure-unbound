@@ -1,0 +1,6 @@
+government = tribal   
+add_government_reform = dahan_zhuwang
+technology_group = nomad_group
+religion = vajrayana
+primary_culture = mongol
+capital = 2191

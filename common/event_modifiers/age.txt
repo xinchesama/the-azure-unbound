@@ -1,0 +1,115 @@
+guanliao_xingzheng = {  # 官僚行政
+    governing_capacity = 200
+    num_of_age_rewards = 1
+}
+
+renkou_tongji = {  # 人口统计
+    global_manpower_modifier = 0.25
+    num_of_age_rewards = 1
+}
+
+zhijie_shuizhi = {  # 直接税制
+    max_absolutism = 25
+    num_of_age_rewards = 1
+}
+
+guoji_zhixu = {  # 国际秩序
+    reduced_liberty_desire = 20
+    num_of_age_rewards = 1
+}
+
+changzhu_dashi = {  # 常驻大使
+    diplomats = 1
+    num_of_age_rewards = 1
+}
+
+fali_xuancheng = {  # 法理宣称
+    global_colonial_growth = 25
+    num_of_age_rewards = 1
+}
+
+banglian_tixi = {  # 邦联体系
+    diplomatic_annexation_cost = -0.15
+    num_of_age_rewards = 1
+}
+
+huoyao_wuqi = {  # 火药武器
+    infantry_fire = 0.25
+    num_of_age_rewards = 1
+}
+
+zhuanye_paobing = {  # 专业炮兵
+    artillery_fire = 0.5
+    num_of_age_rewards = 1
+}
+
+changbei_jundui = {  # 常备军队
+    discipline = 0.05
+    num_of_age_rewards = 1
+}
+
+yuanyang_haijun = {  # 远洋海军
+    number_of_cannons_modifier = 0.1
+    range = 0.25
+    num_of_age_rewards = 1
+}
+
+
+zanzhu_jinbu = {  # 赞助进步
+    institution_spread_from_true_faith = 0.5
+    num_of_age_rewards = 1
+}
+
+changshe_neige = {  # 常设内阁
+    governing_capacity = 100
+    max_absolutism = 10
+    num_of_age_rewards = 1
+}
+
+xingzheng_gaige = {  # 行政改革
+    administrative_efficiency = 0.05
+    num_of_age_rewards = 1
+}
+
+ditu_huizhi = {  # 地图绘制
+    province_warscore_cost = -0.2
+    auto_explore_adjacent_to_colony = yes
+    num_of_age_rewards = 1
+}
+
+waijiao_bumen = {  # 外交部门
+    ae_impact = -0.2
+    num_of_age_rewards = 1
+}
+
+yinhang_xitong = {  # 银行系统
+    interest = -1
+    num_of_age_rewards = 1
+}
+
+zhi_min_jigou = {  # 殖民机构
+    native_uprising_chance = -0.5
+    may_establish_frontier = yes
+    num_of_age_rewards = 1
+}
+
+biaozhun_koujing = {  # 标准口径
+    reinforce_speed = 0.5
+    num_of_age_rewards = 1
+}
+
+xianlie_bubing = {  # 线列步兵
+    land_morale_constant = 1
+    num_of_age_rewards = 1
+}
+
+fengfan_huopao = {  # 风帆火炮
+    number_of_cannons_modifier = 0.5
+    num_of_age_rewards = 1
+}
+
+quanqiu_maoyi = {  # 全球贸易
+    trade_range_modifier = 0.5
+    placed_merchant_power = 5
+    num_of_age_rewards = 1
+}

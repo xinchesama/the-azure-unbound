@@ -1,0 +1,2 @@
+﻿#1922 - Great salt lake
+discovered_by = north_american

@@ -1,0 +1,1405 @@
+# 由 tools/gen_law_submod.py 生成，勿手改。
+# 律令：按历史重要性排列的 20 层（ADR-0041）
+
+### socioeconomic / law_econ_tax
+law_econ_tax_none = { # 无征税
+	icon = "landscape"
+	modifiers = {
+		global_tax_modifier = -0.5
+		global_unrest = -2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_donation = { # 自愿捐赠
+	icon = "clergyman"
+	modifiers = {
+		global_tax_modifier = -0.25
+		all_estate_loyalty_equilibrium = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_light = { # 轻税薄赋
+	icon = "generic_people"
+	modifiers = {
+		global_tax_modifier = -0.1
+		global_unrest = -2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_normal = { # 正常税收
+	icon = "paper_with_seal_3"
+	modifiers = {
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_farming = { # 包税制
+	icon = "merchant"
+	modifiers = {
+		global_tax_modifier = 0.15
+		burghers_influence_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_grain_levy = { # 实物征购
+	icon = "peasants"
+	modifiers = {
+		global_tax_modifier = 0.1
+		global_manpower_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_harsh = { # 横征暴敛
+	icon = "rioting_burning"
+	modifiers = {
+		global_tax_modifier = 0.3
+		global_unrest = 3
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_herd_tribute = { # 畜牧贡赋
+	icon = "cossacks"
+	modifiers = {
+		global_tax_modifier = 0.05
+		global_manpower_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_two_tax = { # 夏秋两税
+	icon = "paper_with_seal"
+	modifiers = {
+		global_tax_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_tax_single_whip = { # 赋役折银
+	icon = "corvee_reform"
+	modifiers = {
+		global_tax_modifier = 0.15
+		production_efficiency = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### socioeconomic / law_econ_land
+law_econ_land_manor = { # 大庄园
+	icon = "castle"
+	modifiers = {
+		production_efficiency = 0.2
+		global_unrest = 2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_land_equal_field = { # 计口授田
+	icon = "map_2"
+	modifiers = {
+		production_efficiency = 0.1
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_land_tenancy = { # 租佃制
+	icon = "nobleman"
+	modifiers = {
+		production_efficiency = 0.15
+		nobles_influence_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_land_pasture_common = { # 牧场共有
+	icon = "horde_riding"
+	modifiers = {
+		production_efficiency = -0.05
+		global_unrest = -1
+		land_forcelimit_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_land_tribal_commons = { # 部族共有地
+	icon = "retain_tribal_hierarchy"
+	modifiers = {
+		production_efficiency = 0.05
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_land_communal_plots = { # 公社份地
+	icon = "peasant_republic"
+	modifiers = {
+		production_efficiency = 0.1
+		global_unrest = -2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_land_uncodified_land = { # 无成文地制
+	icon = "neutral_ground"
+	modifiers = {
+		production_efficiency = -0.1
+		global_tax_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_admin_origin
+law_admin_origin_local_hereditary = { # 地方世袭
+	icon = "imperial_nobility_reform"
+	modifiers = {
+		min_autonomy = 15
+		nobles_influence_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_origin_noble_appoint = { # 任命贵族
+	icon = "noble_indian"
+	modifiers = {
+		nobles_influence_modifier = 0.15
+		all_estate_loyalty_equilibrium = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_origin_sale = { # 出售官职
+	icon = "black_market_consortium"
+	modifiers = {
+		global_tax_modifier = 0.1
+		global_unrest = 1
+		burghers_influence_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_origin_examined = { # 考课制
+	icon = "examination_system_reform"
+	modifiers = {
+		advisor_cost = -0.15
+		adm_tech_cost_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_origin_central_appoint = { # 中央指派
+	icon = "imperial_russia"
+	modifiers = {
+		governing_capacity = 150
+		state_governing_cost = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_admin_size
+law_admin_size_none = { # 无官僚
+	icon = "chieftain"
+	modifiers = {
+		governing_capacity = -200
+		state_governing_cost = 0.3
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_size_household = { # 家臣制
+	icon = "royal_court"
+	modifiers = {
+		governing_capacity = -50
+		state_governing_cost = 0.15
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_size_clerks = { # 书吏制
+	icon = "stone_tablet"
+	modifiers = {
+		governing_capacity = 100
+		state_governing_cost = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_size_salaried = { # 科层制
+	icon = "politician"
+	modifiers = {
+		governing_capacity = 250
+		state_governing_cost = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_size_bureaucracy = { # 庞大科层
+	icon = "council"
+	modifiers = {
+		governing_capacity = 400
+		state_governing_cost = -0.25
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_admin_local
+law_admin_local_confederate = { # 邦联制
+	icon = "kongsi_federation"
+	modifiers = {
+		global_unrest = -2
+		global_tax_modifier = -0.15
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_local_feudal = { # 分封制
+	icon = "feudal_levies"
+	modifiers = {
+		land_forcelimit_modifier = 0.2
+		nobles_influence_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_local_adaptive = { # 因俗而治
+	icon = "regionally_elected_commanders"
+	modifiers = {
+		min_autonomy = 10
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_local_principality = { # 郡国并行
+	icon = "russian_principality"
+	modifiers = {
+		vassal_income = 0.15
+		land_forcelimit_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_local_federal = { # 联邦制
+	icon = "united_cantons_reform"
+	modifiers = {
+		num_accepted_cultures = 1
+		governing_capacity = 150
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_local_province = { # 行省制
+	icon = "provincial_government"
+	modifiers = {
+		governing_capacity = 200
+		state_governing_cost = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_local_commandery = { # 直隶郡县
+	icon = "map"
+	modifiers = {
+		global_tax_modifier = 0.1
+		governing_capacity = 100
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_admin_center
+law_admin_center_devolved = { # 完全放权
+	icon = "power_across_cities"
+	modifiers = {
+		min_autonomy = 20
+		all_estate_loyalty_equilibrium = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_admin_center_shared = { # 权力分享
+	icon = "assembly_hall"
+	modifiers = {
+		all_estate_loyalty_equilibrium = 0.05
+		global_tax_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_admin_center_checks = { # 部门制衡
+	icon = "three_classes_reform"
+	modifiers = {
+		global_unrest = -2
+		governing_capacity = -100
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_admin_center_autocratic = { # 至高专制
+	icon = "letat_cest_moi"
+	modifiers = {
+		max_absolutism = 20
+		all_estate_loyalty_equilibrium = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+### military / law_military_recruit
+law_military_recruit_militia = { # 国家民兵
+	icon = "soldiers_5"
+	modifiers = {
+		land_forcelimit_modifier = 0.1
+		land_maintenance_modifier = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_military_recruit_volunteer = { # 自愿报名
+	icon = "soldiers"
+	modifiers = {
+		global_manpower_modifier = -0.1
+		discipline = 0.02
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_military_recruit_mercenary = { # 募兵招募
+	icon = "mercenaries"
+	modifiers = {
+		mercenary_cost = -0.15
+		land_maintenance_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_military_recruit_periodic = { # 定期征兵
+	icon = "soldiers_2"
+	modifiers = {
+		global_manpower_modifier = 0.1
+		manpower_recovery_speed = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_military_recruit_conscript = { # 强制征召
+	icon = "soldiers_3"
+	modifiers = {
+		global_manpower_modifier = 0.15
+		global_unrest = 1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_military_recruit_levy_en_masse = { # 全民皆兵
+	icon = "tribal_martial_society"
+	modifiers = {
+		land_forcelimit_modifier = 0.25
+		land_maintenance_modifier = -0.15
+		discipline = -0.02
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### military / law_military_structure
+law_military_structure_fanzhen = { # 边镇节度
+	icon = "mountain_fort"
+	modifiers = {
+		land_forcelimit_modifier = 0.25
+		global_unrest = 2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_military_structure_fubing = { # 兵农合一
+	icon = "soldiers_4"
+	modifiers = {
+		global_manpower_modifier = 0.1
+		global_regiment_cost = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_military_structure_standing = { # 常备军
+	icon = "line_infantry"
+	modifiers = {
+		discipline = 0.05
+		land_maintenance_modifier = 0.2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### military / law_naval
+law_naval_no_navy = { # 不设舰队
+	icon = "sailors"
+	modifiers = {
+		navy_tradition_decay = 0.05
+		max_flagships = -2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_naval_armed_merchants = { # 商船武装
+	icon = "war_ship"
+	modifiers = {
+		num_of_ports = -1
+		sailor_maintenance_modifer = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_naval_privateering = { # 私掠许可
+	icon = "sea_raiders"
+	modifiers = {
+		capture_ship_chance = 0.15
+		navy_tradition_decay = -0.01
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_naval_coastal_defense = { # 近海防御
+	icon = "marine"
+	modifiers = {
+		num_of_ports = 1
+		siege_blockade_progress = 1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_naval_ocean_fleet = { # 远洋舰队
+	icon = "admiralty_reform"
+	modifiers = {
+		naval_morale = 0.1
+		max_flagships = 2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_naval_sea_power = { # 海上霸权
+	icon = "admiral_king_reform"
+	modifiers = {
+		naval_morale = 0.15
+		max_flagships = 3
+		siege_blockade_progress = 2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_legal_system
+law_legal_system_customary = { # 部族习惯法
+	icon = "native_codified_power_reform"
+	modifiers = {
+		global_unrest = -1
+		min_autonomy = 10
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legal_system_religious = { # 宗教法
+	icon = "fiqh_laws"
+	modifiers = {
+		clergy_influence_modifier = 0.1
+		religious_unity = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legal_system_revolutionary = { # 革命法典
+	icon = "revolutionary_council_reform"
+	modifiers = {
+		global_unrest = -2
+		all_estate_loyalty_equilibrium = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legal_system_precedent = { # 判例法
+	icon = "judge"
+	modifiers = {
+		burghers_influence_modifier = 0.05
+		trade_efficiency = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legal_system_code = { # 律令法典
+	icon = "justicia_de_aragon"
+	modifiers = {
+		global_tax_modifier = 0.05
+		governing_capacity = 50
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legal_system_statute = { # 成文法典
+	icon = "constitution"
+	modifiers = {
+		global_tax_modifier = 0.1
+		state_governing_cost = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### succession / law_succession
+law_succession_partible = { # 分割继承制
+	icon = "man_and_children"
+	modifiers = {
+		nobles_influence_modifier = 0.15
+		land_forcelimit_modifier = -0.1
+		stability_cost_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_elective = { # 推举制
+	icon = "elective_monarchy"
+	modifiers = {
+		all_estate_loyalty_equilibrium = 0.1
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_ultimogeniture = { # 幼子继承制
+	icon = "queen"
+	modifiers = {
+		global_manpower_modifier = 0.05
+		stability_cost_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_seniority = { # 兄终弟及
+	icon = "king_2"
+	modifiers = {
+		nobles_influence_modifier = 0.1
+		stability_cost_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_merit = { # 择贤而立
+	icon = "reformer"
+	modifiers = {
+		advisor_cost = -0.1
+		stability_cost_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_adoption = { # 收养继承
+	icon = "man_on_podium"
+	modifiers = {
+		all_estate_loyalty_equilibrium = 0.05
+		stability_cost_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_primogeniture = { # 嫡长继承
+	icon = "crown"
+	modifiers = {
+		stability_cost_modifier = -0.1
+		all_estate_loyalty_equilibrium = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_salic = { # 男系嫡长
+	icon = "crown_highlighted"
+	modifiers = {
+		stability_cost_modifier = -0.1
+		prestige = 0.25
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+law_succession_secret = { # 密定储位
+	icon = "king_highlighted"
+	modifiers = {
+		stability_cost_modifier = -0.05
+		global_unrest = -2
+	}
+	ai = {
+		factor = 1
+	}
+	removed_effect = {
+		add_stability = -1
+		add_country_modifier = {
+			name = "law_reverted_penalty"
+			duration = 3650
+		}
+	}
+}
+
+### estate / law_estate_gentry
+law_estate_gentry_loose = { # 放任不治
+	icon = "rioting_burning_2"
+	modifiers = {
+		all_estate_loyalty_equilibrium = -0.05
+		global_unrest = 1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_estate_gentry_gentry = { # 士绅共治
+	icon = "boyar"
+	modifiers = {
+		nobles_influence_modifier = 0.1
+		global_tax_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_estate_gentry_clan = { # 宗族自治
+	icon = "tribal_council"
+	modifiers = {
+		global_unrest = -2
+		min_autonomy = 10
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_estate_gentry_none = { # 编户直管
+	icon = "spy"
+	modifiers = {
+		governing_capacity = 100
+		global_tax_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### estate / law_estate_merchant
+law_estate_merchant_free = { # 自由经商
+	icon = "merchant_ship"
+	modifiers = {
+		global_trade_power = 0.15
+		burghers_influence_modifier = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_estate_merchant_guild = { # 行会
+	icon = "signoria_reform"
+	modifiers = {
+		trade_efficiency = 0.1
+		burghers_influence_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_estate_merchant_licensed = { # 官营
+	icon = "trading_city"
+	modifiers = {
+		global_trade_power = 0.05
+		burghers_influence_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_estate_merchant_suppress = { # 抑商
+	icon = "fist_in_air"
+	modifiers = {
+		burghers_influence_modifier = -0.1
+		global_trade_power = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_assembly
+law_assembly_elective_assembly = { # 民选议会
+	icon = "ballot_box"
+	modifiers = {
+		all_estate_loyalty_equilibrium = 0.1
+		global_tax_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_assembly_two_chamber = { # 两院制
+	icon = "parliament_hall"
+	modifiers = {
+		all_estate_loyalty_equilibrium = 0.05
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_assembly_court_council = { # 宫廷会议
+	icon = "royal_favoritism"
+	modifiers = {
+		governing_capacity = 50
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_assembly_none = { # 无议事机构
+	icon = "absolutist_france_reform"
+	modifiers = {
+		max_absolutism = 10
+		all_estate_loyalty_equilibrium = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_legitimacy
+law_legitimacy_popular = { # 民意授权
+	icon = "government_for_people_reform"
+	modifiers = {
+		global_unrest = -1
+		global_tax_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legitimacy_contract = { # 契约君权
+	icon = "the_social_contract"
+	modifiers = {
+		stability_cost_modifier = -0.1
+		all_estate_loyalty_equilibrium = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legitimacy_hereditary_right = { # 血统正统
+	icon = "blood_theocracy_reform"
+	modifiers = {
+		stability_cost_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legitimacy_mandate = { # 天命所归
+	icon = "celestial_empire"
+	modifiers = {
+		prestige = 0.5
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_legitimacy_divine = { # 君权神授
+	icon = "divine_kingship_reform"
+	modifiers = {
+		max_absolutism = 10
+		stability_cost_modifier = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### socioeconomic / law_culture
+law_culture_pluralistic = { # 放任多元
+	icon = "sisterhood"
+	modifiers = {
+		num_accepted_cultures = 1
+		global_unrest = -1
+		global_tax_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_culture_open_adoption = { # 开放吸纳
+	icon = "compass"
+	modifiers = {
+		advisor_cost = -0.1
+		global_institution_spread = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_culture_assimilation = { # 熔铸一体
+	icon = "articles_of_agreement"
+	modifiers = {
+		global_unrest = -2
+		stability_cost_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_culture_state_orthodoxy = { # 教化同风
+	icon = "state_madrasas_reform"
+	modifiers = {
+		global_unrest = -1
+		global_tax_modifier = 0.05
+		num_accepted_cultures = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_culture_cultural_purge = { # 禁绝异俗
+	icon = "siege"
+	modifiers = {
+		global_unrest = 2
+		num_accepted_cultures = -2
+		religious_unity = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### religious / law_religion_policy
+law_religion_policy_tolerant = { # 宽容并包
+	icon = "religious_harmony_reform"
+	modifiers = {
+		tolerance_heretic = 1
+		tolerance_heathen = 1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_policy_syncretic = { # 诸教并立
+	icon = "all_under_tengri_reform"
+	modifiers = {
+		tolerance_heathen = 1
+		religious_unity = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_policy_exclusive = { # 独尊一教
+	icon = "church"
+	modifiers = {
+		religious_unity = 0.1
+		tolerance_heathen = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_policy_suppressive = { # 严格排他
+	icon = "warrior_monks_reform"
+	modifiers = {
+		global_missionary_strength = 0.01
+		global_unrest = 1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### religious / law_religion_clergy
+law_religion_clergy_laissez = { # 放任自流
+	icon = "people_walking"
+	modifiers = {
+		clergy_influence_modifier = -0.1
+		global_unrest = 1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_clergy_clan_rites = { # 宗族祭祀
+	icon = "shaman"
+	modifiers = {
+		nobles_influence_modifier = 0.05
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_clergy_state_rites = { # 国家公祀
+	icon = "church_and_state_reform"
+	modifiers = {
+		clergy_influence_modifier = 0.1
+		stability_cost_modifier = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_clergy_certificate = { # 僧籍制度
+	icon = "religious_leader"
+	modifiers = {
+		clergy_influence_modifier = -0.05
+		global_tax_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_clergy_church_autonomy = { # 教会自治
+	icon = "pope"
+	modifiers = {
+		clergy_influence_modifier = 0.15
+		global_tax_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_clergy_ulema_body = { # 乌莱玛体制
+	icon = "muslim"
+	modifiers = {
+		clergy_influence_modifier = 0.1
+		religious_unity = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_religion_clergy_caste_priesthood = { # 种姓祭司
+	icon = "monks"
+	modifiers = {
+		clergy_influence_modifier = 0.1
+		global_unrest = 1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### socioeconomic / law_econ_currency
+law_econ_currency_barter = { # 实物本色
+	icon = "native_trading_with_foreigners_reform"
+	modifiers = {
+		global_trade_power = -0.1
+		inflation_reduction = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_currency_convert = { # 银钱通行
+	icon = "paper_money_map"
+	modifiers = {
+		global_trade_power = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_currency_silver = { # 白银本位
+	icon = "great_sea"
+	modifiers = {
+		global_trade_power = 0.15
+		inflation_reduction = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_econ_currency_paper = { # 纸币发行
+	icon = "modern_economics_reform"
+	modifiers = {
+		inflation_reduction = -0.05
+		global_tax_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### administrative / law_admin_census
+law_admin_census_none = { # 无制度
+	icon = "tribal_lip_service"
+	modifiers = {
+		global_tax_modifier = -0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_census_local = { # 地方统计
+	icon = "diwan_al_khass_reform"
+	modifiers = {
+		global_tax_modifier = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_census_bureaucratic = { # 官僚统计
+	icon = "governing_senate"
+	modifiers = {
+		global_tax_modifier = 0.1
+		governing_capacity = 50
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_census_periodic = { # 定期统计
+	icon = "sakdina_system_reform"
+	modifiers = {
+		global_tax_modifier = 0.15
+		development_cost = 0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_admin_census_full = { # 人口普查
+	icon = "enlightenment"
+	modifiers = {
+		global_tax_modifier = 0.2
+		state_governing_cost = 0.1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### international / law_intl_trade
+law_intl_trade_restrict_trade = { # 限制贸易
+	icon = "war_against_the_world"
+	modifiers = {
+		global_trade_power = 0.1
+		trade_efficiency = -0.05
+		diplomatic_reputation = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_intl_trade_state_trade = { # 官营贸易
+	icon = "colonial_companies"
+	modifiers = {
+		global_trade_power = 0.05
+		burghers_influence_modifier = -0.05
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_intl_trade_canton_system = { # 一口通商
+	icon = "consulate_of_the_sea"
+	modifiers = {
+		global_tax_modifier = 0.1
+		trade_efficiency = -0.1
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_intl_trade_sea_ban = { # 闭关自守
+	icon = "smugglers_haven"
+	modifiers = {
+		global_trade_power = -0.2
+		global_unrest = -2
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+### international / law_intl_subject
+law_intl_subject_loose = { # 羁縻自治
+	icon = "mandala_system"
+	modifiers = {
+		vassal_income = -0.15
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_intl_subject_tribute = { # 朝贡与藩属
+	icon = "peacock_throne"
+	modifiers = {
+		vassal_income = 0.2
+		global_unrest = -1
+	}
+	ai = {
+		factor = 1
+	}
+}
+
+law_intl_subject_direct_rule = { # 削藩直辖
+	icon = "absolute_shogunate_reform"
+	modifiers = {
+		vassal_income = -0.25
+		governing_capacity = 150
+	}
+	ai = {
+		factor = 1
+	}
+}
+

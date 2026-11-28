@@ -1,0 +1,41 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_china_zhili_1"
+		texturefile = "gfx//interface//government_mechanics/tianxia_zhili/GFX_china_zhili_1.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_china_zhili_2"
+		texturefile = "gfx//interface//government_mechanics/tianxia_zhili/GFX_china_zhili_2.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_china_zhili_3"
+		texturefile = "gfx//interface//government_mechanics/tianxia_zhili/GFX_china_zhili_3.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	
+    progressbartype = {
+        name = "GFX_china_zhili_bar"
+        color = { 1.0 0.0 0.0 }
+        colortwo = { 1.0 1.0 1.0 }
+        textureFile1 = "gfx/interface/government_mechanics/tianxia_zhili/GFX_china_zhili_progress_bar.dds"
+		textureFile2 = "gfx/interface/government_mechanics/tianxia_zhili/GFX_china_zhili_progress_bar_empty.dds"
+		size = { x = 232 y = 20 }
+		effectFile = "gfx/FX/progress.lua"
+    }
+
+    spriteType = {
+        name = "GFX_china_zhili_frame"
+        texturefile = "gfx/interface/government_mechanics/tianxia_zhili/GFX_china_zhili_frame.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+    }
+
+}

@@ -1,0 +1,14 @@
+﻿#5184 - 苏姆温库尔
+owner = ANU
+controller = ANU
+culture = ainu
+religion = animism
+trade_goods = fish
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Shiribeshi"
+add_core = ANU
+hre = no
+latent_trade_goods = { coal }

@@ -1,0 +1,25 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = hakka
+capital = 2156
+
+1402.6.6 = {
+	capital = 2156
+	primary_culture = hakka
+	# technology_group = high_american
+#	add_government_reform = celestial_empire_kaituotuan
+	monarch = {
+		name = "义明"
+		dynasty = "Å¼쉣"
+		adm = 4
+        	dip = 4
+        	mil = 2
+		birth_date = 1402.6.6
+		death_date = 1452.6.7
+	}
+}

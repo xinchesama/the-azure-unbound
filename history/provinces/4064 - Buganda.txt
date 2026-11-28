@@ -1,0 +1,15 @@
+﻿#4064 - Buganda
+owner = BUG
+controller = BUG
+culture = ganda
+religion = shamanism
+trade_goods = salt
+discovered_by = central_african
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Kitala"
+add_core = BUG
+hre = no
+center_of_trade = 2

@@ -1,0 +1,61 @@
+﻿l_english:
+ #外交行动
+ ask_for_tribal_vassal_title:0  "指定为附庸部落"
+ ask_for_tribal_vassal_tooltip:0  "建议他们成为一个附庸部落。\n附庸部落不占用我们的外交关系，但会互相征伐，他们拥有更强大的军事能力。"
+ ask_for_tribal_vassal_desc:0  "建议他们成为一个附庸部落。\n附庸部落不占用我们的外交关系，但会互相征伐，他们拥有更强大的军事能力。"
+ revoke_jimi_zhou_title:0  "撤销羁縻控制"
+ revoke_jimi_zhou_tooltip:0  "他们获得独立，将不再是我们羁縻州"
+ revoke_jimi_zhou_desc:0  "他们获得独立，将不再是我们羁縻州"
+ ask_for_jimi_zhou_title:0  "实行羁縻控制"
+ ask_for_jimi_zhou_tooltip:0  "建议他们成为我们的一个羁縻州。\n羁縻州是中国古代朝廷在边远少数民族地区所置之州，相比于朝贡国，它能为我们带来少量税收。"
+ ask_for_jimi_zhou_desc:0  "建议他们成为我们的一个羁縻州。\n羁縻州是中国古代朝廷在边远少数民族地区所置之州，相比于朝贡国，它能为我们带来少量税收。"
+ ask_for_duhu_title:0  "设立都护府"
+ ask_for_duhu_tooltip:0  "他们将成为一个都护府。\n都护府是中国古代为监护边境各民族而设置的军事机关。相比于羁縻州，它具有更强的军事战斗力。"
+ ask_for_duhu_desc:0  "他们将成为一个都护府。\n都护府是中国古代为监护边境各民族而设置的军事机关。相比于羁縻州，它具有更强的军事战斗力。"
+ annex_duhu_title:0  "直辖都护辖区"
+ annex_duhu_tooltip:0  "都护府将回归天朝的怀抱。"
+ annex_duhu_desc:0  "都护府将回归天朝的怀抱。"
+ ask_for_daddy_title:0  "提议向天朝朝贡"
+ ask_for_daddy_tooltip:0  "提议他们成为我们宗主国的朝贡国"
+ ask_for_daddy_desc:0  "提议他们成为我们宗主国的朝贡国"
+
+ DISTANCE:0  "边界距离"
+ RULER_DIP:0  "君主的外交能力"
+ DEVELOPMENTTHEIR:0  "他们的总发展度"
+ DIPREP:0  "外交声誉"
+ ARMYSIZE:0  "双方的陆军规模差距"
+ TECHDIF:0  "行政科技领先"
+ DEVELOPMENTOUR:0  "我们和宗主国的发展度"
+ OPINIONOVERLORD:0  "宗主国与对方的关系"
+
+ tooltip_duhu_two_hundred:0  "附属国成为都护府至少200年。"
+ tooltip_jimi_to_duhu:0  "成为都护府的一部分"
+
+
+ ask_for_dahan_zhuwang_title:0  "册封诸王"
+ ask_for_dahan_zhuwang_tooltip:0  "要求他们接受我们的册封成为大汗的诸王\n大汗不占用我们的外交关系，但会互相征伐。"
+ ask_for_dahan_zhuwang_desc:0  "要求他们接受我们的册封成为大汗的诸王\n大汗不占用我们的外交关系，但会互相征伐。"
+
+ enci_fanshu_guo_title:0  "勒令内附"
+ enci_fanshu_guo_tooltip:0  "要求他们内附成为藩王\n藩王不占用我们的外交关系"
+ enci_fanshu_guo_desc:0  "要求他们内附成为藩王\n藩王不占用我们的外交关系"
+
+ xuefan_title:0  "削藩"
+ xuefan_tooltip:0  "他们的势力已经足够强大，如果不加以遏制他们会成为天下稳定的障碍"
+ xuefan_desc:0  "他们的势力已经足够强大，如果不加以遏制他们会成为天下稳定的障碍"
+
+ chinese_unification_title:0 "统一中国"
+ chinese_unification_tooltip:0 "向该国家宣战，以统一中国地区。"
+ chinese_unification_desc:0 "中国分裂已久，天下苦战乱久矣。我朝当以武力扫平割据，恢复一统，使四海归心。此战乃正义之师，旨在结束分裂，重塑华夏秩序。"
+
+ chinese_unification_1_title:0 "霸道统一"
+ chinese_unification_1_tooltip:0 "以霸道手段强制统一中国。"
+ chinese_unification_1_desc:0 "王道已衰，霸道当行。借助强权与威慑，迫使割据势力臣服，实现中国的再度统一。无论手段如何，结果至上。"
+
+ take_mandate_title:0 "夺取天命"
+ take_mandate_tooltip:0 "向天命在身的中国皇帝宣战，夺取天命。"
+ take_mandate_desc:0 "现任天子失德，天命已衰。我朝兵强马壮，当取而代之。通过战争夺取天命，成为新的中国皇帝，统治天下。"
+
+ duoqu_tianming_title:0 "禅让天命"
+ duoqu_tianming_tooltip:0 "迫使当前皇帝以禅让形式交出天命。"
+ duoqu_tianming_desc:0 "当伪朝天命衰微至极，天下共弃之。我朝奉天承运，可迫使昏君效法尧舜，禅让帝位，以承天命，重开太平盛世。"

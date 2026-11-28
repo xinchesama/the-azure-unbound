@@ -1,0 +1,23 @@
+﻿government = monarchy
+
+add_government_reform = celestial_empire
+technology_group = chinese
+religion = confucianism
+add_harmonized_religion = mahayana
+add_harmonized_religion = taoism
+religious_school = zhuzi_school
+
+primary_culture = qin
+capital = 700
+set_country_flag = chengdai_flag
+
+1444.11.11 = {
+    monarch = {
+        name = "雍"
+        dynasty = "¿刘"
+        birth_date = 1411.4.1
+        adm = 2
+        dip = 5
+        mil = 6
+    }
+}

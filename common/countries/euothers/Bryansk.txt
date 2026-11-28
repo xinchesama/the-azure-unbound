@@ -1,0 +1,71 @@
+graphical_culture = easterngfx
+color = { 160 175 40 }
+
+historical_idea_groups = {
+	trade_ideas
+	defensive_ideas
+	offensive_ideas
+	spy_ideas
+	economic_ideas
+	diplomatic_ideas
+	innovativeness_ideas
+	quality_ideas
+}
+
+historical_units = {
+	bardiche_infantry
+	druzhina_cavalry
+	slavic_stradioti
+	eastern_militia
+	muscovite_musketeer
+	muscovite_caracolle
+	muscovite_soldaty
+	muscovite_cossack
+	russian_petrine
+	russian_lancer
+	russian_green_coat
+	russian_cuirassier
+	eastern_skirmisher
+	eastern_uhlan
+	eastern_carabinier
+	russian_mass
+}
+
+monarch_names = {
+	"Ivan #0" = 20
+	"Andrei #0" = 20
+	"Fedor #0" = 20
+	"Konstantin #0" = 20
+	"Yuri #0" = 10
+	"Vasiliy #0" = 10
+	"Svyatoslav #0" = 10
+	"Iziaslav #0" = 10
+	"Yaropolk #0" = 5
+	"Boris #0" = 5
+	"Dmitry #0" = 5
+	
+	"Serafima #0" = -1
+	"Viktoriya #0" = -1
+	"Anna #0" = -1
+	"Xenia #0" = -1
+	"Maria #0" = -1
+	"Anastasia #0" = -1
+	"Alyona #0" = -1
+	"Elizaveta #0" = -1
+	"Natasha #0" = -1
+	"Tatiana #0" = -1
+	"Nadezhda #0" = -1
+	"Uliana #0" = -3
+}
+
+leader_names = { 
+	Dorogobushsky Kashinsky Mikulinsky Telyatevsky Kholmsky 
+	Chernyatinsky Andomsky Beloselsky Vadbolsky Dyabrinsky 
+	Kargolomsky Kemsky Sugorsky Ukhtomsky Sheleshpansky
+}
+
+ship_names = {
+	Yaroslavich Volga Tvertsa Mikhail Dmitry
+	Kashin Kholmsky Torzhok "Vyshniy Voloche"
+	Zubtsov Toropets Rzev Startsa Valdai Brosno
+}

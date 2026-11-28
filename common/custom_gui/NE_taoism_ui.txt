@@ -1,0 +1,6 @@
+
+custom_icon = {
+    name = taoism_realm_desc
+    potential = { religion = taoism }
+    tooltip = taoism_realm_description
+}

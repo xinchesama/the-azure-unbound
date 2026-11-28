@@ -1,0 +1,2 @@
+﻿#5572 - 亚马逊河
+discovered_by = south_american

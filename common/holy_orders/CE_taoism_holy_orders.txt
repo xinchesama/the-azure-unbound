@@ -1,0 +1,275 @@
+
+CE_taoism_danding = {
+    icon = GFX_holy_order_CE_taoism_danding
+    trigger = {
+        religion = taoism
+		culture_group = east_asian 
+		NOT = { primary_culture = manchu_new }
+    }
+    cost = 50
+    cost_type = adm_power
+    per_province_effect = {
+        if = {
+            limit = {
+                or = {
+                    has_owner_culture = yes
+                    has_owner_accepted_culture = yes
+                }
+            }
+            change_religion = root
+        }
+        if = {
+            limit = {
+                religion = taoism
+            }
+            add_base_tax = 1
+        }
+		add_base_tax = 1
+        add_government_power = {
+            mechanic_type = taoism_daode_mechanic
+            power_type = taoism_daode_power
+            value = 0.1
+        }
+		tooltip = {
+			custom_tooltip = CE_order_adm_points.tt
+            custom_tooltip = taoism_wine.tt
+        }
+		
+        hidden_effect = {
+			add_scaled_local_adm_power = 1
+            if = {
+                limit = {
+					trade_goods = wine
+                }
+                change_trade_goods = random
+            }
+        }
+    }
+    per_province_abandon_effect = {
+		add_base_tax = -1
+		tooltip = {
+			custom_tooltip = CE_order_lost_adm_power.tt
+		}
+		hidden_effect = {
+			add_scaled_local_adm_power = -1
+		}
+    }
+    modifier = {
+        local_culture_conversion_cost = -0.25	
+		tax_income = 2
+    }
+    ai_priority = {
+        factor = 1
+		modifier = {
+            factor = 1.5
+            province_has_center_of_trade_of_level = 1
+        }
+		modifier = {
+            factor = 1.5
+            province_trade_power = 15
+        }
+        modifier = {
+            factor = 0.5
+            trade_goods = wine
+        }
+		modifier = {
+            factor = 2.0
+            NOT = { base_tax = 3 }
+        }
+        modifier = {
+            factor = 1.2
+            base_tax = 5
+        }
+		modifier = {
+            factor = 0.25
+            base_tax = 8
+        }
+		modifier = {
+            factor = 2.5
+			trade_goods = gold
+        }
+		modifier = {
+            factor = 1.5
+            devastation = 25
+        }
+    }
+}
+
+
+CE_taoism_zhanyan = {
+    icon = GFX_holy_order_CE_taoism_zhanyan
+    trigger = {
+        religion = taoism
+		culture_group = east_asian 
+		NOT = { primary_culture = manchu_new }
+    }
+    cost = 50
+    cost_type = dip_power
+    per_province_effect = {
+        if = {
+            limit = {
+                or = {
+                    has_owner_culture = yes
+                    has_owner_accepted_culture = yes
+                }
+            }
+        change_religion = root
+        }
+        if = {
+            limit = {
+                religion = taoism
+            }
+            add_base_production = 1
+        }
+		add_base_production = 1
+        add_government_power = {
+            mechanic_type = taoism_daode_mechanic
+            power_type = taoism_daode_power
+            value = 0.1
+        }
+		tooltip = {
+            custom_tooltip = CE_order_dip_points.tt
+			custom_tooltip = taoism_fish.tt
+        }
+        hidden_effect = {
+			add_scaled_local_dip_power = 1
+            if = {
+                limit = {
+					trade_goods = fish
+                }
+                change_trade_goods = random
+            }
+        }
+    }
+    per_province_abandon_effect = {
+		add_base_production = -1
+		tooltip = {
+			custom_tooltip = CE_order_lost_dip_power.tt
+		}
+		hidden_effect = {
+			add_scaled_local_dip_power = -1
+		}
+    }
+    modifier = {
+        local_hostile_attrition = 2
+		local_hostile_movement_speed = -0.25
+    }
+    ai_priority = {
+        factor = 1
+		modifier = {
+            factor = 2.0
+            has_owner_culture = no
+			has_owner_accepted_culture = no
+        }
+        modifier = {
+            factor = 1.5
+            trade_goods = fish
+        }
+		modifier = {
+            factor = 0.5
+            NOT = { trade_goods = fish }
+        }
+        modifier = {
+            factor = 1.5
+            development = 15
+        }
+		modifier = {
+            factor = 2.0
+			OR = {
+				has_building = fort_15th
+				has_building = fort_16th
+				has_building = fort_17th
+				has_building = fort_18th
+			}
+        }
+		modifier = {
+            factor = 2.5
+            devastation = 50
+        }
+    }
+}
+
+
+CE_taoism_fulu = {
+    icon = GFX_holy_order_CE_taoism_fulu
+    trigger = {
+        religion = taoism
+		culture_group = east_asian
+		NOT = { primary_culture = manchu_new }
+    }
+    cost = 50
+    cost_type = mil_power
+    per_province_effect = {
+        if = {
+            limit = {
+                or = {
+                    has_owner_culture = yes
+                    has_owner_accepted_culture = yes
+                }
+            }
+            change_religion = root
+        }
+        if = {
+            limit = {
+                religion = taoism
+            }
+            add_base_manpower = 1
+        }
+		add_base_manpower = 1
+        add_government_power = {
+            mechanic_type = taoism_daode_mechanic
+            power_type = taoism_daode_power
+            value = 0.1
+        }
+		tooltip = {
+			custom_tooltip = CE_order_mil_points.tt
+            custom_tooltip = taoism_spices.tt
+        }
+        hidden_effect = {
+			add_scaled_local_mil_power = 1
+            if = {
+                limit = {
+					trade_goods = spices
+                }
+                change_trade_goods = random
+            }
+        }
+    }
+    per_province_abandon_effect = {
+		add_base_manpower = -1
+        tooltip = {
+			custom_tooltip = CE_order_lost_mil_power.tt
+		}
+		hidden_effect = {
+			add_scaled_local_mil_power = -1
+		}
+    }
+    modifier = {
+        local_missionary_strength = 0.02
+		local_unrest = -1
+    }
+    ai_priority = {
+        factor = 1
+        modifier = {
+            factor = 0.25
+            trade_goods = spices
+			NOT = { is_year = 1600 }
+        }
+		modifier = {
+            factor = 1.5
+            owner = { is_lacking_institutions = yes }
+        }
+		modifier = {
+            factor = 0.5
+            owner = { is_lacking_institutions = no }
+        }
+        modifier = {
+            factor = 1.5
+            development = 15
+        }
+		modifier = {
+            factor = 3.5
+            devastation = 75
+        }
+    }
+}

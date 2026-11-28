@@ -1,0 +1,15 @@
+﻿#2652 - Ecab
+owner = COC
+controller = COC
+culture = yucatec
+religion = mesoamerican_religion
+trade_goods = fish
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Ecab"
+add_core = COC
+hre = no
+center_of_trade = 1

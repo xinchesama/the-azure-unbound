@@ -1,0 +1,17 @@
+﻿#2125 - Kochkor
+add_core = BJ1
+owner = BJ1
+controller = BJ1
+culture = dughlat
+religion = sunni
+trade_goods = wool
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+discovered_by = muslim
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Kochkor"
+hre = no

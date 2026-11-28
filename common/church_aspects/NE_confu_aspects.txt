@@ -1,0 +1,664 @@
+
+shengdao_zhiguo_aspect = {#"§O策论§!:圣道治国"
+    cost = 50
+    modifier = {
+        # development_cost = -0.1
+        # can_not_declare_war = yes
+        # governing_capacity = 500
+        development_cost_modifier = -0.1
+        # monthly_splendor = 2
+
+    }
+    potential = {
+        has_country_modifier = NE_shengdao_modifier_1
+    }
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_government_power = {
+                mechanic_type = tianzi_mechanic
+                power_type = NE_tianzi_adm_power
+                value = 99
+            }
+        }
+        modifier = {
+            factor = 2
+            root = { governing_capacity_percentage = 0.8 }
+        }
+        modifier = {
+            factor = 3
+            root = { governing_capacity_percentage = 1 }
+        }
+        modifier = {
+            factor = 5
+            root = { governing_capacity_percentage = 1.1 }
+        }
+    }
+
+}
+wangdao_zhiguo_aspect = {#"§O策论§!:王道治国"
+    cost = 50
+    modifier = {
+        # development_cost = -0.1
+        # monthly_splendor = 2
+        administrative_efficiency = 0.1
+        # stability_cost_to_declare_war = 1
+        # monthly_splendor = 2
+
+    }
+    potential = {
+        has_country_modifier = NE_wangdao_modifier_1
+    }
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_government_power = {
+                mechanic_type = tianzi_mechanic
+                power_type = NE_tianzi_dip_power
+                value = 99
+            }
+        }
+    }
+
+}
+badao_zhiguo_aspect = {#"§O策论§!:霸道治国"
+    cost = 50
+    modifier = {
+        yearly_harmony = -1
+        # leader_cost = -0.5
+        # movement_speed = 0.25
+        # monthly_splendor = 2
+
+    }
+    potential = {
+        has_country_modifier = NE_badao_modifier_1
+    }
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_government_power = {
+                mechanic_type = tianzi_mechanic
+                power_type = NE_tianzi_mil_power
+                value = 99
+            }
+        }
+    }
+
+}
+
+cangfu_yumin_aspect = {#"§O策论§!:藏富于民"
+    cost = 100
+    modifier = {
+        global_unrest = -2
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_2
+    }
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_government_power = {
+                mechanic_type = tianzi_mechanic
+                power_type = NE_tianzi_adm_power
+                value = 99
+            }
+        }
+    }
+}
+gumu_mianyi_aspect = {#"§O策论§!:雇募免役"
+    cost = 100
+    modifier = {
+        burghers_loyalty_modifier = 0.1
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_2
+    }
+    ai_will_do = {
+        factor = 10
+        modifier = {
+            factor = 50
+            has_government_power = {
+                mechanic_type = tianzi_mechanic
+                power_type = NE_tianzi_adm_power
+                value = 99
+            }
+        }
+    }
+}
+ziyou_zeye_aspect = {#"§O策论§!:自由择业"
+    cost = 100
+    modifier = {
+        global_monthly_devastation = -0.1
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_2
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+# [FIX duplicate aspect key] ziyou_zeye_aspect = {#"§O策论§!:重农抑商
+#     cost = 100
+#     modifier = {
+#         global_trade_goods_size_modifier = -0.25
+#         nobles_loyalty_modifier = 0.1
+#     }
+#     potential = {
+#         #has_global_flag =sob_shishua_reform_global_2
+#     }
+#     ai_will_do = {
+#         factor = 10
+#     }
+# }
+guanshu_zhuanying_aspect = {#"§O策论§!:官属专营"
+    cost = 100
+    modifier = {
+        production_efficiency = 0.1
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_2
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+shixi_wangti_aspect = {#"§O策论§!:世袭户籍"
+    cost = 100
+    modifier = {
+        global_manpower_modifier = 0.15
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_2
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+
+jingshi_zhiyong_aspect = {#"§O策论§!:经世致用"
+    cost = 100
+    modifier = {
+        # development_cost = -0.1
+        technology_cost = -0.05
+        # monthly_splendor = 2
+
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_2
+    }
+    ai_will_do = {
+        factor = 10
+    }
+
+}
+
+
+
+wuju_kuozhao_aspect = {#"§R武举§!:勇冠三军"
+    cost = 100
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_4
+    }
+    modifier = {
+        # army_tradition = 1
+        discipline = 0.05
+        # innovativeness_gain = 0.15
+    }
+
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 2
+        #     is_at_war = yes
+        # }
+    }
+}
+
+junzi_liuyi_aspect = {#"§P察举§!:君子六艺"
+    cost = 100   modifier = {
+        # discipline = 0.025
+        church_power_modifier = 0.25
+        # innovativeness_gain = 0.15
+
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_4
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 10
+        #     is_at_war = yes
+        # }
+    }
+}
+
+gewu_zhizhi_aspect = {#"§O策论§!:格物致知"
+    cost = 100   modifier = {
+        # technology_cost = -0.025
+        idea_cost = -0.05
+
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_3
+    }
+
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 2
+        #     is_at_war = no
+        # }
+    }
+}
+
+dizhangzi_jicheng_aspect = {#"§O策论§!:四民平等"
+    cost = 100   modifier = {
+        global_trade_goods_size_modifier = 0.075
+        # innovativeness_gain = 0.15
+        # reform_progress_growth = 0.1
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_4
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 2
+        #     NOT = { legitimacy_equivalent = 80 }
+        # }
+        # modifier = {
+        #     factor = 2
+        #     NOT = { legitimacy_equivalent = 60 }
+        # }
+        # modifier = {
+        #     factor = 2
+        #     NOT = { legitimacy_equivalent = 40 }
+        # }
+        # modifier = {
+        #     factor = 0
+        #     legitimacy_equivalent = 95
+        # }
+    }
+}
+
+liufang_zhidu_aspect = {#"§P察举§!达于教化"
+
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_1
+    }
+
+    cost = 100   modifier = {
+        culture_conversion_cost = -0.1
+        # global_colonial_growth = 25
+        # colonist_placement_chance = 0.15
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 2
+        #     num_of_colonies = 1
+        # }
+        # modifier = {
+        #     factor = 0
+        #     NOT = {num_of_colonies = 1}
+        #     OR = {
+        #         AND = {
+        #             NOT = {	is_institution_enabled = new_world_i}
+        #             NOT = {num_of_colonies = 1}
+        #         }
+        #         AND = {
+        #             has_institution = new_world_i
+        #             NOT = {num_of_colonies = 1}
+        #         }
+        #     }
+        # }
+        # modifier = {
+        #     factor = 2
+        #     num_of_colonists = 2
+        # }
+    }
+}
+
+
+gulichuagnxin_aspect = {#"§O策论§!:选贤任能"
+    cost = 100
+    modifier = {
+        advisor_cost = -0.15
+    }
+
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_5
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 1.5
+        #     is_at_war = no
+        # }
+
+        # modifier = {
+        #     factor = 5
+        #     corruption = 5
+
+        # }
+
+    }
+}
+
+linzhen_yingbian_aspect = {#"§R武举§!:临阵应变"
+    cost = 100
+    modifier = {
+        morale_damage_received = -0.1
+    }
+    potential = {
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+
+shenxian_shizu_aspect = {#"§R武举§!:身先士卒"
+    cost = 100
+    modifier = {
+        land_morale = 0.075
+    }
+    potential = {
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+
+shiru_pozhu_aspect = {#"§R武举§!:势如破竹"
+    cost = 100
+    modifier = {
+        siege_ability = 0.1
+    }
+    potential = {
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+
+jingzhon_baoguo_aspect = {#"§R武举§!:精忠报国"
+    cost = 100
+    modifier = {
+        attack_bonus_in_capital_terrain = 1
+    }
+    potential = {
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+binggui_shenshu_aspect = {#"§R武举§!:兵贵神速"
+    cost = 100
+    modifier = {
+        movement_speed = 0.1
+    }
+    potential = {
+    }
+    ai_will_do = {
+        factor = 10
+    }
+}
+
+sunzi_bingfa_aspect = {#"§R武举§!:孙子兵法"
+    cost = 100
+    modifier = {
+        military_tactics = 0.15
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_5
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 2
+        #     is_at_war = yes
+        #     NOT = { manpower_percentage = 0.9 }
+        # }
+        # modifier = {
+        #     factor = 2
+        #     NOT = { manpower_percentage = 0.5 }
+        # }
+
+    }
+}
+
+shinonggongshang_aspect = {#"§O策论§!:士农工商"
+    cost = 100   modifier = {
+        # global_trade_goods_size_modifier = 0.1
+        # production_efficiency = 0.1
+        stability_cost_modifier = -0.1
+
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_5
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0.5
+        #     treasury = 500
+        # }
+        # modifier = {
+        #     factor = 0.2
+        #     treasury = 2500
+        # }
+
+    }
+}
+
+shutongwen_aspect = {#"§O策论§!中央集权"
+    cost = 100
+    modifier = {
+        # culture_conversion_cost = -0.25
+        # innovativeness_gain = 0.15
+        max_absolutism = 5
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_5
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 2
+        #     unrest = 2
+        # }
+        # modifier = {
+        #     factor = 2
+        #     num_of_rebel_controlled_provinces = 1
+        # }
+    }
+}
+
+buyiyanhuozui_aspect = {#"§O策论§!言者无罪"
+    cost = 100   modifier = {
+        # global_institution_spread = 0.33
+        # innovativeness_gain = 0.15
+        yearly_corruption  = -0.1
+
+    }
+    potential = {
+        #has_global_flag =sob_shishua_reform_global_2
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 10
+        #     is_at_war = no
+        # }
+
+    }
+
+}
+sishu_wujing_aspect = {#"§G明经§!:学究五经"
+    cost = 100
+    modifier = {
+        # church_power_modifier = 0.2
+        tolerance_own = 1
+    }
+    potential = {
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     is_at_war = no
+        # }
+
+    }
+}
+chengzhu_lixue_aspect = {#"§G明经§!:四书集注"
+    cost = 100
+    modifier = {
+        yearly_harmony = 0.5
+        # global_heretic_missionary_strength = 0.02
+        # diplomats = 1
+
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     religious_unity = 0.9
+        # }
+    }
+}
+huai_rou_aspect = {#"§B修养§!:克己复礼"
+    cost = 100   modifier = {
+        # tolerance_heathen = 1.5
+        diplomatic_reputation = 1
+    }
+    potential = {
+        # 				always = no
+        # NOT = { has_global_flag =sob_shishua_reform_global_1}
+
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     is_at_war = no
+        # }
+
+    }
+}
+demilitarization_belief_aspect = {#§B修养§!:以和为贵
+    cost = 100   modifier = {
+        # yearly_harmony = 1
+        monarch_lifespan = 0.25
+        # army_tradition = -1
+        # tolerance_heathen = 1.5
+    }
+    potential = {
+        # 				always = no
+        # NOT = { has_global_flag =sob_shishua_reform_global_3}
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     is_at_war = no
+        # }
+
+    }
+
+}
+
+
+
+zongjiao_kuanrong_aspect = {#"§P察举§!天文历法"
+    cost = 100
+    potential = {
+        # 			always = no
+        # NOT = {has_global_flag =sob_shishua_reform_global_1}
+    }
+    modifier = {
+        global_institution_spread = 0.15
+        # missionaries = -1
+        # tolerance_heathen = 1.5
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     is_at_war = no
+        # }
+
+    }
+}
+
+only_books_aspect = {#§P察举§!:诗词歌赋
+    cost = 100
+    potential = {
+        # 			always = no
+        #  NOT = {    has_global_flag =sob_shishua_reform_global_2 }
+    }
+    modifier = {
+        # monthly_splendor = 1
+        all_power_cost = -0.025
+        #  		tolerance_own = 1.5
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     is_at_war = no
+        # }
+
+    }
+}
+
+chongwenyanwu_aspect = {#§B修养§!:直言极谏
+    cost = 100
+    modifier = {
+        administrative_efficiency = 0.025
+        # discipline = -0.05
+        # tolerance_heathen = 1.5
+    }
+    potential = {
+        # 		always = no
+        #  NOT = {    has_global_flag =sob_shishua_reform_global_4 }
+
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     NOT = { religious_unity = 0.8 }
+        # }
+        # modifier = {
+        #     factor = 0
+        #     unrest = 4
+        #     NOT = { stability = 0 }
+        # }
+    }
+}
+
+mysticism_belief_aspect = {#"§B修养§!:君子固穷"
+    cost = 100   modifier = {
+        # global_trade_power = -0.1
+        # tolerance_heathen = 1.5
+        global_tax_modifier = 0.1
+    }
+    potential = {
+        # 				always = no
+        #  NOT = { has_global_flag =sob_shishua_reform_global_1}
+    }
+    ai_will_do = {
+        factor = 10
+        # modifier = {
+        #     factor = 0
+        #     is_at_war = no
+        # }
+
+    }
+}

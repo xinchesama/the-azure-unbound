@@ -1,0 +1,16 @@
+﻿#802 - Chuquiabo
+owner = CLA
+controller = CLA
+culture = aimara
+religion = inti
+trade_goods = cloth
+discovered_by = south_american
+discovered_by = andean
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Chuquiabo"
+add_core = CLA
+hre = no
+center_of_trade = 2

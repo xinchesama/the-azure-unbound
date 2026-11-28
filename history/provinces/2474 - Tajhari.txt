@@ -1,0 +1,15 @@
+﻿#2474 - Tajarhi
+owner = KBO
+controller = KBO
+culture = tuareg
+religion = sunni
+trade_goods = unknown
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Tajhari"
+add_core = KBO
+hre = no

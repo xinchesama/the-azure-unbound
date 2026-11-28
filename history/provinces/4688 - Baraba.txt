@@ -1,0 +1,14 @@
+﻿#4688 - Baraba
+add_core = IS9
+owner = IS9
+controller = IS9
+culture = kirgiz
+religion = tengri_pagan_reformed
+trade_goods = livestock
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Baraba"
+hre = no

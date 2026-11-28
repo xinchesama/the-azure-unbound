@@ -1,0 +1,14 @@
+﻿#874 - Salish
+owner = SAL
+controller = SAL
+culture = salish
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Salish"
+add_core = SAL
+hre = no

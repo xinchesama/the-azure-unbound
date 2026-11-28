@@ -1,0 +1,17 @@
+﻿#4820 - Minh Quang
+owner = DAI
+controller = DAI
+culture = vietnamese
+religion = mahayana
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Minh"
+add_core = DAI
+hre = no

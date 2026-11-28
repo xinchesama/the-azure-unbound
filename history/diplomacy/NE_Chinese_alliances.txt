@@ -1,0 +1,306 @@
+
+#明朝藩镇
+
+# [FIX engine deletes this historic relation at init; subject has no land] vassal = {
+# [FIX engine deletes this historic relation at init; subject has no land]     #subject_type = "fanshu"
+# [FIX engine deletes this historic relation at init; subject has no land]     first = MNG
+# [FIX engine deletes this historic relation at init; subject has no land]     second = CN9
+# [FIX engine deletes this historic relation at init; subject has no land]     start_date = 1434.1.1
+# [FIX engine deletes this historic relation at init; subject has no land]     end_date = 1454.1.1
+# [FIX engine deletes this historic relation at init; subject has no land] }
+# [FIX engine deletes this historic relation at init; subject has no land] vassal = {
+# [FIX engine deletes this historic relation at init; subject has no land]     #subject_type = "fanshu"
+# [FIX engine deletes this historic relation at init; subject has no land]     first = MNG
+# [FIX engine deletes this historic relation at init; subject has no land]     second = CN8
+# [FIX engine deletes this historic relation at init; subject has no land]     start_date = 1434.1.1
+# [FIX engine deletes this historic relation at init; subject has no land]     end_date = 1454.1.1
+# [FIX engine deletes this historic relation at init; subject has no land] }
+# [FIX engine deletes this historic relation at init; subject has no land] vassal = {
+# [FIX engine deletes this historic relation at init; subject has no land]     #subject_type = "fanshu"
+# [FIX engine deletes this historic relation at init; subject has no land]     first = MNG
+# [FIX engine deletes this historic relation at init; subject has no land]     second = CE9
+# [FIX engine deletes this historic relation at init; subject has no land]     start_date = 1434.1.1
+# [FIX engine deletes this historic relation at init; subject has no land]     end_date = 1454.1.1
+# [FIX engine deletes this historic relation at init; subject has no land] }
+# [FIX engine deletes this historic relation at init; subject has no land] vassal = {
+# [FIX engine deletes this historic relation at init; subject has no land]     #subject_type = "fanshu"
+# [FIX engine deletes this historic relation at init; subject has no land]     first = MNG
+# [FIX engine deletes this historic relation at init; subject has no land]     second = CE7
+# [FIX engine deletes this historic relation at init; subject has no land]     start_date = 1434.1.1
+# [FIX engine deletes this historic relation at init; subject has no land]     end_date = 1454.1.1
+# [FIX engine deletes this historic relation at init; subject has no land] }
+
+#元朝诸王
+
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = KHA
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = SET
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = MN8
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = EJN
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = DYW
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = KRC
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = TNW
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = FYW
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = CN3
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = CN2
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = YUA
+#     second = CF7
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = ZH1
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = CN1
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = ZH3
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = CN0
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = ZH9
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = MHX
+#     start_date = 1444.1.1
+#     end_date = 1644.4.22
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = MJZ
+#     start_date = 1444.1.1
+#     end_date = 1644.4.22
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = EJZ
+#     start_date = 1444.1.1
+#     end_date = 1644.4.22
+# }
+
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = MYR
+#     start_date = 1444.1.1
+#     end_date = 1644.4.22
+# }
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = SOL
+#     start_date = 1444.1.1
+#     end_date = 1644.4.22
+# }
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = NHX
+#     start_date = 1444.1.1
+#     end_date = 1644.4.22
+# }
+# dependency = {
+#     subject_type = "tributary_state"
+#     first = YUA
+#     second = NVK
+#     start_date = 1444.1.1
+#     end_date = 1644.4.22
+# }
+#西北义军同盟
+
+alliance = {
+    first = MN1
+    second = MN2
+    start_date = 1434.1.1
+    end_date = 1681.12.31
+}
+
+alliance = {
+    first = MN2
+    second = MN4
+    start_date = 1434.1.1
+    end_date = 1681.12.31
+}
+
+alliance = {
+    first = MN4
+    second = MN1
+    start_date = 1434.1.1
+    end_date = 1681.12.31
+}
+
+alliance = {
+    first = MN1
+    second = CF6
+    start_date = 1434.1.1
+    end_date = 1681.12.31
+}
+
+alliance = {
+    first = MN2
+    second = CF6
+    start_date = 1434.1.1
+    end_date = 1681.12.31
+}
+
+alliance = {
+    first = MN4
+    second = CF6
+    start_date = 1434.1.1
+    end_date = 1681.12.31
+}
+
+# #瓦剌诸王
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = KLK
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = TST
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = KGZ
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = TLT
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = ZUN
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = ZAS
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = KSD
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }
+# dependency = {
+#     subject_type = "dahan_zhuwang"
+#     first = OIR
+#     second = KLM
+#     start_date = 1434.1.1
+#     end_date = 1454.1.1
+# }

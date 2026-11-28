@@ -1,0 +1,14 @@
+﻿#2631 - Zaachila
+owner = YOK
+controller = YOK
+culture = chontales
+religion = mesoamerican_religion
+trade_goods = fish
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Tres"
+add_core = YOK
+hre = no

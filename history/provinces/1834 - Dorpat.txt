@@ -1,0 +1,15 @@
+﻿#1834 - Dorpat
+owner = LIV
+controller = LIV
+culture = estonian
+religion = catholic
+trade_goods = naval_supplies
+discovered_by = western
+discovered_by = eastern
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Dorpat"
+add_core = LIV
+hre = no

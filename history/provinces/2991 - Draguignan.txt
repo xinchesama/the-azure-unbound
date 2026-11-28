@@ -1,0 +1,17 @@
+﻿#2991 - Draguignan
+owner = PRO
+controller = PRO
+culture = occitain
+religion = catholic
+trade_goods = wool
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Forcalquier"
+add_core = PRO
+hre = no

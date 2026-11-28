@@ -1,0 +1,3 @@
+﻿#1478 - Northeastern Atlantic
+discovered_by = western
+discovered_by = eastern

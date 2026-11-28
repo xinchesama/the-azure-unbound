@@ -1,0 +1,16 @@
+﻿#706 - Amdo
+culture = saris
+add_core = HND
+religion = vajrayana
+trade_goods = salt
+discovered_by = chinese
+# owner 必须先于 controller 写入。原顺序是 controller = HND 在 owner = HND 之前，
+# 设置 controller 时 owner 尚不存在，触发 provincehistory.cpp:832 警告。
+owner = HND
+controller = HND
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 1
+hre = no

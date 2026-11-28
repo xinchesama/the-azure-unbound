@@ -1,0 +1,15 @@
+﻿#854 - Sayultecas
+owner = XAL
+controller = XAL
+culture = tepic
+religion = nahuatl
+trade_goods = grain
+discovered_by = mesoamerican
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Sayultecas"
+add_core = XAL
+hre = no
+center_of_trade = 1

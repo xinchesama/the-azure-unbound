@@ -1,0 +1,14 @@
+﻿#1792 - Merina
+owner = MIR
+controller = MIR
+culture = madagasque
+religion = shamanism
+trade_goods = grain
+discovered_by = east_african
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Alasora"
+add_core = MIR
+hre = no

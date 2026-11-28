@@ -1,0 +1,15 @@
+﻿#5370 - 盐城
+owner = MNG
+controller = MNG
+culture = zhongyuan
+religion = confucianism
+trade_goods = salt
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 6
+base_production = 6
+base_manpower = 3
+is_city = yes
+capital = "Huai"
+add_core = MNG
+hre = no

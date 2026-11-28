@@ -1,0 +1,262 @@
+
+custom_button = {
+    name = orthodox_tradition #拥抱传统#重申正统
+    tooltip = orthodox_tradition_tt
+    potential = { uses_patriarch_authority = yes }
+    trigger = {
+        if = {
+            limit = {
+                is_defender_of_faith = no
+            }
+            all_neighbor_country = {
+                or = {
+                not = { legitimacy_equivalent = root }
+                not = { prestige = root }
+                }
+            }
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = numdertradition
+                    value = 5
+                }
+            }
+            patriarch_authority = 0.15
+        }
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = numdertradition
+                        value = 5
+                    }
+                }
+            }
+            patriarch_authority = 0.1
+        }
+        if = {
+            limit = {
+                is_defender_of_faith = yes
+            }
+            not = { prestige = 95 }
+        }
+        # custom_trigger_tooltip = {
+        #     tooltip = orthodox_tradition_cooldown_tt
+        #     NOT = { has_country_modifier = orthodox_tradition_cooldown }
+        #     # NOT = { has_country_modifier = innovation_diverse_cooldown }
+        # }
+    }
+    effect = {
+        gain_numdertradition_effect = { amount = 1 }
+        lose_numderinnovation_effect = { amount = 1 }
+        add_country_modifier = {
+            name = orthodox_tradition_cooldown
+            duration = 1825
+            # hidden = yes
+        }
+        # add_stability = 1
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = numdertradition
+                        value = 5
+                    }
+                }
+                is_defender_of_faith = no
+            }
+            add_patriarch_authority = -0.1
+            set_defender_of_the_faith = {
+                who = ROOT  #指定国家
+                religion = ROOT  #指定宗教
+            }
+        }
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = numdertradition
+                        value = 5
+                    }
+                }
+                is_defender_of_faith = yes
+            }
+            add_patriarch_authority = -0.1
+            extend_golden_age = 12
+        }
+        if = {
+            limit = {
+                is_defender_of_faith = no
+                check_variable = {
+                    which = numdertradition
+                    value = 5
+                }
+            }
+            add_patriarch_authority = -0.15
+            add_years_of_income = 1
+            set_defender_of_the_faith = {
+                who = ROOT  #指定国家
+                religion = ROOT  #指定宗教
+            }
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = numdertradition
+                    value = 5
+                }
+                is_defender_of_faith = yes
+            }
+            add_patriarch_authority = -0.15
+            add_years_of_income = 0.5
+            extend_golden_age = 24
+        }
+    }
+}
+
+custom_button = {
+    name = innovation_diverse #接纳革新#特许多元
+    tooltip = innovation_diverse_tt
+    potential = { uses_patriarch_authority = yes }
+    trigger = {
+        is_lacking_institutions = yes
+        if = {
+            limit = {
+                check_variable = {
+                    which = numderinnovation
+                    value = 5
+                }
+            }
+            patriarch_authority = 0.15
+        }
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = numderinnovation
+                        value = 5
+                    }
+                }
+            }
+            patriarch_authority = 0.1
+        }
+        if = {
+            limit = {
+                not = { has_country_modifier = innovation_diverse_cooldown }
+            }
+            any_owned_province = {
+                not = { local_autonomy = 33 }
+            }
+        }
+        if = {
+            limit = {
+                has_country_modifier = innovation_diverse_cooldown
+            }
+            any_owned_province = {
+                not = { religion = root }
+                has_owner_culture = no
+                has_owner_accepted_culture = no
+            }
+        }
+    }
+    effect = {
+        gain_numderinnovation_effect = { amount = 1 }
+        lose_numdertradition_effect = { amount = 1 }
+        add_country_modifier = {
+            name = innovation_diverse_cooldown
+            duration = 1825
+            # hidden = yes
+        }
+        add_stability = -1
+        # if = {
+        #     limit = {
+        #         not = { has_country_modifier = innovation_diverse_cooldown }
+        #     }
+        #     custom_tooltip = orthodox_institution
+        # }
+        # if = {
+        #     limit = {
+        #         has_country_modifier = innovation_diverse_cooldown
+        #     }
+        #     custom_tooltip = orthodox_province_modifier
+        # }
+        # hidden_effect = {
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = numderinnovation
+                        value = 5
+                    }
+                }
+                not = { has_country_modifier = innovation_diverse_cooldown }
+            }
+            add_patriarch_authority = -0.1
+            random_owned_province = {
+                limit = {
+                    not = { local_autonomy = 33 }
+                }
+                add_next_institution_embracement = 20
+            }
+
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = numderinnovation
+                    value = 5
+                }
+                not = { has_country_modifier = innovation_diverse_cooldown }
+            }
+            add_patriarch_authority = -0.15
+            add_yearly_manpower = 1
+            random_owned_province = {
+                limit = {
+                    not = { local_autonomy = 33 }
+                }
+                add_next_institution_embracement = 25
+            }
+        }
+        if = {
+            limit = {
+                not = {
+                    check_variable = {
+                        which = numderinnovation
+                        value = 5
+                    }
+                }
+                has_country_modifier = innovation_diverse_cooldown
+            }
+            add_patriarch_authority = -0.1
+            random_owned_province = {
+                limit = {
+                    not = { religion = root }
+                    has_owner_culture = no
+                    has_owner_accepted_culture = no
+                }
+                add_next_institution_embracement = 20
+            }
+        }
+        if = {
+            limit = {
+                check_variable = {
+                    which = numderinnovation
+                    value = 5
+                }
+                has_country_modifier = innovation_diverse_cooldown
+            }
+            add_patriarch_authority = -0.15
+            add_yearly_manpower = 1
+            random_owned_province = {
+                limit = {
+                    not = { religion = root }
+                    has_owner_culture = no
+                    has_owner_accepted_culture = no
+                }
+                add_next_institution_embracement = 25
+            }
+        }
+        # }
+    }
+}

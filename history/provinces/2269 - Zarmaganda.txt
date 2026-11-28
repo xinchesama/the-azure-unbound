@@ -1,0 +1,14 @@
+﻿#2269 - Zarmaganda
+owner = SON
+controller = SON
+culture = songhai
+religion = sunni
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Kukiya"
+add_core = SON
+hre = no

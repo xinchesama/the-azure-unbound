@@ -1,0 +1,66 @@
+# ============================================================================
+# NE_utility.txt  —  通用数值工具（Utility）
+# ----------------------------------------------------------------------------
+# 变量取整工具：把变量四舍五入或截断到指定小数位。
+#   integer / integer_down            : 取整为整数
+#   one_decimal / one_decimal_up/down : 取整到 1 位小数
+#   two_decimals                      : 取整到 2 位小数
+# 接口约定：$var$ 为待处理变量名；上述效果名被其它文件大量引用，保持不变，
+#           内部统一委托给 NE_round_var / NE_round_var_down。
+# 原理：EU4 变量最小步长为千分之一（定点数），×缩小因子 截断为整数，
+#       再 ×放大因子 还原刻度，即实现取整。
+# 编码：UTF-8（无 BOM），CRLF。
+# ============================================================================
+
+# ============================================================================
+#  公共子效果
+# ============================================================================
+
+# 就近取整：非负数加半步、负数减半步后再截断（等价四舍五入）。
+#   $VAR$ 变量；$HALF$ 半步；$DOWN$ 缩小因子；$UP$ 放大因子
+# 原理：EU4 变量最小步长为千分之一，×缩小因子 截断为整数，×放大因子 还原刻度。
+NE_round_var = {
+    if = {
+        limit = { check_variable = { which = $VAR$ value = 0 } }
+        change_variable = { which = $VAR$ value = $HALF$ }
+        multiply_variable = { which = $VAR$ value = $DOWN$ }
+        multiply_variable = { which = $VAR$ value = $UP$ }
+    }
+    else = {
+        limit = { not = { check_variable = { which = $VAR$ value = 0 } } }
+        change_variable = { which = $VAR$ value = -$HALF$ }
+        multiply_variable = { which = $VAR$ value = $DOWN$ }
+        multiply_variable = { which = $VAR$ value = $UP$ }
+    }
+}
+
+# 向下取整（直接截断到指定小数位）。
+NE_round_var_down = {
+    multiply_variable = { which = $VAR$ value = $DOWN$ }
+    multiply_variable = { which = $VAR$ value = $UP$ }
+}
+
+# ============================================================================
+#  对外接口（名称保持不变）
+# ============================================================================
+
+# 四舍五入取整为整数。
+integer = { NE_round_var = { VAR = $var$ HALF = 0.5 DOWN = 0.001 UP = 1000 } }
+
+# 向下取整为整数（直接截断）。
+integer_down = { NE_round_var_down = { VAR = $var$ DOWN = 0.001 UP = 1000 } }
+
+# 四舍五入到 1 位小数。
+one_decimal = { NE_round_var = { VAR = $var$ HALF = 0.05 DOWN = 0.01 UP = 100 } }
+
+# 向上取整到 1 位小数（先加 0.1 再截断）。
+one_decimal_up = {
+    change_variable = { which = $var$ value = 0.1 }
+    NE_round_var_down = { VAR = $var$ DOWN = 0.01 UP = 100 }
+}
+
+# 向下取整到 1 位小数。
+one_decimal_down = { NE_round_var_down = { VAR = $var$ DOWN = 0.01 UP = 100 } }
+
+# 四舍五入到 2 位小数。
+two_decimals = { NE_round_var = { VAR = $var$ HALF = 0.005 DOWN = 0.1 UP = 10 } }

@@ -1,0 +1,14 @@
+﻿#5080 - 博凯
+owner = MAL
+controller = MAL
+culture = senegambian
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Beafada"
+add_core = MAL
+hre = no

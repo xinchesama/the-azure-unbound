@@ -1,0 +1,114 @@
+spriteTypes = {
+
+
+    spriteType = {
+        name = "GFX_holy_site_default"
+        texturefile = "gfx//interface//holy_sites//aksum.dds"
+    }
+
+    spriteType = {
+        name = "GFX_holy_site_5068"
+        texturefile = "gfx//interface//holy_sites//xiangyang.dds"
+        loadType = "INGAME"
+    }
+
+    spriteType = {
+        name = "GFX_holy_site_1836"
+        texturefile = "gfx//interface//holy_sites//luoyang.dds"
+        loadType = "INGAME"
+    }
+
+    spriteType = {
+        name = "GFX_holy_site_679"
+        texturefile = "gfx//interface//holy_sites//chengdu.dds"
+        loadType = "INGAME"
+    }
+
+    spriteType = {
+        name = "GFX_holy_site_680"
+        texturefile = "gfx//interface//holy_sites//chongqing.dds"
+        loadType = "INGAME"
+    }
+
+    spriteType = {
+        name = "GFX_holy_site_2151"
+        texturefile = "gfx//interface//holy_sites//longhushan.dds"
+        loadType = "INGAME"
+    }
+
+    spriteType = {
+        name = "GFX_shixue_religion_1_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUCourts_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_2_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUCourts_2.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_3_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUCourts_3.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_4_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUFarm_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_5_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUFarm_2.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_6_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUFarm_3.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_7_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUEnlist_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_8_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUEnlist_2.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_9_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUEnlist_3.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_10_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUWages_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_11_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUWages_2.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_12_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUWages_3.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_13_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUExams_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_14_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUExams_2.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_shixue_religion_15_aspect"
+        texturefile = "gfx/interface/icon/shixue_religion/BUExams_3.dds"
+        legacy_lazy_load = no
+    }
+}

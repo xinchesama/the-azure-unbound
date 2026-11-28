@@ -1,0 +1,181 @@
+# =============================================================================
+# TAU_native_bridge.txt -- Native Rust Shadow Engine Bridge (Pure Economy)
+# -----------------------------------------------------------------------------
+# Pure-script fallback safety: when winmm.dll is absent, TAU_native_active = 0
+# and all TAU_* hooks are harmless no-ops.
+# When winmm.dll is active (TAU_native_active = 1 on province 1):
+# - TAU_bridge_init: Day-1 calculation + NE_ec_inited on all cities
+# - TAU_bridge_tick: Monthly Rust compute + monthly SoL & tax/trade refresh
+# - TAU_bridge_year: Yearly organic development delta (TAU_apply_dev_delta)
+# =============================================================================
+
+TAU_bridge_init = {
+	every_province = {
+		limit = { is_city = yes }
+		TAU_pack_buildings = yes
+	}
+	if = {
+		limit = { any_country = { ai = no } }
+		random_country = {
+			limit = { ai = no }
+			capital_scope = { log = "TAU:INIT" }
+		}
+	}
+	else = {
+		log = "TAU:INIT"
+	}
+	if = {
+		limit = { 1 = { check_variable = { which = TAU_native_active value = 1 } } }
+		every_province = {
+			limit = { is_city = yes }
+			set_province_flag = NE_ec_inited
+			TAU_apply_sol_one = yes
+			TAU_mt_apply_province = yes
+		}
+	}
+}
+
+# Monthly heartbeat: advance Rust shadow engine 1 month & refresh modifiers monthly.
+TAU_bridge_tick = {
+	capital_scope = { log = "TAU:TICK" }
+	every_province = {
+		limit = { is_city = yes }
+		if = {
+			limit = { NOT = { has_province_flag = NE_ec_inited } }
+			set_province_flag = NE_ec_inited
+		}
+		TAU_apply_sol_one = yes
+		if = {
+			limit = { check_variable = { which = TAU_mt_dirty value = 1 } }
+			TAU_mt_apply_province = yes
+		}
+	}
+}
+
+# Apply Rust-computed SoL tier (1..5) to EU4 local_unrest modifiers only when changed.
+TAU_apply_sol_one = {
+	if = {
+		limit = { check_variable = { which = NE_ec_sol_tier value = 5 } }
+		if = {
+			limit = { NOT = { has_province_modifier = NE_pgn_sol_5 } }
+			remove_province_modifier = NE_pgn_sol_1
+			remove_province_modifier = NE_pgn_sol_2
+			remove_province_modifier = NE_pgn_sol_3
+			remove_province_modifier = NE_pgn_sol_4
+			add_province_modifier = { name = NE_pgn_sol_5 duration = -1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { which = NE_ec_sol_tier value = 4 } }
+		if = {
+			limit = { NOT = { has_province_modifier = NE_pgn_sol_4 } }
+			remove_province_modifier = NE_pgn_sol_1
+			remove_province_modifier = NE_pgn_sol_2
+			remove_province_modifier = NE_pgn_sol_3
+			remove_province_modifier = NE_pgn_sol_5
+			add_province_modifier = { name = NE_pgn_sol_4 duration = -1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { which = NE_ec_sol_tier value = 3 } }
+		if = {
+			limit = { NOT = { has_province_modifier = NE_pgn_sol_3 } }
+			remove_province_modifier = NE_pgn_sol_1
+			remove_province_modifier = NE_pgn_sol_2
+			remove_province_modifier = NE_pgn_sol_4
+			remove_province_modifier = NE_pgn_sol_5
+			add_province_modifier = { name = NE_pgn_sol_3 duration = -1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { which = NE_ec_sol_tier value = 2 } }
+		if = {
+			limit = { NOT = { has_province_modifier = NE_pgn_sol_2 } }
+			remove_province_modifier = NE_pgn_sol_1
+			remove_province_modifier = NE_pgn_sol_3
+			remove_province_modifier = NE_pgn_sol_4
+			remove_province_modifier = NE_pgn_sol_5
+			add_province_modifier = { name = NE_pgn_sol_2 duration = -1 }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { which = NE_ec_sol_tier value = 1 } }
+		if = {
+			limit = { NOT = { has_province_modifier = NE_pgn_sol_1 } }
+			remove_province_modifier = NE_pgn_sol_2
+			remove_province_modifier = NE_pgn_sol_3
+			remove_province_modifier = NE_pgn_sol_4
+			remove_province_modifier = NE_pgn_sol_5
+			add_province_modifier = { name = NE_pgn_sol_1 duration = -1 }
+		}
+	}
+}
+
+# Apply organic population-driven EU4 development growth/contraction (yearly).
+TAU_apply_dev_delta = {
+	if = {
+		limit = { check_variable = { which = TAU_delta_tax value = 1 } }
+		add_base_tax = 1
+		set_variable = { which = TAU_delta_tax value = 0 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { which = TAU_delta_tax value = -0.5 } } base_tax = 2 }
+		add_base_tax = -1
+		set_variable = { which = TAU_delta_tax value = 0 }
+	}
+	if = {
+		limit = { check_variable = { which = TAU_delta_prod value = 1 } }
+		add_base_production = 1
+		set_variable = { which = TAU_delta_prod value = 0 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { which = TAU_delta_prod value = -0.5 } } base_production = 2 }
+		add_base_production = -1
+		set_variable = { which = TAU_delta_prod value = 0 }
+	}
+	if = {
+		limit = { check_variable = { which = TAU_delta_mp value = 1 } }
+		add_base_manpower = 1
+		set_variable = { which = TAU_delta_mp value = 0 }
+	}
+	else_if = {
+		limit = { NOT = { check_variable = { which = TAU_delta_mp value = -0.5 } } base_manpower = 2 }
+		add_base_manpower = -1
+		set_variable = { which = TAU_delta_mp value = 0 }
+	}
+}
+
+# Yearly heartbeat: apply organic population-driven development changes in January.
+TAU_bridge_year = {
+	set_global_flag = NE_ec_pulse_taken
+	every_province = {
+		limit = { is_city = yes }
+		TAU_apply_dev_delta = yes
+	}
+}
+
+# UI display shortcut. The 300+ display-copy lines in NE_ec_core are skipped.
+TAU_bridge_ui = {
+	log = "TAU:UI"
+}
+
+# Control commands, reachable only from decisions/TAU_native_control.txt.
+TAU_cmd_mode_mt = {
+	log = "TAU:CMD:MODE:mt"
+}
+
+TAU_cmd_mode_vic3 = {
+	log = "TAU:CMD:MODE:vic3"
+}
+
+TAU_cmd_mode_parity = {
+	log = "TAU:CMD:MODE:parity"
+}
+
+TAU_cmd_status = {
+	log = "TAU:STATUS"
+}
+
+TAU_cmd_save = {
+	log = "TAU:SAVE"
+}

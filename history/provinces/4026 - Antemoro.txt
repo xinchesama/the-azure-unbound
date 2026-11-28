@@ -1,0 +1,14 @@
+﻿#4026 - Antemoro
+owner = ANT
+controller = ANT
+culture = madagasque
+religion = sunni
+trade_goods = slaves
+discovered_by = east_african
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Vohipeno"
+add_core = ANT
+hre = no

@@ -1,0 +1,15 @@
+﻿#993 - Hochelega
+owner = OSH
+controller = OSH
+culture = laurentian
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Hochelega"
+add_core = OSH
+hre = no
+center_of_trade = 1

@@ -1,0 +1,14 @@
+﻿#2531 - Napochi
+owner = ABI
+controller = ABI
+culture = creek
+religion = totemism
+trade_goods = tobacco
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Napochi"
+add_core = ABI
+hre = no

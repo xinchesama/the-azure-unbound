@@ -1,0 +1,14 @@
+﻿#2022 - Haida
+owner = HDA
+controller = HDA
+culture = haida
+religion = totemism
+trade_goods = fish
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Haida"
+add_core = HDA
+hre = no

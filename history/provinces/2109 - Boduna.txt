@@ -1,0 +1,15 @@
+﻿#2109 - Boduna
+add_core = SSB
+owner = SSB
+controller = SSB
+culture = sibe
+religion = vajrayana
+trade_goods = iron
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Boduna"
+hre = no

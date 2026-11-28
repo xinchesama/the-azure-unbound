@@ -1,0 +1,81 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+religious_school = zhuzi_school
+
+primary_culture = qin
+capital = 4824
+1439.1.1 = { 
+	# add_government_reform = chinese_warlord
+	monarch = {
+		name = "秩煃"
+		dynasty = "¿朱"
+		birth_date = 1415.1.1
+		death_date = 1469.1.1
+		adm = 2
+		dip = 1
+		mil = 4
+	}
+}
+#  1444.11.11 = { add_government_reform = chinese_warlord }
+# 1444.11.13 = { add_government_reform = fanwang_guo_reform }
+1595.1.1 = {
+	monarch = {
+		name = "帅锌"
+		dynasty = "¿朱"
+		death_date = 1639.1.1 
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	heir = {
+		name = "倬纮"
+		monarch_name = "倬纮"
+		dynasty = "¿朱"
+		death_date = 1644.4.1
+		claim = 90
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	# add_country_modifier = {
+	# 	name = "zhuhou_regime_of_china"
+	# 	duration = -1
+	# }
+}
+1639.1.1 = {
+	monarch = {
+		name = "倬纮"
+		dynasty = "¿朱"
+		death_date = 1644.4.1
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+}
+1644.4.18 = {
+	# remove_country_modifier = zhuhou_regime_of_china
+	government_rank = 1
+	#capital = 5361
+	primary_culture = zhuang
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "邦傅"
+		dynasty = "¿陈"
+		death_date = 1652.1.1
+		adm = 0
+		dip = 2
+		mil = 1
+	}
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}
+
+
+

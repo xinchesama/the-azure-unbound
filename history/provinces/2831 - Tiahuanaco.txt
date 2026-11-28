@@ -1,0 +1,15 @@
+﻿#2831 - Tiahuanaco
+owner = PCJ
+controller = PCJ
+culture = aimara
+religion = inti
+trade_goods = grain
+discovered_by = south_american
+discovered_by = andean
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Tiahuanoco"
+add_core = PCJ
+hre = no

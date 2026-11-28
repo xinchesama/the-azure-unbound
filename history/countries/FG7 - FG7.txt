@@ -1,0 +1,40 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = miao
+capital = 2173
+
+1418.4.1 = {
+	#capital = 5248
+	government_rank = 1
+#	add_government_reform = fanwang_guo_reform
+	monarch = {
+		name = "常淓"
+		dynasty = "¿朱"
+		birth_date = 1408.1.1
+		death_date = 1446.5.23
+		adm = 0
+		dip = 1
+		mil = 0
+		leader = { 
+			name = "刘忠"
+			type = general
+			fire = 2
+			shock = 3
+			manuever = 3
+			siege = 0
+			personality = glory_seeker_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = craven_personality
+	# add_country_modifier = {
+	# 	name = "zhuhou_regime_of_china"
+	# 	duration = -1
+	# }
+}

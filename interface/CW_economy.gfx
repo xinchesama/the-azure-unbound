@@ -1,0 +1,34 @@
+spriteTypes = {
+	spriteType = { name = "GFX_CWUI_frame" texturefile = "gfx/interface/country_mission_view_bg.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_close" texturefile = "gfx/interface/cw_economy/close.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes effectFile = "gfx/FX/buttonstate.lua" }
+	spriteType = { name = "GFX_CWUI_tab" texturefile = "gfx/interface/cw_economy/tab.dds" noOfFrames = 2 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_sync" texturefile = "gfx/interface/cw_economy/sync.dds" noOfFrames = 2 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_btn70" texturefile = "gfx/interface/cw_economy/btn70.dds" noOfFrames = 2 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_btn74" texturefile = "gfx/interface/cw_economy/btn74.dds" noOfFrames = 2 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_btn81" texturefile = "gfx/interface/cw_economy/btn81.dds" noOfFrames = 2 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_btn90" texturefile = "gfx/interface/cw_economy/btn90.dds" noOfFrames = 2 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_btn106" texturefile = "gfx/interface/cw_economy/btn106.dds" noOfFrames = 2 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_banner" texturefile = "gfx/interface/cw_economy/banner.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_banner_left" texturefile = "gfx/interface/cw_economy/banner_left.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_banner_right" texturefile = "gfx/interface/cw_economy/banner_right.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot68" texturefile = "gfx/interface/cw_economy/slot68.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot70" texturefile = "gfx/interface/cw_economy/slot70.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot74" texturefile = "gfx/interface/cw_economy/slot74.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot78" texturefile = "gfx/interface/cw_economy/slot78.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot82" texturefile = "gfx/interface/cw_economy/slot82.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot86" texturefile = "gfx/interface/cw_economy/slot86.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot92" texturefile = "gfx/interface/cw_economy/slot92.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot96" texturefile = "gfx/interface/cw_economy/slot96.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot112" texturefile = "gfx/interface/cw_economy/slot112.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot122" texturefile = "gfx/interface/cw_economy/slot122.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot136" texturefile = "gfx/interface/cw_economy/slot136.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot146" texturefile = "gfx/interface/cw_economy/slot146.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot160" texturefile = "gfx/interface/cw_economy/slot160.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot160h22" texturefile = "gfx/interface/cw_economy/slot160h22.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot164" texturefile = "gfx/interface/cw_economy/slot164.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot170" texturefile = "gfx/interface/cw_economy/slot170.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot180" texturefile = "gfx/interface/cw_economy/slot180.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot276" texturefile = "gfx/interface/cw_economy/slot276.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_slot392" texturefile = "gfx/interface/cw_economy/slot392.dds" noOfFrames = 1 loadType = "INGAME" transparencecheck = yes }
+	spriteType = { name = "GFX_CWUI_goods" texturefile = "gfx/interface/cw_economy/goods.dds" noOfFrames = 32 loadType = "INGAME" transparencecheck = yes }
+}

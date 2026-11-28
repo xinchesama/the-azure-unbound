@@ -1,0 +1,50 @@
+
+NE_zhiluan_zhidao_1 = {#治乱之道
+    yearly_corruption  = -0.33
+}
+NE_zhiluan_zhidao_2 = {
+    global_unrest = -2
+}
+NE_zhiluan_zhidao_3 = {
+    administrative_efficiency = 0.05
+}
+
+NE_tudi_gaige_1 = {#土地改革
+    production_efficiency = 0.1
+}
+NE_tudi_gaige_2 = {
+    global_trade_goods_size_modifier = 0.1
+}
+NE_tudi_gaige_3 = {
+    global_trade_goods_size = 0.5
+}
+
+NE_yanyi_guna_1 = {#演绎归纳
+    global_institution_spread = 0.25
+}
+NE_yanyi_guna_2 = {
+    yearly_innovativeness = 0.25
+}
+NE_yanyi_guna_3 = {
+    technology_cost = -0.1
+}
+
+NE_gede_qisuo_1 = {#各得其所
+    morale_damage_received = -0.1
+}
+NE_gede_qisuo_2 = {
+    land_morale = 0.1
+}
+NE_gede_qisuo_3 = {
+    reinforce_speed = 0.5
+}
+
+NE_zhengdao_dehua_1 = { #正道德化
+    development_cost = -0.05
+}
+NE_zhengdao_dehua_2 = { #正道德化
+    country_admin_power = 1
+}
+NE_zhengdao_dehua_3 = { #正道德化
+    all_power_cost = -0.05
+}

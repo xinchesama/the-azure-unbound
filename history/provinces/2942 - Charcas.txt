@@ -1,0 +1,15 @@
+﻿#2942 - Charcas
+owner = CRA
+controller = CRA
+culture = aimara
+religion = inti
+trade_goods = wool
+discovered_by = south_american
+discovered_by = andean
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Charcas"
+add_core = CRA
+hre = no

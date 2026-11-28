@@ -1,0 +1,15 @@
+﻿#2119 - Chuguchak
+add_core = EM9
+owner = EM9
+controller = EM9
+culture = khoshut
+religion = sunni
+trade_goods = fur
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Chugachak"
+hre = no

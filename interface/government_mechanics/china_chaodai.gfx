@@ -1,0 +1,40 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_NE_china_chaodai_adm_focus"
+		texturefile = "gfx//interface//government_mechanics//china_chaodai//NE_china_chaodai_adm_focus.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_NE_china_chaodai_dip_focus"
+		texturefile = "gfx//interface//government_mechanics//china_chaodai//NE_china_chaodai_dip_focus.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_NE_china_chaodai_mil_focus"
+		texturefile = "gfx//interface//government_mechanics//china_chaodai//NE_china_chaodai_mil_focus.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	
+	progressbartype = {
+		name = "GFX_NE_china_chaodai_bar"
+		color = { 1.0 0.0 0.0 }
+		colortwo = { 1.0 1.0 1.0 }
+		textureFile1 = "gfx/interface/government_mechanics/china_chaodai/NE_china_chaodai_full.dds"
+		textureFile2 = "gfx/interface/government_mechanics/china_chaodai/NE_china_chaodai_empty.dds"
+		size = { x = 268 y = 106 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+	
+	spriteType = {
+		name = "GFX_NE_china_chaodai_frame"
+		texturefile = "gfx/interface/government_mechanics/china_chaodai/NE_china_chaodai_frame.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	
+
+}

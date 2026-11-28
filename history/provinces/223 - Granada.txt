@@ -1,0 +1,17 @@
+﻿#223 - Granada
+owner = GRA
+controller = GRA
+culture = andalucian
+religion = sunni
+trade_goods = silk
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 8
+base_production = 8
+base_manpower = 4
+is_city = yes
+capital = "Granada"
+add_core = GRA
+hre = no

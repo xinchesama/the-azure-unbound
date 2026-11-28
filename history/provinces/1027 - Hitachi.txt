@@ -1,0 +1,14 @@
+﻿#1027 - Hitachi
+owner = STK
+controller = STK
+culture = togoku
+religion = shinto
+trade_goods = fish
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Ota"
+add_core = STK
+hre = no

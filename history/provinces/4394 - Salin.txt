@@ -1,0 +1,15 @@
+﻿#4394 - Salin
+owner = AVA
+controller = AVA
+culture = burmese
+religion = buddhism
+trade_goods = grain
+discovered_by = chinese
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Salin"
+add_core = AVA
+hre = no

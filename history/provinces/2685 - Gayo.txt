@@ -1,0 +1,17 @@
+﻿#2685 - Gayo
+owner = ATJ
+controller = ATJ
+culture = acehnese
+religion = sunni
+trade_goods = tropical_wood
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Gayo"
+add_core = ATJ
+hre = no

@@ -1,0 +1,63 @@
+
+country_decisions = {
+
+    NE_chubu_zhaomu_descision ={          
+        major = yes                           
+        potential = {                            
+            culture_group = east_asian
+            has_country_modifier = NE_chubu_zhaomu 
+
+        }
+        allow = {                                     #条件
+            manpower = 1
+            treasury = 10
+            years_of_income = 0.1
+            manpower_percentage = 0.50
+            NOT = { army_size_percentage = 1 }
+            NOT = { samurai_percentage = 0.1 }
+        }
+        effect = {                                #效果
+            add_meritocracy = -0.01
+            if = {
+                limit = {
+                    ai = yes
+            }
+            add_treasury = -5
+            add_manpower = -1
+            samurai_infantry = capital_scope
+            }
+            else = {
+            add_treasury = -10
+            samurai_infantry = capital_scope
+            }
+        }
+        ai_will_do = {
+            factor = 100
+        }
+    }
+}
+country_decisions = {
+
+    NE_zhaomu_descision ={           
+        major = yes                          
+        potential = {                            
+            culture_group = east_asian
+            has_country_modifier = NE_qiangjun_chujian #强军初建
+
+        }
+        allow = {                                     #条件
+            treasury = 5
+            years_of_income = 0.1
+            manpower_percentage = 0.50
+            NOT = { army_size_percentage = 1 }
+            NOT = { samurai_percentage = 0.25 }
+        }
+        effect = {                                #效果
+            add_treasury = -5
+            samurai_infantry = capital_scope
+        }
+        ai_will_do = {
+            factor = 100
+        }
+    }
+}

@@ -1,0 +1,14 @@
+﻿#1809 - Great Plains
+owner = COM
+controller = COM
+culture = shoshone
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Cheyenne"
+add_core = COM
+hre = no

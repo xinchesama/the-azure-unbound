@@ -1,0 +1,15 @@
+﻿#1018 - Izumo
+owner = AMA
+controller = AMA
+culture = japanese
+religion = shinto
+trade_goods = iron
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Matsue"
+add_core = AMA
+hre = no
+fort_15th = yes

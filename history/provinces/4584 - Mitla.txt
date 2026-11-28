@@ -1,0 +1,14 @@
+﻿#4584 - Mitla
+owner = ZAP
+controller = ZAP
+culture = zapotek
+religion = nahuatl
+trade_goods = sugar
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Mitla"
+add_core = ZAP
+hre = no

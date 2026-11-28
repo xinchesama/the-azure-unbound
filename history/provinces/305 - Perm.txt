@@ -1,0 +1,16 @@
+﻿#305 - Perm
+owner = KAZ
+controller = KAZ
+culture = uralic
+religion = tengri_pagan_reformed
+trade_goods = copper
+discovered_by = eastern
+discovered_by = western
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Yagoshiha"
+add_core = KAZ
+hre = no

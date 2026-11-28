@@ -1,0 +1,3 @@
+﻿#4146 - Jotenheimen
+discovered_by = eastern
+discovered_by = western

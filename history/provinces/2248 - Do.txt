@@ -1,0 +1,14 @@
+﻿#2248 - Do
+owner = MAL
+controller = MAL
+culture = mali
+religion = shamanism
+trade_goods = livestock
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Walata"
+add_core = MAL
+hre = no

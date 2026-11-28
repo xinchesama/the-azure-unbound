@@ -1,0 +1,2 @@
+﻿#1677 - Northern Pacific #1
+discovered_by = north_american

@@ -1,0 +1,14 @@
+﻿#2642 - Metztitlan
+owner = OTO
+controller = OTO
+culture = otomi
+religion = nahuatl
+trade_goods = grain
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Metztitlan"
+add_core = OTO
+hre = no

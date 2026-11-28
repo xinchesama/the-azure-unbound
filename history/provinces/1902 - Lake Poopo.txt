@@ -1,0 +1,2 @@
+﻿#1902 - Lake Poopo
+discovered_by = south_american

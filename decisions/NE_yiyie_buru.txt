@@ -1,0 +1,266 @@
+
+country_decisions = {
+    yiyeburu = {  #以耶补儒
+        potential = {
+            or = {
+                religion = confucianism
+                religion = shixue_religion
+                religion = taoism
+                religion = jingxue
+            }
+            capital_scope = { superregion = china_superregion }
+            NOT = { has_country_flag = yiyeburu }
+            OR= {
+                AND = {
+                    any_province = {
+                        has_port = yes
+                    }
+                    any_known_country = {
+                        capital_scope = { superregion = europe_superregion }
+                    }
+                }
+                any_owned_province = {religion = catholic}
+            }
+
+        }
+        allow = {
+            meritocracy = 50
+            NOT = {harmony = 50}
+            or = {
+                religion = confucianism
+                religion = shixue_religion
+                religion = taoism
+                religion = jingxue
+            }
+            capital_scope = { superregion = china_superregion }
+            NOT = { has_country_flag = yiyeburu }
+            OR = {
+                has_discovered = 227 #里斯本
+                has_discovered = 219 #托雷斯
+                has_discovered = 217 #马德里
+                has_discovered = 224 #塞维利亚
+                has_discovered = 183 #巴黎
+                has_discovered = 236 #伦敦
+                has_discovered = 97 #阿姆斯特丹
+                has_discovered = 85 #科隆
+                has_discovered = 118 #罗马
+                has_discovered = 101 #热那亚
+                has_discovered = 112 #威尼斯
+                has_discovered = 134 #维也纳
+                has_discovered = 50 #柏林
+                has_discovered = 12 # 西兰
+                has_discovered = 1 #斯德哥尔摩
+                has_discovered = 33 #圣彼得堡
+                has_discovered = 295 #莫斯科
+                has_discovered = 266 #布拉格
+            }
+            is_at_war = no
+            OR = {
+                AND = {
+                    any_province = {
+                        has_port = yes
+                    }
+                    # has_country_flag = can_select_chinese_dyansty_flag
+                    any_known_country = {
+                        capital_scope = { superregion = europe_superregion }
+                        has_country_flag = xijiaodongxin
+                    }
+                    or = {
+                        any_owned_province = {religion = catholic}
+                        any_owned_province = {religion = jing_xue_religion}
+                    }
+                }
+
+            }
+        }
+        effect = {
+            add_meritocracy = -25
+            add_harmony = 25
+            set_country_flag = yiyeburu
+            if = {
+                limit = {
+                    not = {
+                        has_harmonized_with = jing_xue_religion
+                    }
+                }
+                add_harmonized_religion = jing_xue_religion
+            }
+            else = {
+                add_harmonized_religion = catholic
+            }
+            set_defender_of_the_faith = {
+                who = ROOT  #指定国家
+                religion = ROOT  #指定宗教
+            }
+            every_owned_province = {
+                limit = {
+                    development = 20
+                }
+                add_next_institution_embracement = 25
+            }
+            add_dip_tech = 1
+        }
+        ai_will_do = {
+            factor = 500
+        }
+    }
+}
+
+country_decisions = {
+    xijiaodongxin = {  #西教东信
+        potential = {
+            NOT = { has_country_flag = xijiaodongxin }
+            # dominant_religion = catholic
+            religion_group =  christian
+            OR = {
+                AND = {
+                    any_province = {
+                        has_port = yes
+                    }
+                    capital_scope = { superregion = europe_superregion }
+                }
+                AND = {
+                    capital_scope = {
+                        OR = {
+                            superregion = europe_superregion
+                        }
+                    }
+                    any_known_country = {
+                        capital_scope = { superregion = china_superregion }
+                    }
+                }
+            }
+        }
+        allow = {
+            OR = {
+                any_province = {
+                    trade_company_region = trade_company_east_china
+                    local_autonomy = 33
+                }
+                any_province = {
+                    trade_company_region = quanzhou_trade_company
+                    local_autonomy = 33
+                }
+            }
+            OR = {
+                has_idea_group = religious_ideas
+                papal_influence =100
+                is_defender_of_faith = yes
+            }
+            NOT = { has_country_flag = xijiaodongxin }
+            num_of_missionaries = 2
+            religion_group =  christian
+            is_at_war = no
+            capital_scope = {
+                superregion = europe_superregion
+            }
+            any_known_country = {
+                capital_scope = { superregion = china_superregion }
+            }
+        }
+        effect = {
+            add_papal_influence = 50
+            set_country_flag = xijiaodongxin
+            random_province = {
+                limit = {
+                    has_port = yes
+                    not = {
+                        religion = jing_xue_religion
+                    }
+                    OR = {
+                        trade_company_region = trade_company_east_china
+                        trade_company_region = quanzhou_trade_company
+                    }
+                }
+                change_religion = jing_xue_religion
+                add_reform_center = jing_xue_religion
+            }
+        }
+        ai_will_do = {
+            factor = 500
+        }
+    }
+}
+
+
+country_decisions = {
+    zhiminyindu_1 = {  #殖民印度
+        potential = {
+            capital_scope = { superregion = europe_superregion }
+        }
+        allow = {
+            num_of_colonists = 3
+            not = { has_country_modifier = NE_zhimin_yindu }
+            is_at_war = no
+            capital_scope = {
+                OR = {
+                    superregion = europe_superregion
+                }
+            }
+            any_known_country = {
+                capital_scope = { superregion = china_superregion }
+            }
+        }
+        effect = {
+            set_country_flag = zhiminyindu_1
+            add_country_modifier = {
+                name = NE_zhimin_yindu
+                duration = 3650
+            }
+            random_province = {
+                limit = {
+                    range = root
+                    province_has_center_of_trade_of_level = 1
+                    has_port = yes
+                    superregion = india_superregion
+                }
+                add_claim = root
+            }
+        }
+        ai_will_do = {
+            factor = 500
+        }
+    }
+}
+
+country_decisions = {
+    zhiminyindu_2 = {  #殖民印度
+        potential = {
+            has_country_flag = zhiminyindu_1
+            capital_scope = { superregion = europe_superregion }
+        }
+        allow = {
+            has_country_flag = zhiminyindu_1
+            not = { has_country_modifier = NE_zhimin_yindu }
+            any_known_country = {
+                capital_scope = { superregion = india_superregion }
+                not = { tech_difference = -3 }
+            }
+            # naval_strength = {
+            #     who = from
+            #     value = 1
+            # }
+            # from = { capital_scope = { superregion = india_superregion } }
+        }
+        effect = {
+            add_country_modifier = {
+                name = NE_zhimin_yindu
+                duration = 3650
+            }
+            random_province = {
+                limit = {
+                    range = root
+                    superregion = india_superregion
+                    not = { current_institution_growth = 0.25 }
+                    is_claim = root
+                }
+                cede_province = root
+            }
+        }
+        ai_will_do = {
+            factor = 500
+        }
+    }
+}
+
+

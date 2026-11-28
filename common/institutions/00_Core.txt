@@ -1,0 +1,3876 @@
+#
+# 文件说明：本文件定义了游戏中的各个思潮（Institutions），包括其名称、效果、历史出现条件、传播速度修正等。
+# 每个思潮的传播速度受多种因素影响，如相邻省份已接纳、特定商品、建筑、殖民地等。
+# 注意：注释中括号内的数字表示该思潮的历史起始年份（根据文件名推测，可能与原版不同）。
+#
+
+#######################################
+# Feudalism (封建主义)
+#######################################
+feudalism = {
+    # 国家奖励：每年增加1点行政、外交、军事点数
+    bonus = {
+        country_admin_power = 1
+        country_diplomatic_power = 1
+        country_military_power = 1
+    }
+
+    # 贸易公司效率 +20%
+    trade_company_efficiency = 0.5
+
+    # 历史起始省份：开罗（ID 361）
+    historical_start_province = 361 #开罗
+
+    # 历史出现条件：定义该思潮在世界范围内自动出现的时间点或条件
+    history = {
+        is_year = 1000
+        if = {
+            limit = {
+                owner = {
+                    not = { tag = YUA }
+                    OR = {
+                        government = tribal
+                        government = native
+                    }
+                }
+            }
+            is_year = 1600
+        }
+        OR = {
+            AND = {
+                is_year = 1350
+                owner = {
+                    tag = YUA
+                }
+            }
+            AND = { #如果此部分更改，国家设计器的成本也可能需要更改
+                OR = {
+                    continent = new_world
+                    continent = north_america
+                    continent = south_america
+                    continent = oceania
+                }
+                owner = {
+                    is_playing_custom_nation = yes
+                    OR = {
+                        technology_group = western
+                        technology_group = eastern
+                        technology_group = ottoman
+                        technology_group = muslim
+                        technology_group = indian
+                        technology_group = chinese
+                        #technology_group = high_american #美洲高等科技组已在下方单独列出
+                    }
+                }
+            }
+            AND = {
+                owner = { is_playing_custom_nation = no }
+                OR = {
+                    culture = persian
+                    culture = azerbaijani
+                    culture = kurdish
+                    culture = armenian
+                    culture = mazandarani
+                    culture = turkish
+                    culture = omani_culture
+                    culture = yemeni_culture
+                    culture = swahili
+                    area = ningguta_area
+                    area = jilin_area
+                    culture_group = byzantine
+                    culture_group = dravidian
+                    culture_group = east_asian
+                    culture_group = east_slavic
+                    culture_group = slavic
+                    culture_group = eastern_aryan
+                    culture_group = japanese_g
+                    culture_group = korean_g
+                    culture_group = scandinavian
+                    culture_group = west_slavic
+                    culture_group = western_aryan
+                    province_id = 383
+                    province_id = 412
+                    province_id = 2327
+                    province_id = 2329
+                    province_id = 2331
+                    province_id = 2999
+                }
+            }
+            AND = {
+                region = horn_of_africa_region
+                owner = { NOT = { has_reform = tribal_federation } }
+            }
+            AND = {
+                culture = al_misr_arabic
+                NOT = { area = al_wahat_area }
+                NOT = { area = cyrenaica_area }
+            }
+            AND = {
+                culture_group = hindusthani
+                NOT = { owner = { has_reform = tribal_kingdom } } #拉达克除外
+            }
+            owner = { technology_group = high_american }
+            owner = {
+                NOT = {
+                    government = tribal
+                    government = native
+                    primary_culture = bedouin_arabic
+                    primary_culture = uyghur
+                    technology_group = andean
+                    technology_group = mesoamerican
+                    technology_group = north_american
+                    technology_group = south_american
+                    technology_group = sub_saharan
+                    technology_group = aboriginal_tech
+                }
+            }
+            AND = {
+                is_year = 1600
+                owner = {
+                    NOT = { has_reform = siberian_tribe }
+                    NOT = { has_reform = steppe_horde }
+                }
+            }
+            is_year = 1700
+        }
+    }
+
+    # 可接纳条件：始终可以接纳（但实际需要省份达到100%传播）
+    can_embrace = {
+        always = yes
+    }
+
+    # 传播速度修正：多个 modifier 叠加影响传播进度
+    embracement_speed = {
+        # 修正1：如果任意友好沿海相邻省份已100%接纳，传播速度增加30%（按省份发展度缩放）
+        modifier = {
+            factor = 0.3
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = FRIENDLY_NEIGHBOR_OR_COAST_PROVINCE_HAS_EMBRACED
+                any_friendly_coast_border_province = {
+                    feudalism = 100
+                }
+            }
+        }
+        # 修正2：如果没有友好沿海相邻省份接纳，但有非本国相邻省份接纳，传播速度增加10%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        feudalism = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = NEIGHBOR_NOT_OWNED_IS_FEUDAL
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    feudalism = 100
+                }
+            }
+        }
+        # 修正3：贵族阶层相关条件（需要贵族阶层存在且忠诚≥40，领地≥30），同时有邻国接纳时加速10%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            force_potential = yes  # 当 potential 为假时隐藏此修正
+            potential = {
+                owner = { has_estate = estate_nobles }
+            }
+            custom_trigger_tooltip = {
+                tooltip = FEUDALISM_AND_NOBLES
+                any_neighbor_province = {
+                    feudalism = 100
+                }
+                owner = {
+                    has_estate = estate_nobles
+                    estate_loyalty = {
+                        estate = estate_nobles
+                        loyalty = 40
+                    }
+                    estate_territory = {
+                        estate = estate_nobles
+                        territory = 30
+                    }
+                }
+            }
+        }
+        # 修正4：殖民领省份（有港口或首都），且宗主国已接纳，传播速度增加300%（3倍）
+        modifier = {
+            factor = 3
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = PORT_OR_CAPITAL_IN_COLONY_FEUDAL
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    NOT = { capital_scope = { superregion = india_superregion } } #印度大区的殖民领无法获得此加成
+                    overlord = { has_institution = feudalism }
+                }
+            }
+        }
+        # 修正5：非殖民领国家，且首都位于旧大陆（非美洲、大洋洲），且政府非部落/土著，传播速度增加10%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                owner = { is_colonial_nation = no }
+            }
+            custom_trigger_tooltip = {
+                tooltip = CAPITAL_IN_OLD_WORLD_FEUDAL
+                is_capital = yes
+                NOT = { continent = north_america }
+                NOT = { continent = south_america }
+                NOT = { continent = new_world }
+                NOT = { region = australia_region }
+                owner = {
+                    NOT = { government = tribal }
+                    NOT = { government = native }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿：基础因子24，受战争和邻国科技折扣影响
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 选贤任能 (Centralisation)
+# 对应历史：中国科举制度、官僚选拔等
+#######################################
+xuanxian_renneng = {
+    # 国家奖励：最大专制度+10，每年行政点数+1
+    bonus = {
+        max_absolutism_effect = 0.2
+        max_absolutism = 10
+        country_admin_power = 1
+    }
+
+    # 贸易公司效率 +50%
+    trade_company_efficiency = 0.5
+
+    # 历史起始省份：长安（ID 700）
+    historical_start_province = 700 #长安
+
+    # 可接纳条件：必须已接纳封建主义，且国家符合一定条件（此处留空，实际可能由事件触发）
+    can_embrace = {
+        owner = { has_institution = feudalism }
+    }
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1
+                superregion = china_superregion
+                owner = {
+                    culture_group = east_asian
+                    # capital_scope = {
+                    #     superregion = china_superregion
+                    # }
+                }
+            }
+            AND = {
+                is_year = 1
+                culture = greek
+                not = {
+                    province_id = 149
+                }
+            }
+            AND = {
+                is_year = 1
+                owner = {
+                    tag = ATH
+                }
+            }
+            AND = {
+                is_year = 1
+                owner = {
+                    tag = EPI
+                }
+            }
+            AND = {
+                is_year = 1330
+                owner = {
+                    has_reform = shogunate
+                }
+            }
+            AND = {
+                is_year = 1330
+                province_id = 295
+            }
+            AND = {
+                is_year = 1450
+                owner = {
+                    tag = TUR
+                }
+            }
+            AND = {
+                is_year = 1470
+                owner = {
+                    tag = FRA
+                }
+            }
+            AND = {
+                is_year = 1450
+                owner = {
+                    tag = SCO
+                }
+            }
+            AND = {
+                is_year = 1512
+                region = iberia_region
+            }
+            AND = {
+                is_year = 1580
+                owner = {
+                    tag = MUG
+                }
+            }
+            AND = {
+                is_year = 1630
+                owner = {
+                    primary_culture = manchu_new
+                }
+            }
+        }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        # 修正1：君主制国家，满足一定等级或时代，且友好沿海邻国已接纳，传播速度+50%
+        modifier = {
+            scale = yes
+            factor = 0.5
+            owner = {
+                government = monarchy
+                or = {
+                    and = {
+                        not = { great_power_rank = 4 }
+                        government_rank = 2
+                    }
+                    government_rank = 3
+                    current_age = age_of_absolutism
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_xuanxian_renneng
+                any_friendly_coast_border_province = {
+                    xuanxian_renneng = 100
+                }
+            }
+        }
+        # 修正2：同上条件，但没有友好邻国接纳，但有非本国邻国接纳，传播速度+10%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            owner = {
+                government = monarchy
+                or = {
+                    and = {
+                        not = { great_power_rank = 4 }
+                        government_rank = 2
+                    }
+                    government_rank = 3
+                    current_age = age_of_absolutism
+                }
+            }
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        xuanxian_renneng = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_has_embraced_xuanxian_renneng
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    xuanxian_renneng = 100
+                }
+            }
+        }
+        # 修正3：同上条件，且有友好邻国接纳，同时邻国与本国文化相同，传播速度+20%
+        modifier = {
+            factor = 0.2
+            scale = yes
+            owner = {
+                government = monarchy
+                or = {
+                    and = {
+                        not = { great_power_rank = 4 }
+                        government_rank = 2
+                    }
+                    government_rank = 3
+                    current_age = age_of_absolutism
+                }
+            }
+            potential = {
+                any_friendly_coast_border_province = {
+                    xuanxian_renneng = 100
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_culture
+                has_owner_culture = yes
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    xuanxian_renneng = 100
+                }
+            }
+        }
+        # 修正4：首都省份，发展度≥25，且君主制国家满足一定条件（行政、外交、军事有一项≥4，非列强，等级2），传播速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                is_capital = yes
+            }
+            development = 25
+            owner = {
+                OR = {
+                    adm = 4
+                    dip = 4
+                    mil = 4
+                }
+                not = { great_power_rank = 4 }
+                government_rank = 2
+                government = monarchy
+            }
+        }
+        # 修正5：首都省份，发展度≥25，君主制国家等级3，传播速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                is_capital = yes
+            }
+            development = 25
+            owner = {
+                government_rank = 3
+                government = monarchy
+            }
+        }
+        # 以下为禁止传播的地区（速度乘0，即不传播）
+        modifier = {
+            factor = 0
+            scale = yes
+            owner = {
+                or = {
+                    government = tribal
+                    government = native
+                }
+
+            }
+        }
+        # 附庸国不传播
+        modifier = {
+            factor = 0
+            owner = { is_subject = yes }
+        }
+    }
+
+    # AI接纳意愿（同封建主义）
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 火药运用 (Gunpowder)
+# 对应历史：火药武器普及
+#######################################
+huoyao_yunyong = {
+    # 国家奖励：火焰伤害+10%，免费将领+1，每年军事点数+1
+    bonus = {
+        morale_damage = 0.05
+        fire_damage = 0.1
+        country_military_power = 1
+    }
+
+    # 贸易公司效率 +10%
+    trade_company_efficiency = 0.5 # = 0.1
+
+    # 历史起始省份：
+    historical_start_province = 1836 #洛阳
+
+    # 可接纳条件：始终可以
+    can_embrace = {
+        always = yes
+    }
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1000
+                superregion = china_superregion
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1280
+                OR = {
+                    owner = {
+                        technology_group = ottoman
+                    }
+                    AND = {
+                        owner = {
+                            technology_group = muslim
+                            capital_scope = { continent = africa }
+                        }
+                    }
+                }
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1300
+                owner = {
+                    culture_group = french
+                }
+            }
+            AND = {
+                is_year = 1300
+                owner = {
+                    culture_group = latin
+                }
+            }
+            AND = {
+                is_year = 1300
+                owner = {
+                    culture_group = british
+                }
+            }
+            AND = {
+                is_year = 1300
+                owner = {
+                    culture_group = iberian
+                }
+            }
+            AND = {
+                is_year = 1300
+                culture_group = iranian
+            }
+            AND = {
+                is_year = 1300
+                owner = {
+                    culture = javanese
+                }
+            }
+            AND = {
+                is_year = 1355
+                owner = {
+                    culture = central_thai
+                }
+            }
+            AND = {
+                is_year = 1400
+                continent = asia
+                OR = {
+                trade_goods = iron
+                trade_goods = copper
+                }
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1409
+                region = korea_region
+            }
+            AND = {
+                is_year = 1411
+                owner = {
+                    culture = northern_thai
+                }
+            }
+            AND = {
+                is_year = 1513 #塞利姆一世派遣穆斯塔法·鲁米协助巴布尔
+                owner = {
+                    tag = TIM
+                }
+            }
+            AND = {
+                is_year = 1515
+                owner = { technology_group = muslim }
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1526
+                owner = {
+                    tag = MUG
+                }
+            }
+            AND = {
+                is_year = 1530
+                owner = {
+                    culture = burmese
+                }
+            }
+            AND = {
+                is_year = 1543
+                region = japan_region
+            }
+            AND = {
+                is_year = 1545
+                owner = {
+                    technology_group = indian
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1545
+                owner = {
+                    culture_group = tartar
+                }
+            }
+            AND = {
+                is_year = 1600
+                continent = asia
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1630
+                owner = {
+                    culture = manchu_new
+                }
+            }
+            AND = {
+                is_year = 1640
+                owner = {
+                    culture_group = mongolian
+                }
+            }
+        }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        modifier = {
+            factor = 1
+            scale = yes
+            owner = {
+                any_war_enemy_country = {
+                    has_institution = huoyao_yunyong
+                }
+            }
+            is_capital = yes
+        }
+        # 友好沿海邻国已接纳，传播速度+20%
+        modifier = {
+            scale = yes
+            factor = 0.2
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_huoyao_yunyong
+                any_friendly_coast_border_province = {
+                    huoyao_yunyong = 100
+                }
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，传播速度+5%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        huoyao_yunyong = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_has_embraced_huoyao_yunyong
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    huoyao_yunyong = 100
+                }
+            }
+        }
+        # 殖民领省份，有港口或首都，且宗主国已接纳，传播速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_colonial_overlord_huoyao_yunyong
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    overlord = { has_institution = huoyao_yunyong }
+                }
+            }
+        }
+        # 如果本国已接纳该思潮（可能指非殖民领本土），且省份非贸易公司，传播速度+20%
+        modifier = {
+            factor = 0.2
+            scale = yes
+            potential = {
+                owner = {
+                    has_institution = huoyao_yunyong
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_huoyao_yunyong_embraced
+                is_owned_by_trade_company = no
+                owner = {
+                    has_institution = huoyao_yunyong
+                }
+            }
+        }
+
+
+        modifier = {
+            scale = yes
+            factor = 0.2
+            potential = {
+                owner = { is_at_war = yes }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_huoyao_yunyong
+                any_friendly_coast_border_province = {
+                    huoyao_yunyong = 100
+                }
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，传播速度+5%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        huoyao_yunyong = 100
+                    }
+                }
+                owner = { is_at_war = yes }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_has_embraced_huoyao_yunyong
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    huoyao_yunyong = 100
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 2
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 高炉铸铁 (Blast Furnace) - 1350
+# 对应历史：中国汉代已有雏形，1350年左右比利时/法国北部出现近代高炉。
+# 该思潮提升生产效率，传播受铁矿、铜矿分布影响。
+#######################################
+gaolu_zutie = {
+    # 国家奖励：生产效率+10%，每年外交点数+1
+    bonus = {
+        global_trade_goods_size_modifier = 0.1
+        country_diplomatic_power = 1
+        # yearly_innovativeness = 0.1
+        build_cost = -0.1
+    }
+
+    # 贸易公司效率 +20%
+    trade_company_efficiency = 0.5 # = 0.2
+
+    # 历史起始省份：根特（ID 90，佛兰德斯）
+    historical_start_province = 90          # 根特 (佛兰德斯)
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1350
+                region = low_countries_region   # 低地地区（佛兰德斯、荷兰等）
+            }
+            AND = {
+                is_year = 1400
+                continent = europe
+                or = {
+                    development = 15
+                    trade_goods = iron
+                    trade_goods = copper
+                }
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1400
+                continent = asia
+                trade_goods = iron
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1400
+                culture = greek
+                has_port = yes
+            }
+            # AND = {
+            #     is_year = 1400
+            #     continent = asia
+            #     OR = {
+            #         trade_goods = iron
+            #         trade_goods = copper
+            #     }
+            #     owner = {
+            #         NOT = { government = tribal }
+            #     }
+            # }
+            AND = {
+                is_year = 1350
+                superregion = china_superregion
+                culture_group = east_asian
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            AND = {
+                is_year = 1500
+                OR = {
+                    continent = africa
+                    superregion = north_america_superregion
+                    superregion = south_america_superregion
+                    superregion = central_america_superregion
+                } # 其他大陆
+            }
+        }
+    }
+
+    # 可接纳条件：国家必须已接纳火药运用
+    can_embrace = {
+        # owner = { has_institution = gunpowder_application }   # 注意：此处引用的是原版英文名？实际应为 huoyao_yunyong，但可能文件内名称不一致
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        # 友好沿海邻国已接纳，速度+30%
+        modifier = {
+            factor = 0.3
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = FRIENDLY_NEIGHBOR_OR_COAST_PROVINCE_HAS_gaolu_zutie
+                any_friendly_coast_border_province = {
+                    gaolu_zutie = 100
+                }
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，速度+10%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        gaolu_zutie = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = NEIGHBOR_NOT_OWNED_HAS_gaolu_zutie
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    gaolu_zutie = 100
+                }
+            }
+        }
+        # 如果本省有铁或铜，且起源地同大洲，速度+50%（需有武器工厂）
+        modifier = {
+            factor = 1
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = iron
+                    trade_goods = copper
+                }
+                gaolu_zutie_origin = {
+                    same_continent = PREV
+                } # 思潮起源地（首个发源省份）与当前省份同大洲
+            }
+            any_neighbor_province = {
+                # NOT = { owned_by = ROOT }
+                gaolu_zutie = 100
+            }
+            # custom_trigger_tooltip = {
+            #     tooltip = IRON_OR_COPPER_ON_SAME_CONTINENT
+            #     has_building = weapons
+            # }
+        }
+        # 如果起源地不同大洲，但有铁/铜，速度+20%
+        modifier = {
+            factor = 0.2
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = iron
+                    trade_goods = copper
+                }
+                gaolu_zutie_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            any_neighbor_province = {
+                # NOT = { owned_by = ROOT }
+                gaolu_zutie = 100
+            }
+        }
+        # 殖民领省份，有港口或首都，且宗主国已接纳，速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = COLONIAL_OVERLORD_gaolu_zutie
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    overlord = { has_institution = gaolu_zutie }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 远洋航海 (Oceanic Navigation) - 1400
+# 对应历史：阿拉伯、中国、葡萄牙等多源融合，1400年代大西洋远洋发展。
+# 该思潮提升贸易能力，传播受港口和贸易中心影响。
+#######################################
+yuanying_hanghai = {
+    # 国家奖励：商人+1，船只贸易力量+10%，每年外交点数+1
+    bonus = {
+        global_trade_goods_size_modifier = 0.05
+        trade_range_modifier = 0.25
+        country_diplomatic_power = 1
+    }
+
+    # 贸易公司效率 +40%
+    trade_company_efficiency = 0.5 # = 0.4
+
+    # 历史起始省份：巴格达（ID 410）
+    historical_start_province = 410              # 巴格达
+
+    # 历史出现条件
+    history = {
+        OR = {
+            culture_group = turko_semitic
+            AND = {
+                is_year = 1400
+                OR = {
+                    owner = {
+                        technology_group = ottoman
+                    }
+                    owner = {
+                        technology_group = muslim
+                    }
+                }
+                owner = {
+                    NOT = { government = tribal }
+                }
+                has_port = yes
+            }
+            AND = {
+                is_year = 1400
+                religion = sunni
+                has_port = yes
+            }
+            AND = {
+                is_year = 1400
+                region = iberia_region            # 伊比利亚地区（葡萄牙、西班牙）
+                has_port = yes
+            }
+            AND = {
+                is_year = 1400
+                superregion = china_superregion
+                has_port = yes
+                religion = huijiao
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+        }
+    }
+
+    # 可接纳条件：无（always? 但原代码未写，默认可以）
+    can_embrace = {
+        # 留空，相当于 always = yes
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        # 友好沿海邻国已接纳，速度+40%
+        modifier = {
+            factor = 1
+            scale = yes
+            has_port = yes
+                any_friendly_coast_border_province = {
+                    yuanying_hanghai = 100
+                }
+        }
+        # 港口省份，无友好邻国，但有非本国邻国港口接纳，速度+20%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                has_port = yes
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        yuanying_hanghai = 100
+                    }
+                }
+            }
+            any_neighbor_province = {
+                yuanying_hanghai = 100
+            }
+        }
+        # 非港口省份，无友好邻国，但有非本国邻国接纳，速度+10%
+        modifier = {
+            factor = 0.50
+            scale = yes
+            has_port = no
+            any_friendly_coast_border_province = {
+                yuanying_hanghai = 100
+            }
+        }
+        modifier = {
+            factor = 0.25
+            scale = yes
+            potential = {
+                has_port = no
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        yuanying_hanghai = 100
+                    }
+                }
+            }
+            any_neighbor_province = {
+                yuanying_hanghai = 100
+            }
+        }
+        # 贸易中心等级2，速度+50%
+        # modifier = {
+        #     factor = 0.5
+        #     scale = yes
+        #     potential = {
+        #         province_has_center_of_trade_of_level = 2
+        #     }
+        #     custom_trigger_tooltip = {
+        #         tooltip = CENTER_OF_TRADE_2_SPREAD
+        #     }
+        # }
+        # 贸易中心等级3，速度+100%
+        # modifier = {
+        #     factor = 1.0
+        #     scale = yes
+        #     potential = {
+        #         province_has_center_of_trade_of_level = 3
+        #     }
+        #     custom_trigger_tooltip = {
+        #         tooltip = CENTER_OF_TRADE_3_SPREAD
+        #     }
+        # }
+        # 殖民领传播，有港口或首都，且宗主国已接纳，速度+50%
+        modifier = {
+            factor = 1
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    overlord = { has_institution = yuanying_hanghai }
+                }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# Printing Press (金属活字印刷) - 1450
+# 原版思潮，此处保留英文名
+#######################################
+printing_press = {
+    # 国家奖励：科技成本-10%
+    bonus = {
+        possible_adm_policy = 1
+        country_admin_power = 1
+        # yearly_innovativeness = 0.25
+        institution_spread_from_true_faith = 0.1
+    }
+
+    # 贸易公司效率 +80%
+    trade_company_efficiency = 0.5 # = 0.8
+
+    # 历史起始日期和省份
+    historical_start_date = 1450.1.1
+    historical_start_province = 1876 #Frankfurt
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                province_id = 1876
+                is_year = 1450
+            }
+            AND = {
+                is_year = 1460
+                OR = {
+                    religion = protestant
+                    religion = reformed
+                    region = italy_region
+                    region = france_region
+                }
+            }
+            AND = {
+                is_year = 1475
+                continent = europe
+                development = 12
+            }
+            AND = {
+                is_year = 1600
+                continent = europe
+            }
+            AND = {
+                is_year = 1600
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = south_america_superregion
+            }
+            AND = {
+                is_year = 1600
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = north_america_superregion
+            }
+            AND = {
+                is_year = 1600
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = central_america_superregion
+            }
+            AND = {
+                is_year = 1625
+                superregion = near_east_superregion
+            }
+            AND = {
+                is_year = 1650
+                superregion = persia_superregion
+            }
+            AND = {
+                is_year = 1725
+                superregion = china_superregion
+            }
+            AND = {
+                is_year = 1725
+                superregion = india_superregion
+            }
+            AND = {
+                is_year = 1725
+                superregion = east_indies_superregion
+            }
+        }
+    }
+
+    # 思潮起始条件（用于第一个发源省份）
+    can_start = {
+        is_year = 1450
+        is_institution_enabled = gaolu_zutie
+        gaolu_zutie = 100
+        is_in_capital_area = yes
+        is_island = no
+        is_state = yes
+        OR = {
+            development = 15
+            is_capital = yes
+            trade_goods = paper
+        }
+        owner = {
+            or = {
+                government = theocracy
+                estate_loyalty = {
+                    estate = estate_church
+                    loyalty = 75
+                }
+            }
+        }
+    }
+    start_chance = 5          # 起始概率（每100中的机会）
+    on_start = institution_events.4   # 起始时触发的事件
+
+    # 可接纳条件：宗教为天主教组（原版为 catholic，但这里写的是 or = { religion_group = catholic }，可能指天主教组）
+    can_embrace = {
+        owner = {
+            has_institution = gaolu_zutie
+        }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        # 友好沿海邻国已接纳，速度+60%
+        modifier = {
+            factor = 0.6
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_printing_press
+                any_friendly_coast_border_province = {
+                    printing_press = 100
+                }
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，速度+20%
+        modifier = {
+            factor = 0.3
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        printing_press = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_has_embraced_printing_press
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    printing_press = 100
+                }
+            }
+        }
+        # 教会阶层相关：有邻国接纳，且教会阶层忠诚≥40，领地≥30，速度+10%
+        modifier = {
+            factor = 0.3
+            scale = yes
+            force_potential = yes
+            potential = {
+                owner = { has_estate = estate_church }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_printing_press_clergy
+                any_neighbor_province = {
+                    printing_press = 100
+                }
+                owner = {
+                    has_estate = estate_church
+                    estate_loyalty = {
+                        estate = estate_church
+                        loyalty = 40
+                    }
+                    estate_territory = {
+                        estate = estate_church
+                        territory = 30
+                    }
+                }
+            }
+        }
+        # 欧洲大陆，首都发展度≥20，速度+5%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                continent = europe
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_development_20_capital
+                development = 20
+                is_capital = yes
+                continent = europe
+            }
+        }
+        # 发展度≥20，宗教为新教或改革宗，且位于德国地区，速度+50%
+        modifier = {
+            factor = 0.05
+            scale = yes
+            development = 20
+            OR = {
+                religion = protestant
+                religion = reformed
+                # religion = jingxue
+            }
+            OR = {
+                region = north_german_region
+                region = south_german_region
+                # superregion = china_superregion
+            }
+        }
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                gaolu_zutie = 100
+                owner = {
+                    government = theocracy
+                }
+            }
+        }
+        # 殖民领传播：有港口或首都，且宗主国已接纳（印度大区殖民领除外），速度+300%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_colonial_overlord_printing_press
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    NOT = { capital_scope = { superregion = india_superregion } }
+                    overlord = { has_institution = printing_press }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# New World (美洲作物) - 1500
+# 对应原版 Colonialism，但这里命名为 new_world_i
+#######################################
+new_world_i = {
+    # 国家奖励：省份贸易力量+10%，全国人力+10%，通胀年减-0.05
+    bonus = {
+        global_trade_goods_size_modifier = 0.1
+        manpower_recovery_speed = 0.30
+        country_military_power = 1
+    }
+
+    # 贸易公司效率 +60%
+    trade_company_efficiency = 0.5 # = 0.6
+
+    # 历史起始日期和省份
+    historical_start_date = 1492.1.1
+    historical_start_province = 224 #Sevilla
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1500
+                continent = europe
+                OR = {
+                    owner = { has_idea = quest_for_the_new_world }
+                    owner = { colony = 1 }
+                }
+            }
+            AND = {
+                is_year = 1550
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = south_america_superregion
+            }
+            AND = {
+                is_year = 1550
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = north_america_superregion
+            }
+            AND = {
+                is_year = 1550
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = central_america_superregion
+            }
+            AND = {
+                is_year = 1600
+                superregion = near_east_superregion
+            }
+            AND = {
+                is_year = 1600
+                continent = europe
+            }
+            AND = {
+                is_year = 1625
+                superregion = persia_superregion
+            }
+            AND = {
+                is_year = 1650
+                superregion = india_superregion
+            }
+            AND = {
+                is_year = 1650
+                superregion = china_superregion
+            }
+            AND = {
+                is_year = 1650
+                superregion = east_indies_superregion
+            }
+            AND = {
+                is_year = 1700
+                superregion = africa_superregion
+            }
+            is_year = 1800
+        }
+    }
+
+    # 起始条件
+    can_start = {
+        is_year = 1492
+        is_institution_enabled = yuanying_hanghai
+        yuanying_hanghai = 100
+        OR = {
+            continent = europe
+            continent = asia
+            continent = africa
+        }
+        has_port = yes
+        is_island = no
+        is_state = yes
+        OR = {
+            province_has_center_of_trade_of_level = 1
+            development = 12
+            is_capital = yes
+        }
+        is_in_capital_area = yes
+        owner = {
+            has_any_exploration_idea = yes
+            OR = {
+                any_owned_province = {
+                    OR = {
+                        continent = north_america
+                        continent = south_america
+                        continent = new_world
+                    }
+                }
+                any_subject_country = {
+                    OR = {
+                        is_subject_of_type = colony
+                        is_subject_of_type = crown_colony
+                        is_subject_of_type = private_enterprise
+                        is_subject_of_type = self_governing_colony
+                    }
+                    capital_scope = {
+                        OR = {
+                            continent = north_america
+                            continent = south_america
+                            continent = new_world
+                        }
+                    }
+                }
+            }
+            OR = {
+                north_america = { has_discovered = PREV }
+                south_america = { has_discovered = PREV }
+                new_world = { has_discovered = PREV }
+            }
+        }
+    }
+    start_chance = 5
+    on_start = institution_events.3
+
+    # 可接纳条件：无（默认可以）
+    can_embrace = {
+        owner = {
+            has_institution = yuanying_hanghai
+        }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        # 友好沿海邻国已接纳，速度+40%
+        modifier = {
+            factor = 0.4
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_colonialism
+                any_friendly_coast_border_province = {
+                    new_world_i = 100
+                }
+            }
+        }
+        # 有港口且友好邻国已接纳，速度+200%（叠加？实际是额外+200%）
+        modifier = {
+            factor = 2
+            scale = yes
+            has_port = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_colonialism
+                any_friendly_coast_border_province = {
+                    new_world_i = 100
+                }
+            }
+        }
+        # 无港口且无友好邻国，但有非本国邻国接纳，速度+20%
+        modifier = {
+            factor = 0.2
+            scale = yes
+            potential = {
+                has_port = no
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        new_world_i = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_neighbor_port_province_new_world
+                any_neighbor_province = {
+                    new_world_i = 100
+                }
+            }
+        }
+        # 有港口但无友好邻国，但有非本国邻国接纳，速度+150%
+        modifier = {
+            factor = 1.5
+            scale = yes
+            potential = {
+                has_port = yes
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        new_world_i = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_neighbor_port_province_new_world
+                has_port = yes
+                any_neighbor_province = {
+                    new_world_i = 100
+                }
+            }
+        }
+        # 殖民领传播：有港口或首都，且宗主国已接纳（印度大区除外），速度+500%
+        modifier = {
+            factor = 5
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_colonial_overlord_new_world_i
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    NOT = { capital_scope = { superregion = india_superregion } }
+                    overlord = { has_institution = new_world_i }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# Renaissance (科学方法) - 1550
+# 原版文艺复兴，但此处时间改为1550
+#######################################
+renaissance = {# Renaissance (科学方法) - 1550
+    # 国家奖励：发展成本-5%，建筑成本-5%，每年外交点数+1
+    bonus = {
+        technology_cost = -0.1
+        # yearly_innovativeness = 0.25
+        embracement_cost = -0.33
+        country_admin_power = 1
+    }
+
+    # 贸易公司效率 +40%
+    trade_company_efficiency = 0.5 # = 0.4
+
+    # 历史起始日期和省份
+    historical_start_date = 1564.1.1
+    historical_start_province = 116 # Florence
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1550
+                region = italy_region
+            }
+            AND = {
+                is_year = 1550
+                continent = europe
+            }
+            AND = {
+                is_year = 1500
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = south_america_superregion
+            }
+            AND = {
+                is_year = 1500
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = north_america_superregion
+            }
+            AND = {
+                is_year = 1500
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = central_america_superregion
+            }
+            AND = {
+                is_year = 1600
+                continent = asia
+                owner = {
+                    NOT = { government = tribal }
+                }
+            }
+            is_year = 1780
+        }
+    }
+
+    # 起始条件
+    can_start = {
+        is_year = 1543
+        is_institution_enabled = printing_press
+        printing_press = 100
+        OR = {
+            region = italy_region
+            trade_goods = glass
+        }
+        is_state = yes
+        # NOT = { province_id = 126 }
+        is_island = no
+        OR = {
+            development = 20
+            is_capital = yes
+            normal_or_historical_nations = no
+            is_year = 1575
+        }
+    }
+    start_chance = 5
+    on_start = institution_events.2
+
+    # 可接纳条件：国家已接纳印刷机，且宗教为天主教组
+    can_embrace = {
+        owner = { has_institution = printing_press }
+        # religion_group = catholic
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+            renaissance_origin = {
+                religion_group = PREV
+            }
+            }
+            any_friendly_coast_border_province = {
+                renaissance = 100
+            }
+        }
+        modifier = {
+            factor = 0.2
+            scale = yes
+            potential = {
+            renaissance_origin = {
+                religion_group = PREV
+            }
+            }
+            any_neighbor_province = {
+                renaissance = 100
+            }
+            tolerance_to_this = 3
+        }
+        # 不同大洲，速度+5%
+
+
+
+        modifier = {
+            factor = 0.05
+            scale = yes
+            potential = {
+                renaissance_origin = {
+                    NOT = { religion_group = PREV }
+                }
+            }
+            any_neighbor_province = {
+                renaissance = 100
+            }
+        }
+
+
+        # modifier = {
+        #     factor = 0.1
+        #     scale = yes
+        #     potential = {
+        #         renaissance_origin = {
+        #             same_continent = PREV
+        #         }
+        #         owner = {
+        #             power_projection = 75
+        #         }
+        #     }
+        #     any_friendly_coast_border_province = {
+        #         renaissance = 100
+        #     }
+            
+        #     tolerance_to_this = 3
+        # }
+        # # 不同大洲，速度+5%
+        # modifier = {
+        #     factor = 0.05
+        #     scale = yes
+        #     potential = {
+        #         renaissance_origin = {
+        #             NOT = { same_continent = PREV }
+        #         }
+        #         owner = {
+        #             power_projection = 75
+        #         }
+        #     }
+        #     any_friendly_coast_border_province = {
+        #         renaissance = 100
+        #     }
+        #     tolerance_to_this = 3
+        # }
+        # modifier = {
+        #     factor = 0.05
+        #     scale = yes
+        #     potential = {
+        #         renaissance_origin = {
+        #             same_continent = PREV
+        #         }
+        #         owner = {
+        #             power_projection = 75
+        #         }
+        #     }
+        #     any_neighbor_province = {
+        #         renaissance = 100
+        #     }
+        # }
+        # # 不同大洲，速度+5%
+        # modifier = {
+        #     factor = 0.01
+        #     scale = yes
+        #     potential = {
+        #         renaissance_origin = {
+        #             NOT = { same_continent = PREV }
+        #         }
+        #         owner = {
+        #             power_projection = 75
+        #         }
+        #     }
+        #     any_neighbor_province = {
+        #         renaissance = 100
+        #     }
+        # }
+        # 殖民领传播：有港口或首都，且宗主国已接纳（印度大区除外），速度+25%
+        modifier = {
+            factor = 0.25
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_colonial_overlord_renaissance
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    NOT = { capital_scope = { superregion = india_superregion } }
+                    overlord = { has_institution = renaissance }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# Global Trade (金融系统) - 1600
+# 原版全球贸易，但此处改名为金融系统
+#######################################
+global_trade = {# Global Trade (金融系统) - 1600
+    # 国家奖励：商人+1
+    bonus = {
+        global_trade_goods_size_modifier = 0.05
+        # yearly_innovativeness = 0.25
+        country_diplomatic_power = 1
+        trade_efficiency = 0.1
+    }
+
+    # 贸易公司效率 +100%
+    trade_company_efficiency = 0.5 # = 1.0
+
+    # 历史起始日期和省份
+    historical_start_date = 1608.1.1
+    historical_start_province = 97 #Holland
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1620
+                continent = europe
+                owner = { technology_group = western }
+            }
+            AND = {
+                is_year = 1660
+                continent = europe
+            }
+            AND = {
+                is_year = 1660
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = south_america_superregion
+            }
+            AND = {
+                is_year = 1660
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = north_america_superregion
+            }
+            AND = {
+                is_year = 1660
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = central_america_superregion
+            }
+            AND = {
+                is_year = 1700
+                OR = {
+                    region = maghreb_region
+                    region = egypt_region
+                    superregion = near_east_superregion
+                }
+            }
+            AND = {
+                is_year = 1720
+                has_port = yes
+                OR = {
+                    superregion = india_superregion
+                    superregion = persia_superregion
+                    superregion = east_indies_superregion
+                }
+            }
+            AND = {
+                is_year = 1750
+                has_port = yes
+                superregion = africa_superregion
+            }
+        }
+    }
+
+    # 起始条件
+    can_start = {
+        # is_year = 1602
+        # is_island = no
+        # is_institution_enabled = renaissance
+        # renaissance = 100
+        # development = 20
+        # is_state = yes
+        # NOT = { is_island = yes }
+        # OR = {
+        #     trade_goods = glass               # 有玻璃商品
+        #     has_building = mills               # 有磨坊（代表玻璃工坊）
+        # }
+        is_year = 1602
+        is_institution_enabled = renaissance
+        is_island = no
+        or = {
+            highest_value_trade_node = yes
+            province_trade_power = 30
+        }
+        OR = {
+            province_has_center_of_trade_of_level = 3
+            and = {
+                province_has_center_of_trade_of_level = 2
+                is_capital = yes
+            }
+            AND = {
+                is_year = 1630 #fallback
+                province_has_center_of_trade_of_level = 1
+            }
+        }
+        owner = {
+            or = {
+                trade_income_percentage = 0.50
+                AND = {
+                    is_year = 1620 #fallback
+                    trade_income_percentage = 0.33
+                }
+                AND = {
+                    is_year = 1650 #fallback
+                    trade_income_percentage = 0.10
+                }
+            }
+            any_active_trade_node = {
+                is_strongest_trade_power = PREV
+                # highest_value_trade_node = yes
+            }
+        }
+    }
+    start_chance = 25
+    on_start = institution_events.5
+
+    # 可接纳条件：无
+    can_embrace = {
+        owner = {
+            has_institution = renaissance
+        }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        modifier = {
+            factor = 0.05 #Not scaled
+            province_trade_power = 15
+            global_trade_origin = {
+                religion_group = PREV
+            }
+        }
+        modifier = {
+            factor = 0.1 #Not Scaled
+            province_trade_power = 25
+            global_trade_origin = {
+                religion_group = PREV
+            }
+        }
+        modifier = {
+            factor = 0.2 #Not Scaled
+            province_trade_power = 35
+            global_trade_origin = {
+                religion_group = PREV
+            }
+        }
+        modifier = {
+            factor = 0.4 #Not Scaled
+            province_trade_power = 50
+            global_trade_origin = {
+                religion_group = PREV
+            }
+        }
+        modifier = {
+            factor = 0.1 #Not scaled
+            province_trade_power = 50
+            global_trade_origin = {
+                not = { religion_group = PREV }
+            }
+        }
+		modifier = {
+			factor = 0.1
+			scale = yes
+			potential = {
+				province_has_center_of_trade_of_level = 1
+                renaissance = 100
+			}
+			custom_trigger_tooltip = {
+				tooltip = tooltip_center_of_trade_3_spread
+				province_has_center_of_trade_of_level = 3
+			}
+		}
+		modifier = {
+			factor = 0.05
+			scale = yes
+			potential = {
+				province_has_center_of_trade_of_level = 1
+                renaissance = 100
+			}
+			custom_trigger_tooltip = {
+				tooltip = tooltip_center_of_trade_spread
+				province_has_center_of_trade_of_level = 2
+			}
+		}
+		modifier = {
+			factor = 0.1
+			scale = yes
+			force_potential = yes	# Hide the this modifier when potential is false
+			potential = {
+				owner = { has_estate = estate_burghers }
+			}
+			custom_trigger_tooltip = {
+				tooltip = tooltip_global_trade_burghers
+				any_neighbor_province = {
+					global_trade = 100
+				}
+				owner = {
+					has_estate = estate_burghers
+					estate_loyalty = {
+						estate = estate_burghers
+						loyalty = 40
+					}
+					estate_territory = {
+						estate = estate_burghers
+						territory = 30
+					}
+				}
+			}
+		}
+        
+        # 有磨坊，速度+5%
+        modifier = {
+            scale = yes
+            factor = 0.1
+            potential = {
+                global_trade_origin = {
+                    religion_group = PREV
+                }
+            }
+            has_building = trade_depot
+        }
+        # 无港口，但有邻国接纳，速度+20%
+        modifier = {
+            factor = 0.2
+            scale = yes
+            potential = {
+                has_port = no
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_neighbor_non_port_province_global_trade
+                has_port = no
+                any_neighbor_province = {
+                    global_trade = 100
+                }
+            }
+        }
+        # 有港口，且有邻国接纳，速度+40%
+        modifier = {
+            factor = 0.4
+            scale = yes
+            potential = {
+                has_port = yes
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_neighbor_port_province_global_trade
+                has_port = yes
+                any_neighbor_province = {
+                    global_trade = 100
+                }
+            }
+        }
+        # 玻璃商品传播：同大洲且邻国接纳，速度+10%
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                global_trade_origin = {
+                    religion_group = PREV
+                }
+            }
+            any_neighbor_province = {
+                global_trade = 100
+            }
+        }
+        # 不同大洲，速度+5%
+        modifier = {
+            factor = 0.05
+            scale = yes
+            potential = {
+                global_trade_origin = {
+                    NOT = { religion_group = PREV }
+                }
+            }
+            any_neighbor_province = {
+                global_trade = 100
+            }
+        }
+
+
+
+        # 不同大洲，速度+5%
+        modifier = {
+            factor = 0.05
+            scale = yes
+            potential = {
+                global_trade_origin = {
+                    NOT = { religion_group = PREV }
+                }
+            }
+            any_neighbor_province = {
+                global_trade = 100
+            }
+        }
+        # 殖民领传播：有港口或首都，且宗主国已接纳（印度大区除外），速度+100%
+        modifier = {
+            factor = 1
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_colonial_overlord_global_trade
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    NOT = { capital_scope = { superregion = india_superregion } }
+                    overlord = { has_institution = global_trade }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 线列步兵 (Manufactories) - 1650
+# 对应原版 Manufactories，但此处注释为线列步兵
+#######################################
+manufactories = {#线列步兵
+    # 国家奖励：全球商品产出+10%
+    bonus = {
+        discipline = 0.05
+        country_military_power = 1
+        yearly_army_professionalism = 0.02
+    }
+
+    # 贸易公司效率 +125%
+    trade_company_efficiency = 0.5 # = 1.25
+
+    # 历史起始日期和省份
+    historical_start_date = 1618.1.1
+    historical_start_province = 1 #Paris
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1680
+                continent = europe
+                owner = { technology_group = western }
+            }
+        }
+    }
+
+    # 起始条件
+    can_start = {
+        # is_year = 1650
+        is_institution_enabled = global_trade
+        is_in_capital_area = yes
+        is_island = no
+        is_state = yes
+        # development = 30
+        huoyao_yunyong = 100
+        gaolu_zutie = 100
+        # renaissance = 100
+        tolerance_to_this = 3
+        # is_at_war = yes
+        owner = {
+            is_at_war = yes
+        }
+        or = {
+            and = {
+                owner = {
+                    is_league_leader = yes
+                }
+                is_year = 1650
+            }
+            and = {
+                owner = {
+                    is_in_league_war = yes
+                    army_professionalism = 1
+                }
+            }
+            and = {
+                owner = {
+                    is_in_league_war = yes
+                    mil = 6
+                }
+            }
+            and = {
+                is_year = 1618
+                hre_leagues_enabled = yes
+                owner = {
+                    or = {
+                        in_league = protestant
+                        in_league = catholic
+                    }
+                    or = {
+                        mil = 6
+                        army_professionalism = 1
+                    }
+                }
+            }
+        }
+    }
+    start_chance = 10
+    on_start = institution_events.6
+
+    # 可接纳条件：国家已接纳 jingdian_lixue（经典力学）
+    can_embrace = {
+        owner = {
+            has_institution = renaissance
+        }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        modifier = {
+            factor = 0.5
+            scale = yes
+            owner = {
+                any_war_enemy_country = {
+                    has_institution = manufactories
+                }
+            }
+            is_capital = yes
+            manufactories_origin = {
+                religion_group = PREV
+            }
+        }
+
+        # 友好沿海邻国已接纳，速度+30%
+        modifier = {
+            factor = 0.3
+            scale = yes
+            potential = {
+                manufactories_origin = {
+                    religion_group = PREV
+                }
+            }
+            any_friendly_coast_border_province = {
+                manufactories = 100
+            }
+            manufactories_origin = {
+                religion_group = PREV
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，速度+15%
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        manufactories = 100
+                    }
+                }
+                manufactories_origin = {
+                    religion_group = PREV
+                }
+            }
+            any_neighbor_province = {
+                manufactories = 100
+            }
+            manufactories_origin = {
+                religion_group = PREV
+            }
+        }
+
+
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                not = { 
+                    manufactories_origin = {
+                    religion_group = PREV
+                }
+            }
+            }
+            any_friendly_coast_border_province = {
+                manufactories = 100
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，速度+15%
+        modifier = {
+            factor = 0.05
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        manufactories = 100
+                    }
+                }
+                not = {
+                    manufactories_origin = {
+                        religion_group = PREV
+                    }
+                }
+            }
+            any_neighbor_province = {
+                manufactories = 100
+            }
+        }
+
+        
+        modifier = {
+            factor = 0.1
+            scale = yes
+            owner = {
+                any_war_enemy_country = {
+                    has_institution = manufactories
+                }
+            }
+            is_capital = yes
+            not = { 
+                manufactories_origin = {
+                    religion_group = PREV
+                }
+            }
+        }
+
+        # 殖民领传播：有港口或首都，且宗主国已接纳，速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            OR = {
+                has_port = yes
+                is_capital = yes
+            }
+            owner = {
+                is_colonial_nation = yes
+                overlord = { has_institution = manufactories }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 2
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 经典力学 (Jingdian Lixue) - 1650
+# 对应原版 Manufactories？但此处命名为 jingdian_lixue
+#######################################
+jingdian_lixue = {
+    # 国家奖励：科技成本-10%
+    bonus = {
+        defensiveness = 0.25
+        # technology_cost = -0.1
+        # development_cost_modifier = -0.025
+        siege_ability = 0.25
+        # yearly_innovativeness = 0.25
+        country_military_power = 1
+    }
+
+    # 贸易公司效率 +125%
+    trade_company_efficiency = 0.5 # = 1.25
+
+    # 历史起始日期和省份
+    historical_start_date = 1687.1.1
+    historical_start_province = 236 # Florence
+
+    # 历史出现条件（仅在中国北方地区自动出现？）
+    history = {
+        OR = {
+            AND = {
+                is_year = 1700
+                region = north_china_region
+            }
+        }
+    }
+
+    # 起始条件
+    can_start = {
+        is_year = 1687
+        is_institution_enabled = global_trade
+        is_state = yes
+        is_island = no
+        development = 30
+        is_capital = yes
+        is_prosperous = yes
+        global_trade = 100
+        owner = {
+            or = {
+                has_idea_group = innovativeness_ideas
+                innovativeness = 75
+            }
+        }
+    }
+    start_chance = 100
+    on_start = NE_institution_events.2   # 自定义事件
+
+    # 可接纳条件：国家已接纳 global_trade，且是中国皇帝（？）但注释掉了
+    can_embrace = {
+        owner = {
+            has_institution = renaissance
+        }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        # 友好沿海邻国已接纳，速度+30%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            any_friendly_coast_border_province = {
+                jingdian_lixue = 100
+            }
+            potential = {
+                jingdian_lixue_origin = {
+                    religion_group = PREV
+                }
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，速度+15%
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        jingdian_lixue = 100
+                    }
+                }
+            }
+            any_neighbor_province = {
+                NOT = { owned_by = ROOT }
+                jingdian_lixue = 100
+            }
+        }
+        # 有大学且起源地同大洲，速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                has_building = university
+                jingdian_lixue_origin = {
+                    religion_group = PREV
+                }
+            }
+        }
+        # 首都且拥有自然科学家顾问，速度+50%
+        modifier = {
+            factor = 0.25
+            scale = yes
+            potential = {
+                owner = { advisor = natural_scientist }
+                is_capital = yes
+                jingdian_lixue_origin = {
+                    religion_group = PREV
+                }
+            }
+        }
+
+        modifier = {
+            factor = 0.05
+            scale = yes
+            any_neighbor_province = {
+                jingdian_lixue = 100
+            }
+            potential = {
+                jingdian_lixue_origin = {
+                    not = { religion_group = PREV }
+                }
+            }
+        }
+
+        # 殖民领传播：有港口或首都，且宗主国已接纳，速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            OR = {
+                has_port = yes
+                is_capital = yes
+            }
+            owner = {
+                is_colonial_nation = yes
+                overlord = { has_institution = jingdian_lixue }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 工业革命 (Enlightenment) - 1750
+# 原版启蒙主义，但此处注释为工业革命
+#######################################
+enlightenment = {
+    # 国家奖励：文化转换成本-25%，其他大陆附庸独立欲望-50
+    bonus = {
+        global_trade_goods_size_modifier = 0.2
+        production_efficiency = 0.2
+        country_admin_power = 1
+    }
+
+    # 贸易公司效率 +150%
+    trade_company_efficiency = 0.5 # = 1.5
+
+    # 历史起始日期和省份
+    historical_start_date = 1760.1.1
+    historical_start_province = 236 #London
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1700
+                continent = europe
+                owner = { technology_group = western }
+            }
+            AND = {
+                is_year = 1730
+                continent = europe
+            }
+            AND = {
+                is_year = 1800
+                superregion = near_east_superregion
+            }
+            AND = {
+                is_year = 1770
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = south_america_superregion
+            }
+            AND = {
+                is_year = 1770
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = north_america_superregion
+            }
+            AND = {
+                is_year = 1770
+                owner = {
+                    NOT = { technology_group = north_american }
+                    NOT = { technology_group = mesoamerican }
+                    NOT = { technology_group = south_american }
+                    NOT = { technology_group = andean }
+                }
+                superregion = central_america_superregion
+            }
+        }
+    }
+
+    # 起始条件
+    can_start = {
+        is_year = 1760
+        is_institution_enabled = jingdian_lixue
+        is_in_capital_area = yes
+        is_island = no
+        is_state = yes
+        printing_press = 100
+        global_trade = 100
+        development = 30
+        OR = {
+            has_seat_in_parliament = yes
+            has_building = university
+            owner = {
+                ADM = 5
+                MIL = 5
+                DIP = 5
+            }
+        }
+        if = {
+            limit = {
+                has_dlc = "Rule Britannia"
+                NOT = { is_year = 1780 } #just in case no one develops their coal provinces
+            }
+            has_building = furnace
+            owner = {
+                OR = {
+                    production_leader = {
+                        trade_goods = iron
+                    }
+                    production_leader = {
+                        trade_goods = cloth
+                    }
+                    production_leader = {
+                        trade_goods = coal
+                    }
+                    num_of_trading_bonuses = 3
+                    is_year = 1770 #fallback
+                }
+            }
+            OR = {
+                highest_value_trade_node = yes
+                is_year = 1760 #fallback
+            }
+        }
+        else = {
+            OR = {
+                has_building = weapons
+                has_building = textile
+            }
+            owner = {
+                OR = {
+                    production_leader = {
+                        trade_goods = iron
+                    }
+                    production_leader = {
+                        trade_goods = cloth
+                    }
+                    num_of_trading_bonuses = 3
+                    is_year = 1770 #fallback
+                }
+            }
+            OR = {
+                highest_value_trade_node = yes
+                is_year = 1760 #fallback
+            }
+        }
+    }
+    start_chance = 10
+    on_start = institution_events.7
+
+    # 可接纳条件：国家已接纳 jingdian_lixue
+    can_embrace = {
+        owner = { has_institution = jingdian_lixue }
+    }
+
+    # 传播速度修正
+    embracement_speed = {
+        # 友好沿海邻国已接纳，速度+40%
+        modifier = {
+            factor = 0.4
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_enlightenment
+                any_friendly_coast_border_province = {
+                    enlightenment = 100
+                }
+            }
+        }
+        # 无友好邻国，但有非本国邻国接纳，速度+20%
+        modifier = {
+            factor = 0.2
+            scale = yes
+            potential = {
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        enlightenment = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_has_embraced_enlightenment
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    enlightenment = 100
+                }
+            }
+        }
+        # 首都，且有邻国接纳且邻国科技落后，速度+50%
+        modifier = {
+            factor = 0.5
+            potential = {
+                is_capital = yes
+            }
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_with_worse_tech_has_embraced_enlightenment
+                owner = {
+                    any_neighbor_country = {
+                        has_institution = enlightenment
+                        NOT = { tech_difference = 0 }
+                    }
+                }
+            }
+        }
+        # 有大学且起源地同大洲，速度+40%
+        modifier = {
+            factor = 0.4
+            potential = {
+                enlightenment_origin = {
+                    same_continent = PREV
+                }
+            }
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_university_on_institution_continent
+                has_building = university
+            }
+        }
+        # 有大学但起源地不同大洲，速度+10%
+        modifier = {
+            factor = 0.1
+            potential = {
+                enlightenment_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_university_not_institution_continent
+                has_building = university
+            }
+        }
+        # 有议会席位且起源地同大洲，速度+40%
+        modifier = {
+            factor = 0.4
+            potential = {
+                owner = {
+                    has_parliament = yes
+                }
+            }
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_has_seat_in_parliament_on_institution_continent
+                has_seat_in_parliament = yes
+                enlightenment_origin = {
+                    same_continent = PREV
+                }
+            }
+        }
+        # 有议会席位但起源地不同大洲，速度+50%
+        modifier = {
+            factor = 0.5
+            potential = {
+                owner = {
+                    has_parliament = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_has_seat_in_parliament_not_institution_continent
+                has_seat_in_parliament = yes
+                enlightenment_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+        }
+        # 首都，有哲学家顾问，科技20，且起源地同大洲，速度+150%
+        modifier = {
+            factor = 1.5
+            potential = {
+                enlightenment_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_philosopher_capital
+                is_capital = yes
+                owner = {
+                    advisor = philosopher
+                    dip_tech = 20
+                }
+            }
+        }
+        # 同上但不同大洲，速度+50%
+        modifier = {
+            factor = 0.5
+            potential = {
+                enlightenment_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_philosopher_capital
+                is_capital = yes
+                owner = {
+                    advisor = philosopher
+                    dip_tech = 20
+                }
+            }
+        }
+        # 首都，有自然科学家顾问，科技20，且起源地同大洲，速度+300%
+        modifier = {
+            factor = 3
+            potential = {
+                enlightenment_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_scientist_capital
+                is_capital = yes
+                owner = {
+                    advisor = natural_scientist
+                    dip_tech = 20
+                }
+            }
+        }
+        # 同上但不同大洲，速度+100%
+        modifier = {
+            factor = 1
+            potential = {
+                enlightenment_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_scientist_capital
+                is_capital = yes
+                owner = {
+                    advisor = natural_scientist
+                    dip_tech = 20
+                }
+            }
+        }
+        # 首都，已完成创新理念组，且起源地同大洲，速度+500%
+        modifier = {
+            factor = 5
+            potential = {
+                enlightenment_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_full_innovativeness
+                is_capital = yes
+                owner = {
+                    full_idea_group = innovativeness_ideas
+                }
+            }
+        }
+        # 同上但不同大洲，速度+200%
+        modifier = {
+            factor = 2
+            potential = {
+                enlightenment_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_full_innovativeness
+                is_capital = yes
+                owner = {
+                    full_idea_group = innovativeness_ideas
+                }
+            }
+        }
+        # 殖民领传播：有港口或首都，且宗主国已接纳（印度大区除外），速度+300%
+        modifier = {
+            factor = 3
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_colonial_overlord_enlightenment
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    NOT = { capital_scope = { superregion = india_superregion } }
+                    overlord = { has_institution = enlightenment }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}
+
+#######################################
+# 交通革命 (Industrialization) - 1800
+# 原版工业化，此处注释为交通革命
+#######################################
+industrialization = {
+    # 国家奖励：全国人力+25%，全国税收+15%
+    bonus = {
+        movement_speed = 0.2
+        country_diplomatic_power = 1
+        administrative_efficiency = 0.05
+    }
+
+    # 贸易公司效率 +200%
+    trade_company_efficiency = 0.5 # = 2.0
+
+    # 历史起始日期和省份
+    historical_start_date = 1804.1.1
+    historical_start_province = 244 #Lancashire
+
+    # 历史出现条件
+    history = {
+        OR = {
+            AND = {
+                is_year = 1780
+                continent = europe
+                owner = { technology_group = western }
+            }
+            AND = {
+                is_year = 1820
+                OR = {
+                    owner = { technology_group = western }
+                    continent = europe
+                }
+            }
+        }
+    }
+
+    # 起始条件
+    can_start = {
+        is_year = 1804
+        is_institution_enabled = enlightenment
+        is_in_capital_area = yes
+        is_island = no
+        is_state = yes
+        development = 30
+        jingdian_lixue = 100
+        enlightenment = 100
+        if = {
+            limit = {
+                has_dlc = "Rule Britannia"
+                NOT = { is_year = 1780 }
+            }
+            has_building = furnace
+            owner = {
+                OR = {
+                    production_leader = {
+                        trade_goods = iron
+                    }
+                    production_leader = {
+                        trade_goods = cloth
+                    }
+                    production_leader = {
+                        trade_goods = coal
+                    }
+                    num_of_trading_bonuses = 3
+                    is_year = 1770 #fallback
+                }
+            }
+            OR = {
+                highest_value_trade_node = yes
+                is_year = 1760 #fallback
+            }
+        }
+        else = {
+            OR = {
+                has_building = weapons
+                has_building = textile
+            }
+            owner = {
+                OR = {
+                    production_leader = {
+                        trade_goods = iron
+                    }
+                    production_leader = {
+                        trade_goods = cloth
+                    }
+                    num_of_trading_bonuses = 3
+                    is_year = 1770 #fallback
+                }
+            }
+            OR = {
+                highest_value_trade_node = yes
+                is_year = 1760 #fallback
+            }
+        }
+    }
+    start_chance = 100
+    on_start = institution_events.80
+
+    # 可接纳条件：国家已接纳 enlightenment
+    can_embrace = {
+        owner = { has_institution = enlightenment }
+    }
+
+    # 传播速度修正（根据是否开启Rule Britannia DLC有不同系数）
+    embracement_speed = {
+        # 有DLC时，友好沿海邻国已接纳，速度+30%
+        modifier = {
+            factor = 0.3
+            force_potential = yes
+            potential = {
+                has_dlc = "Rule Britannia"
+            }
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_industrialization
+                any_friendly_coast_border_province = {
+                    industrialization = 100
+                }
+            }
+        }
+        # 无DLC时，友好沿海邻国已接纳，速度+60%
+        modifier = {
+            factor = 0.6
+            force_potential = yes
+            potential = {
+                NOT = { has_dlc = "Rule Britannia" }
+            }
+            scale = yes
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_friendly_coast_border_province_has_embraced_industrialization
+                any_friendly_coast_border_province = {
+                    industrialization = 100
+                }
+            }
+        }
+        # 有DLC且无友好邻国，但有非本国邻国接纳，速度+15%
+        modifier = {
+            factor = 0.15
+            scale = yes
+            force_potential = yes
+            potential = {
+                has_dlc = "Rule Britannia"
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        industrialization = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_has_embraced_industrialization
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    industrialization = 100
+                }
+            }
+        }
+        # 无DLC且无友好邻国，但有非本国邻国接纳，速度+30%
+        modifier = {
+            factor = 0.3
+            scale = yes
+            force_potential = yes
+            potential = {
+                NOT = { has_dlc = "Rule Britannia" }
+                NOT = {
+                    any_friendly_coast_border_province = {
+                        industrialization = 100
+                    }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_any_neighbor_has_embraced_industrialization
+                any_neighbor_province = {
+                    NOT = { owned_by = ROOT }
+                    industrialization = 100
+                }
+            }
+        }
+        # 以下为DLC专属修正
+        # 有工厂，发展度≥20，创新度10，速度+100%
+        modifier = {
+            factor = 1
+            force_potential = yes
+            potential = {
+                has_dlc = "Rule Britannia"
+                has_manufactory_trigger = yes
+                development = 20
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_inovativeness_10
+                owner = {
+                    innovativeness = 10
+                }
+            }
+        }
+        # 创新度15，速度+100%
+        modifier = {
+            factor = 1
+            force_potential = yes
+            potential = {
+                has_dlc = "Rule Britannia"
+                has_manufactory_trigger = yes
+                development = 20
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_inovativeness_15
+                owner = {
+                    innovativeness = 15
+                }
+            }
+        }
+        # 创新度25，速度+100%
+        modifier = {
+            factor = 1
+            force_potential = yes
+            potential = {
+                has_dlc = "Rule Britannia"
+                has_manufactory_trigger = yes
+                development = 20
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_inovativeness_25
+                owner = {
+                    innovativeness = 25
+                }
+            }
+        }
+        # 煤炭商品，起源地同大洲，有熔炉，速度+50%
+        modifier = {
+            factor = 0.5
+            scale = yes
+            force_potential = yes
+            potential = {
+                has_dlc = "Rule Britannia"
+                OR = {
+                    trade_goods = coal
+                    has_latent_trade_goods = coal
+                }
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_furnace_on_institution_continent
+                has_building = furnace
+            }
+        }
+        # 煤炭商品，不同大洲，有熔炉，速度+25%
+        modifier = {
+            factor = 0.25
+            scale = yes
+            force_potential = yes
+            potential = {
+                has_dlc = "Rule Britannia"
+                OR = {
+                    trade_goods = coal
+                    has_latent_trade_goods = coal
+                }
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_furnace_not_on_institution_continent
+                has_building = furnace
+            }
+        }
+        # 以下为通用制造业传播（根据商品类型和建筑）
+        # 造船相关商品，同大洲，有船坞，速度+15%
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = naval_supplies
+                    trade_goods = fish
+                    trade_goods = salt
+                }
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_wharf_on_institution_continent_industrialization
+                has_building = wharf
+            }
+        }
+        # 铜/铁，同大洲，有武器工厂，速度+30%
+        modifier = {
+            factor = 0.3
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = copper
+                    trade_goods = iron
+                }
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_weapons_on_institution_continent_industrialization
+                has_building = weapons
+            }
+        }
+        # 纺织类，同大洲，有纺织厂，速度+30%
+        modifier = {
+            factor = 0.3
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = wool
+                    trade_goods = cloth
+                    trade_goods = silk
+                    trade_goods = dyes
+                }
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_textile_on_institution_continent_industrialization
+                has_building = textile
+            }
+        }
+        # 种植园商品，同大洲，有种植园建筑，速度+15%
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = coffee
+                    trade_goods = cotton
+                    trade_goods = sugar
+                    trade_goods = tobacco
+                    trade_goods = tea
+                    trade_goods = cocoa
+                }
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_plantations_on_institution_continent_industrialization
+                has_building = plantations
+            }
+        }
+        # 贸易公司商品，同大洲，有贸易公司建筑，速度+15%
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = ivory
+                    trade_goods = slaves
+                    trade_goods = spices
+                    trade_goods = cloves
+                    trade_goods = fur
+                    trade_goods = incense
+                }
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_tradecompany_on_institution_continent_industrialization
+                has_building = tradecompany
+            }
+        }
+        # 农产品，同大洲，有农场，速度+20%
+        modifier = {
+            factor = 0.2
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = grain
+                    trade_goods = livestock
+                    trade_goods = wine
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_farm_estate_on_institution_continent_industrialization
+                has_building = farm_estate
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+        }
+        # 奢侈品/工业品，同大洲，有磨坊，速度+15%
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = paper
+                    trade_goods = gems
+                    trade_goods = tropical_wood
+                    trade_goods = glass
+                    trade_goods = chinaware
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_mills_on_institution_continent_industrialization
+                has_building = mills
+                industrialization_origin = {
+                    same_continent = PREV
+                }
+            }
+        }
+        # 以下为不同大洲的对应修正（速度减半或更少）
+        modifier = {
+            factor = 0.08
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = naval_supplies
+                    trade_goods = fish
+                    trade_goods = salt
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_wharf_not_institution_continent_industrialization
+                has_building = wharf
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+        }
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = copper
+                    trade_goods = iron
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_weapons_not_institution_continent_industrialization
+                has_building = weapons
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+        }
+        modifier = {
+            factor = 0.15
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = wool
+                    trade_goods = cloth
+                    trade_goods = silk
+                    trade_goods = dyes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_textile_not_institution_continent_industrialization
+                has_building = textile
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+        }
+        modifier = {
+            factor = 0.08
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = coffee
+                    trade_goods = cotton
+                    trade_goods = sugar
+                    trade_goods = tobacco
+                    trade_goods = tea
+                    trade_goods = cocoa
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_plantations_not_institution_continent_industrialization
+                has_building = plantations
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+        }
+        modifier = {
+            factor = 0.08
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = ivory
+                    trade_goods = slaves
+                    trade_goods = spices
+                    trade_goods = cloves
+                    trade_goods = fur
+                    trade_goods = incense
+                }
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_tradecompany_not_institution_continent_industrialization
+                has_building = tradecompany
+            }
+        }
+        modifier = {
+            factor = 0.1
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = grain
+                    trade_goods = livestock
+                    trade_goods = wine
+                }
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_farm_estate_not_institution_continent_industrialization
+                has_building = farm_estate
+            }
+        }
+        modifier = {
+            factor = 0.08
+            scale = yes
+            potential = {
+                OR = {
+                    trade_goods = paper
+                    trade_goods = gems
+                    trade_goods = tropical_wood
+                    trade_goods = glass
+                    trade_goods = chinaware
+                }
+                industrialization_origin = {
+                    NOT = { same_continent = PREV }
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_mills_not_institution_continent_industrialization
+                has_building = mills
+            }
+        }
+        # 贸易节点传播：如果本省所在贸易节点内有其他省份已接纳，且本国在该节点贸易力量最强，速度+18%
+        modifier = {
+            factor = 0.18
+            scale = yes
+            potential = {
+                any_trade_node_member_province = {
+                    industrialization = 100
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_strongest_trade_power_in_node_with_industrialization
+                is_strongest_trade_power = owner
+            }
+        }
+        # 省份贸易力量≥15，且国家贸易收入占比≥50%，速度+300%
+        modifier = {
+            factor = 3
+            potential = {
+                province_trade_power = 15
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_15_trade_power_and_50_percent_of_income_from_trade
+                owner = { trade_income_percentage = 0.5 }
+                province_trade_power = 15
+            }
+        }
+        # 港口省份，发展度≥20，且宗主国有至少2个殖民领，速度+300%
+        modifier = {
+            factor = 3
+            potential = {
+                continent = owner
+                has_port = yes
+                development = 20
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_port_and_owner_has_two_CNs
+                owner = {
+                    calc_true_if = {
+                        amount = 2
+                        all_subject_country = {
+                            is_colonial_nation = yes
+                        }
+                    }
+                }
+            }
+        }
+        # 殖民领传播：有港口或首都，且宗主国已接纳（印度大区除外），速度+75%
+        modifier = {
+            factor = 0.75
+            scale = yes
+            potential = {
+                owner = {
+                    is_colonial_nation = yes
+                }
+            }
+            custom_trigger_tooltip = {
+                tooltip = tooltip_colonial_overlord_industrialization
+                OR = {
+                    has_port = yes
+                    is_capital = yes
+                }
+                owner = {
+                    is_colonial_nation = yes
+                    NOT = { capital_scope = { superregion = india_superregion } }
+                    overlord = { has_institution = industrialization }
+                }
+            }
+        }
+    }
+
+    # AI接纳意愿
+    ai_will_do = {
+        factor = 24
+        modifier = {
+            factor = 0.25
+            is_at_war = yes
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.1
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.2
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.3
+        }
+        modifier = {
+            factor = 2
+            neighbors_tech_discount = 0.4
+        }
+    }
+}

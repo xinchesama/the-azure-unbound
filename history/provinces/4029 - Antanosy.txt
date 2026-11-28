@@ -1,0 +1,14 @@
+﻿#4029 - Antanosy
+owner = ANT
+controller = ANT
+culture = madagasque
+religion = sunni
+trade_goods = slaves
+discovered_by = east_african
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Antanosy"
+add_core = ANT
+hre = no

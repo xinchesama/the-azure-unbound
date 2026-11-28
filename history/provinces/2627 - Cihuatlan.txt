@@ -1,0 +1,14 @@
+﻿#2627 - Cihuatlan
+owner = TLA
+controller = TLA
+culture = tlapanec
+religion = nahuatl
+trade_goods = gems
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Cihuatlan"
+add_core = TLA
+hre = no

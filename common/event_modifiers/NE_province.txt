@@ -1,0 +1,60 @@
+# panluan_duli_province = {
+# 	local_warscore_cost_modifier = -0.5
+# 	local_defensiveness = -0.5
+# 	local_autonomy = -0.1
+# 	local_governing_cost = 0.25
+# }
+# local_autonomy_75_province = {
+# 	local_autonomy = -0.01
+# }
+# primary_culture_province = {
+# 	local_autonomy = -0.01
+# }
+# distance_10000_province = {
+# 	local_autonomy = -0.01
+# }
+not_winter_groupage_of_absolutism = {
+    trade_goods_size_modifier = -0.2
+}
+
+mild_winter_groupage_of_absolutism = {
+    trade_goods_size_modifier = -0.15
+}
+
+normal_winter_groupage_of_absolutism = {
+    trade_goods_size_modifier = -0.1
+}
+
+severe_winter_groupage_of_absolutism = {
+    trade_goods_size_modifier = -0.05
+}
+
+# not_monsoon_groupage_of_absolutism = {
+#     trade_goods_size_modifier = -0.25
+# }
+
+mild_monsoon_groupage_of_absolutism = {
+    trade_goods_size_modifier = -0.15
+}
+
+normal_monsoon_groupage_of_absolutism = {
+    trade_goods_size_modifier = -0.1
+}
+
+severe_monsoon_groupage_of_absolutism = {
+    trade_goods_size_modifier = -0.05
+}
+
+xiushu_zhuanshi_province_modifier = {
+	trade_goods_size_modifier = 0.1
+}
+
+# NE_admin_1_province_modifier = {#官员工资
+#     local_state_maintenance_modifier = 1
+# }
+# NE_admin_2_province_modifier = {#官员工资
+#     local_state_maintenance_modifier = 2
+# }
+# NE_admin_3_province_modifier = {#官员工资
+#     local_state_maintenance_modifier = 4
+# }

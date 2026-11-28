@@ -1,0 +1,15 @@
+﻿#797 - Oruro
+owner = PCJ
+controller = PCJ
+culture = aimara
+religion = inti
+trade_goods = copper
+discovered_by = south_american
+discovered_by = andean
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Caracara"
+add_core = PCJ
+hre = no

@@ -1,0 +1,14 @@
+﻿#2653 - Iximch¨¦
+owner = KAQ
+controller = KAQ
+culture = highland_mayan
+religion = mesoamerican_religion
+trade_goods = gems
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Iximch"
+add_core = KAQ
+hre = no

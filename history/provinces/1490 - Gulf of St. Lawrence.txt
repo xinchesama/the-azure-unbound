@@ -1,0 +1,2 @@
+﻿#1490 - Gulf of St. Lawrence
+discovered_by = north_american

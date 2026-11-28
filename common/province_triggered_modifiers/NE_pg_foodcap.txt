@@ -1,0 +1,43 @@
+# ============================================================================
+# NE_pg_foodcap.txt — 粮食承载力修正（ADR-0033）
+# ----------------------------------------------------------------------------
+# 目的：把苍龙里**已注册但全库零授予**的 NE_dev_cap 键接上第一个来源，
+#       让「造工场 → 承载力↑ → 粮食供给↑ → 人口↑」这条链真的跑起来。
+#
+# 背景（已核实）：
+#   · NE_dev_cap / NE_dev_cap_modifier 注册在
+#     canglongweifu/common/estates_preload/99_NE_dev_modifiers.txt
+#   · 被承载力线消费：NE_development.txt:1726-1736
+#       dev_capacity = (dev_capacity + NE_dev_cap) × (1 + NE_dev_cap_eff)
+#   · 但全库 grep 不到任何授予方 → 恒 0，整层空转
+#
+# 本文件是**新增**，不覆盖苍龙任何文件。EU4 会合并同目录下所有文件。
+# ============================================================================
+
+# 工场类建筑（原版 6 种工场 + 通用 manufactory + 船坞工场）
+# 一座工场 = 这块地能多养 2 点承载力的人
+NE_pg_foodcap_workshop = {
+	potential = { }
+	trigger = {
+		OR = {
+			has_building = manufactory
+			has_building = farm_estate
+			has_building = mills
+			has_building = furnace
+			has_building = textile
+			has_building = weapons
+			has_building = plantations
+			has_building = wharf
+		}
+	}
+	NE_dev_cap = 2
+}
+
+# 贸易中心 2 级以上：商业聚落能养活更多非农人口
+NE_pg_foodcap_cot = {
+	potential = { }
+	trigger = {
+		province_has_center_of_trade_of_level = 2
+	}
+	NE_dev_cap = 1
+}

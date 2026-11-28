@@ -1,0 +1,27 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = cantonese
+capital = 2157
+
+1630.3.28 = { #ꟂR为1632年귂Â封
+    government_rank = 1
+    #	add_government_reform = fanwang_guo_reform
+    monarch = {
+        name = "慈鮽p"
+        dynasty = "Å¼朱"
+        death_date = 1504.1.1
+        adm = 0
+        dip = 1
+        mil = 0
+    }
+    #clear_scripted_personalities = yes
+    # add_country_modifier = {
+    # 	name = "zhuhou_regime_of_china"
+    # 	duration = -1
+    # }
+}

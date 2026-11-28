@@ -1,0 +1,57 @@
+tianchao_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 12
+    available = {
+    }
+    powers = {
+        NE_tianchao_jianbing_power = {  #天子威仪
+            gui = NE_tianchao_jianbing_power_gui
+            increases_with_global = no
+            # reset_on_new_ruler = yes
+            max = 100
+            min = -100
+            reset_on_new_ruler = no
+            default = 25
+            base_monthly_growth = -0.5
+            # monarch_power = dip
+            reverse_scaled_modifier = {
+                start_value = -100
+                end_value = 0
+                modifier = {
+                    governing_capacity_modifier = -0.25
+                    # governing_capacity = -500
+                    # global_autonomy = 0.25
+                    max_absolutism = -100
+                    land_morale = -0.1
+                    monthly_NE_tianchao_jianbing_power = 0.5
+                }
+            }
+            # scaled_modifier = {
+            #     start_value = -100
+            #     end_value = 0
+            #     modifier = {
+            #         governing_capacity = 250
+            #     }
+            # }
+            scaled_modifier = {
+                start_value = 0
+                modifier = {
+                    max_absolutism = 50
+                    global_tax_modifier = 0.1
+                    # global_autonomy = -0.05
+                    governing_capacity_modifier = 0.1
+                    monthly_NE_tianchao_jianbing_power = -0.5
+                }
+            }
+            scaled_modifier = {
+                start_value = 50
+                modifier = {
+					reform_progress_growth = -0.5
+                    administrative_efficiency = -0.05
+					global_institution_spread = -0.5
+					technology_cost = 0.25
+                }
+            }
+        }
+    }
+}

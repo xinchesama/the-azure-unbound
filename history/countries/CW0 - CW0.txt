@@ -1,0 +1,134 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = yi
+capital = 5340
+
+1444.11.11 = {
+	primary_culture = yi
+	#add_government_reform = chinese_warlord
+	monarch = {
+		name = "宏道"
+		dynasty = "¿惠"
+		birth_date = 1414.1.1
+		death_date = 1444.11.13
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+1444.11.13 = {
+	capital = 2172
+	primary_culture = hubei
+	#add_government_reform = chinese_warlord
+}
+1601.11.1 = { 
+	government_rank = 2
+#	add_government_reform = fanwang_guo_reform
+	monarch = {
+		name = "常润"
+		dynasty = "¿朱"
+		birth_date = 1594.12.7
+		death_date = 1646.6.29
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+	# add_country_modifier = {
+	# 	name = "zhuhou_regime_of_china"
+	# 	duration = -1
+	# }
+}
+1646.11.15 = {
+	# remove_country_modifier = zhuhou_regime_of_china
+	capital = 2156
+	primary_culture = cantonese
+	government_rank = 1
+	#add_government_reform = chinese_warlord
+	monarch = {
+		name = "成栋"
+		dynasty = "¿李"
+		culture = xibei
+		death_date = 1649.1.1
+		adm = 0
+		dip = 2
+		mil = 4
+		leader = {
+			name = "李成栋"  
+			type = general
+			fire = 3
+			shock = 4
+			manuever = 4
+			siege = 2
+			personality = goal_oriented_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = cruel_personality
+	#add_ruler_personality = martial_educator_personality
+	#add_ruler_personality = greedy_personality
+	heir = {
+		name = "元胤" 
+		monarch_name = "元胤"  
+		dynasty = "¿李"  
+		death_date = 1649.10.1 
+		claim = 95
+		adm = 2
+		dip = 3
+		mil = 3
+		leader = {
+			name = "李元胤"
+			type = general
+			fire = 3
+			shock = 3
+			manuever = 3
+			siege = 0
+			personality = frontline_holder_personality
+		}
+	}
+	#add_heir_personality = inspiring_leader_personality
+	leader = {
+		name = "杜永和"  
+		type = general
+		fire = 3
+		shock = 4
+		manuever = 3
+		siege = 0
+		personality = defensive_planner_personality
+		death_date = 1667.1.1
+	}
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}
+1646.12.15 = { capital = 667 }
+1649.1.1 = {
+	monarch = {
+		name = "元胤" 
+		dynasty = "¿李"
+		death_date = 1649.10.1 
+		adm = 2
+		dip = 3
+		mil = 3
+		leader = {
+			name = "李元胤"
+			type = general
+			fire = 3
+			shock = 3
+			manuever = 3
+			siege = 0
+			personality = frontline_holder_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = inspiring_leader_personality
+	#add_ruler_personality = just_personality
+}
+
+

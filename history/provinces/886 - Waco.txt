@@ -1,0 +1,14 @@
+﻿#886 - Waco
+owner = WIC
+controller = WIC
+culture = wichita
+religion = totemism
+trade_goods = grain
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Waco"
+add_core = WIC
+hre = no

@@ -1,0 +1,8 @@
+spriteTypes = {
+    # 统治页 v6.1：一整块面板 + 4 图标；入口按钮用主 mod 的原版页签 GFX_NE_province_panel_tab
+    spriteType = { name = "GFX_NE_govern_panel" texturefile = "gfx/interface/NE_govern/NE_govern_panel.dds" }
+    spriteType = { name = "GFX_NE_govern_icon_rule" texturefile = "gfx/interface/NE_govern/NE_icon_rule.dds" }
+    spriteType = { name = "GFX_NE_govern_icon_dev" texturefile = "gfx/interface/NE_govern/NE_icon_dev.dds" }
+    spriteType = { name = "GFX_NE_govern_icon_pop" texturefile = "gfx/interface/NE_govern/NE_icon_pop.dds" }
+    spriteType = { name = "GFX_NE_govern_icon_heart" texturefile = "gfx/interface/NE_govern/NE_icon_heart.dds" }
+}

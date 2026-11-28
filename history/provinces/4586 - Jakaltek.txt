@@ -1,0 +1,14 @@
+﻿#4586 - Jakaltek
+owner = LAC
+controller = LAC
+culture = lacandon
+religion = mesoamerican_religion
+trade_goods = fish
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Jakaltek"
+add_core = LAC
+hre = no

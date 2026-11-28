@@ -1,0 +1,145 @@
+# huijiao_31_aspect:0 "忠君顺主"
+# desc_huijiao_31_aspect:0 "人但顺主、赞主、拜主、感主，而不能忠君、赞圣、孝亲、济人者，则前事亦不足为功。"
+
+# huijiao_32_aspect:0 "纲常信条"
+# desc_huijiao_32_aspect:0 "子孝臣忠，妇从仆顺，虽功课短少，终属天堂。若子不孝，臣不忠，妇不从，仆不顺，虽功课勤劳，终归地狱。"
+
+# huijiao_33_aspect:0 "修齐信条"
+# desc_huijiao_33_aspect:0 "知明德之源，而后明明德，明德明而后真知，真知而后知己，知己而后心正，心正而后意诚，意诚而后舌定，舌定而后身修，身修而后家齐，家齐而后国治。"
+
+# huijiao_21_aspect:0 "和而不同"
+# desc_huijiao_21_aspect:0 "君子和而不同，小人同而不和。物之不齐，物之情也。"
+
+# huijiao_22_aspect:0 "团结社群"
+# desc_huijiao_22_aspect:0 "不同的宗教，种族有不同的社群，团结一切可用的力量"
+
+# huijiao_23_aspect:0 "源自一体"
+# desc_huijiao_23_aspect:0 "基督，犹太，穆斯林的神都是同一个神，同根同宗"
+
+# huijiao_11_aspect:0 "屯田军制"
+# desc_huijiao_11_aspect:0 "公曰：“夫定国之术，在于强兵足食，秦人以急农兼天下；孝武以屯田定西域，此先代之良式也。”是岁，乃募民屯田许下，得谷百万斛。于是州郡例置田官。"
+
+# huijiao_12_aspect:0 "军功爵制"
+# desc_huijiao_12_aspect:0 "食有劳而禄有功，有军功者，各以率受上爵"
+
+# huijiao_13_aspect:0 "先登陷阵"
+# desc_huijiao_13_aspect:0 "“冲锋之势，有进无退；陷阵之志，有死无生"
+
+
+huijiao_31_aspect = {#忠君顺主	直辖州占用的行政容量花费	治理成本（省份占用的行政容量）
+    cost = 100
+    modifier = {
+        max_absolutism = 10
+        all_estate_loyalty_equilibrium = 0.05
+        # state_governing_cost = -0.1
+        # governing_cost = -0.1
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 5
+    }
+}
+
+huijiao_32_aspect = {#纲常信条全国叛乱度 全省份自治度月度变化
+    cost = 100
+    modifier = {
+        development_cost = -0.1
+        global_autonomy = -0.05
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 5
+    }
+}
+
+huijiao_33_aspect = {#修齐信条行政效率 年度腐败
+    cost = 100
+    modifier = {
+        administrative_efficiency = 0.025
+        yearly_corruption  = -0.25
+    }
+    monarch_power = adm
+    ai_will_do = {
+        factor = 5
+    }
+}
+
+huijiao_21_aspect ={#和而不同改善关系效果
+    cost = 100
+    modifier = {
+        num_accepted_cultures = 1
+        ae_impact = -0.15
+    }
+    monarch_power = dip
+
+    ai_will_do = {
+        factor = 15
+    }
+}
+
+huijiao_22_aspect ={#团结社群对异端信仰的容忍度  对异教信仰的容忍度
+    cost = 100
+    modifier = {
+        global_unrest = -2
+        manpower_in_true_faith_provinces = 0.15
+        # tolerance_heretic = 2
+        # tolerance_heathen = 2
+    }
+    monarch_power = dip
+
+    ai_will_do = {
+        factor = 15
+    }
+}
+
+huijiao_23_aspect ={##源自一体可以伪造整个州所有省份的宣称 间谍行动花费的间谍点数
+    cost = 100
+    modifier = {
+        core_decay_on_your_own = -0.1
+        core_creation = -0.1
+    }
+    monarch_power = dip
+
+    ai_will_do = {
+        factor = 15
+    }
+}
+
+huijiao_11_aspect ={#屯田军制堡垒维护费	  	当地直辖州维护费
+    cost = 100
+    modifier = {
+        garrison_size = 0.1
+        defensiveness = 0.25
+    }
+    monarch_power = mil
+
+    ai_will_do = {
+        factor = 15
+    }
+}
+
+huijiao_12_aspect ={#军功爵制海军士气 陆军士气修正
+    cost = 100
+    modifier = {
+        reserves_organisation = 0.1
+        land_morale = 0.1
+    }
+    monarch_power = mil
+
+    ai_will_do = {
+        factor = 15
+    }
+}
+
+huijiao_13_aspect ={#先登陷阵允许部队忽略要塞控制区域 与首都相同地形的省份战斗骰子点数
+    cost = 100
+    modifier = {
+        can_bypass_forts = yes
+        movement_speed = 0.2
+    }
+    monarch_power = mil
+
+    ai_will_do = {
+        factor = 15
+    }
+}

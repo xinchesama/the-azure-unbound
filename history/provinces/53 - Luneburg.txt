@@ -1,0 +1,17 @@
+﻿#53 - L¨¹neburg
+owner = LUN
+controller = LUN
+culture = lower_saxon
+religion = catholic
+trade_goods = livestock
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Celle"
+add_core = LUN
+hre = yes

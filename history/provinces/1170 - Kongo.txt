@@ -1,0 +1,16 @@
+﻿#1170 - Kongo
+owner = KON
+controller = KON
+culture = kongolese
+religion = shamanism
+trade_goods = iron
+discovered_by = central_african
+discovered_by = sub_saharan
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "M"
+add_core = KON
+hre = no
+center_of_trade = 2

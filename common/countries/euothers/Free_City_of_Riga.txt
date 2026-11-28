@@ -1,0 +1,121 @@
+graphical_culture = westerngfx
+color = {
+  199 199 199
+}
+revolutionary_colors = {
+  14
+  8
+  0
+}
+historical_idea_groups = {
+  trade_ideas
+  defensive_ideas
+  offensive_ideas
+  diplomatic_ideas
+  economic_ideas
+  religious_ideas
+  innovativeness_ideas
+  spy_ideas
+}
+historical_units = {
+  eastern_medieval_infantry
+  eastern_knights
+  slavic_stradioti
+  eastern_militia
+  hungarian_hussar
+  polish_musketeer
+  polish_hussar
+  polish_tercio
+  polish_winged_hussar
+  russian_lancer
+  russian_cuirassier
+  eastern_skirmisher
+  eastern_uhlan
+  eastern_carabinier
+}
+monarch_names = {
+  "^Ì‘	TTX #0" = -1  # Brigita #0
+  "ætS¾ #0" = -1  # Valda #0
+  "±ƒ›s #0" = -1  # Laima #0
+  "KQ(„æ—S #0" = 0  # Xaver #0
+  "ğleYYS #0" = 0  # Theodor #0
+  "‰<hyr #0" = 0  # Siegbert #0
+  "œS+Y #0" = 0  # Rudolf #0
+  "^aS(ƒ #0" = 0  # Pankraz #0
+  "eY¯eaS #0" = 0  # Oskar #0
+  "lš‚„šN¯e #0" = 0  # Matthias #0
+  "lš“^¯e #0" = 0  # Markus #0
+  "lš^XS #0" = 0  # Marcel #0
+  "mTXS #0" = 0  # Lothar #0
+  "·^¯efWN #0" = 0  # Konstantin #0
+  "¦umt+Y #0" = 0  # Joseph #0
+  "O‰YS #0" = 0  # Isidor #0
+  "¨N=Oyr #0" = 0  # Humbert #0
+  "ˆQmt #0" = 0  # Günther #0
+  "<h÷–bS #0" = 0  # Gregor #0
+  "eêWS #0" = 0  # Ferdinand #0
+  "ÃW! #0" = 0  # Egon #0
+  "êyrÌ‘^ #0" = 0  # Dietrich #0
+  "Ñy<S)RLN¯e #0" = 0  # Cornelius #0
+  "=O<SÕlyQ #0" = 0  # Bonifaz #0
+  "=Oi`ÈT·V #0" = 0  # Bernhard #0
+  "?–ú‹·V #0" = 0  # Arnold #0
+  "šNSV #0" = 0  # Adam #0
+  "?–¾S=Oyr  #0" = 0  # Adalbert #0
+  "<SäS³R¯e #1" = 10  # Nikolaus #1
+  "VÌ‘·VÌ‘^ #1" = 10  # Friedrich #1
+  "i`<hS=Oyr #1" = 10  # Engelbert #1
+  "?–S^÷–^yr #2" = 10  # Albrecht #2
+  "PŸ<hVÌ‘·V #1" = 15  # Siegfried #1
+  "¨NR #1" = 15  # Henning #1
+  "VWÆY—S·V #1" = 15  # Fromhold #1
+  "ZÉ^ #0" = 20  # Wilhelm #0
+  "Xblš¯e #0" = 20  # Thomas #0
+  "¯eyráQ #0" = 20  # Stefan #0
+  "‰Sôu¯eyr #0" = 20  # Silvester #0
+  "ÈKQS #0" = 20  # Michael #0
+  "aS¯e^ #0" = 20  # Kaspar #0
+  "¨NR #0" = 20  # Henning #0
+  "¦uğ #4" = 60  # Johann #4
+}
+leader_names = {
+  "Stayn"
+  "¬‚KQS¯efW"  # Finkelstein
+  "Kanter"
+  "Neiman"
+  "Saper"
+  "Levin"
+  "Neiman"
+  "Elkins"
+  "Herder"
+  "Balderis"
+  "1rîh¯efW"  # Eisenstein
+  "Strok"
+  "TXÒR"  # Tal
+  "Zander"
+  "von Nauen"
+  "Ï‚¦S"  # Suerbeer
+  "von Lune"
+  "von Vechten"
+  "¯Q Ëeôu—g"  # von Schwerin
+  "Takkon"
+  "von Pernstein"
+  "von Dolen"
+  "^†–<h"  # Blomberg
+  "Von Sinten"
+  "von Wallenrodt"
+  "Ambundi"
+  "™lSmV<h"  # Scharpenberg
+}
+ship_names = {
+  "TN»l"  # George
+  "Maria Mighell"
+  "Cristofer"
+  "Barbara"
+  "Margaret"
+  "Leonard"
+  "Thomas"
+  "Julian"
+  "¦uğ"  # Johan
+  "Katerina"
+}

@@ -1,0 +1,14 @@
+﻿#2634 - Uaymil
+owner = CTM
+controller = CTM
+culture = yucatec
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Uaymil"
+add_core = CTM
+hre = no

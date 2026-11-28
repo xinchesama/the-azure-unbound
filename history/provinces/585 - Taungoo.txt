@@ -1,0 +1,15 @@
+﻿#585 - Toungoo
+owner = TAU
+controller = TAU
+culture = burmese
+religion = buddhism
+trade_goods = chinaware
+discovered_by = chinese
+discovered_by = indian
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Toungoo"
+add_core = TAU
+hre = no

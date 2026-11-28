@@ -1,0 +1,146 @@
+
+# namespace = wenyi_kuosan
+# # 瘟疫扩散
+# province_event = {#瘟疫爆发
+#     id = wenyi_kuosan.1
+#     title = wenyi_kuosan.1.t
+#     desc = wenyi_kuosan.1.d
+#     picture = PLAGUE_eventPicture
+
+#     trigger = {
+#         has_siege = yes
+# 		development = 15
+#         garrison = 1000
+#     }
+
+#     immediate = {
+#         hidden_effect = {
+#             random_owned_province = {
+#                 limit = {
+#                     OR = {
+#                         is_capital = no
+#                         owner = { NOT = { num_of_cities = 2 } }
+#                     }
+#                 }
+#                 set_province_flag = NA_smallpox_here
+#                 every_neighbor_province = {
+#                     limit = {
+#                         owned_by = ROOT
+#                     }
+#                     set_province_flag = NA_smallpox_here
+#                 }
+#             }
+#             set_country_flag = european_diseases_struck
+#         }
+#     }
+
+#     mean_time_to_happen = {
+#         months = 6
+
+#         modifier = {
+#             factor = 0.1
+#             any_known_country = {
+#                 capital_scope = {
+#                     continent = europe
+#                 }
+#                 war_with = ROOT
+#             }
+#         }
+#     }
+
+#     option = {
+#         name = flavor_azt.13.a #Have the gods forsaken us?
+#         every_province = {
+#             limit = { has_province_flag = NA_smallpox_here }
+#             add_province_modifier = {
+#                 name = inc_smallpox_outbreak
+#                 duration = 360
+#             }
+#             set_province_flag = had_smallpox_at_one_point
+#             clr_province_flag = NA_smallpox_here
+#         }
+#     }
+# }
+
+# # Cocoliztli
+# country_event = {
+#     id = flavor_azt.14
+#     title = flavor_azt.14.t
+#     desc = flavor_azt.14.d
+#     picture = PLAGUE_eventPicture
+
+#     fire_only_once = yes
+
+#     trigger = {
+#         culture_group = central_american
+#         has_country_flag = european_diseases_struck
+#         is_year = 1545
+#         NOT = { is_year = 1576 }
+#         NOT = {
+#             any_owned_province = {
+#                 has_province_modifier = inc_smallpox_outbreak
+#             }
+#         }
+#     }
+
+#     mean_time_to_happen = {
+#         months = 93
+#     }
+
+#     option = {
+#         name = flavor_azt.14.a #
+#         add_stability = -2
+#         add_country_modifier = {
+#             name = azt_cocoliztli
+#             duration = 730
+#         }
+#     }
+# }
+
+# #Smallpox Epidemic
+# country_event = {
+#     id = flavor_azt.15
+#     title = flavor_azt.15.t
+#     desc = flavor_azt.15.d
+#     picture = PLAGUE_eventPicture
+
+#     trigger = {
+#         capital_scope = { continent = north_america }
+#         has_country_flag = european_diseases_struck
+#         NOT = {
+#             had_country_flag = { flag = european_diseases_struck days = 5475 }
+#         }
+#         NOT = {
+#             any_owned_province = {
+#                 has_province_modifier = inc_smallpox_outbreak
+#             }
+#         }
+#     }
+
+#     immediate = {
+#         hidden_effect = {
+#             random_owned_province = {
+#                 limit = { is_capital = no }
+#                 set_province_flag = NA_smallpox_here
+#                 every_neighbor_province = { set_province_flag = NA_smallpox_here }
+#             }
+#         }
+#     }
+
+#     mean_time_to_happen = {
+#         months = 60
+#     }
+
+#     option = { #Horrible
+#         name = flavor_azt.15.a
+#         every_province = {
+#             limit = { has_province_flag = NA_smallpox_here }
+#             add_province_modifier = {
+#                 name = inc_smallpox_outbreak
+#                 duration = 365
+#             }
+#             set_province_flag = had_smallpox_at_one_point
+#             clr_province_flag = NA_smallpox_here
+#         }
+#     }
+# }

@@ -1,0 +1,2 @@
+﻿#1430 - Coral Sea
+discovered_by = polynesian_tech

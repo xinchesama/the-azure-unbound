@@ -1,0 +1,2 @@
+﻿#1412 - Capricorn Bay
+discovered_by = aboriginal_tech

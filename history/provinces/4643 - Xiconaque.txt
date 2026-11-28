@@ -1,0 +1,14 @@
+﻿#4643 - Xiconaque
+owner = GAM
+controller = GAM
+culture = guamares
+religion = animism
+trade_goods = wool
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Xiconaque"
+add_core = GAM
+hre = no

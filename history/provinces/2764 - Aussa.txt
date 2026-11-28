@@ -1,0 +1,17 @@
+﻿#2764 - Ausa
+owner = ADA
+controller = ADA
+culture = afar
+religion = sunni
+trade_goods = livestock
+discovered_by = east_african
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Aussa"
+add_core = ADA
+hre = no

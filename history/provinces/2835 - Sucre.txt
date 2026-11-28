@@ -1,0 +1,15 @@
+﻿#2835 - Sucre
+owner = CRA
+controller = CRA
+culture = aimara
+religion = inti
+trade_goods = cloth
+discovered_by = south_american
+discovered_by = andean
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Sucre"
+add_core = CRA
+hre = no

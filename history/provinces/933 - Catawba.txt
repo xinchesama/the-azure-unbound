@@ -1,0 +1,14 @@
+﻿#933 - Catawba
+owner = COF
+controller = COF
+culture = catawba
+religion = totemism
+trade_goods = tobacco
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Catawba"
+add_core = COF
+hre = no

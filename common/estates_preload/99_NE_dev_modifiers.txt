@@ -1,0 +1,180 @@
+estate_special = {
+	#For the Republics which only have limited terms
+	modifier_definition = {
+		type = privileges
+		key = max_terms
+		trigger = {
+			has_government_attribute = has_limited_terms
+		}
+	}
+	#For countries with pronoiars subjects
+	modifier_definition = {
+		type = privileges
+		key = num_of_pronoiars
+		trigger = {
+			OR = {
+				has_government_attribute = enables_pronoias
+				tag = BYZ
+			}
+		}
+	}
+	#For countries with the Persian influence mechanic
+	modifier_definition = {
+		type = privileges
+		key = influence_to_vassal_elevation_cost
+		trigger = {
+			always = yes
+		}
+	}
+	#For everyone
+	modifier_definition = {
+		type = loyalty
+		key = trade_goods_size_modifier_in_livestock_provinces
+		trigger = {
+			always = yes
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = ahead_of_time_benefit_adm
+		trigger = {
+			always = no
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = ahead_of_time_benefit_dip
+		trigger = {
+			always = no
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = ahead_of_time_benefit_mil
+		trigger = {
+			always = no
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = num_of_age_rewards
+		trigger = {
+			always = no
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = inti_reforms_passed
+		trigger = {
+			always = no
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = maya_reforms_passed
+		trigger = {
+			always = no
+		}
+	}
+	modifier_definition = {
+		type = privileges
+		key = num_of_soyurghals
+		trigger = {
+			has_country_flag = TIM_soyurghals_flag
+		}
+	}
+	# ============================================================
+	# NE 发展系统专用修正键（2026-10-19）
+	# 注册在 estate_special 下：引擎认可为合法修正键，可写在建筑/理念/
+	# 政体/特权/事件修正的 modifier = {} 中，脚本用 modifier:<键> 读回。
+	# 该阶层 trigger = { always = no }，故本身不产生任何阶层数值效果。
+	# ============================================================
+	# 发展上限（平值：直接加到承载力上限）
+	modifier_definition = {
+		type = privileges
+		key = NE_dev_cap
+		trigger = {
+			always = yes
+		}
+	}
+	# 发展上限效率（百分比：承载力上限乘数）
+	modifier_definition = {
+		type = privileges
+		key = NE_dev_cap_modifier
+		trigger = {
+			always = yes
+		}
+	}
+	# 统治阻力（百分比：抬高发展成本）
+	modifier_definition = {
+		type = privileges
+		key = NE_govern_resistance
+		trigger = {
+			always = yes
+		}
+	}
+	# 统治效率（百分比：压低发展成本）
+	modifier_definition = {
+		type = privileges
+		key = NE_govern_efficiency
+		trigger = {
+			always = yes
+		}
+	}
+	# 税收发展效率（百分比：税收轨发展效率乘数）
+	modifier_definition = {
+		type = privileges
+		key = NE_tax_dev_efficiency
+		trigger = {
+			always = yes
+		}
+	}
+	# 月度税收提升（平值：每月税收发展进度）
+	modifier_definition = {
+		type = privileges
+		key = NE_tax_dev_gain
+		trigger = {
+			always = yes
+		}
+	}
+	# 生产发展效率（百分比：生产轨发展效率乘数）
+	modifier_definition = {
+		type = privileges
+		key = NE_production_dev_efficiency
+		trigger = {
+			always = yes
+		}
+	}
+	# 月度生产提升（平值：每月生产发展进度）
+	modifier_definition = {
+		type = privileges
+		key = NE_production_dev_gain
+		trigger = {
+			always = yes
+		}
+	}
+	# 人力发展效率（百分比：人力轨发展效率乘数）
+	modifier_definition = {
+		type = privileges
+		key = NE_manpower_dev_efficiency
+		trigger = {
+			always = yes
+		}
+	}
+	# 月度人力提升（平值：每月人力发展进度）
+	modifier_definition = {
+		type = privileges
+		key = NE_manpower_dev_gain
+		trigger = {
+			always = yes
+		}
+	}
+	# 本地统治存在（平值：直接加到 proximity/统治基础）
+	modifier_definition = {
+		type = privileges
+		key = NE_local_proximity
+		trigger = {
+			always = yes
+		}
+	}
+}

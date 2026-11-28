@@ -1,0 +1,15 @@
+﻿#1084 - Wadjuk
+owner = NOO
+controller = NOO
+culture = nyoongah
+religion = dreamtime
+trade_goods = livestock
+discovered_by = aboriginal_tech
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Wadjuk"
+add_core = NOO
+hre = no
+center_of_trade = 1

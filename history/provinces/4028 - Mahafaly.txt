@@ -1,0 +1,14 @@
+﻿#4028 - Mahafaly
+owner = MFY
+controller = MFY
+culture = madagasque
+religion = shamanism
+trade_goods = slaves
+discovered_by = east_african
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Mahafaly"
+add_core = MFY
+hre = no

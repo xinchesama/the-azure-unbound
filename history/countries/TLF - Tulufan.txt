@@ -1,0 +1,142 @@
+government = tribal  
+add_government_reform = jiangjun_fu
+technology_group = nomad_group
+primary_culture = uyghur
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+capital = 4207	# Turpan
+federation = {
+    name = "TLI_UION"
+    members = { Y16 Y15 Y14 Y13 Y12 TMT Y18 YM9 Y17 YM0 YM1 CJM ODS HMI }
+}
+
+# 1423.1.1 = {
+# 	monarch = {
+# 		name = "Ijicha"
+# 		dynasty = "Chagatayid"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1425.1.1 = {
+# 	monarch = {
+# 		name = "Mengtemur"
+# 		dynasty = "Chagatayid"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+1440.1.1 = {
+	monarch = {
+		name = "Balamar"
+		dynasty = "Chagatayid"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+# 1452.1.1 = {
+# 	monarch = {
+# 		name = "Yimilihoze"
+# 		dynasty = "Chagatayid"
+# 		adm = 2
+# 		dip = 4
+# 		mil = 3
+# 	}
+# }
+
+# 1456.1.1 = {
+# 	monarch = {
+# 		name = "Yunus"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1415.1.1
+# 		death_date = 1487.1.1
+# 		adm = 3
+# 		dip = 4
+# 		mil = 4
+# 	}
+# 	heir = {
+# 		name = "Ahmad"
+# 		monarch_name = "Ahmad"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1445.1.1
+# 		death_date = 1504.1.1
+# 		adm = 3
+# 		dip = 3
+# 		mil = 4
+# 	}
+# }# Yunus is Esen Buqa's  older brother, he launched a rebellion to seize the Turpan, after that, he defeated his younger brother's grandson and became the Khan of Chagatai.
+
+# 1487.1.1 = {
+# 	monarch = {
+# 		name = "Ahmad"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1445.1.1
+# 		death_date = 1504.1.1
+# 		adm = 3
+# 		dip = 3
+# 		mil = 4
+# 	}
+# 	heir = {
+# 		name = "Mansur"
+# 		monarch_name = "Mansur"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1483.1.1
+# 		death_date = 1543.1.1
+# 		adm = 3
+# 		dip = 2
+# 		mil = 4
+# 	}
+# } #Ahmad is Mahmud's younger brother, he was enfeoffed to Turpan by his father Yunus.
+
+# 1504.1.1 = {
+# 	monarch = {
+# 		name = "Mansur"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1483.1.1
+# 		death_date = 1543.1.1
+# 		adm = 3
+# 		dip = 2
+# 		mil = 4
+# 	}
+# 	heir = {
+# 		name = "Shah"
+# 		monarch_name = "Shah"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1503.1.1
+# 		death_date = 1565.1.1
+# 		adm = 1
+# 		dip = 1
+# 		mil = 2
+# 	}
+# } #Mansur is Mahmud's nephew, the son of Ahmad, after his father and uncle was caputured by Uzbeks, he became the Khan of Chagatai.
+
+# 1543.1.1 = {
+# 	monarch = {
+# 		name = "Shah"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1503.1.1
+# 		death_date = 1565.1.1
+# 		adm = 1
+# 		dip = 1
+# 		mil = 2
+# 	}
+# }
+
+# 1565.1.1 = {
+# 	monarch = {
+# 		name = "Masu"
+# 		dynasty = "Chagatayid"
+# 		birth_date = 1503.1.1
+# 		death_date = 1570.1.1
+# 		adm = 1
+# 		dip = 1
+# 		mil = 1
+# 	}
+# }
+# # Destroyed by Yarkand in 1570AD.

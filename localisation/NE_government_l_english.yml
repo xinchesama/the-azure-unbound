@@ -1,0 +1,212 @@
+﻿l_english:
+
+ JUNFA:0 "军镇"
+ ZHUHOU:0 "诸侯"
+ TIANCHAO:0 "王朝"
+ DASHUAI:0 "大帅"
+ DAWANG:0 "大王"
+ HUANGDI:0 "天子"
+
+
+ 
+ ability_china_ruler_mechanic:0 "§O中国治理§!"
+ china_ruler_government_power:0 "官僚规模"
+ china_rule_dip:0 "臣服与自主"
+ china_rule_mil:0 "进攻与防守"
+ monthly_china_ruler_government_power:0 "月度官僚规模"
+ #monthly_china_rule_dip:0 "月度臣服倾向"
+ #monthly_china_rule_mil:0 "月度进攻倾向"
+ kuozhan_guanliao:0 "§G扩大官僚§!"
+ caiche_guanliao:0 "§G裁撤官僚§!"
+ suppress_nobles:0 "§G赏功励战§!"
+ kuozhan_guanliao_desc:0 "发放各地官员俸禄，使其在经济上依赖皇权，与地方势力脱钩，借此加强中央集权。"
+ caiche_guanliao_desc:0 "编户齐民，按籍管人，严防迁徙，固化身份，朝廷借此严密掌控基层。"
+ suppress_nobles_desc:0 "赏功励战，以厚禄名爵驱士卒死战，将士为求封侯，皆奋勇争先，锐不可当。"
+
+
+
+ chinese_warlord:0 "战国"
+ chinese_warlord_desc:0 "烽火连天，正值乱世；生灵涂炭，民不聊生。然豪杰辈出，诸侯并起，谁能问鼎中原？"
+ 
+ ability_china_junfa_mechanic:0 "§O军镇§!"
+ china_junfa_power:0 "大帅威严"
+ monthly_china_junfa_power:0 "月度大帅威严"
+ yigu_zuoqi:0 "帅将鼓之"
+ yigu_zuoqi_desc:0 "公与之乘，战于长勺。公将鼓之。刿曰：“未可。”齐人三鼓。刿曰：“可矣。”齐师败绩。公将驰之。刿曰：“未可。”下视其辙，登轼而望之，曰：”可矣。”遂逐齐师。既克，公问其故。对曰：”夫战，勇气也。一鼓作气，再而衰，三而竭。彼竭我盈，故克之。夫大国，难测也，惧有伏焉。吾视其辙乱，望其旗靡，故逐之。”"
+
+
+ chinese_dynasty:0 "中华政权"
+ chinese_dynasty_desc:0 "该国已经兼并了诸多土地，成为中华地区不容小觑的一支力量。"
+
+ ability_china_chaodai_mechanic:0 "§O朝代§!"
+ NE_china_chaodai_power:0 "圣天子之治"
+ monthly_NE_china_chaodai_power:0 "月度圣天子之治"
+ NE_china_chaodai_adm_focus:0 "治国依法"
+ NE_china_chaodai_adm_focus_desc:0 "昔者，七十九代之君，法制不一，号令不同，然俱王天下者，何也?必国富而粟多也。"
+ NE_china_chaodai_dip_focus:0 "治民要术"
+ NE_china_chaodai_dip_focus_desc:0 "凡牧民者，必知其疾，而忧之以德，勿慎以罪，勿止以力。慎此四者，足以治民也。"
+ NE_china_chaodai_mil_focus:0 "治军重势"
+ NE_china_chaodai_mil_focus_desc:0 "治军，上纵将欲，下纵兵欲。上横国法，下横军法。离离耀天，百战不殆。"
+
+
+ edge_chinese_dynasty:0 "中华边缘政权"
+ edge_chinese_dynasty_desc:0 "该国已经兼并了中华周边诸多土地，成为了一支能够与中华群雄争霸的力量。"
+
+ settle_veterans:0 "昭昭天命" 
+ settle_veterans_desc:0 "逃无可逃，避无可避，只有胜天，只能斗地，别无选择。"
+ promote_legionary_training:0 "问闲练习"
+ promote_legionary_training_desc:0 "其军四运:一日环刀军，二日铁军，三日串赤军，四日能射军，问闲练习，胁制群胡，从令者馈酒，违令者斩头。"
+ conscript_roman_citizens:0 "强抓壮丁"
+ conscript_roman_citizens_desc:0 "“强抓硬捕壮丁，新兵形同囚犯。交师管区后，如人犯入监狱，严密管押看守，无人身自由。军中层层贪污、克扣，新兵吃不饱，蚊虫、虱子、跳蚤、臭虫肆虐，生病无医药，长官随意打骂士兵。民谣：‘新兵、新兵，九死一生’”"
+ tusi_power:0 "国家凝聚力"
+ ability_tusi_mechanic:0 "§O多难兴邦§!"
+
+
+ dahan:0 "诸汗之汗"
+ dahan_desc:0 "诸汗之汗，天命所归，雄才大略，统御万邦。其胸怀博大，智勇兼备，开疆拓土，威震四海。骑射之技，天下无双，战无不胜，攻无不克。功业彪炳，名垂青史，千汗之楷模，万汗之典范。"
+
+ ability_dahan_dread:0 "§O汗庭恐惧§!"
+ dahan_dread_power:0 "汗庭恐惧权威"
+ monthly_dahan_dread_power:0 "月度汗庭恐惧权威"
+ dahan_government_interactions_reduce_dread:0 "绝对权威"
+ dahan_government_interactions_reduce_dread_desc:0 "草原辽阔风声紧，牧民心中暗生惊。大汗威严如天神，一声令下众人惊。\n战马嘶鸣刀光寒，征战频繁无宁日。牧民无奈心中苦，生死存亡皆由命。"
+ dahan_government_interactions_reduce_dread_tooltip_1:0 "所有附庸独立倾向加10，人力减5，获得修正\"被强迫进贡\""
+
+
+ dahan_zhuwang:0 "大汗诸王"
+ dahan_zhuwang_desc:0 "大汗分封诸王，封一方建一地，皆国之栋梁，皆忠于大汗，皆守边戍疆。诸王之武勇，驰骋沙场，攻城掠地。实为大汗之臂膀，国家之柱石。"
+
+ ability_zhuwang_interaction_mechanic:0 "§O汗国统治§!"
+ zhuwang_adm_power:0 "汗庭认同度"
+ zhuwang_dip_power:0 "牧民挣扎度"
+ zhuwang_mil_power:0 "部落凝聚度"
+ monthly_zhuwang_adm_power:0 "月度汗庭认同度"
+ monthly_zhuwang_dip_power:0 "月度牧民挣扎度"
+ monthly_zhuwang_mil_power:0 "月度部落凝聚度"
+ qianghua_rentong_interaction:0 "强化认同"
+ qianghua_rentong_interaction_desc:0 "草原雄鹰展翅飞，部落自豪汗国威。铁骑纵横天下定，四海臣服声名扬。然则大汗如山重，所得尽归汗宫中。心怀荣耀亦有苦，强国之下泪满襟。"
+ nanxia_qianglue_interaction:0 "南下抢掠"
+ nanxia_qianglue_interaction_desc:0 "北风呼啸草原寒，牧民困艰冬难度。饥寒交迫牛羊死，贡赋压肩苦难言。南方膏腴汉儿多，部民只得起刀枪。抢掠为生心亦苦，非是本性迫于命。"
+ goutong_shenming_interaction:0 "沟通神明"
+ goutong_shenming_interaction_desc:0 "南下征途虽艰险，神灵庇护勇气增。愿得天时与地利，收获满满归故乡。部落同心齐赞颂，感恩神灵护佑恩。来年再战信心足，盆满钵满乐无穷。"
+
+
+ chinization_reform:0 "中国化改革"
+ chinization_reform_desc:0 "古之中国，礼仪之邦，文化昌盛，四方来朝。周边诸国，仰慕中华文明，纷纷遣使求学。其必要性有三： 一曰文化传承。中华文化博大精深，礼乐制度、典章文物，皆为治国理政之典范。诸国效法，得以修身齐家，治国平天下。二曰经济发展。中国农耕技术、手工业艺精湛，四方商贾云集，贸易繁荣。邻国学习其技艺，改良生产，富国强兵。三曰外交关系。中国以德服人，四夷宾服。诸国遣使朝贡，既表尊重，又得庇护，邦交和睦，互利共赢。故，古代中国周边国家向中国学习，实为明智之举，利国利民，惠及长远。"
+
+ ability_degree_chinization_mechanic:0 "§O中国化§!"
+ degree_chinization:0 "中国化程度"
+ monthly_degree_chinization:0 "月度中国化进度"
+ has_complete_chinization_tooltip_1:0 "已经完成中国化"
+
+
+
+
+ dari_shizi:0 "大日狮子"
+ dari_shizi_desc:0 "大日狮子国，天远创伟业。汉儿领袖雄，避乱渡险绝。中原乱世苦，南迁寻新土。庇护逃难众，解救受压劫。江山如画卷，万民共欢悦。大日光辉耀，万世永不灭。"
+
+ ability_dari_shizi_mechanic:0 "§O大日荣耀§!"
+ dari_shizi_power:0 "大日荣耀"
+ monthly_dari_shizi_power:0 "月度大日荣耀"
+ guihua_diceng:0 "归化低民"
+ guihua_diceng_desc:0 "大日狮子国，仁政惠四方。奴隶得解放，公民地位扬。汉语文化传，教化遍城乡。归心谱华章，万民颂德光。大日辉煌耀，千秋永流芳。"
+ yichan_zhengshou:0 "征收遗产"
+ yichan_zhengshou_desc:0 "大日狮子国，仁政惠民生。遗产征收税，恶主怨愤伤。道路通四方，桥梁跨江城。昔日贫困地，今朝富且盈。领袖施德政，万民齐颂德。大日光辉耀，千秋永传承。"
+ qiangpu_nuyi:0 "强征奴役"
+ qiangpu_nuyi_desc:0 "被文明奴役是幸运,被野蛮统治是灾难。"
+
+
+ ability_tianchao_mechanic:0 "§O天朝上国§!"
+ ability_tianzi_mechanic:0 "§O中华王朝§!" 
+ NE_tianzi_adm_power:0 "圣道影响力"
+ monthly_NE_tianzi_adm_power:0 "月度圣道影响力"
+ NE_tianzi_dip_power:0 "王道影响力"
+ monthly_NE_tianzi_dip_power:0 "月度王道影响力"
+ NE_tianzi_mil_power:0 "霸道影响力"
+ monthly_NE_tianzi_mil_power:0 "月度霸道影响力"
+ NE_tianzi_adm_interaction:0 "圣道：政通人和"
+ NE_tianzi_adm_interaction_desc:0 ""为政以德，譬如北辰"——《论语》\n§Y圣道影响力§!增长受君主§Y行政能力§!影响"
+ NE_tianzi_dip_interaction:0 "王道：天下归心"
+ NE_tianzi_dip_interaction_desc:0 ""礼乐征伐自天子出"——《春秋》\n§Y王道影响力§!的增长受君主§Y外交能力§!影响"
+ NE_tianzi_mil_interaction:0 "霸道：开疆拓土"
+ NE_tianzi_mil_interaction_desc:0 ""上古竞于道德，中世逐于智谋，当今争于气力"——《韩非子》\n§Y霸道影响力§!的增长受君主§Y军事能力§!影响"
+
+
+ NE_tianchao_jianbing_power:0 "天子权威"
+ monthly_NE_tianchao_jianbing_power:0 "月度天子权威"
+ NE_tianchao_jianbing_power_desc:0 "受命于天，威昭四海。旌旗蔽日，万民俯首。欢声高处，苍主何事。"
+
+
+
+
+
+ ability_taoism_daode_mechanic:0 "§O道德§!"
+ taoism_daode_power:0 "道德"
+ taoism_daode_power_desc:0 "道教以“道”为最高信仰，“道”无形无象，而又生育天地万物，“道”在人和万物中的显现就是“德”，故万物莫不尊道而贵德。\n--------------\n以下会增加§Y道德§!：\n－和平§G+0.05§!/月\n－每点正稳定度§G+0.05§!/月\n－省份设立道场每个省份§G+0.1§!/次\n－每个举办斋醮的省份§G0.01§!/月\n－每个举办大斋醮的省份§G0.02§!/月\n\n以下会减少§Y道德§!：\n－战争§R-0.2§!/月\n－国家破产§R-0.3§!/月\n－每点负稳定度§R-0.3§!/月"
+ monthly_taoism_daode_power:0 "每月道德"
+ taoism_daode_power_gain_modifier:0 "道德修正"
+ jiujishici_button:0 "救济施慈"
+ jiujishici_button_desc:0 "国库充盈之时，可以施舍钱财于穷苦之人，让他们不再穷困潦倒。"
+ jubanzhaijiao_button:0 "举办斋醮"
+ jubanzhaijiao_button_desc:0 "斋醮科仪，是指具有特定仪范的道教专属宗教仪式。汇总而论，斋醮概括可分为禳灾祈福的清醮与超度亡灵的幽醮两大类。在斋醮进行中，法师通过完成存神存想、踏罡步斗、掐诀念咒等系列特定行为，调动自己元神，降真致圣，进而陈词进表，请降天恩。"
+ guituanle_button:0 "归土安乐"
+ guituanle_button_desc:0 "和平久已、兵源充足之时，可以让士兵解甲归田，共享太平之世。"
+ taoism_jiujishici:0 "救济施慈"
+ taoism_guituanle:0 "归土安乐"
+ juban_zhaijiao_didian:0 "举办斋醮地点"
+ desc_juban_zhaijiao_didian:0 "此省份最近举办过斋醮。"
+ juban_dazhaijiao_didian:0 "举办大斋醮地点"
+ desc_juban_dazhaijiao_didian:0 "此省份最近举办过大斋醮。"
+
+ jubanzhaijiao_button_1:0 "有寺庙的道教省份会获得省份修正举办斋醮，有大寺庙的道教省份会获得省份修正举办大斋醮。"
+
+
+
+ monthly_china_zhili_power:0 "月度现实倾向"
+
+ china_zhili_mechanics:0 "§O空想治理§!机制"
+ ability_china_zhili_mechanics:0 "§O空想治理§!机制"
+ china_zhili_mechanics_desc:0 "§O空想治理§!机制拥有三大项功能，外加一个§O平等理想VS精英现实§!进度条"
+ china_zhili_power:0 "平等理想VS精英现实"
+ china_zhili_power_desc:0 "平等理想追求机会均等与尊严共享，而精英现实则呈现资源与权力向少数优势群体倾斜的常态，在传统社会因生产力的落后平等理想几乎无法实现"
+
+# [FIX duplicate localization key]  NE_lingting_ianqi_shenyu:0 "聆听天启神谕"
+# [FIX duplicate localization key]  NE_lingting_ianqi_shenyu_desc:0 "激励士气，但会倒向领袖崇拜，加剧精英现实"
+
+# [FIX duplicate localization key]  NE_zhengfeng_chengwu_daan:0 "整风惩贪大案"
+# [FIX duplicate localization key]  NE_zhengfeng_chengwu_daan_desc:0 "严抓贪腐，整治不正风气，但人性岂能改变，改善平等理想"
+
+# [FIX duplicate localization key]  NE_tuijin_jiti_gaizao:0 "推进集体改造"
+# [FIX duplicate localization key]  NE_tuijin_jiti_gaizao_desc:0 "土地归公，集体劳作，即使想象与现实有很大差距，改善平等理想"
+
+
+ NE_lingting_ianqi_shenyu:0 "聆听天启神谕"
+ NE_lingting_ianqi_shenyu_desc:0 "激励士气，但会倒向领袖崇拜，加剧精英现实"
+
+ NE_zhengfeng_chengwu_daan:0 "整风惩贪大案"
+ NE_zhengfeng_chengwu_daan_desc:0 "严抓贪腐，整治不正风气，但人性岂能改变，改善平等理想"
+ NE_zhengfeng_chengwu_daan_province_modifier:0 "整风惩贪大案"
+ NE_zhengfeng_chengwu_daan_province_modifier_desc:0 "严抓贪腐，整治不正风气，但人性岂能改变，改善平等理想"
+
+ NE_zhengfeng_chengwu_daan_province_modifier_tooltip:0 "治下所有省份获得省份修正§O整风惩贪大案§!持续5年"
+
+ NE_tuijin_jiti_gaizao:0 "推进集体改造"
+ NE_tuijin_jiti_gaizao_desc:0 "土地归公，集体劳作，即使想象与现实有很大差距，改善平等理想"
+ NE_tuijin_jiti_gaizao_province_modifier_1:0 "推进集体改造"
+ NE_tuijin_jiti_gaizao_province_modifier_1_desc:0 "土地归公，集体劳作，即使想象与现实有很大差距，改善平等理想"
+ NE_tuijin_jiti_gaizao_province_modifier_2:0 "推进集体改造"
+ NE_tuijin_jiti_gaizao_province_modifier_2_desc:0 "土地归公，集体劳作，即使想象与现实有很大差距，改善平等理想"
+
+
+ NE_tuijin_jiti_gaizao_province_modifier_tooltip:0 "治下所有省份获得省份修正§O推进集体改造§!持续5年"
+
+ pingdeng_lixiang:0 "在最小值时，§O平等理想§!拥有以下效果\n最大专制度上限: §R-50§!\n陆军士气: §G+10.0%§!\n正统信仰容忍: §G+5.00§!\n	教会点数修正: §G+50%§!"
+
+ tusi:0 "土司"
+ tusi_desc:0 "土司制度是元明清时期中央王朝在少数民族地区委任当地首领担任“土司”、世袭统治当地人民的一种地方行政管理制度。"
+ 
+ menggu_zhubu:0 "蒙古诸部"
+ menggu_zhubu_desc:0 "蒙古诸部是指历史上蒙古高原上由众多部落组成的松散联盟，这些部落主要以游牧为生。"
+ 
+ jiangjun_fu:0 "蒙古诸部"
+ jiangjun_fu_desc:0 "将军府是西北地区设立的一种军政合一的管理机构，主要负责屯田戍边、安抚各族，其长官“将军”由中央直接委派，集军事与民政大权于一身。。"

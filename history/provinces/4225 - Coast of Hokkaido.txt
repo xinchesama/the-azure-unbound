@@ -1,0 +1,2 @@
+﻿#4225 - Coast of Hokkaido
+discovered_by = chinese

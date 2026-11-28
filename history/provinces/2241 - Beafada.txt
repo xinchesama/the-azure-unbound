@@ -1,0 +1,14 @@
+﻿#2241 - Beafada
+owner = MAL
+controller = MAL
+culture = senegambian
+religion = shamanism
+trade_goods = ivory
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Kansala"
+add_core = MAL
+hre = no

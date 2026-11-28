@@ -1,0 +1,15 @@
+﻿#2824 - Wankapampa
+owner = CJA
+controller = CJA
+culture = inca
+religion = inti
+trade_goods = wool
+discovered_by = south_american
+discovered_by = andean
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Wankapampa"
+add_core = CJA
+hre = no

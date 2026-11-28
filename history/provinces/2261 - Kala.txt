@@ -1,0 +1,14 @@
+﻿#2261 - Kala
+owner = JNN
+controller = JNN
+culture = bozo
+religion = shamanism
+trade_goods = fish
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Isaq"
+add_core = JNN
+hre = no

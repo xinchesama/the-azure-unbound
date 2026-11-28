@@ -1,0 +1,415 @@
+graphical_culture = asiangfx
+color = {
+  165 94 142
+}
+revolutionary_colors = {
+  5
+  8
+  1
+}
+historical_idea_groups = {
+  defensive_ideas
+  quantity_ideas
+  offensive_ideas
+  trade_ideas
+  economic_ideas
+  administrative_ideas
+  humanist_ideas
+  influence_ideas
+}
+historical_units = {
+  chinese_longspear
+  eastern_bow
+  chinese_footsoldier
+  chinese_steppe
+  asian_arquebusier
+  asian_charge_cavalry
+  asian_mass_infantry
+  manchu_banner
+  han_banner
+  asian_musketeer
+  chinese_dragoon
+  reformed_asian_musketeer
+  reformed_asian_cavalry
+  reformed_manchu_rifle
+}
+monarch_names = {
+  "¨fN #0" = 10  # Jiye #0
+  "¥šCf #0" = 10  # Jihuang #0
+  "NmSh #0" = 10  # Jihuan #0
+  "ÑWS #0" = 10  # Jinnan #0
+  "‰R #0" = 10  # Antong #0
+  "Üb #0" = 10  # Bai #0
+  "Ÿ”É” #0" = 10  # Zhongxuan #0
+  "Ÿ”Î” #0" = 10  # Zhongduo #0
+  "HyCQ #0" = 10  # Qiyuan #0
+  "=T–˜ #0" = 10  # Qiying #0
+  "=Tcƒ #0" = 10  # Qirong #0
+  "8eÉq #0" = 10  # Youdun #0
+  "PRN #0" = 10  # Zishi #0
+  "4Nšg #0" = 10  # Linmei #0
+  "PÉ‰ #0" = 10  # Cijue #0
+  "‰Š #0" = 10  # Yu #0
+  "ùz #0" = 10  # Zhu #0
+  "Y #0" = 10  # Fu #0
+  "ö^†^ #0" = 10  # Yanqing #0
+  "V— #0" = 10  # Jing #0
+  "ÌS #0" = 10  # Shuang #0
+  "²u #0" = 10  # Gang #0
+  "ƒw #0" = 10  # Su #0
+  "G• #0" = 10  # Zhen #0
+  "…P #0" = 0  # Fu #0
+  "D #0" = 10  # Zi #0
+  "¯u #0" = 10  # Chun #0
+  "5 #0" = 10  # Gui #0
+  "• #0" = 10  # Feng #0
+  "·^ #0" = 10  # Kang #0
+  "ñ‚ #0" = 10  # Ying #0
+  "i #0" = 10  # Zhi #0
+  "Cg #0" = 10  # Quan #0
+  "CSÞN #0" = 10  # Qianren #0
+  "CSN #0" = 10  # Qianzhang #0
+  "Vf #0" = 10  # Hui #0
+  "Œg #0" = 10  # Song #0
+  "¨X #0" = 10  # Mo #0
+  "·k #0" = 10  # Yin #0
+  "V— #0" = 10  # Jing #0
+  "c„ #0" = 10  # Dong #0
+  "WS #0" = 10  # Nan #0
+  "ˆR&Œ #0" = 10  # Shouqian #0
+  "ªV #0" = 10  # Xun #0
+  "‘N #0" = 10  # Yuntong #0
+  "‘NQR #0" = 10  # Yunjian #0
+  "7Œ4N #0" = 10  # Gulin #0
+  "‡e #0" = 10  # Wen #0
+  "¯O‰s #0" = 10  # Houyu #0
+  "öe #0" = 10  # Shi #0
+  "‰R #0" = 10  # An #0
+  "  T #0" = 10  # Ji #0
+  "•Q #0" = 10  # Mian #0
+  "ªu #0" = 10  # Ji #0
+  "R #0" = 10  # Hong #0
+  "Lp #0" = 10  # Guan #0
+  "le #0" = 10  # Jing #0
+  "Š #0" = 10  # Yan #0
+  "®’ #0" = 10  # Luan #0
+  "iT #0" = 10  # Song #0
+  "ÉyIN #0" = 10  # Bingyi #0
+  "ESck #0" = 10  # Juzheng #0
+  "n #0" = 10  # Yuan #0
+  "TØš #0" = 10  # Xianggao #0
+  "—RÞ #0" = 10  # Zonglian #0
+  "¥š #0" = 10  # Ji #0
+  "Xn #0" = 10  # Xiang #0
+  "kŒ #0" = 10  # Yu #0
+  "wˆ #0" = 10  # Zhong #0
+  "ýVÂ‰ #0" = 10  # Guoguan #0
+  "ZW #0" = 10  # Jian #0
+  "Íui` #0" = 10  # Shaoen #0
+  "ÛVåw #0" = 10  # Sizhi #0
+  "o #0" = 10  # Yan #0
+  ")YŒT #0" = 10  # Tianhe #0
+  "—RªR #0" = 10  # Zongxian #0
+  "ESÁN #0" = 10  # Juren #0
+  "n #0" = 10  # Qing #0
+  "¦”z˜ #0" = 10  # Qinshun #0
+  "ïz #0" = 10  # Duan #0
+  "›m #0" = 10  # Tao #0
+  "R #0" = 10  # Bao #0
+  "t #0" = 10  # Li #0
+  "!h #0" = 10  # Xiao #0
+  "ã” #0" = 10  # Xian #0
+  "mt #0" = 10  # Tang #0
+  "=OCQ #0" = 10  # Boyuan #0
+  "ómw #0" = 10  # Chunyao #0
+  ".sàz #0" = 10  # Xianzhang #0
+  "Œ #0" = 10  # Liang #0
+  "å‚‡e #0" = 10  # Ruowen #0
+  "ˆRÊv #0" = 10  # Shouyi #0
+  "·V #0" = 10  # De #0
+  "*mHQ #0" = 10  # Hongxian #0
+  "öeÐi #0" = 10  # Shihuai #0
+  "öe™q #0" = 10  # Shixi #0
+  "åN^ #0" = 10  # Yizan #0
+  "S²œ #0" = 10  # Huali #0
+  "åw·V #0" = 10  # Zhide #0
+  "CQ!• #0" = 10  # Yuanxi #0
+  "^fR #0" = 10  # Xixue #0
+  "ôubh #0" = 10  # Weizhen #0
+  "ð #0" = 10  # Han #0
+  "=Oaˆ #0" = 10  # Boheng #0
+  "•Q #0" = 10  # Mian #0
+  "—RêN #0" = 10  # Zongyi #0
+  "ïQ #0" = 10  # Kai #0
+  "™„ #0" = 10  # Meng #0
+  "?ž #0" = 10  # Hong #0
+  "¦^ #0" = 10  # Du #0
+  "'Yt^ #0" = 10  # Danian #0
+  "ðl #0" = 10  # Tai #0
+  "Oe?e #0" = 10  # Minzheng #0
+  "¦h3– #0" = 10  # Mengyang #0
+  "off #0" = 10  # Jingming #0
+  "oyS #0" = 10  # Zhenqing #0
+  "! #0" = 10  # Gong #0
+  "„U+Y #0" = 10  # Shanfu #0
+  "ñm #0" = 10  # Shen #0
+  "µVf #0" = 10  # Zhengming #0
+  "PO #0" = 10  # Zuo #0
+  "ôuš #0" = 10  # Weiqi #0
+  "Na-N #0" = 10  # Shenzhong #0
+  "e™Ÿ #0" = 10  # Panlong #0
+  "  gIQ #0" = 10  # Youguang #0
+  "öeGS #0" = 10  # Shisheng #0
+  "vQf #0" = 10  # Qichang #0
+  "RS #0" = 10  # Hongdao #0
+  "WSñ‚ #0" = 10  # Nanying #0
+  "Íu—R #0" = 10  # Shaozong #0
+  "mV #0" = 10  # Peng #0
+  "û•×‹ #0" = 10  # Wenshi #0
+  "o‚øv #0" = 10  # Liangxiang #0
+  "Nt^ #0" = 10  # Wannian #0
+  "—Rœ˜ #0" = 10  # Zongyan #0
+  "÷^A› #0" = 10  # Tingkui #0
+  "¦PO #0" = 10  # Bangzuo #0
+  "QÀy #0" = 10  # Ruxiu #0
+  "ýVf #0" = 10  # Guochang #0
+  "Ø‡‘ #0" = 10  # Huanchun #0
+  ".sf #0" = 10  # Xianming #0
+  "u—e #0" = 10  # Shengdou #0
+  "‡wdW #0" = 10  # Zhaochen #0
+  "ëXŽ #0" = 10  # Shimei #0
+  "ýVºs #0" = 10  # Guoxi #0
+  "NÍs #0" = 10  # Shangzhen #0
+  "StQ #0" = 10  # Daoxing #0
+  "÷^h #0" = 10  # Tingbiao #0
+  "AQ©‹ #0" = 10  # Yunrang #0
+  ",t #0" = 10  # Wan #0
+  "(Œ #0" = 10  # Jin #0
+  "Ÿ #0" = 10  # Ding #0
+  "”N8^ #0" = 10  # Wuchang #0
+  "bàz #0" = 10  # Chengzhang #0
+  "ËNy #0" = 10  # Jiefu #0
+  "‡eT #0" = 10  # Wenyong #0
+  "NT #0" = 10  # Shiming #0
+  "Í‘NS #0" = 10  # Chonghua #0
+  "  N0N #0" = 10  # Sanfeng #0
+  "NŠ #0" = 10  # Wanyan #0
+  "'Y(u #0" = 10  # Dayong #0
+  "òN‡e #0" = 10  # Zhongwen #0
+  "ïSfR #0" = 10  # Kexue #0
+  "CQ‚‚ #0" = 10  # Yuanjie #0
+  "klMb #0" = 10  # Rucai  #0
+  "ïSœU #0" = 10  # Kexi  #0
+  "òNf #0" = 10  # Zhongming  #0
+  "Ñ‘f #0" = 10  # Jinxing  #0
+  "©S #0" = 10  # Yan  #0
+  "Îey #0" = 10  # Yingxiang  #0
+  "—ROe #0" = 10  # Zongmin  #0
+  "ŒT–Z #0" = -1  # Heying #0
+  "%fiž #0" = -1  # Chunmei #0
+  "l`ga #0" = -1  # Tianhui #0
+  "œr #0" = -1  # Kon #0
+  "Ëa #0" = -1  # Mao #0
+  "‰sñ‚ #0" = -1  # Yuying #0
+  "W #0" = -1  # Yuantong #0
+  "ö^ey #0" = -1  # Yanxiang #0
+  "Àycƒ #0" = -1  # Xiurong #0
+  "ÿR–Z #0" = -1  # Shouying #0
+  "y›Z #0" = -1  # Fuyuan #0
+  "„yœZ #0" = -1  # Luzhen #0
+  "^t+R #0" = -1  # Ruirong #0
+  ".tÃZ #0" = -1  # Suzhen #0
+  "%Z #0" = -1  # Xiaoe #0
+  "›Z #0" = -1  # Xiaoyuan #0
+  "ìY #0" = -1  # Xiaoji #0
+  "‡eT #0" = -1  # Wenjun #0
+  "'S #0" = -1  # Xiao #0
+  "-f`r #0" = -1  # Zhaojun #0
+  "™Y #0" = -1  # Miao #0
+  "vt #0" = -1  # Yao #0
+  "‰s #0" = -1  # Yu #0
+  "ñ‚ #0" = -1  # Ying #0
+  "ó— #0" = -1  # Yin #0
+  "Œt¸‚ #0" = -1  # Jinyun #0
+  "XR¨X #0" = -1  # Cunmo #0
+  "Ua¹‚ #0" = -1  # Muqin #0
+  "WW #0" = -1  # Yuanyuan #0
+  "‚Y=f #0" = -1  # Rushi #0
+  "‰s¬N #0" = -1  # Yujing #0
+  "SIZ #0" = -1  # Xiaowan #0
+  "«l6q #0" = -1  # Moran #0
+  "ËVÔg #0" = -1  # Huirou #0
+  "‰s×‹ #0" = -1  # Yushi #0
+  "m #0" = -1  # Luo #0
+  "ƒt #0" = -1  # Li #0
+  "ÁN #0" = -1  # Ren #0
+  "g‘N #0" = -1  # Chaoyun #0
+  "SR— #0" = -1  # Xiaoqing #0
+  "™™ #0" = -1  # Xiang #0
+  "œU #0" = -1  # Xi #0
+  "-fiO #0" = -1  # Zhaopei #0
+  "*jâl #0" = -1  # Hengbo #0
+  "Ç‘ù‚ #0" = -1  # Caiping #0
+  "²ƒ #0" = -1  # Liao #0
+  "O #0" = -1  # Yi #0
+  "Ñ‘±‚ #0" = -1  # Jinhua #0
+  "ngq #0" = -1  # Qingzhao #0
+  "·‚å‚ #0" = -1  # Zhiruo #0
+  "Oe #0" = -1  # Min #0
+  "R #0" = -1  # Huan #0
+  "í‹ãZ #0" = -1  # Yuyan #0
+  "+t #0" = -1  # Zi #0
+  "Ëy4l #0" = -1  # Qiushui #0
+  "IZn #0" = -1  # Wanqing #0
+  "up #0" = -1  # Ling #0
+  "É„ #0" = -1  # Rong #0
+  "õVHa #0" = -1  # Nianci #0
+  "…Î˜ #0" = -1  # Chaofeng #0
+  "«ƒa #0" = -1  # Mochou #0
+  "D‰ #0" = -1  # Xiang #0
+  "àeÌS #0" = -1  # Wushuang #0
+  "ÿu<„ #0" = -1  # Lv e #0
+  "å‚pQ #0" = -1  # Ruolan #0
+  "QROS #0" = -1  # Jianping #0
+  "!` #0" = -1  # Yi #0
+  "Ï‚Cƒ #0" = -1  # Suquan #0
+  "Ôg #0" = -1  # Rou #0
+  "Âs #0" = -1  # Ke #0
+  "‰NS #0" = -1  # Xihua #0
+  "*t #0" = -1  # Qi #0
+  "NpQ #0" = -1  # Shilan #0
+}
+leader_names = {
+  "R"  # Liu
+  "4T"  # Wu
+  "?w"  # Geng
+  "S"  # Shang
+  "Ñ"  # Zheng
+  "u"  # Zhao
+  "Ng"  # Li
+  "Ëe"  # Shi
+  "í"  # Guo
+  "hg"  # Yang
+  "‹s"  # Wang
+  "±”"  # Qian
+  "lš"  # Ma
+  "mR"  # Meng
+  "Øš"  # Gao
+  "H–"  # Chen
+  "YR"  # Sun
+  "øSlš"  # Sima
+  "ùf"  # Cao
+  "'„"  # Xiao
+  "PŸ"  # Qi
+  "Vy"  # Zu
+  "hT"  # Zhou
+  "Äž"  # Huang
+  "‹v"  # Bai
+  "±"  # Qiu
+  "dl"  # Tang
+  "F–"  # Lu
+  "¸‹"  # Xu
+  "8^"  # Chang
+  "¯Q"  # Feng
+  "“"  # Deng
+  "NS"  # Hua
+  "Œ˜"  # Gu
+  "9"  # Fei
+  "…P"  # Fu
+  "áw"  # Hu
+  "…h"  # Mei
+  "›…"  # Xue
+  "Ö^"  # Liao
+  "Ñ‘"  # Jin
+  "öS"  # Ye
+  "UO"  # He
+  "pQ"  # Lan
+  "jg"  # Du
+  "¹e"  # Fang
+  "Ûk"  # Mao
+  "Ý"  # Hao
+  "TR"  # Kong
+  "&q"  # Jiao
+  "øS"  # Si
+  "Xo"  # Pan
+  "æT"  # Zuo
+  "N"  # Ding
+  "S"  # Bao
+  "%N"  # Yan
+  "-Œ"  # Tan
+  "é—"  # Han
+  "W"  # Luo
+  "0Œ"  # Xie
+  "ˆ"  # Yuan
+  "æy"  # Qin
+  ".–"  # Ruan
+  "ir"  # Niu
+  "þf"  # Zeng
+  "c„"  # Dong
+  "—g"  # Lin
+  "ˆl"  # Shen
+  "'k3–"  # Ouyang
+  "Ï‚"  # Su
+  "ŽN"  # Yu
+  "ûN"  # Ren
+  "ôg"  # Chai
+  "Y"  # Xia
+  "«ƒ"  # Mo
+  "4b"  # Dai
+  "ÜY"  # Jiang
+  "³S"  # Yue
+  ">"  # Jia
+  "Šq"  # Xiong
+  "T"  # Cui
+  "'k3–"  # Ouyang
+  "‡v+u"  # Huangfu
+  "N¹e"  # Dongfang
+  "äNÐr"  # Linghu
+}
+ship_names = {
+  "Sg"  # Beiji
+  ")Y¢g"  # Tianshu
+  "ÛV…"  # Sifu
+  "þRH–"  # Gouchen
+  ")Yñg"  # Tianzhu
+  "ñgòS"  # Zhushi
+  ")Yªg"  # Tianqiang
+  "„sb"  # Xuange
+  "*YS"  # Taizun
+  "S—e"  # Beidou
+  "  NðS"  # Santai
+  ")Y‘s"  # Tianji
+  "‡ef"  # Wenchang
+  "‘š5–S›Q"  # Qizhenjiangjun
+  "ŒÇ†"  # Tenshe
+  "ËR"  # Liaoning
+  "SK„^è•"  # Beiluoshimen
+  "‰s•N"  # Yujing
+  "Vöe"  # Hongshi
+  "R—™Ÿ"  # Qinglong
+  "‹vN†"  # Baihu
+  "1gÀ–"  # Zhuque
+  "„sfk"  # Xuanwu
+  "-ffk"  # Zhaowu
+  "8l‰R"  # Yongan
+  "WS‰R"  # Nanan
+  "™Ÿwm"  # Longhai
+  "y‰R"  # Fuan
+  "yŸ"  # Fuding
+  "Ñ‘f"  # Jinchang
+  "nŸS"  # Qingyuan
+  "‰R"  # Xining
+  "tQIN"  # Xingyi
+  "fk‰R"  # Wuan
+  "¸TR"  # Xianning
+  "^tf"  # Ruichang
+  "tQS"  # Xinghua
+  "ÛbÜ"  # Zhaoyuan
+  "tQs^"  # Xingping
+  "8lNm"  # Yongji
+  "kRIN"  # Xiaoyi
+  "8l·^"  # Yongkang
+  "ÁN·V"  # Rende
+  "‰RšR"  # Anding
+  "ö^s^"  # Yanping
+}

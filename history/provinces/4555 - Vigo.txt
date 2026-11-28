@@ -1,0 +1,17 @@
+﻿#4555 - Vigo
+owner = CAS
+controller = CAS
+culture = galician
+religion = catholic
+trade_goods = fish
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Pontevedra"
+add_core = CAS
+hre = no

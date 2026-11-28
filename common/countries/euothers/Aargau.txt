@@ -1,0 +1,68 @@
+graphical_culture = westerngfx
+color = { 123  92  78 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	trade_ideas
+	religious_ideas
+	diplomatic_ideas
+	economic_ideas
+	innovativeness_ideas
+	spy_ideas
+}
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	swiss_landsknechten
+	dutch_maurician
+	french_caracolle
+	anglofrench_line
+	french_dragoon
+	french_bluecoat
+	french_cuirassier
+	french_impulse
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+monarch_names = {
+	"Albrecht #2" = 20
+	"Otto #1" = 20
+	"Rudolf #1" = 20
+	"Werner #0" = 20
+	"Guntram #0" = 10
+	"Lanzelin #0" = 10
+	"Radbot #0" = 10
+	
+	"Ida #0" = -1
+	"Reginlinde #0" = -1
+	"Hilla #0" = -1
+	"Adelheid #0" = -1
+	"Richenza #0" = -1
+	"Agnes #0" = -1
+	"Hedwig #0" = -1
+	"Gertrude #0" = -1
+}
+
+leader_names = {
+	"von Habsburg" "von Laufenburg" "Etichonen"
+	"von Lenzburg" "von Kyburg" "von Rheinfelden"
+	"von Zurzach" "von Aargau" "Ida" "Reginlinde"
+}
+
+ship_names = {
+	Aurau Baden Bremgarten Brugg Kulm Laufenburg
+	Muri Rheinfelden Zofingen Zurzach
+}
+
+army_names = {
+	"Armee von $PROVINCE$" 
+}
+
+fleet_names = {
+	"Flotte von $PROVINCE$"
+}

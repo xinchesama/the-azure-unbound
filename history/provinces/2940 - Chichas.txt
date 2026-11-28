@@ -1,0 +1,15 @@
+﻿#2940 - Chichas (Tupiza)
+owner = PCJ
+controller = PCJ
+culture = aimara
+religion = inti
+trade_goods = salt
+discovered_by = south_american
+discovered_by = andean
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Chichas"
+add_core = PCJ
+hre = no

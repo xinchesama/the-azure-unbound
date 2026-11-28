@@ -1,0 +1,14 @@
+﻿#4039 - Lundu
+owner = BEN
+controller = BEN
+culture = yorumba
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Ijebu"
+add_core = BEN
+hre = no

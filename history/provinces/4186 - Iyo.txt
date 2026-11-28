@@ -1,0 +1,14 @@
+﻿#4186 - Iyo
+owner = KNO
+controller = KNO
+culture = japanese
+religion = shinto
+trade_goods = copper
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Yuzuki"
+add_core = KNO
+hre = no

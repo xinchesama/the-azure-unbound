@@ -1,0 +1,14 @@
+﻿#2593 - Wappus
+owner = NAK
+controller = NAK
+culture = bungi
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Wappus"
+add_core = NAK
+hre = no

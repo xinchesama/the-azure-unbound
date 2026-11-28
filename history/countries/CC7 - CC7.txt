@@ -1,0 +1,21 @@
+government = tribal
+add_government_reform = menggu_zhubu
+government_rank = 1
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+primary_culture = mongol
+capital = 724
+add_accepted_culture = khalkha
+
+1444.11.11 = {
+	monarch = {
+		name = "宗垣"
+		dynasty = "¿柳"
+		birth_date = 1400.1.1
+		death_date = 1444.11.13
+		adm = 3
+		dip = 1
+		mil = 3
+	} 
+}

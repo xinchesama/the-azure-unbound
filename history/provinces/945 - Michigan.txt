@@ -1,0 +1,14 @@
+﻿#945 - Michigan
+owner = POT
+controller = POT
+culture = anishinabe
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Michigan"
+add_core = POT
+hre = no

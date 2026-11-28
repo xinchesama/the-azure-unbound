@@ -1,0 +1,2 @@
+﻿#1550 - Acapulco Bay
+discovered_by = mesoamerican

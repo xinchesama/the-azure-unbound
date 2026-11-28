@@ -1,0 +1,14 @@
+﻿#879 - Apache
+owner = APA
+controller = APA
+culture = apache
+religion = totemism
+trade_goods = salt
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Apache"
+add_core = APA
+hre = no

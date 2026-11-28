@@ -1,0 +1,296 @@
+government = tribal  
+add_government_reform = dahan_zhuwang
+primary_culture = kirgiz
+religion = mingjiao
+technology_group = nomad_group
+capital = 461
+religious_school = kongzi_school
+add_accepted_culture = uyghur
+#elector = no#
+#Khans of Mughalistan
+federation = {
+    name = "CHG_UION"
+    members = { YM6 YM5 KSD Y11 YLI DOU KAS }
+}
+1399.1.1 = {
+	monarch = {
+		name = "Shams-i-Jahan"
+		dynasty = "察合台"
+		adm = 0
+		dip = 3
+		mil = 1
+	}
+	add_piety = 0.2
+}
+
+1408.1.1 = {
+	monarch = {
+		name = "Muhammad I"
+		dynasty = "察合台"
+		adm = 4
+		dip = 1
+		mil = 1
+	}
+}
+
+1416.1.1 = {
+	monarch = {
+		name = "Sher Muhammad"
+		dynasty = "察合台"
+		adm = 2
+		dip = 3
+		mil = 1
+	}
+}
+
+1416.6.1 = {
+	monarch = {
+		name = "Naqsh-i-Jahan"
+		dynasty = "察合台"
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
+1418.1.1 = {
+	monarch = {
+		name = "Uwais"
+		dynasty = "察合台"
+		adm = 0
+		dip = 2
+		mil = 2
+	}
+}
+
+1421.1.1 = {
+	monarch = {
+		name = "Sher Muhammad"
+		dynasty = "察合台"
+		adm = 2
+		dip = 3
+		mil = 1
+	}
+}
+
+1425.1.1 = {
+	monarch = {
+		name = "Uwais"
+		dynasty = "察合台"
+		adm = 0
+		dip = 2
+		mil = 2
+	}
+}
+
+1429.1.1 = {
+	monarch = {
+		name = "Esen Buqa"
+		dynasty = "察合台"
+		adm = 1
+		dip = 0
+		mil = 5
+	}
+}
+
+1462.1.1 = {
+	monarch = {
+		name = "Dost Muhammad"
+		dynasty = "察合台"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1468.1.1 = {
+	monarch = {
+		name = "Yunus"
+		dynasty = "察合台"
+		adm = 3
+		dip = 4
+		mil = 4
+	}
+}
+
+1487.1.1 = {
+	monarch = {
+		name = "Mahmud"
+		dynasty = "察合台"
+		adm = 0
+		dip = 0
+		mil = 3
+	}
+}
+
+1508.1.1 = {
+	monarch = {
+		name = "Mansur"
+		dynasty = "察合台"
+		adm = 4
+		dip = 1
+		mil = 4
+	}
+}
+
+1533.1.1 = {
+	monarch = {
+		name = "Abdul-Rashid I"
+		dynasty = "察合台"
+		adm = 0
+		dip = 0
+		mil = 3
+	}
+}
+
+1559.1.1 = {
+	monarch = {
+		name = "Abdul-Karim"
+		dynasty = "察合台"
+		adm = 2
+		dip = 2
+		mil = 1
+	}
+}
+
+1592.1.1 = {
+	monarch = {
+		name = "Muhammad III"
+		dynasty = "察合台"
+		adm = 3
+		dip = 1
+		mil = 1
+	}
+}
+
+1610.1.1 = {
+	monarch = {
+		name = "Ahmad"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1618.1.1 = {
+	monarch = {
+		name = "Quraysh"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1618.6.1 = {
+	monarch = {
+		name = "Abdul-Latif I"
+		dynasty = "察合台"
+		adm = 2
+		dip = 3
+		mil = 2
+	}
+}
+
+1630.1.1 = {
+	monarch = {
+		name = "Sultan Ahmad"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1632.1.1 = {
+	monarch = {
+		name = "Sultan Mahmud"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1635.1.1 = {
+	monarch = {
+		name = "Sultan Ahmad"
+		dynasty = "察合台"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1638.1.1 = {
+	monarch = {
+		name = "Abdullah"
+		dynasty = "察合台"
+		adm = 1
+		dip = 2
+		mil = 1
+	}
+}
+
+1668.1.1 = {
+	monarch = {
+		name = "Ilbars"
+		dynasty = "察合台"
+		adm = 0
+		dip = 1
+		mil = 1
+	}
+}
+
+1669.1.1 = {
+	monarch = {
+		name = "Abdul-Latif II"
+		dynasty = "察合台"
+		adm = 0
+		dip = 1
+		mil = 1
+	}
+}
+
+1670.1.1 = {
+	monarch = {
+		name = "Ismail"
+		dynasty = "察合台"
+		adm = 0
+		dip = 0
+		mil = 2
+	}
+}
+
+1678.1.1 = {
+	monarch = {
+		name = "Abdul-Rashid II"
+		dynasty = "察合台"
+		adm = 0
+		dip = 0
+		mil = 2
+	}
+}
+
+1681.1.1 = {
+	monarch = {
+		name = "Muhammad Amin"
+		dynasty = "察合台"
+		adm = 0
+		dip = 1
+		mil = 2
+	}
+}
+
+1692.1.1 = {
+	monarch = {
+		name = "Muhammad Mumin"
+		dynasty = "察合台"
+		adm = 3
+		dip = 4
+		mil = 5
+	}
+}
+
+# Absorbed by Oirats

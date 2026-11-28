@@ -1,0 +1,7 @@
+﻿government = tribal
+add_government_reform = steppe_horde
+primary_culture = uyghur
+religion = tengri_pagan_reformed
+technology_group = nomad_group
+government_rank = 1
+capital = 4207

@@ -1,0 +1,240 @@
+liao_he_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+hai_he_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+meinan_river_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+chao_phraya_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+salween_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+colorado_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+santiago_lerma_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+sao_francisco_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+amazon_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+orinoco_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+magdalena_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+saskatchewan_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+murray_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+chubute_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+volta_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+orange_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+limpopo_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+juba_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+syr_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+amu_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+ural_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+ob_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+balsas_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+usumacinta_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+ruvuma_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+north_devina_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+pechora_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+mahanadi_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+cauvery_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+narmada_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+kizilirmak_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+qiantang_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+daqing_estuary_modifier = {
+    province_trade_power_value = 10
+    picture = "estuary_icon"
+}
+
+min_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+tocantins_estuary_modifier = {
+	province_trade_power_value = 10
+	picture = "estuary_icon"
+}
+
+xuan_paper = {
+	trade_goods_size = 2.5
+}
+
+huzhou_silks = {
+	trade_goods_size = 2.5
+}
+
+huai_salt = {
+	trade_goods_size = 2.5
+}
+
+wuyi_mountain_tea = {
+	trade_goods_size = 2.5
+}
+
+huguang_grain = {
+	trade_goods_size = 2
+}
+
+hetao_horse = {
+	trade_goods_size = 3
+}
+
+giant_coalfield = {
+	trade_goods_size = 1
+}
+
+fen_jiu = {
+	trade_goods_size = 2.5
+}
+
+grand_canal_trade_port = {
+	province_trade_power_modifier = 0.25
+	local_friendly_movement_speed = 2
+	local_hostile_movement_speed = 2
+	local_development_cost = -0.05
+}
+
+angry_because_banchan = {
+	local_unrest = 3
+}
+
+angry_because_banchan_no = {
+	local_unrest = 5
+}
+
+cancel_little_kingdom_in_this_area = {
+	local_autonomy = -0.25
+	local_unrest = 3
+}
+
+muslim_set_in_ningxia = {
+	local_development_cost = -0.2
+	local_missionary_strength = -0.03
+}
+
+silk_road_stage = {
+	trade_value_modifier = 0.15
+	province_trade_power_value = 0.5
+}
+
+anshun_yard = {
+	local_defensiveness = 0.25
+	local_hostile_attrition = 5
+}

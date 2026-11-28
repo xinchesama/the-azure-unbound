@@ -1,0 +1,15 @@
+﻿#1835 - Mino
+owner = TKI
+controller = TKI
+culture = togoku
+religion = shinto
+trade_goods = paper
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Inabayama"
+add_core = TKI
+hre = no
+fort_15th = yes

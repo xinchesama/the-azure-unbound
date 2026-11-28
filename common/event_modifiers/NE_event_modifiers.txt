@@ -1,0 +1,149 @@
+
+# NE_rebellion_building_0 = {
+#     allowed_num_of_buildings = 1
+#     local_defensiveness = -0.5
+#     local_garrison_size = -0.5
+#     fort_level = -1
+#     # local_hostile_attrition = 1
+# }
+
+NE_rebellion_building_modifier = {
+    allowed_num_of_buildings = 1
+    local_defensiveness = -0.33
+    # local_garrison_size = 0.25
+    # fort_level = -1
+    # local_hostile_attrition = 1
+}
+
+# streltsy_zhaomu_zhengzhao_bing_modifier = {#招募征召兵
+#     # development_cost = 0.1
+#     # global_monthly_devastation = 0.05
+#     allowed_streltsy_fraction = 1
+#     has_streltsy = yes
+# }
+
+# cossacks_zhaomu_zhengzhao_bing_modifier = {#招募征召兵
+#     development_cost = 0.2
+#     global_monthly_devastation = 0.1
+#     allowed_cossack_fraction = 1
+#     can_recruit_cossacks = yes
+# }
+
+# baoxiao_guojia = {
+#     local_manpower_modifier = -0.33
+#     local_tax_modifier = -0.33
+#     trade_goods_size_modifier = -0.33
+#     local_hostile_movement_speed = -0.1
+# }
+# yingzheng_ruwu = {
+#     local_manpower_modifier = -0.2
+#     local_tax_modifier = -0.2
+#     trade_goods_size_modifier = -0.2
+# }
+# qingzheng_junyi= {
+#     local_manpower_modifier = -0.1
+#     local_tax_modifier = -0.1
+#     trade_goods_size_modifier = -0.1
+# }
+
+celestial_empire_gaige_zhentong_modifier = {#天朝改革阵痛
+    global_autonomy = 0.1
+    all_estate_loyalty_equilibrium = -0.05
+    # state_maintenance_modifier = 0.25
+}
+gaige_zhentong_modifier = {#轻微改革阵痛
+    global_autonomy = 0.15
+    all_estate_loyalty_equilibrium = -0.05
+    # state_maintenance_modifier = 0.33
+}
+yanzhong_gaige_zhentong_modifier = {#改革阵痛
+    # land_forcelimit_modifier = -0.2
+    # global_manpower_modifier = -0.2
+    # global_tax_modifier = -0.2
+    # global_trade_goods_size_modifier = -0.2
+    global_autonomy = 0.25
+    global_unrest = 2
+    all_estate_loyalty_equilibrium = -0.1
+    # state_maintenance_modifier = 0.33
+}
+
+increased_autonomy = {#地主独大
+    local_autonomy = 0.05
+    local_development_cost = -0.1
+}
+
+increased_revolt_risk = {
+    local_monthly_devastation = 0.1
+    # local_unrest  = 15
+    # duration = -1
+}
+
+increased_goods_produced = {
+    trade_goods_size_modifier  = 0.25
+    local_development_cost = -0.15
+}
+
+zhiminyindu_1 = {}
+
+NE_Unification_of_china_1 = {  #统一中国的尝试
+    reduced_stab_impacts = yes
+}
+
+
+dahan_modifier = {
+    land_morale_constant = 0.015
+    global_tax_income = 1
+    cavalry_cost = -0.01
+}
+dahan_zhuwang_modifier = {
+    land_morale_constant = -0.01
+    global_tax_income = -1
+    global_tax_modifier = 0.2
+}
+
+NE_zhimin_yindu = {
+
+}
+
+NE_religion_confucianism = {
+
+}
+NE_religion_shixue_religion = {
+
+}
+NE_religion_taoism = {
+
+}
+NE_religion_jingxue = {
+
+}
+NE_religion_jing_xue_religion = {
+
+}
+has_on_startup_add_corruption = {}
+
+NE_had_xuefan_modifier = {#已经被削藩
+    can_not_declare_war = yes
+}
+
+NE_jiazi_gongbian = {#大元甲子宫变
+    stability_cost_to_declare_war = 6
+    diplomats = -1
+    monarch_lifespan = -0.75
+    prestige = -1
+}
+
+NE_weiguo_shubian = { #为国戍边
+    siege_ability = 0.1
+    defensiveness = 0.25
+    liberty_desire = -50
+}
+NE_nancheng_daren = { #难承大任
+    liberty_desire = 10
+    prestige = -1
+}
+NE_bingqiang_mazhuang = { #天子，兵强马壮者为之
+    prestige = 1
+    province_warscore_cost = -0.1
+    movement_speed = 0.1
+}

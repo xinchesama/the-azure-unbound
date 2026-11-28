@@ -1,0 +1,14 @@
+﻿#2586 - Tionontate
+owner = TIO
+controller = TIO
+culture = tionontate
+religion = totemism
+trade_goods = tobacco
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Tionontate"
+add_core = TIO
+hre = no

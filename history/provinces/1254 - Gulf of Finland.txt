@@ -1,0 +1,3 @@
+﻿#1254 - Gulf of Finland
+discovered_by = western
+discovered_by = eastern

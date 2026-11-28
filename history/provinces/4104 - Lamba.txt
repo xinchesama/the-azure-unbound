@@ -1,0 +1,14 @@
+﻿#4104 - Lamba
+owner = SON
+controller = SON
+culture = songhai
+religion = sunni
+trade_goods = cloth
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Gao"
+add_core = SON
+hre = no

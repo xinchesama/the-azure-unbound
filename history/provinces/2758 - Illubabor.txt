@@ -1,0 +1,15 @@
+﻿#2758 - Illubabor
+owner = ENA
+controller = ENA
+culture = sidamo
+religion = coptic
+trade_goods = slaves
+discovered_by = east_african
+discovered_by = muslim
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Illubabor"
+add_core = ENA
+hre = no

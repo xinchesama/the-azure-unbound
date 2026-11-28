@@ -1,0 +1,14 @@
+﻿#2496 - Jicarilla
+owner = ISL
+controller = ISL
+culture = pueblo
+religion = totemism
+trade_goods = salt
+discovered_by = north_american
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Cochiti"
+add_core = ISL
+hre = no

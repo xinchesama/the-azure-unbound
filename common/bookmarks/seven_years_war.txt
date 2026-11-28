@@ -1,0 +1,15 @@
+# [NE] 非 1444 年剧本，已停用（原版内容注释保留，需恢复时去掉行首 # 即可）
+# bookmark =
+# {
+# 	name = "SEVEN_YEARS_WAR_NAME"
+# 	desc = "SEVEN_YEARS_WAR_DESC"
+# 	date = 1756.5.15
+#
+# 	country = PRU
+# 	country = GBR
+# 	country = HAN
+# 	country = HAB
+# 	country = RUS
+# 	country = SAX
+# 	country = FRA
+# }

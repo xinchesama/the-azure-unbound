@@ -1,0 +1,17 @@
+﻿#4143 - Sm?lenene
+owner = NOR
+controller = NOR
+culture = norwegian
+religion = catholic
+trade_goods = naval_supplies
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Moss"
+add_core = NOR
+hre = no

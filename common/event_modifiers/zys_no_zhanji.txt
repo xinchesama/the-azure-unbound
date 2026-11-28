@@ -1,0 +1,7 @@
+# zys_yangwei_lichu = {#
+# monarch_admin_power = -1
+# monarch_diplomatic_power = -1
+# monarch_military_power = -1
+# }
+# zys_zhu_shandian = {
+# }

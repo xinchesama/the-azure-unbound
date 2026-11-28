@@ -1,0 +1,2 @@
+﻿#1423 - Cook Strait
+discovered_by = polynesian_tech

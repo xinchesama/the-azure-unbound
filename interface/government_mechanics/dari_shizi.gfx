@@ -1,0 +1,39 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_dari_shizi_1"
+		texturefile = "gfx//interface//government_mechanics//dari_shizi//dari_shizi_1.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_dari_shizi_2"
+		texturefile = "gfx//interface//government_mechanics//dari_shizi//dari_shizi_2.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_dari_shizi_3"
+		texturefile = "gfx//interface//government_mechanics//dari_shizi//dari_shizi_3.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_dari_shizi_frame"
+		texturefile = "gfx//interface//government_mechanics//dari_shizi//dari_shizi_frame.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	progressbartype = {
+		name = "GFX_dari_shizi_power_bar"
+		color = { 1.0 0.0 0.0 }
+		colortwo = { 1.0 1.0 1.0 }
+		textureFile1 = "gfx//interface//government_mechanics//dari_shizi//dari_shizi_bar.dds"
+		textureFile2 = "gfx//interface//government_mechanics//dari_shizi//dari_shizi_bar_empty.dds"
+		size = { x = 260 y = 20 }
+		effectFile = "gfx/FX/progress.lua"
+	}
+
+}

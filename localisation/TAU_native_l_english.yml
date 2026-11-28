@@ -1,0 +1,41 @@
+﻿l_english:
+  # =========================================================
+  # TAU 原生影子引擎控制台 (decisions/TAU_native_control.txt)
+  # 仅在 winmm.dll 已加载且 TAU_native_active = 1 时可见
+  # =========================================================
+
+  tau_native_mode_mt_title:0 "原生引擎：切换至 MT 全经济模式"
+  tau_native_mode_mt_desc:0 "令 Rust 影子引擎使用 MEIOU & Taxes v3.0 风格 38 商品自主经济与独立六阶级人口模型（默认）。"
+
+  tau_native_mode_vic3_title:0 "原生引擎：切换至 Vic3 模式"
+  tau_native_mode_vic3_desc:0 "令 Rust 影子引擎改用 Vic3 风格的人口经济模型。"
+
+  tau_native_mode_parity_title:0 "原生引擎：切换至基准模式"
+  tau_native_mode_parity_desc:0 "令 Rust 影子引擎改用与原有脚本等价的基准模型。"
+
+  tau_native_status_title:0 "原生引擎：查看运行状态"
+  tau_native_status_desc:0 "将影子引擎的实时摘要写入 tau_native.log。"
+
+  tau_native_save_title:0 "原生引擎：写入快照"
+  tau_native_save_desc:0 "立即写出一份原生经济状态的手动快照。"
+
+  tau_native_refresh_ui_title:0 "原生引擎：立即刷新经济面板"
+  tau_native_refresh_ui_desc:0 "立即将当前选中省份的全部 370 项原生经济数据投影到 5 页经济面板。"
+
+  # =========================================================
+  # 纯经济实收税基与实体商贸值修正 (common/event_modifiers/TAU_mt_modifiers.txt)
+  # =========================================================
+ TAU_mt_tax_1:0 "实收税基（+0.50）"
+ TAU_mt_tax_2:0 "实收税基（+1.00）"
+ TAU_mt_tax_4:0 "实收税基（+2.00）"
+ TAU_mt_tax_8:0 "实收税基（+4.00）"
+ TAU_mt_tax_16:0 "实收税基（+8.00）"
+ TAU_mt_tax_32:0 "实收税基（+16.00）"
+ TAU_mt_tax_64:0 "实收税基（+32.00）"
+ TAU_mt_tax_128:0 "实收税基（+64.00）"
+ TAU_mt_trd_1:0 "实体商贸值（+0.50）"
+ TAU_mt_trd_2:0 "实体商贸值（+1.00）"
+ TAU_mt_trd_4:0 "实体商贸值（+2.00）"
+ TAU_mt_trd_8:0 "实体商贸值（+4.00）"
+ TAU_mt_trd_16:0 "实体商贸值（+8.00）"
+ TAU_mt_trd_32:0 "实体商贸值（+16.00）"

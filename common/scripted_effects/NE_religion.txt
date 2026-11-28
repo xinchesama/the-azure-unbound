@@ -1,0 +1,213 @@
+# ============================================================================
+# NE_religion.txt  —  宗教机制（东正教 / 道教 / 宗教学者）
+# ----------------------------------------------------------------------------
+# 【东正教】update_numdertradition / update_numderinnovation（+ gain/lose 接口）
+#     依 numdertradition / numderinnovation（1~5 级）施加对应国家修正。
+# 【道教】update_taoism_realm（+ gain/lose 接口）
+#     依 Taoismrealm（0~500）切换道教个人神祇。
+# 【宗教学者】NE_clear_religious_scholar_modifiers_effect
+#     清除全部「学者」国家修正。
+# 作用域：均为国家作用域。层级变量存于国家。
+# 编码：UTF-8（无 BOM），CRLF。
+# ============================================================================
+
+# ============================================================================
+#  公共子效果
+# ============================================================================
+
+# 刷新「层级变量」对应的国家修正（上限 5、下限 1；只保留当前层级的修正）。
+#   $VAR$ 层级变量（numdertradition / numderinnovation）
+#   $MOD$ 修正名前缀（NE_orthodox_tradition / NE_innovation_diverse）
+NE_update_numder_tier = {
+    if = {
+        limit = { check_variable = { which = $VAR$ value = 5 } }
+        set_variable = { which = $VAR$ value = 5 }#上限 5
+        if = {
+            limit = { uses_patriarch_authority = yes }
+            add_country_modifier = { name = $MOD$_5 duration = -1 hidden = yes }
+        }
+        remove_country_modifier = $MOD$_4
+        remove_country_modifier = $MOD$_3
+        remove_country_modifier = $MOD$_2
+        remove_country_modifier = $MOD$_1
+    }
+    else_if = {
+        limit = { not = { check_variable = { which = $VAR$ value = 5 } } check_variable = { which = $VAR$ value = 4 } }
+        if = {
+            limit = { uses_patriarch_authority = yes }
+            add_country_modifier = { name = $MOD$_4 duration = -1 hidden = yes }
+        }
+        remove_country_modifier = $MOD$_5
+        remove_country_modifier = $MOD$_3
+        remove_country_modifier = $MOD$_2
+        remove_country_modifier = $MOD$_1
+    }
+    else_if = {
+        limit = { not = { check_variable = { which = $VAR$ value = 4 } } check_variable = { which = $VAR$ value = 3 } }
+        if = {
+            limit = { uses_patriarch_authority = yes }
+            add_country_modifier = { name = $MOD$_3 duration = -1 hidden = yes }
+        }
+        remove_country_modifier = $MOD$_4
+        remove_country_modifier = $MOD$_5
+        remove_country_modifier = $MOD$_2
+        remove_country_modifier = $MOD$_1
+    }
+    else_if = {
+        limit = { not = { check_variable = { which = $VAR$ value = 3 } } check_variable = { which = $VAR$ value = 2 } }
+        if = {
+            limit = { uses_patriarch_authority = yes }
+            add_country_modifier = { name = $MOD$_2 duration = -1 hidden = yes }
+        }
+        remove_country_modifier = $MOD$_4
+        remove_country_modifier = $MOD$_3
+        remove_country_modifier = $MOD$_5
+        remove_country_modifier = $MOD$_1
+    }
+    else_if = {
+        limit = { not = { check_variable = { which = $VAR$ value = 2 } } check_variable = { which = $VAR$ value = 1 } }
+        if = {
+            limit = { uses_patriarch_authority = yes }
+            add_country_modifier = { name = $MOD$_1 duration = -1 hidden = yes }
+        }
+        remove_country_modifier = $MOD$_4
+        remove_country_modifier = $MOD$_3
+        remove_country_modifier = $MOD$_2
+        remove_country_modifier = $MOD$_5
+    }
+    else = {
+        if = {
+            limit = { uses_patriarch_authority = yes }
+            add_country_modifier = { name = $MOD$_1 duration = -1 hidden = yes }
+        }
+        remove_country_modifier = $MOD$_5
+        remove_country_modifier = $MOD$_4
+        remove_country_modifier = $MOD$_3
+        remove_country_modifier = $MOD$_2
+        set_variable = { which = $VAR$ value = 1 }#下限 1
+    }
+}
+
+# 层级增加通用效果：修改 $VAR$ 后调用 $UPD$ 刷新对应修正。
+#   $VAR$ 变量；$AMT$ 数量；$TT$ tooltip 键；$UPD$ 刷新效果名
+NE_gain_tier = {
+    custom_tooltip = $TT$
+    hidden_effect = {
+        change_variable = { which = $VAR$ value = $AMT$ }
+        $UPD$ = yes
+    }
+}
+
+# 层级减少通用效果（同上，改为扣减）。
+NE_lose_tier = {
+    custom_tooltip = $TT$
+    hidden_effect = {
+        subtract_variable = { which = $VAR$ value = $AMT$ }
+        $UPD$ = yes
+    }
+}
+
+# 依当前境界切换道教个人神祇（仅道教国家生效）。
+#   $DEITY$ 个人神祇键
+NE_taoism_deity = {
+    if = {
+        limit = { religion = taoism }
+        change_personal_deity = $DEITY$
+    }
+}
+
+# ============================================================================
+#  东正教：传统 / 革新 层级
+# ============================================================================
+
+# 刷新东正教「传统」等级修正（1~5 级）。
+update_numdertradition = {
+    NE_update_numder_tier = { VAR = numdertradition MOD = NE_orthodox_tradition }
+}
+
+# 增加东正教「传统」（接口，$amount$ 为增量）。
+gain_numdertradition_effect = {
+    NE_gain_tier = { VAR = numdertradition AMT = $amount$ TT = gain_$amount$_tradition_tt UPD = update_numdertradition }
+}
+
+# 减少东正教「传统」（接口，$amount$ 为减量）。
+lose_numdertradition_effect = {
+    NE_lose_tier = { VAR = numdertradition AMT = $amount$ TT = lose_$amount$_tradition_tt UPD = update_numdertradition }
+}
+
+# 刷新东正教「革新」等级修正（1~5 级）。
+update_numderinnovation = {
+    NE_update_numder_tier = { VAR = numderinnovation MOD = NE_innovation_diverse }
+}
+
+# 增加东正教「革新」（接口，$amount$ 为增量）。
+gain_numderinnovation_effect = {
+    NE_gain_tier = { VAR = numderinnovation AMT = $amount$ TT = gain_$amount$_innovation_tt UPD = update_numderinnovation }
+}
+
+# 减少东正教「革新」（接口，$amount$ 为减量）。
+lose_numderinnovation_effect = {
+    NE_lose_tier = { VAR = numderinnovation AMT = $amount$ TT = lose_$amount$_innovation_tt UPD = update_numderinnovation }
+}
+
+# ============================================================================
+#  道教：境界（Taoismrealm 0~500）
+# ============================================================================
+
+# 依 Taoismrealm 境界切换道教个人神祇（上限 500、下限 0）。
+update_taoism_realm = {
+    if = {
+        limit = { check_variable = { which = Taoismrealm value = 500 } }
+        set_variable = { which = Taoismrealm value = 500 }#上限 500
+        NE_taoism_deity = { DEITY = taoismwu }
+    }
+    else_if = {
+        limit = { check_variable = { which = Taoismrealm value = 400 } }
+        NE_taoism_deity = { DEITY = taoismwu }
+    }
+    else_if = {
+        limit = { check_variable = { which = Taoismrealm value = 300 } }
+        NE_taoism_deity = { DEITY = taoismsi }
+    }
+    else_if = {
+        limit = { check_variable = { which = Taoismrealm value = 200 } }
+        NE_taoism_deity = { DEITY = taoismsan }
+    }
+    else_if = {
+        limit = { check_variable = { which = Taoismrealm value = 100 } }
+        NE_taoism_deity = { DEITY = taoismer }
+    }
+    else_if = {
+        limit = { check_variable = { which = Taoismrealm value = 0 } }
+        NE_taoism_deity = { DEITY = taoismyi }
+    }
+    else = {
+        NE_taoism_deity = { DEITY = taoismyi }
+        set_variable = { which = Taoismrealm value = 0 }#下限 0
+    }
+}
+
+# 增加道教境界（接口，$amount$ 为增量）。
+gain_taoism_realm_effect = {
+    NE_gain_tier = { VAR = Taoismrealm AMT = $amount$ TT = gain_$amount$_realm_tt UPD = update_taoism_realm }
+}
+
+# 减少道教境界（接口，$amount$ 为减量）。
+lose_taoism_realm_effect = {
+    NE_lose_tier = { VAR = Taoismrealm AMT = $amount$ TT = lose_$amount$_realm_tt UPD = update_taoism_realm }
+}
+
+# ============================================================================
+#  宗教学者
+# ============================================================================
+
+# 清除全部「学者」国家修正。
+NE_clear_religious_scholar_modifiers_effect = {
+    remove_country_modifier = kongzi_scholar_modifier
+    remove_country_modifier = zhuzi_scholar_modifier
+    remove_country_modifier = guru_scholar_modifier
+    remove_country_modifier = laozi_scholar_modifier
+    remove_country_modifier = shixue_scholar_modifier
+    remove_country_modifier = faru_scholar_modifier
+    remove_country_modifier = yangming_scholar_modifier
+}

@@ -1,0 +1,14 @@
+﻿#1148 - Gobir
+owner = KTS
+controller = KTS
+culture = hausa
+religion = sunni
+trade_goods = iron
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Birnin"
+add_core = KTS
+hre = no

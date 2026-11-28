@@ -1,0 +1,14 @@
+﻿#943 - Miami
+owner = MMI
+controller = MMI
+culture = miami
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Miami"
+add_core = MMI
+hre = no

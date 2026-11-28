@@ -1,0 +1,2 @@
+﻿#1420 - King Sound
+discovered_by = aboriginal_tech

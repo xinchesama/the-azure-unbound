@@ -1,0 +1,26 @@
+bookmark =
+{
+	name = "NE_BOOKMARK_EASTERN_DYNASTY"
+	desc = "NE_BOOKMARK_EASTERN_DYNASTY_DESC"
+	date = 1444.11.11
+
+	center = 1821
+
+	# default = yes
+
+	country = CSH
+	country = TG4
+	country = TG0
+	country = TG2
+	country = TG1
+	country = TG3
+	country = KOR
+	country = JAP
+	country = YUE
+	country = CHG
+	country = OIR
+
+	# easy_country = CSH
+	# easy_country = TG4
+	# easy_country = KOR
+}

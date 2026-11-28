@@ -1,0 +1,10 @@
+﻿#2818 - Popayan
+culture = muisca
+religion = inti
+trade_goods = unknown
+discovered_by = south_american
+discovered_by = andean
+base_tax = 2
+base_production = 2
+base_manpower = 1
+hre = no

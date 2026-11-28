@@ -1,0 +1,14 @@
+﻿#925 - Tuskegee
+owner = COW
+controller = COW
+culture = creek
+religion = totemism
+trade_goods = cotton
+discovered_by = north_american
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Tuskegee"
+add_core = COW
+hre = no

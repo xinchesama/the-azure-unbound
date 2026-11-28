@@ -1,0 +1,14 @@
+﻿#4073 - Hehe
+owner = BON
+controller = BON
+culture = aka
+religion = shamanism
+trade_goods = gold
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Akyem"
+add_core = BON
+hre = no

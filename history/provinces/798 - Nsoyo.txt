@@ -1,0 +1,14 @@
+﻿#798 - Mbwila
+owner = KON
+controller = KON
+culture = mbundu
+religion = shamanism
+trade_goods = grain
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Nsoyo"
+add_core = KON
+hre = no

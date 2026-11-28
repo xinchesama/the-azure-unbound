@@ -1,0 +1,14 @@
+﻿#2262 - Karabara
+owner = SON
+controller = SON
+culture = songhai
+religion = sunni
+trade_goods = fish
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Karabara"
+add_core = SON
+hre = no

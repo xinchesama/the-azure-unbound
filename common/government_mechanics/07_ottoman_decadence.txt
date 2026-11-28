@@ -1,0 +1,26 @@
+ottoman_decadence_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 12
+    available = {
+        has_dlc = "Domination"
+    }
+
+    powers = {
+        ottoman_decadence = {
+            gui = ottoman_decadende_gov_mech
+            max = 100
+            reset_on_new_ruler = no
+            base_monthly_growth = 0
+            increases_with_global = no
+            is_good = no
+
+            scaled_modifier = {
+                modifier = {
+					reform_progress_growth = -1
+					land_forcelimit_modifier = -0.5
+                    monthly_ottoman_decadence = -2
+                }
+            }
+        }
+    }
+}

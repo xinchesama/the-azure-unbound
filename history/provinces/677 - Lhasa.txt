@@ -1,0 +1,17 @@
+﻿#677 - Qamdo
+add_core = JX1
+owner = JX1
+controller = JX1
+culture = tibetan
+religion = vajrayana
+trade_goods = livestock
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Lhasa"
+hre = no
+center_of_trade = 2

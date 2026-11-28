@@ -1,0 +1,32 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = yangming_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = gan
+capital = 1833
+
+1444.11.11 = {
+	#capital = 5277
+	add_government_reform = chinese_warlord
+	monarch = {
+		name = "延恪"
+		dynasty = "¿柳"
+		birth_date = 1410.1.1
+		death_date = 1444.11.13
+		adm = 6
+		dip = 6
+		mil = 5
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = infertile_personality
+	#add_ruler_personality = strict_personality
+	#add_ruler_personality = martial_educator_personality
+}
+1444.11.13 = {
+	capital = 4198
+	add_government_reform = chinese_warlord
+}

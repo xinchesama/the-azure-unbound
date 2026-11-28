@@ -1,0 +1,14 @@
+﻿#2293 - Yawuri
+owner = ZZZ
+controller = ZZZ
+culture = hausa
+religion = shamanism
+trade_goods = coffee
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Birnin"
+add_core = ZZZ
+hre = no

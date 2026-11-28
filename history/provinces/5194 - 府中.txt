@@ -1,0 +1,15 @@
+﻿#5194 - 府中
+owner = STK
+controller = STK
+culture = togoku
+religion = shinto
+trade_goods = salt
+discovered_by = chinese
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Ota"
+add_core = STK
+hre = no
+fort_15th = yes

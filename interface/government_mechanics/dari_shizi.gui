@@ -1,0 +1,54 @@
+guiTypes = {
+	windowType = {
+		name = "dari_shizi_power_power"
+		size = { x = 300 y = 62 }
+		moveable = 0
+
+		# background / the eagle
+		iconType = { 
+			name = "government_power_bar"
+			spriteType = "GFX_dari_shizi_power_bar"
+			position = { x = 31 y = 29 }
+		}	
+
+		# Frame
+		iconType = {
+			name = "government_power_bar_frame"
+			spriteType = "GFX_dari_shizi_frame"
+			position = { x = 15 y = 0 }
+			alwaystransparent = yes
+		}
+		
+	}
+		
+	#windowType = {
+	#	name = "prussian_militarization_gov_mech_3_interaction"
+	#	size = { x = 110 y = 50 }
+	#	moveable = 0
+
+		# Interaction button, graphics replaced from the interaction icon specification
+	#	guiButtonType = {
+	#		name = "government_interaction_button"
+	#		quadTextureSprite = "GFX_russian_ability_ADM"
+	#		buttonFont = "vic_18"
+	#		clicksound = back_click
+	#	}
+	#}
+	windowType = {
+		name = "dari_shizi_interaction"
+		size = { x = 100 y = 50 }
+		moveable = 0
+        
+		# Interaction button, graphics replaced from the interaction icon specification
+		guiButtonType = {
+			name = "government_interaction_button"
+			position = { x = 12 y = 4 }
+			quadTextureSprite = "GFX_dari_shizi_1"
+			buttonFont = "vic_18"
+			clicksound = back_click
+		}
+		
+	}
+	
+	
+}

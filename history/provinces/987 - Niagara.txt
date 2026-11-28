@@ -1,0 +1,14 @@
+﻿#987 - Niagara
+owner = ATW
+controller = ATW
+culture = tionontate
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Niagara"
+add_core = ATW
+hre = no

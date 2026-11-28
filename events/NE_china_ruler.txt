@@ -1,0 +1,176 @@
+# namespace = china_ruler
+# country_event = {
+#     id = china_ruler.1 #
+#     title = "china_ruler.1.t"
+#     desc = "china_ruler.1.d"
+#     picture = BUDDHISM_MONASTERY_eventPicture
+#     major = no
+#     is_triggered_only = yes
+#     option = { #
+#         name = "china_ruler.1.a"
+#         add_government_power = {
+#             mechanic_type = china_ruler_mechanic
+#             power_type = china_ruler_government_power
+#             value = 10
+#         }
+#         if = {
+#             limit = {
+#                 has_government_power = {
+#                     mechanic_type = china_ruler_mechanic
+#                     power_type = china_ruler_government_power
+#                     value = 75
+#                 }
+#             }
+#             add_years_of_income = -0.75
+#         }
+#         else_if = {
+#             limit = {
+#                 has_government_power = {
+#                     mechanic_type = china_ruler_mechanic
+#                     power_type = china_ruler_government_power
+#                     value = 50
+#                 }
+#             }
+#             add_years_of_income = -0.5
+#         }
+#         else_if = {
+#             limit = {
+#                 has_government_power = {
+#                     mechanic_type = china_ruler_mechanic
+#                     power_type = china_ruler_government_power
+#                     value = 25
+#                 }
+#             }
+#             add_years_of_income = -0.25
+#         }
+#         else = {
+#             add_years_of_income = -0.10
+#         }
+#         if = {
+#             limit = {
+#                 adm = 3
+#                 dip = 3
+#                 mil = 3
+#             }
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 365
+#                 hidden = yes
+#             }
+#         }
+#         else_if = {
+#             limit = {
+#                 adm = 2
+#                 dip = 2
+#                 mil = 2
+#             }
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 730
+#                 hidden = yes
+#             }
+#         }
+#         else_if = {
+#             limit = {
+#                 adm = 1
+#                 dip = 1
+#                 mil = 1
+#             }
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 1460
+#                 hidden = yes
+#             }
+#         }
+#         else = {
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 2920
+#                 hidden = yes
+#             }
+#         }
+#     }
+#     option = { #
+#         add_government_power = {
+#             mechanic_type = china_ruler_mechanic
+#             power_type = china_ruler_government_power
+#             value = 10
+#         }
+#         if = {
+#             limit = {
+#                 has_government_power = {
+#                     mechanic_type = china_ruler_mechanic
+#                     power_type = china_ruler_government_power
+#                     value = 75
+#                 }
+#             }
+#             add_years_of_income = -0.75
+#         }
+#         else_if = {
+#             limit = {
+#                 has_government_power = {
+#                     mechanic_type = china_ruler_mechanic
+#                     power_type = china_ruler_government_power
+#                     value = 50
+#                 }
+#             }
+#             add_years_of_income = -0.5
+#         }
+#         else_if = {
+#             limit = {
+#                 has_government_power = {
+#                     mechanic_type = china_ruler_mechanic
+#                     power_type = china_ruler_government_power
+#                     value = 25
+#                 }
+#             }
+#             add_years_of_income = -0.25
+#         }
+#         else = {
+#             add_years_of_income = -0.10
+#         }
+#         if = {
+#             limit = {
+#                 adm = 3
+#                 dip = 3
+#                 mil = 3
+#             }
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 365
+#                 hidden = yes
+#             }
+#         }
+#         else_if = {
+#             limit = {
+#                 adm = 2
+#                 dip = 2
+#                 mil = 2
+#             }
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 730
+#                 hidden = yes
+#             }
+#         }
+#         else_if = {
+#             limit = {
+#                 adm = 1
+#                 dip = 1
+#                 mil = 1
+#             }
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 1460
+#                 hidden = yes
+#             }
+#         }
+#         else = {
+#             add_country_modifier = {
+#                 name = NE_chengzhi_dizhu_modifier_1
+#                 duration = 2920
+#                 hidden = yes
+#             }
+#         }
+#     }
+# }

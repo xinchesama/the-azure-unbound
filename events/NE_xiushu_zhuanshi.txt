@@ -1,0 +1,137 @@
+namespace = xiushu_zhuanshi
+
+country_event = {#修书撰史
+    id = xiushu_zhuanshi.1
+    title = xiushu_zhuanshi.1.t
+    desc = xiushu_zhuanshi.1.d
+    picture = BUDDHISM_MONASTERY_eventPicture
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = xiushu_zhuanshi.1.ai #Gives areas historical school of region
+        trigger = {
+            ai = yes
+        }
+        ai_chance = {
+            factor = 500
+        }
+        if = {
+            limit = {
+                not = {
+                    army_strength = {
+                        who = from
+                        value = 0.50
+                    }
+                }
+                has_reform = celestial_empire
+                culture_group = east_asian
+            }
+            root = {
+                every_owned_province = {
+                    limit = {
+                        superregion = china_superregion
+                        culture_group = east_asian
+                    }
+                    cede_province = from
+                }
+            }
+            from = {
+                create_subject = {
+                    subject_type = fanshu
+                    subject = root
+                }
+            }
+        }
+        else_if = {
+            limit = {
+                not = {
+                    army_strength = {
+                        who = from
+                        value = 0.50
+                    }
+                }
+                has_opinion = {
+                    who = ROOT
+                    value = 0
+                }
+                culture_group = east_asian
+            }
+            from = {
+                create_subject = {
+                    subject_type = fanshu
+                    subject = root
+                }
+            }
+        }
+        else_if = {
+            limit = {
+                not = {
+                    army_strength = {
+                        who = from
+                        value = 0.50
+                    }
+                }
+                has_opinion = {
+                    who = ROOT
+                    value = 0
+                }
+                not = { culture_group = east_asian }
+            }
+            from = {
+                create_subject = {
+                    subject_type = jimi_zhou
+                    subject = root
+                }
+            }
+        }
+        else = {
+            from = {
+                add_historical_rival = root
+                add_casus_belli = {
+                    target = root
+                    type = cb_annex
+                }
+            }
+        }
+    }
+    option = {
+        name = "xiushu_zhuanshi.1.b0"
+        trigger = {
+            ai = no
+            culture_group = east_asian
+        }
+        from = {
+            create_subject = {
+                subject_type = fanshu
+                subject = root
+            }
+        }
+    }
+    option = {
+        name = "xiushu_zhuanshi.1.b1"
+        trigger = {
+            ai = no
+            not = { culture_group = east_asian }
+        }
+        from = {
+            create_subject = {
+                subject_type = jimi_zhou
+                subject = root
+            }
+        }
+    }
+    option = {
+        name = "xiushu_zhuanshi.1.b2"
+        trigger = {
+            ai = no
+        }
+        from = {
+            add_historical_rival = root
+            add_casus_belli = {
+                target = root
+                type = cb_annex
+            }
+        }
+    }
+}

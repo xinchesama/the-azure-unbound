@@ -1,0 +1,95 @@
+# LOD - 馆觉（自动补齐人名表，模板来自 AX1）
+graphical_culture = asiangfx
+color = { 113 128 128 }
+
+monarch_names = {
+	"根敦朱巴 #0" = 1  # 来源:原版
+	"札巴迥乃 #0" = 1  # 来源:原版
+	"桑结坚赞桑布 #0" = 1  # 来源:原版
+	"Dön-yö Dorje #0" = 1
+	"阿旺南杰 #0" = 1  # 来源:原版
+	"Töndup Tseten #0" = 1
+	"Phüntso Namgye #0" = 1
+	"噶玛才旦 #0" = 1  # 来源:原版
+	"拉旺多杰 #0" = 1  # 来源:原版
+	"噶玛 丹迥旺波 #0" = 1  # 来源:原版
+	"丹增 达赖 #0" = 1  # 来源:原版
+	"颇罗鼐 索南多杰 #0" = 1  # 来源:原版
+	"居美南杰 #0" = 1  # 来源:原版
+	"罗桑嘉措 #0" = 1  # 来源:原版
+	"仓央嘉措 #0" = 1  # 来源:原版
+	"格桑嘉措 #0" = 1  # 来源:原版
+	"强白嘉措 #0" = 1  # 来源:原版
+	"隆朵嘉措 #0" = 1  # 来源:原版
+	"楚臣嘉措 #0" = 1  # 来源:原版
+	"Gendun Gyastro #0 	#	2nd Dalai Llama #0" = 10
+	"Sonam Gyastro #0 	#	3rd & 4th Dalai Llama #0" = 10
+	"Desi Sangay Gyatso #0 	#	Regent between 5th & 6th Dalai Llama #0" = 5
+	"Ngwaang Yeshi Gyatso #0 	#	Attempted Mongolian coup over 6th Dalai Llama #0" = 5
+	"绛曲" = 1  # 来源:原版
+	"萨迦坚赞" = 1  # 来源:原版
+	"札巴仁钦" = 1  # 来源:原版
+	"札巴绛曲" = 1  # 来源:原版
+	"札巴迥乃" = 1  # 来源:原版
+	"Dangraskya #0" = 1
+	"Datserhim #0" = 1
+}
+
+leader_names = {
+	"干布"  # 来源:原版
+	"松"  # 来源:原版
+	"色格"  # 来源:原版
+	"特钦"  # 来源:原版
+	"索南"  # 来源:原版
+	"扎西"  # 来源:原版
+	"次旺"  # 来源:原版
+	"旺堆"  # 来源:原版
+	"旺扎"  # 来源:原版
+	"平措"  # 来源:原版
+	"Tsongkha"
+	"Jyekundo"
+	"Sepla"
+	"Itanager"
+	"尼玛"  # 来源:原版
+	"Doendrub"
+	"Hungrel"
+	"Kyichu"
+	"Jambay"
+	"Trongsa"
+	"Skardu"
+	"Huldi"
+	"Lhoyu"
+	"Anini"
+	"Khon"
+	"Purgyal"
+	"Namgyal"
+	"Glo"
+	"察哈尔"  # 来源:原版
+	"Lhomon"
+}
+
+ship_names = {
+	"马尔康"  # 来源:原版
+	"打箭炉"  # 来源:原版
+	"江孜"  # 来源:原版
+	"甘孜"  # 来源:原版
+	"拉萨"  # 来源:原版
+	"洛子"  # 来源:原版
+	"马卡鲁"  # 来源:原版
+	"那曲"  # 来源:原版
+	"林芝"  # 来源:原版
+	"乃东"  # 来源:原版
+	"般巴"  # 来源:原版
+	"昌都"  # 来源:原版
+	"日喀则"  # 来源:原版
+	"萨迦"  # 来源:原版
+	"定日"  # 来源:原版
+}
+
+army_names = {
+
+}
+
+fleet_names = {
+
+}

@@ -1,0 +1,14 @@
+﻿#2927 - Alcantara
+owner = TPA
+controller = TPA
+culture = tupinamba
+religion = animism
+trade_goods = cocoa
+discovered_by = south_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Bel"
+add_core = TPA
+hre = no

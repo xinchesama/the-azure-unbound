@@ -1,0 +1,2 @@
+﻿#1474 - Spitzberg Sea
+discovered_by = western

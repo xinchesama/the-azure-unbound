@@ -1,0 +1,9 @@
+﻿#4897 - Keinouche
+culture = algonquin
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 3
+base_production = 3
+base_manpower = 1
+hre = no

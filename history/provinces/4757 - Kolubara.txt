@@ -1,0 +1,17 @@
+﻿#4757 - Kolubara
+owner = SER
+controller = SER
+culture = serbian
+religion = orthodox
+trade_goods = grain
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Valjevo"
+add_core = SER
+hre = no

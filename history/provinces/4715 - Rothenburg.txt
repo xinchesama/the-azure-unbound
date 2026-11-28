@@ -1,0 +1,25 @@
+﻿owner = ---
+controller = ---
+capital = "陶伯河上游罗滕堡" 	# Rothenburg ob der Tauber
+is_city = no
+culture = franconian
+religion = catholic
+hre = yes
+base_tax = 3
+base_production = 3
+base_manpower = 2
+trade_goods = grain
+add_core = ROT
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+#Reichsdeputationshauptschluss
+1803.2.25 = {
+  owner = ---
+  controller = ---
+  add_core = BAV
+}
+1806.7.12 = {
+  hre = no
+} 	#  The Holy Roman Empire is dissolved

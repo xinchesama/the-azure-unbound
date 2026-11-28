@@ -1,0 +1,2 @@
+﻿#1555 - Coast of California
+discovered_by = north_american

@@ -1,0 +1,22 @@
+﻿#113 - Ferrara
+owner = BLG
+controller = BLG
+culture = romagnan
+religion = catholic
+trade_goods = cloth
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+capital = "Bologna"
+add_core = BLG
+hre = no
+fort_15th = yes
+add_permanent_province_modifier = {
+	name = po_estuary_modifier
+	duration = -1
+}

@@ -1,0 +1,17 @@
+﻿#238 - Essex
+owner = ENG
+controller = ENG
+culture = english
+religion = catholic
+trade_goods = cloth
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Chelmsford"
+add_core = ENG
+hre = no

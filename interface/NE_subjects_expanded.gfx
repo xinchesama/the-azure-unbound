@@ -1,0 +1,54 @@
+spriteTypes = {
+	#羁縻
+	spriteType = {
+		name = "GFX_icon_jimi"
+		texturefile = "gfx/subject/icon_jimi.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_jimi_subject"
+		texturefile = "gfx/subject/icon_jimi_subject.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_jimi_overlord"
+		texturefile = "gfx/subject/icon_jimi_overlord.dds"
+	}
+	#都司
+	spriteType = {
+		name = "GFX_icon_dusi"
+		texturefile = "gfx/subject/icon_dusi.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_dusi_subject"
+		texturefile = "gfx/subject/icon_dusi_subject.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_dusi_overlord"
+		texturefile = "gfx/subject/icon_dusi_overlord.dds"
+	}
+	#藩国
+	spriteType = {
+		name = "GFX_icon_fanshu"
+		texturefile = "gfx/subject/icon_fanshu.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_fanshu_subject"
+		texturefile = "gfx/subject/icon_fanshu_subject.dds"
+	}
+	spriteType = {
+		name = "GFX_icon_fanshu_overlord"
+		texturefile = "gfx/subject/icon_fanshu_overlord.dds"
+	}
+	#大汗诸王
+    spriteType = {
+        name = "GFX_icon_dahan_zhuwang"
+        texturefile = "gfx//subject//icon_dahan_zhuwang.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_dahan_zhuwang_overlord"
+        texturefile = "gfx//subject//icon_dahan_zhuwang_overlord.dds"
+    }
+    spriteType = {
+        name = "GFX_icon_dahan_zhuwang_subject"
+        texturefile = "gfx//subject//icon_dahan_zhuwang_subject.dds"
+    }
+}

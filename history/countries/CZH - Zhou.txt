@@ -1,0 +1,47 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism
+primary_culture = cantonese
+capital = 662	# Yunnan
+
+1448.3.1 = {
+    monarch = {
+        name = "三桂"  #San gui
+        dynasty = "Å¼吴"	#Wu
+        birth_date = 1412.6.8
+        death_date = 1478.10.2
+        adm = 3
+        dip = 3
+        mil = 4
+        leader = {
+            name = "世璠"
+            type = general
+            fire = 3
+            shock = 5
+            manuever = 5
+            siege = 2
+            personality = born_to_the_saddle_personality
+        }
+    }
+}
+# 1662.1.1 = {
+# 	monarch = {
+# 		name = "Sangui"
+# 		dynasty = "Wu"
+# 		adm = 3
+# 		dip = 3
+# 		mil = 4
+# 	}
+# }
+
+# 1678.8.1 = {
+# 	monarch = {
+# 		name = "Shifan"
+# 		dynasty = "Wu"
+# 		adm = 1
+# 		dip = 1
+# 		mil = 1
+# 	}
+# }

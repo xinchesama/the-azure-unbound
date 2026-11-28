@@ -1,0 +1,2 @@
+﻿#2936 - Guyana
+discovered_by = south_american

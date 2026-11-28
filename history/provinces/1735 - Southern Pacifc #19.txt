@@ -1,0 +1,2 @@
+﻿#1735 - Southern Pacifc #19
+discovered_by = polynesian_tech

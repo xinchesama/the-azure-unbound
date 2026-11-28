@@ -1,0 +1,45 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = jianghuai
+#capital = 5271
+
+1444.1.23 = {
+	capital = 2142
+	monarch = {
+		name = "思齐"
+		dynasty = "¿李"
+		birth_date = 1403.1.1
+		death_date = 1476.1.1
+		culture = jianghuai
+		adm = 2
+		dip = 4
+		mil = 3
+		leader = {
+			name = "李思齐"  
+			type = general
+			fire = 2
+			shock = 4
+			manuever = 3
+			siege = 1
+			personality = ruthless_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = malevolent_personality
+	#add_ruler_personality = fierce_negotiator_personality
+	#add_ruler_personality = silver_tongue_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}
+# 1376.1.1 = {
+# 	#capital = 5271
+# 	# remove_country_modifier = junfa_regime_of_china
+# }

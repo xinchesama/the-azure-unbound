@@ -1,0 +1,14 @@
+﻿#1115 - Brakna
+owner = MAL
+controller = MAL
+culture = fulani
+religion = shamanism
+trade_goods = unknown
+discovered_by = sub_saharan
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Aligh"
+add_core = MAL
+hre = no

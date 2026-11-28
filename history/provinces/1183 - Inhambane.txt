@@ -1,0 +1,11 @@
+﻿#1183 - Inhambane
+culture = nguni
+religion = shamanism
+trade_goods = unknown
+discovered_by = east_african
+discovered_by = central_african
+base_tax = 4
+base_production = 4
+base_manpower = 1
+hre = no
+center_of_trade = 1

@@ -1,0 +1,15 @@
+﻿#2700 - Panay
+owner = MAS
+controller = MAS
+culture = filipino
+religion = animism
+trade_goods = grain
+discovered_by = chinese
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Panay"
+add_core = MAS
+hre = no
+center_of_trade = 1

@@ -1,0 +1,246 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+primary_culture = khazak
+religion = tengri_pagan_reformed
+technology_group = nomad_group
+historical_rival = SHY
+capital = 1969	# Sozak
+
+
+1444.1.1 = {
+	monarch = {
+		name = "克烈"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 1
+		mil = 4
+	}
+}
+
+1474.1.1 = {
+	monarch = {
+		name = "札尼别 I"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 1
+		mil = 4
+	}
+}
+
+1480.1.1 = {
+	monarch = {
+		name = "巴兰杜黑"
+		dynasty = "成吉思"
+		adm = 2
+		dip = 1
+		mil = 2
+	}
+}
+
+1511.1.1 = {
+	monarch = {
+		name = "哈斯木"
+		dynasty = "成吉思"
+		adm = 4
+		dip = 3
+		mil = 4
+	}
+}
+
+1522.1.1 = {
+	monarch = {
+		name = "马玛什"
+		dynasty = "成吉思"
+		adm = 3
+		dip = 2
+		mil = 3
+	}
+}
+
+1522.1.1 = { capital = 1970 } # Syghnak
+
+1523.1.1 = {
+	monarch = {
+		name = "塔赫儿"
+		dynasty = "成吉思"
+		adm = 3
+		dip = 3
+		mil = 2
+	}
+}
+
+1533.1.1 = {
+	monarch = {
+		name = "拜答什"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 1
+		mil = 1
+	}
+}
+
+1538.1.1 = {
+	monarch = {
+		name = "哈克那札儿"
+		dynasty = "成吉思"
+		adm = 3
+		dip = 4
+		mil = 3
+	}
+}
+
+1580.1.1 = {
+	monarch = {
+		name = "昔凯"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+}
+
+1582.1.1 = {
+	monarch = {
+		name = "塔吾克"
+		dynasty = "成吉思"
+		adm = 3
+		dip = 3
+		mil = 4
+	}
+}
+
+1598.1.1 = {
+	monarch = {
+		name = "额什木"
+		dynasty = "成吉思"
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}
+
+1599.1.1 = { capital = 456 } # Turkestan
+
+1628.1.1 = {
+	monarch = {
+		name = "札尼别 II"
+		dynasty = "成吉思"
+		adm = 3
+		dip = 1
+		mil = 2
+	}
+}
+
+1643.1.1 = {
+	monarch = {
+		name = "杨吉儿"
+		dynasty = "成吉思"
+		adm = 1
+		dip = 1
+		mil = 2
+	}
+}
+
+1652.1.1 = {
+	monarch = {
+		name = "巴特儿"
+		dynasty = "成吉思"
+		adm = 1
+		dip = 1
+		mil = 1
+	}
+}
+
+1680.1.1 = {
+	monarch = {
+		name = "头克"
+		dynasty = "成吉思"
+		adm = 3
+		dip = 2
+		mil = 2
+	}
+}
+
+1718.1.1 = {
+	monarch = {
+		name = "哈伊甫"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 0
+		mil = 0
+	}
+}
+
+1718.6.1 = {
+	monarch = {
+		name = "不剌德"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 0
+		mil = 0
+	}
+}
+
+1729.1.1 = {
+	monarch = {
+		name = "赛买克"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 1
+		mil = 1
+	}
+}
+
+1732.1.1 = {
+	government_rank = 1
+}
+
+1734.1.1 = {
+	monarch = {
+		name = "卓勒巴儿思"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 0
+		mil = 1
+	}
+}
+
+1740.1.1 = {
+	monarch = {
+		name = "阿布勒班必特"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 2
+		mil = 1
+	}
+}
+
+1771.1.1 = {
+	monarch = {
+		name = "阿布赉"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 1
+		mil = 0
+	}
+}
+
+1781.1.1 = {
+	monarch = {
+		name = "瓦力"
+		dynasty = "成吉思"
+		adm = 0
+		dip = 0
+		mil = 0
+	}
+}
+
+1819.1.1 = {
+	monarch = {
+		name = "古拜杜勒"
+		dynasty = "成吉思"
+		adm = 2
+		dip = 1
+		mil = 0
+	}
+}

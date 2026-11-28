@@ -1,0 +1,45 @@
+﻿
+largest_city_region_modifier = {
+    # local_garrison_size = 0.1
+    local_development_cost = -0.1
+    local_garrison_size = 0.05
+    # local_prosperity_growth = 0.05
+    fort_level = 0.5
+    local_centralize_state_cost = -0.30
+    # province_trade_power_modifier = 0.1
+    # picture = "large_city_1"
+}
+largest_city_superregion_modifier = {
+    # prestige = 0.1
+    # local_garrison_size = 0.15
+    local_development_cost = -0.15
+    local_garrison_size = 0.075
+    # local_prosperity_growth = 0.1
+    fort_level = 0.5
+    local_centralize_state_cost = -0.35
+    # province_trade_power_modifier = 0.25
+    # picture = "large_city_2"
+}
+largest_city_continent_modifier = {
+    # prestige = 0.25
+    # local_garrison_size = 0.2
+    local_development_cost = -0.2
+    local_garrison_size = 0.1
+    # local_prosperity_growth = 0.15
+    fort_level = 0.5
+    local_centralize_state_cost = -0.40
+    # province_trade_power_modifier = 0.33
+    # picture = "large_city_3"
+}
+largest_city_world_modifier = {
+    # prestige = 0.5
+    # local_garrison_size = 0.15
+    local_development_cost = -0.25
+    local_garrison_size = 0.125
+    # local_prosperity_growth = 0.2
+    fort_level = 0.5
+    local_centralize_state_cost = -0.45
+    # province_trade_power_modifier = 0.5
+    # monthly_splendor = 1
+    # picture = "large_city_4"
+}

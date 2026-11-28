@@ -1,0 +1,14 @@
+﻿#2629 - Coyolapan
+owner = MIX
+controller = MIX
+culture = mixtec
+religion = nahuatl
+trade_goods = gold
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Coyolapan"
+add_core = MIX
+hre = no

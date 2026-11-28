@@ -1,0 +1,184 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_obj_xuanxian_renneng"
+		texturefile = "gfx/interface/ages/obj_universities.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_obj_huoyao_yunyong"
+		texturefile = "gfx/interface/ages/obj_force_converted.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_obj_gaolu_zutie"
+		texturefile = "gfx/interface/ages/obj_5_centers_of_trade.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_obj_yuanying_hanghai"
+		texturefile = "gfx/interface/ages/obj_two_continents.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_obj_printing_press"
+		texturefile = "gfx/interface/ages/obj_renaissance.dds"
+	}
+
+
+	
+	spriteType = {
+		name = "GFX_obj_ditu_huizhi"
+		texturefile = "gfx/interface/ages/obj_two_continents.dds"
+	}
+	spriteType = {
+		name = "GFX_obj_new_world_i"
+		texturefile = "gfx/interface/ages/obj_discover_america.dds"
+	}
+	spriteType = {
+		name = "GFX_obj_renaissance"
+		texturefile = "gfx/interface/ages/obj_two_institutions.dds"
+	}
+	spriteType = {
+		name = "GFX_obj_global_trade"
+		texturefile = "gfx/interface/ages/obj_humanism_religious.dds"
+	}
+
+
+
+	# ========== 改革时代 ==========
+
+# 赞助进步
+spriteType = {
+	name = "GFX_ab_zanzhu_jinbu"
+	texturefile = "gfx/interface/ideas_EU4/global_institution_spread.dds"
+}
+
+# 常设内阁
+spriteType = {
+	name = "GFX_ab_changshe_neige"
+	texturefile = "gfx/interface/ideas_EU4/advisor_pool.dds"
+}
+
+# 行政改革
+spriteType = {
+	name = "GFX_ab_xingzheng_gaige"
+	texturefile = "gfx/interface/ideas_EU4/adm_tech_cost_modifier.dds"
+}
+
+# 地图绘制
+spriteType = {
+	name = "GFX_ab_ditu_huizhi"
+	texturefile = "gfx/interface/ideas_EU4/diplomatic_annexation_cost.dds"
+}
+
+# 外交部门
+spriteType = {
+	name = "GFX_ab_waijiao_bumen"
+	texturefile = "gfx/interface/ideas_EU4/dip_advisor_cost_opposite.dds"
+}
+
+# 银行系统
+spriteType = {
+	name = "GFX_ab_yinhang_xitong"
+	texturefile = "gfx/interface/ideas_EU4/interest.dds"
+}
+
+# 殖民机构
+spriteType = {
+	name = "GFX_ab_zhi_min_jigou"
+	texturefile = "gfx/interface/ideas_EU4/can_colony_boost_development.dds"
+}
+
+# 标准口径
+spriteType = {
+	name = "GFX_ab_biaozhun_koujing"
+	texturefile = "gfx/interface/ideas_EU4/fire_damage.dds"
+}
+
+# 线列步兵
+spriteType = {
+	name = "GFX_ab_xianlie_bubing"
+	texturefile = "gfx/interface/ideas_EU4/has_elite_infantry.dds"
+}
+
+# 风帆火炮
+spriteType = {
+	name = "GFX_ab_fengfan_huopao"
+	texturefile = "gfx/interface/ideas_EU4/heavy_ship_number_of_cannons_modifier.dds"
+}
+
+# 全球贸易
+spriteType = {
+	name = "GFX_ab_quanqiu_maoyi"
+	texturefile = "gfx/interface/ideas_EU4/local_centralize_state_cost.dds"
+}
+
+# ========== 发现时代 ==========
+
+# 官僚行政
+spriteType = {
+	name = "GFX_ab_guanliao_xingzheng"
+	texturefile = "gfx/interface/ages/ab_allow_feudal_de_jure_law.dds"
+}
+
+# 人口统计
+spriteType = {
+	name = "GFX_ab_renkou_tongji"
+	texturefile = "gfx/interface/ages/ab_adm_efficiency.dds"
+}
+
+# 成文法典
+spriteType = {
+	name = "GFX_ab_zhijie_shuizhi"
+	texturefile = "gfx/interface/ages/ab_claim_duration.dds"
+}
+
+# 国际秩序
+spriteType = {
+	name = "GFX_ab_guoji_zhixu"
+	texturefile = "gfx/interface/ages/ab_justified_wars.dds"
+}
+
+# 常驻大使
+spriteType = {
+	name = "GFX_ab_changzhu_dashi"
+	texturefile = "gfx/interface/ideas_EU4/diplomats.dds"
+}
+
+# 法理宣称
+spriteType = {
+	name = "GFX_ab_fali_xuancheng"
+	texturefile = "gfx/interface/ages/ab_can_chain_claim.dds"
+}
+
+# 邦联体系
+spriteType = {
+	name = "GFX_ab_banglian_tixi"
+	texturefile = "gfx/interface/ages/ab_no_distance_for_core.dds"
+}
+
+# 火药武器
+spriteType = {
+	name = "GFX_ab_huoyao_wuqi"
+	texturefile = "gfx/interface/ages/ab_allow_anti_revolutionary_zeal.dds"
+}
+
+# 常备军队
+spriteType = {
+	name = "GFX_ab_changbei_jundui"
+	texturefile = "gfx/interface/ages/ab_mercenary_discipline.dds"
+}
+
+# 专业炮兵
+spriteType = {
+	name = "GFX_ab_zhuanye_paobing"
+	texturefile = "gfx/interface/ages/ab_backrow_artillery.dds"
+}
+
+# 远洋海军
+spriteType = {
+	name = "GFX_ab_yuanyang_haijun"
+	texturefile = "gfx/interface/ages/ab_venice_ship_trade.dds"
+}
+}

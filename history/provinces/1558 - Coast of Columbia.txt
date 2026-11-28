@@ -1,0 +1,2 @@
+﻿#1558 - Coast of Columbia
+discovered_by = north_american

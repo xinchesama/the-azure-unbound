@@ -1,0 +1,14 @@
+1127.5.1 = { celestial_emperor = TG0 }
+1171.8.16 = { celestial_emperor = TG0 }
+1185.11.21 = { celestial_emperor = TG0 }
+1206.4.11 = { celestial_emperor = TG0 }
+1227.7.6 = { celestial_emperor = TG0 }
+1251.9.13 = { celestial_emperor = TG0 }
+1279.1.28 = { celestial_emperor = TG0 }
+1302.7.1 = { celestial_emperor = TG0 }
+1332.12.6 = { celestial_emperor = TG0 }
+1368.3.21 = { celestial_emperor = TG0 }
+1374.6.11 = { celestial_emperor = TG0 }
+1379.9.4 = { celestial_emperor = TG0 }
+1385.1.21 = { celestial_emperor = TG0 }
+1399.4.9 = { celestial_emperor = MNG}

@@ -1,0 +1,14 @@
+﻿#2281 - Rano
+owner = KAN
+controller = KAN
+culture = hausa
+religion = sunni
+trade_goods = dyes
+discovered_by = sub_saharan
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Kano"
+add_core = KAN
+hre = no

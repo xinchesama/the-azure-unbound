@@ -1,0 +1,21 @@
+﻿#4383 - Haag
+owner = HOL
+controller = HOL
+culture = dutch
+religion = catholic
+trade_goods = cloth
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 4
+is_city = yes
+add_core = HOL
+hre = yes
+fort_15th = yes
+add_permanent_province_modifier = {
+	name = rhine_estuary_modifier
+	duration = -1
+}

@@ -1,0 +1,68 @@
+government = tribal
+add_government_reform = steppe_horde
+government_rank = 1
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+primary_culture = mongol
+capital = 4678
+
+1206.1.1 = {
+	monarch = {
+		name = "铁木真"
+		dynasty = "孛儿只斤"
+		adm = 6
+		dip = 6
+		mil = 6
+	}
+}
+
+1229.1.1 = {
+	monarch = {
+		name = "拖雷"
+		dynasty = "孛儿只斤"
+		adm = 6
+		dip = 6
+		mil = 6
+	}
+}
+
+1229.1.1 = {
+	monarch = {
+		name = "窝阔台"
+		dynasty = "孛儿只斤"
+		adm = 6
+		dip = 6
+		mil = 6
+	}
+}
+
+1246.1.1 = {
+	monarch = {
+		name = "贵由"
+		dynasty = "孛儿只斤"
+		adm = 6
+		dip = 6
+		mil = 6
+	}
+}
+
+1251.1.1 = {
+	monarch = {
+		name = "蒙哥"
+		dynasty = "孛儿只斤"
+		adm = 6
+		dip = 6
+		mil = 6
+	}
+}
+
+1260.5.5 = {
+	monarch = {
+		name = "忽必烈"
+		dynasty = "孛儿只斤"
+		adm = 6
+		dip = 6
+		mil = 6
+	}
+}

@@ -1,0 +1,14 @@
+﻿#4181 - Higo
+owner = KKC
+controller = KKC
+culture = kyushuan
+religion = shinto
+trade_goods = fish
+discovered_by = chinese
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Kumamoto"
+add_core = KKC
+hre = no

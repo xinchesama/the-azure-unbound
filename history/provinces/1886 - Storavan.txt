@@ -1,0 +1,3 @@
+﻿#1886 - Storavan
+discovered_by = eastern
+discovered_by = western

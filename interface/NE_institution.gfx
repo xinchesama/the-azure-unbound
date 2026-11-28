@@ -1,0 +1,126 @@
+spriteTypes = {
+    ### gunpowder
+    spriteType = {
+        name = "GFX_icon_institution_huoyao_yunyong"
+        texturefile = "gfx//interface//institutions//huoyao_yunyong.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_institution_tab_huoyao_yunyong"
+        texturefile = "gfx/interface/institutions//institution_tab_huoyao_yunyong.dds"
+        noOfFrames = 2
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_tech_institution_huoyao_yunyong"
+        texturefile = "gfx/interface/institutions/tech_institution_huoyao_yunyong.dds"
+        noOfFrames = 5
+        transparencecheck = yes
+    }
+
+    ### centralisation
+    spriteType = {
+        name = "GFX_icon_institution_xuanxian_renneng"
+        texturefile = "gfx//interface//institutions//xuanxian_renneng.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_institution_tab_xuanxian_renneng"
+        texturefile = "gfx/interface/institutions//institution_tab_xuanxian_renneng.dds"
+        noOfFrames = 2
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_tech_institution_xuanxian_renneng"
+        texturefile = "gfx/interface/institutions/tech_institution_xuanxian_renneng.dds"
+        noOfFrames = 5
+        transparencecheck = yes
+    }
+
+    ### centralisation
+    spriteType = {
+        name = "GFX_icon_institution_guiwen_yundong"
+        texturefile = "gfx//interface//institutions//guiwen_yundong.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_institution_tab_guiwen_yundong"
+        texturefile = "gfx/interface/institutions//institution_tab_guiwen_yundong.dds"
+        noOfFrames = 2
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_tech_institution_guiwen_yundong"
+        texturefile = "gfx/interface/institutions/tech_institution_guiwen_yundong.dds"
+        noOfFrames = 5
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_icon_institution_jingdian_lixue"
+        texturefile = "gfx//interface//institutions//jingdian_lixue.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_institution_tab_jingdian_lixue"
+        texturefile = "gfx/interface/institutions//institution_tab_jingdian_lixue.dds"
+        noOfFrames = 2
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_tech_institution_jingdian_lixue"
+        texturefile = "gfx/interface/institutions/tech_institution_jingdian_lixue.dds"
+        noOfFrames = 5
+        transparencecheck = yes
+    }
+
+    #高炉铸铁
+    spriteType = {
+        name = "GFX_icon_institution_gaolu_zutie"
+        texturefile = "gfx//interface//institutions//gaolu_zutie.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_institution_tab_gaolu_zutie"
+        texturefile = "gfx/interface/institutions//institution_tab_gaolu_zutie.dds"
+        noOfFrames = 2
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_tech_institution_gaolu_zutie"
+        texturefile = "gfx/interface/institutions/tech_institution_gaolu_zutie.dds"
+        noOfFrames = 5
+        transparencecheck = yes
+    }
+
+    #远洋航海
+    spriteType = {
+        name = "GFX_icon_institution_yuanying_hanghai"
+        texturefile = "gfx//interface//institutions//yuanying_hanghai.dds"
+        loadType = "INGAME"
+        transparencecheck = yes
+    }
+
+    spriteType = {
+        name = "GFX_institution_tab_yuanying_hanghai"
+        texturefile = "gfx/interface/institutions//institution_tab_yuanying_hanghai.dds"
+        noOfFrames = 2
+        transparencecheck = yes
+    }
+    spriteType = {
+        name = "GFX_tech_institution_yuanying_hanghai"
+        texturefile = "gfx/interface/institutions/tech_institution_yuanying_hanghai.dds"
+        noOfFrames = 5
+        transparencecheck = yes
+    }
+}

@@ -1,0 +1,21 @@
+﻿#40 - Memel
+owner = TEU
+controller = TEU
+culture = lithuanian
+religion = catholic
+trade_goods = livestock
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Memel"
+add_core = TEU
+hre = no
+add_permanent_province_modifier = {
+	name = neman_estuary_modifier
+	duration = -1
+}

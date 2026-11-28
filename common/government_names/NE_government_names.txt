@@ -1,0 +1,49 @@
+
+chinese_monarchy = {
+    rank = {
+        1 = JUNFA
+        2 = ZHUHOU
+        3 = TIANCHAO
+    }
+
+    ruler_male = {
+        1 = DASHUAI
+        2 = DAWANG
+        3 = HUANGDI
+    }
+
+    ruler_female = {
+        1 = DASHUAI
+        2 = DAWANG
+        3 = HUANGDI
+    }
+
+    consort_male = {
+        1 = CONSORT
+        2 = CONSORT
+        3 = CONSORT
+    }
+
+    consort_female = {
+        1 = CONSORT
+        2 = CONSORT
+        3 = CONSORT
+    }
+
+    heir_male = {
+        1 = HEIR
+        2 = HEIR
+        3 = HEIR
+    }
+
+    heir_female = {
+        1 = HEIR_fem
+        2 = HEIR_fem
+        3 = HEIR_fem
+    }
+
+    trigger = {
+        government = monarchy
+        culture_group = east_asian #Chinese
+    }
+}

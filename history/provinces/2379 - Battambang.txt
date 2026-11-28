@@ -1,0 +1,15 @@
+﻿#2379 - Battambang
+owner = KHM
+controller = KHM
+culture = khmer
+religion = buddhism
+trade_goods = ivory
+discovered_by = chinese
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Battambang"
+add_core = KHM
+hre = no

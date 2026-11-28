@@ -1,0 +1,2 @@
+﻿#1733 - Southern Pacifc #17
+discovered_by = polynesian_tech

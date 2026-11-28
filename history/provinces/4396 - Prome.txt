@@ -1,0 +1,15 @@
+﻿#4396 - Prome
+owner = BPR
+controller = BPR
+culture = burmese
+religion = buddhism
+trade_goods = ivory
+discovered_by = chinese
+discovered_by = indian
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Prome"
+add_core = BPR
+hre = no

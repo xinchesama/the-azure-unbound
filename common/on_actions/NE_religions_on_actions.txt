@@ -1,0 +1,369 @@
+
+on_startup = {
+    set_global_flag = has_with_harmonized_mahayana
+    set_global_flag = has_with_harmonized_taoism
+    if = {
+        limit = { uses_patriarch_authority = yes }
+        set_variable = {
+            which = numdertradition
+            value = 3
+        }
+        update_numdertradition = yes
+        set_variable = {
+            which = numderinnovation
+            value = 3
+        }
+        update_numderinnovation = yes
+    }
+    if = {
+        limit = { has_country_modifier = NE_qiangjun_chujian }
+        country_event = { id = flavor_flavor_great_ming.100 }
+    }
+    if = {
+        limit = { religion = taoism }
+        country_event = { id = flavor_taoism_huoqiang_jun.100 }
+    }
+    if = {
+        limit = { has_government_mechanic = china_zhili_mechanics }
+        country_event = { id = NE_china_zhili_power.100 }
+    }
+}
+
+on_religion_change = {
+    if = {
+        limit = { uses_patriarch_authority = yes }
+        set_variable = {
+            which = numdertradition
+            value = 3
+        }
+        update_numdertradition = yes
+        set_variable = {
+            which = numderinnovation
+            value = 3
+        }
+        update_numderinnovation = yes
+    }
+    if = {
+        limit = { religion = taoism }
+        country_event = { id = flavor_taoism_huoqiang_jun.100 }
+    }
+    else = {
+        NE_clear_dadao_chucheng = yes
+    }
+}
+on_country_creation = {
+    if = {
+        limit = { uses_patriarch_authority = yes }
+        set_variable = {
+            which = numdertradition
+            value = 3
+        }
+        update_numdertradition = yes
+        set_variable = {
+            which = numderinnovation
+            value = 3
+        }
+        update_numderinnovation = yes
+    }
+}
+on_core = { #ROOT - Province, #FROM - Country that gets the core
+    if = {
+        limit = { FROM = { religion = taoism } }
+        FROM = { gain_taoism_realm_effect = { amount = 10 } }
+    }
+}
+#在修会设立时
+# ROOT = 建立它的国家
+# First province in state is set
+on_holy_order_established = {
+    if = {
+        limit = { ROOT = { religion = taoism } }
+        ROOT = { gain_taoism_realm_effect = { amount = 10 } }
+    }
+}
+# 国家
+# root = 胜利的国家， from = 失利的国家
+on_battle_won_country = {
+    if = {
+        limit = { root = { religion = taoism } }
+        root = { gain_taoism_realm_effect = { amount = 1 } }
+    }
+}
+on_battle_lost_country = {
+    if = {
+        limit = { root = { religion = taoism } }
+        root = { lose_taoism_realm_effect = { amount = 1 } }
+    }
+}
+# 国家
+# root = 胜利的国家， from = 位置
+on_siege_won_country = {
+    if = {
+        limit = { root = { religion = taoism } }
+        root = { gain_taoism_realm_effect = { amount = 1 } }
+    }
+}
+on_siege_lost_country = {
+    if = {
+        limit = { root = { religion = taoism } }
+        root = { lose_taoism_realm_effect = { amount = 1 } }
+    }
+}
+# on_monarch_death = {
+#     if = {
+#         limit = { root = { religion = taoism } }
+#         set_variable = { #Cannot go under 0
+#             which = Taoismrealm
+#             value = 0
+#         }
+#         root = { change_personal_deity = taoismyi }
+#     }
+# }
+# on_new_monarch = {
+#     events = {
+#         ne_taoismrealm.1
+#     }
+# }
+on_monarch_death = {
+    events = {
+        ne_taoismrealm.0
+    }
+}
+
+# Refactored from O(N^2) (18 nested every_country loops per country per year)
+# to O(N) ROOT-scoped checks + zero-MTTH yearly refresh for dynamic tier events.
+on_yearly_pulse = {
+    if = {
+        limit = { religion = confucianism }
+        if = { limit = { has_global_flag = has_with_harmonized_pagan NOT = { has_harmonized_with = pagan } } add_harmonized_religion = animism }
+        if = { limit = { has_global_flag = has_with_harmonized_christian NOT = { has_harmonized_with = christian } } add_harmonized_religion = catholic }
+        if = { limit = { has_global_flag = has_with_harmonized_muslim NOT = { has_harmonized_with = muslim } } add_harmonized_religion = sunni }
+        if = { limit = { has_global_flag = has_with_harmonized_dharmic NOT = { has_harmonized_with = dharmic } } add_harmonized_religion = hinduism }
+        if = { limit = { has_global_flag = has_with_harmonized_jewish_group NOT = { has_harmonized_with = jewish_group } } add_harmonized_religion = jewish }
+        if = { limit = { has_global_flag = has_with_harmonized_zoroastrian_province NOT = { has_harmonized_with = zoroastrian_province } } add_harmonized_religion = zoroastrian }
+        if = { limit = { has_global_flag = has_with_harmonized_shinto NOT = { has_harmonized_with = shinto } } add_harmonized_religion = shinto }
+        if = { limit = { has_global_flag = has_with_harmonized_buddhism NOT = { has_harmonized_with = buddhism } } add_harmonized_religion = buddhism }
+        if = { limit = { has_global_flag = has_with_harmonized_mahayana NOT = { has_harmonized_with = mahayana } } add_harmonized_religion = mahayana }
+        if = { limit = { has_global_flag = has_with_harmonized_vajrayana NOT = { has_harmonized_with = vajrayana } } add_harmonized_religion = vajrayana }
+        if = { limit = { has_global_flag = has_with_harmonized_jingxue NOT = { has_harmonized_with = jingxue } } add_harmonized_religion = jingxue }
+        if = { limit = { has_global_flag = has_with_harmonized_taoism NOT = { has_harmonized_with = taoism } } add_harmonized_religion = taoism }
+        if = { limit = { has_global_flag = has_with_harmonized_shixue_religion NOT = { has_harmonized_with = shixue_religion } } add_harmonized_religion = shixue_religion }
+        if = { limit = { has_global_flag = has_with_harmonized_confucianism NOT = { has_harmonized_with = confucianism } } add_harmonized_religion = confucianism }
+        if = { limit = { has_global_flag = has_with_harmonized_mingjiao NOT = { has_harmonized_with = mingjiao } } add_harmonized_religion = mingjiao }
+        if = { limit = { has_global_flag = has_with_harmonized_tengri_pagan_reformed NOT = { has_harmonized_with = tengri_pagan_reformed } } add_harmonized_religion = tengri_pagan_reformed }
+        if = { limit = { has_global_flag = has_with_harmonized_huijiao NOT = { has_harmonized_with = hui } } add_harmonized_religion = hui }
+        if = { limit = { has_global_flag = has_with_harmonized_jing_xue_religion NOT = { has_harmonized_with = jing_xue_religion } } add_harmonized_religion = jing_xue_religion }
+    }
+    if = {
+        limit = { has_country_modifier = NE_qiangjun_chujian }
+        country_event = { id = flavor_flavor_great_ming.100 }
+    }
+    if = {
+        limit = { religion = taoism }
+        country_event = { id = flavor_taoism_huoqiang_jun.100 }
+    }
+    if = {
+        limit = { has_government_mechanic = china_zhili_mechanics }
+        country_event = { id = NE_china_zhili_power.100 }
+    }
+}
+on_harmonized_jingxue = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.100
+    }
+}
+
+on_harmonized_taoism = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.101
+    }
+}
+
+on_harmonized_shixue_religion = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.102
+    }
+}
+
+
+on_harmonized_confucianism = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.103
+    }
+}
+
+on_harmonized_mingjiao = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.104
+    }
+}
+
+on_harmonized_tengri_pagan_reformed = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.105
+    }
+}
+
+on_harmonized_huijiao = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.106
+    }
+}
+on_harmonized_jing_xue_religion = { #Theravada
+    on_harmonized_effect = yes
+    on_harmonized_religion_estate_privileges_effect = yes
+    if = {
+        limit = {
+            NOT = { check_variable = { which = ty_num_of_harmonized_religion value = 1 } }
+        }
+        set_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    else = {
+        change_variable = {
+            which = ty_num_of_harmonized_religion
+            value = 1
+        }
+    }
+    events = {
+        confucian_events.107
+    }
+}
+# on_harmonized_taoism = {
+#     on_harmonized_effect = yes
+#     on_harmonized_religion_estate_privileges_effect = yes
+#     on_harmonized_any_religion_effect = yes
+#     events = {
+#         CE_religion_events.104
+#     }
+# }
+on_buy_religious_reform = {
+    events = {
+        religious_reforms.1
+        religious_reforms.2
+        religious_reforms.3
+        # [FIX] religious_reforms.4 does not exist (vanilla ReligiousReforms.txt has only 1-3)
+    }
+}
+

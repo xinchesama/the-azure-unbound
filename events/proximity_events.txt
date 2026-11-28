@@ -1,0 +1,313 @@
+﻿namespace = proximity_namespace
+# province_event = {
+#     id = proximity_namespace.0
+#     title = proximity_namespace.0.t
+#     desc = proximity_namespace.0.d
+#     picture = DIPLOMACY_eventPicture
+
+#     trigger = {
+#         # num_of_cities = 1
+#         # primitives = no
+#     }
+
+#     is_triggered_only = yes
+
+#     immediate = {
+#         hidden_effect = {
+#             calculate_largest_city = yes
+#         }
+#     }
+
+#     option = {
+#         name = proximity_namespace.0.a
+#     }
+#     hidden = yes
+# }
+# init
+country_event = {
+    id = proximity_namespace.1
+    title = proximity_namespace.1.t
+    desc = proximity_namespace.1.d
+    picture = DIPLOMACY_eventPicture
+
+    trigger = {
+        NOT = {
+            has_country_flag = has_done_proximity_startup
+        }
+        # num_of_cities = 1
+        # primitives = no
+    }
+
+    is_triggered_only = yes
+
+    immediate = {
+        hidden_effect = {
+            set_country_flag = has_done_proximity_startup
+            # 相位初始化：每国随机 1..5，用来把 AI 的重算分散到不同年份（避免同年全图齐算）
+            random_list = {
+                1 = { set_variable = { which = NE_prox_phase value = 1 } }
+                1 = { set_variable = { which = NE_prox_phase value = 2 } }
+                1 = { set_variable = { which = NE_prox_phase value = 3 } }
+                1 = { set_variable = { which = NE_prox_phase value = 4 } }
+                1 = { set_variable = { which = NE_prox_phase value = 5 } }
+            }
+            # 2026-10-22 A5：月份分派。每国固定一个月份（1..12），把原本挤在 1 月
+            # 同一个 tick 里的 701 国重算摊到全年 —— 总成本不变，单帧尖峰降为 1/12。
+            random_list = {
+                1 = { set_variable = { which = NE_prox_month value = 1 } }
+                1 = { set_variable = { which = NE_prox_month value = 2 } }
+                1 = { set_variable = { which = NE_prox_month value = 3 } }
+                1 = { set_variable = { which = NE_prox_month value = 4 } }
+                1 = { set_variable = { which = NE_prox_month value = 5 } }
+                1 = { set_variable = { which = NE_prox_month value = 6 } }
+                1 = { set_variable = { which = NE_prox_month value = 7 } }
+                1 = { set_variable = { which = NE_prox_month value = 8 } }
+                1 = { set_variable = { which = NE_prox_month value = 9 } }
+                1 = { set_variable = { which = NE_prox_month value = 10 } }
+                1 = { set_variable = { which = NE_prox_month value = 11 } }
+                1 = { set_variable = { which = NE_prox_month value = 12 } }
+            }
+            every_owned_province = {
+                set_variable = {
+                    which = proximity
+                    value = 10000
+                }
+            }
+            # calculate_largest_city = yes
+            calc_proximity = yes
+            auto_dev_effect_startup = yes
+            calculate_dev_capacity_effect = yes
+            calculate_development_cost = yes
+            every_owned_province = {
+                set_autonomy_change_from_proximity = yes
+            }
+            # remove over forcelimit units
+            # [FIX] 原写法没有终止保证：当省份里的兵不是自己的兵（盟军驻留/流亡军），
+            # 或部队叠堆导致 random_owned_province 匹配不到候选时，循环条件不变，
+            # 会一直空转到引擎的 10 万次上限（basiceffects.cpp:532）——开局卡顿主因。
+            # 现改为：迭代计数硬上限，保证最多 200 轮必退出。
+            # set_variable = { which = ne_trim_iter value = 0 }
+            # while = {
+            #     limit = {
+            #         army_size_percentage = 1
+            #         any_owned_province = {
+            #             num_of_units_in_province = {
+            #                 amount = 1
+            #             }
+            #         }
+            #         NOT = { check_variable = { which = ne_trim_iter value = 200 } }
+            #     }
+
+            #     change_variable = { which = ne_trim_iter value = 1 }
+
+            #     random_owned_province = {
+            #         limit = {
+            #             num_of_units_in_province = {
+            #                 amount = 1
+            #             }
+            #         }
+            #         kill_units = {
+            #             amount = 1
+            #         }
+            #     }
+            # }
+        }
+    }
+
+    option = {
+        name = proximity_namespace.1.a
+    }
+    hidden = yes
+}
+
+# yearly tick
+country_event = {
+    id = proximity_namespace.2
+    title = proximity_namespace.2.t
+    desc = proximity_namespace.2.d
+    picture = DIPLOMACY_eventPicture
+
+    trigger = {
+        # ---- 月份分派（2026-10-22 A5）----
+        # 原由 on_yearly_pulse_3 触发 → 701 国全在 1 月同一个 tick 里重算，形成单帧尖峰。
+        # 现改由 on_monthly_pulse 触发，每国固定一个月份，每月只有约 1/12 的国家真正执行。
+        # is_month 为 0 基（0 = 1 月，vanilla events/ColonialLife.txt:67 可证）。
+        # ⚠ is_month 是 >= 语义，不是精确匹配（同 year）—— 证据：vanilla 用
+        #   is_month = 3 # April + NOT = { is_month = 9 } # October 表达「4 月至 9 月」。
+        # 所以「== N」必须写成「is_month >= N 且 NOT is_month >= N+1」，两侧都要收。
+        # 2026-10-22 实测教训：只写 is_month = N 会让 month=1 的国家在 12 个月里全部触发
+        # （平均每国 6.5 次/年）→ 相位推进快 6.5 倍 → 一年迭代 10952 次（应为 ~1700）。
+        # check_variable 同样是 >= 语义，故月份变量也用「>=N 且 <N+1」。
+        # 未分配月份的国（新成立 / 旧存档）当作 1 月，行为与改造前一致。
+        OR = {
+            # 未分配月份的国（新成立 / 旧存档）：本月即跑一次，immediate 里会补分配月份，
+            # 之后按分配到的月份走。因为补分配与本次执行在同一次触发内完成，不会每月重复。
+            NOT = { check_variable = { which = NE_prox_month value = 1 } }
+            AND = {
+                is_month = 0
+                NOT = { is_month = 1 }
+                check_variable = { which = NE_prox_month value = 1 }
+                NOT = { check_variable = { which = NE_prox_month value = 1.5 } }
+            }
+            AND = {
+                is_month = 1
+                NOT = { is_month = 2 }
+                check_variable = { which = NE_prox_month value = 2 }
+                NOT = { check_variable = { which = NE_prox_month value = 2.5 } }
+            }
+            AND = {
+                is_month = 2
+                NOT = { is_month = 3 }
+                check_variable = { which = NE_prox_month value = 3 }
+                NOT = { check_variable = { which = NE_prox_month value = 3.5 } }
+            }
+            AND = {
+                is_month = 3
+                NOT = { is_month = 4 }
+                check_variable = { which = NE_prox_month value = 4 }
+                NOT = { check_variable = { which = NE_prox_month value = 4.5 } }
+            }
+            AND = {
+                is_month = 4
+                NOT = { is_month = 5 }
+                check_variable = { which = NE_prox_month value = 5 }
+                NOT = { check_variable = { which = NE_prox_month value = 5.5 } }
+            }
+            AND = {
+                is_month = 5
+                NOT = { is_month = 6 }
+                check_variable = { which = NE_prox_month value = 6 }
+                NOT = { check_variable = { which = NE_prox_month value = 6.5 } }
+            }
+            AND = {
+                is_month = 6
+                NOT = { is_month = 7 }
+                check_variable = { which = NE_prox_month value = 7 }
+                NOT = { check_variable = { which = NE_prox_month value = 7.5 } }
+            }
+            AND = {
+                is_month = 7
+                NOT = { is_month = 8 }
+                check_variable = { which = NE_prox_month value = 8 }
+                NOT = { check_variable = { which = NE_prox_month value = 8.5 } }
+            }
+            AND = {
+                is_month = 8
+                NOT = { is_month = 9 }
+                check_variable = { which = NE_prox_month value = 9 }
+                NOT = { check_variable = { which = NE_prox_month value = 9.5 } }
+            }
+            AND = {
+                is_month = 9
+                NOT = { is_month = 10 }
+                check_variable = { which = NE_prox_month value = 10 }
+                NOT = { check_variable = { which = NE_prox_month value = 10.5 } }
+            }
+            AND = {
+                is_month = 10
+                NOT = { is_month = 11 }
+                check_variable = { which = NE_prox_month value = 11 }
+                NOT = { check_variable = { which = NE_prox_month value = 11.5 } }
+            }
+            AND = {
+                is_month = 11
+                check_variable = { which = NE_prox_month value = 12 }
+            }
+        }
+    }
+
+    is_triggered_only = yes
+
+    # ⚠ 2026-10-22：本事件已**不再由 on_actions 触发**（改为调 NE_prox_annual_tick
+    # 脚本效果，见 proximity_on_actions.txt）。下面的 immediate 与 trigger 保留仅作
+    # 历史参考，实际不会执行。真正的逻辑在 NE_proximity.txt 的
+    # NE_prox_annual_tick / NE_prox_annual_work。
+    immediate = {
+        hidden_effect = {
+            # ---- 重算频率门控（2026-10-21）----
+            # 玩家（ai = no）与列强每年重算；其余 AI 每 5 年一次，按 NE_prox_phase 错开。
+            # 不重算的年份连 calc_proximity 都不调用：distance/proximity/alt_change/自治度
+            # 全部保持上年值（distance 在 NE_proximity.txt 之外无任何读取方，见验证记录）。
+            # 相位兜底：新成立国家 / 旧存档没有该变量时置 1，本年即算。
+            if = {
+                limit = {
+                    NOT = { check_variable = { which = NE_prox_phase value = 1 } }
+                }
+                set_variable = { which = NE_prox_phase value = 1 }
+            }
+            # 月份兜底：新成立国家 / 旧存档没有 NE_prox_month -> 随机分配 1..12（只执行一次）
+            if = {
+                limit = {
+                    NOT = { check_variable = { which = NE_prox_month value = 1 } }
+                }
+                random_list = {
+                    1 = { set_variable = { which = NE_prox_month value = 1 } }
+                    1 = { set_variable = { which = NE_prox_month value = 2 } }
+                    1 = { set_variable = { which = NE_prox_month value = 3 } }
+                    1 = { set_variable = { which = NE_prox_month value = 4 } }
+                    1 = { set_variable = { which = NE_prox_month value = 5 } }
+                    1 = { set_variable = { which = NE_prox_month value = 6 } }
+                    1 = { set_variable = { which = NE_prox_month value = 7 } }
+                    1 = { set_variable = { which = NE_prox_month value = 8 } }
+                    1 = { set_variable = { which = NE_prox_month value = 9 } }
+                    1 = { set_variable = { which = NE_prox_month value = 10 } }
+                    1 = { set_variable = { which = NE_prox_month value = 11 } }
+                    1 = { set_variable = { which = NE_prox_month value = 12 } }
+                }
+            }
+            # check_variable 是 ≥ 语义，== 1 用「≥1 且 <1.5」表达（相位恒为整数）
+            if = {
+                limit = {
+                    OR = {
+                        ai = no
+                        is_great_power = yes
+                        AND = {
+                            check_variable = { which = NE_prox_phase value = 1 }
+                            NOT = { check_variable = { which = NE_prox_phase value = 1.5 } }
+                        }
+                    }
+                }
+                calc_proximity = yes
+            }
+            # 相位推进 1..5
+            change_variable = { which = NE_prox_phase value = 1 }
+            if = {
+                limit = { check_variable = { which = NE_prox_phase value = 6 } }
+                set_variable = { which = NE_prox_phase value = 1 }
+            }
+            # 发展上限是独立系统，保持每年刷新（它内部会调 NE_dev_read_national 刷新国级缓存）
+            calculate_dev_capacity_effect = yes
+        }
+    }
+
+    option = {
+        name = proximity_namespace.2.a
+    }
+    hidden = yes
+}
+
+# yearly tick
+# province_event = {
+#     id = proximity_namespace.3
+#     title = proximity_namespace.3.t
+#     desc = proximity_namespace.3.d
+#     picture = DIPLOMACY_eventPicture
+
+#     trigger = {
+#         # num_of_cities = 1
+#         # primitives = no
+#     }
+
+#     is_triggered_only = yes
+
+#     immediate = {
+#         hidden_effect = {
+#             calculate_largest_city = yes
+#         }
+#     }
+
+#     option = {
+#         name = proximity_namespace.3.a
+#     }
+#     hidden = yes
+# }

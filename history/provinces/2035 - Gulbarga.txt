@@ -1,0 +1,17 @@
+﻿#2035 - Gulbarga
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = indian
+discovered_by = nomad_group
+owner = BAH
+controller = BAH
+culture = kannada
+religion = hinduism
+trade_goods = grain
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Gulbarga"
+add_core = BAH
+hre = no

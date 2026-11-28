@@ -1,0 +1,53 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = huijiao
+# add_harmonized_religion = taoism
+religious_school = zhuzi_school
+# add_harmonized_religion = mahayana 
+# primary_culture = qin
+primary_culture = xibei
+#capital = 5337
+# historical_rival = CSH
+# historical_rival = CXI
+# historical_rival = QNG
+# historical_friend = MNG
+
+
+1438.3.15 = { 
+	capital = 708
+	add_government_reform = chinese_warlord
+	government_rank = 1
+	primary_culture = xibei
+	monarch = {
+		name = "永忠"
+		dynasty = "¿郝"
+		death_date = 1464.1.1
+		culture = xibei
+		adm = 0
+		dip = 3
+		mil = 4
+		leader = {
+			name = "郝摇旗"  
+			type = general
+			fire = 3
+			shock = 3
+			manuever = 3
+			siege = 2
+			personality = siege_specialist_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = cruel_personality
+	#add_ruler_personality = bold_fighter_personality
+	#add_ruler_personality = inspiring_leader_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}
+
+
+
+

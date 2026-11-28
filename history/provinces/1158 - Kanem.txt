@@ -1,0 +1,15 @@
+﻿#1158 - Kanem
+owner = YAO
+controller = YAO
+culture = kanuri
+religion = sunni
+trade_goods = paper
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Ngala"
+add_core = YAO
+hre = no
+center_of_trade = 1

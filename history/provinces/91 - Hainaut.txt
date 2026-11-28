@@ -1,0 +1,20 @@
+﻿#91 - Hainault
+owner = BUR
+controller = BUR
+culture = wallonian
+religion = catholic
+trade_goods = cloth
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Mons"
+add_core = BUR
+hre = yes
+latent_trade_goods = {
+	coal
+}

@@ -1,0 +1,2 @@
+﻿#1407 - Torres Strait
+discovered_by = aboriginal_tech

@@ -1,0 +1,37 @@
+government = monarchy
+add_government_reform = edge_chinese_dynasty
+government_rank = 3
+technology_group = chinese
+religion = jing_xue_religion
+religious_school = yeru_school
+add_harmonized_religion = hinduism
+# religion = confucianism
+# religious_school = guru_school
+
+# secondary_religion = hinduism
+
+primary_culture = india_indu
+add_accepted_culture = bengali
+add_accepted_culture = oriya
+add_accepted_culture = sinhala
+add_accepted_culture = bihari
+add_accepted_culture = assamese
+add_accepted_culture = kochi
+capital = 563
+
+1444.11.11 = {
+    monarch = {
+        name = "永㼞"
+        dynasty = "?栿"
+        birth_date = 1395.1.1 #政生卒年㼌此为㽚朿
+        death_date = 1444.11.13
+        adm = 1
+        dip = 3
+        mil = 6
+    }
+    # add_ruler_personality = zhongchen_personality #弿弿耿耿
+    # add_ruler_modifier = {
+    #     name = "loyalist_zhuhou"
+    #     duration = -1
+    # }
+}

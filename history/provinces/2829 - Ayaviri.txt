@@ -1,0 +1,15 @@
+﻿#2829 - Ayaviri
+owner = CSU
+controller = CSU
+culture = aimara
+religion = inti
+trade_goods = wool
+discovered_by = south_american
+discovered_by = andean
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Ayaviri"
+add_core = CSU
+hre = no

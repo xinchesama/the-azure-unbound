@@ -1,0 +1,15 @@
+﻿#850 - Tlaxcala
+owner = TLX
+controller = TLX
+culture = aztek
+religion = nahuatl
+trade_goods = sugar
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Tlaxcala"
+add_core = TLX
+hre = no
+fort_15th = yes

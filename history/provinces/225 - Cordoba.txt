@@ -1,0 +1,17 @@
+﻿#225 - C¨®rdoba
+owner = CAS
+controller = CAS
+culture = andalucian
+religion = catholic
+trade_goods = grain
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "C"
+add_core = CAS
+hre = no

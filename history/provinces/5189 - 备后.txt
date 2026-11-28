@@ -1,0 +1,15 @@
+﻿#5189 - 备后
+owner = HSK
+controller = HSK
+culture = japanese
+religion = shinto
+trade_goods = grain
+discovered_by = chinese
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Tomo"
+add_core = HSK
+hre = no
+fort_15th = yes

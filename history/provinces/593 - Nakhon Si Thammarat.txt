@@ -1,0 +1,17 @@
+﻿#593 - Ligore
+owner = LIG
+controller = LIG
+culture = central_thai
+religion = buddhism
+trade_goods = tropical_wood
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Nakhon"
+add_core = LIG
+hre = no

@@ -1,0 +1,14 @@
+﻿#1120 - Bambuk
+owner = MAL
+controller = MAL
+culture = soninke
+religion = shamanism
+trade_goods = gold
+discovered_by = sub_saharan
+base_tax = 6
+base_production = 6
+base_manpower = 3
+is_city = yes
+capital = "Bambuk"
+add_core = MAL
+hre = no

@@ -1,0 +1,14 @@
+﻿#4090 - Songye
+owner = KLD
+controller = KLD
+culture = luba
+religion = shamanism
+trade_goods = grain
+discovered_by = central_african
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Songye"
+add_core = KLD
+hre = no

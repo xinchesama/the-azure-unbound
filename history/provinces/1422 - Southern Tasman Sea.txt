@@ -1,0 +1,2 @@
+﻿#1422 - Southern Tasman Sea
+discovered_by = aboriginal_tech

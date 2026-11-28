@@ -1,0 +1,18 @@
+﻿#1113 - Cayor
+owner = JOL
+controller = JOL
+culture = senegambian
+religion = shamanism
+trade_goods = slaves
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Mboul"
+add_core = JOL
+hre = no
+add_permanent_province_modifier = {
+	name = senegal_estuary_modifier
+	duration = -1
+}

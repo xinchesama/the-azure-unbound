@@ -1,0 +1,52 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = jianghuai
+capital = 5367
+
+1368.1.23 = {
+	monarch = {
+		name = "良弼"
+		dynasty = "¿张"
+		birth_date = 1368.1.23
+		death_date = 1459.1.1
+		adm = 1
+		dip = 6
+		mil = 3
+		leader = {
+			name = "张良弼"
+			type = general
+			fire = 3
+			shock = 4
+			manuever = 4
+			siege = 0
+			personality = defensive_planner_personality
+		}
+	}
+	heir = {
+		name = "良鷣"
+		monarch_name = "良鷣"
+		dynasty = "¿张"
+		birth_date = 1368.1.23
+		death_date = 1469.8.1
+		claim = 95
+		adm = 5
+		dip = 2
+		mil = 4
+		block_disinherit = yes
+		leader = {
+			name = "张良鷣"  
+			type = general
+			fire = 3
+			shock = 4
+			manuever = 3
+			siege = 1
+			personality = defensive_planner_personality
+		}
+	}
+}

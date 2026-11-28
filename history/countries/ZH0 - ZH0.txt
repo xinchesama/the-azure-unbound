@@ -1,0 +1,84 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = zhongyuan
+#capital = 5249
+
+# 1402.6.6 = { 
+# 	capital = 871
+# 	technology_group = high_american
+# #	add_government_reform = celestial_empire_kaituotuan
+# 	monarch = {
+# 		name = "琮"
+# 		dynasty = "¿焦"
+# 		adm = 2
+#         dip = 1
+#         mil = 4
+# 		birth_date = 1357.6.6
+# 		death_date = 1402.6.7
+# 	}
+# 	#clear_scripted_personalities = yes
+# }
+# 1402.6.7 = { 
+# 	#capital = 5249
+# 	technology_group = chinese
+# 	add_government_reform = chinese_warlord
+# }
+# 1444.11.11 = {
+# 	#capital = 5221
+# 	primary_culture = chihan
+# 	add_government_reform = chinese_warlord
+# 	monarch = {
+# 		name = "涟"
+# 		dynasty = "¿焦"
+# 		birth_date = 1405.1.1
+# 		death_date = 1444.11.13
+# 		adm = 2
+# 		dip = 1
+# 		mil = 2
+# 	}
+# 	#clear_scripted_personalities = yes
+# 	#add_ruler_personality = well_connected_personality
+# 	#add_ruler_personality = bold_fighter_personality
+# 	#add_ruler_personality = drunkard_personality
+# }
+# 1444.11.13 = {
+# 	#capital = 5249
+# 	primary_culture = zhongyuan
+# 	add_government_reform = chinese_warlord
+# }
+1444.11.6 = {
+	capital = 696
+	primary_culture = jin
+    add_accepted_culture = chihan
+    add_accepted_culture = qin
+	monarch = {
+		name = "琏"
+		dynasty = "¿焦"
+		birth_date = 1410.1.1
+		death_date = 1450.11.13
+		adm = 2
+		dip = 4
+		mil = 4
+		leader = {
+			name = "焦琏"  
+			type = general
+			fire = 2
+			shock = 6
+			manuever = 3
+			siege = 1
+			personality = born_to_the_saddle_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = bold_fighter_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}

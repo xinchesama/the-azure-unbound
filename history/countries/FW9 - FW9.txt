@@ -1,0 +1,31 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = bai
+capital = 2165
+
+federation = {
+    name = "FW9_UION"
+    members = { MF8 MF3 FG0 FW2 CN6 FG2}
+}
+1444.11.11 = {
+	# #add_government_reform = chinese_warlord
+    monarch = {
+		name = "冲"
+		dynasty = "¿滕"
+		birth_date = 1417.1.1
+		death_date = 1444.11.13
+		adm = 0
+		dip = 0
+		mil = 3
+	}
+}
+1444.11.13 = {
+	capital = 662
+	#add_government_reform = chinese_warlord
+}

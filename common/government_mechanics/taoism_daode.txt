@@ -1,0 +1,389 @@
+#道德
+taoism_daode_mechanic = {
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 8
+	available = {
+		OR = {
+			religion = taoism
+		    has_reform = chuandaoshouye_reform
+		}
+	}
+	powers = {
+		taoism_daode_power = {
+			max = 100
+			min = -100
+			base_monthly_growth = 0
+			scaled_modifier = {
+				trigger = {
+					has_government_power = { 
+						mechanic_type = taoism_daode_mechanic
+						power_type = taoism_daode_power
+						value = 0
+					}
+				}
+				modifier = {
+					tolerance_own = 3
+					ae_impact = 0.25
+					diplomats = 2
+					improve_relation_modifier = 0.5
+					allowed_musketeer_fraction = -0.15
+					monthly_taoism_daode_power = -0.5
+				}
+				start_value = 0
+				end_value = 100
+			}
+			scaled_modifier = {
+				modifier = {
+					extra_manpower_at_religious_war = yes
+				}
+				start_value = 50
+				end_value = 100
+			}
+			reverse_scaled_modifier = {
+				# trigger = {
+				# 	NOT = {
+				# 		has_government_power = { 
+				# 			mechanic_type = taoism_daode_mechanic
+				# 			power_type = taoism_daode_power
+				# 			value = 0
+				# 		}
+				# 	}
+				# }
+				modifier = {
+					fire_damage = 0.25
+					ae_impact = -0.25
+					allowed_musketeer_fraction = 0.25
+					loot_amount = 1
+					available_province_loot = 1
+					monthly_taoism_daode_power = 0.3
+				}
+				start_value = -100
+				end_value = 0
+			}
+			range_modifier = {
+				modifier = {
+					has_musketeer = yes
+					allowed_musketeer_fraction = 0.15
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					is_at_war = no
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.2
+					#taoism_xinzhong_influence = 0.1
+					monthly_taoism_daode_power = 0.05
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					is_at_war = no
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.2
+					#taoism_xinzhong_influence = 0.1
+					monthly_taoism_daode_power = 0.05
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					is_at_war = yes
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.3
+					monthly_taoism_daode_power = -0.2
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					is_at_war = yes
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.3
+					monthly_taoism_daode_power = -0.2
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					stability = 3
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.15
+					#taoism_xinzhong_influence = 0.2
+					monthly_taoism_daode_power = 0.15
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					stability = 3
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.15
+					#taoism_xinzhong_influence = 0.2
+					monthly_taoism_daode_power = 0.15
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					stability = 2
+					NOT = { stability = 3 }
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.1
+					#taoism_xinzhong_influence = 0.15
+					monthly_taoism_daode_power = 0.1
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					stability = 2
+					NOT = { stability = 3 }
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.1
+					#taoism_xinzhong_influence = 0.15
+					monthly_taoism_daode_power = 0.1
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					stability = 1
+					NOT = { stability = 2 }
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.05
+					#taoism_xinzhong_influence = 0.1
+					monthly_taoism_daode_power = 0.05
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					stability = 1
+					NOT = { stability = 2 }
+				}
+				modifier = {
+					#taoism_yushi_influence = 0.05
+					#taoism_xinzhong_influence = 0.1
+					monthly_taoism_daode_power = 0.05
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					stability = -1
+					NOT = { stability = 0 }
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.1
+					monthly_taoism_daode_power = -0.3
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					stability = -1
+					NOT = { stability = 0 }
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.1
+					monthly_taoism_daode_power = -0.3
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					stability = -2
+					NOT = { stability = -1 }
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.2
+					monthly_taoism_daode_power = -0.6
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					stability = -2
+					NOT = { stability = -1 }
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.2
+					monthly_taoism_daode_power = -0.6
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					stability = -3
+					NOT = { stability = -2 }
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.3
+					monthly_taoism_daode_power = -0.9
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					stability = -3
+					NOT = { stability = -2 }
+				}
+				modifier = {
+					#taoism_daojun_influence = 0.3
+					monthly_taoism_daode_power = -0.9
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					is_bankrupt = yes
+				}
+				modifier = {
+					#taoism_xinzhong_influence = 0.3
+					monthly_taoism_daode_power = -0.3
+				}
+			}
+			reverse_scaled_modifier = {
+				trigger = {
+					is_bankrupt = yes
+				}
+				modifier = {
+					#taoism_xinzhong_influence = 0.3
+					monthly_taoism_daode_power = -0.3
+				}
+			}
+		}
+	}
+	interactions = {
+		jiujishici_button = { #救济施慈
+			icon = GFX_jiujishici_button
+			trigger = {
+				years_of_income = 2
+				NOT = { has_country_modifier = taoism_jiujishici }
+			}
+			effect = {
+				add_years_of_income = -1
+				add_stability = 1
+				add_government_power = {
+					mechanic_type = taoism_daode_mechanic
+					power_type = taoism_daode_power
+					value = 5
+				}
+				tooltip = {
+					add_country_modifier = {
+						name = taoism_jiujishici
+						duration = 3650
+					}
+				}
+				add_country_modifier = {
+					name = taoism_jiujishici
+					duration = 3650
+					hidden = yes
+				}
+			}
+			cooldown_years = 20
+			ai_chance = {
+				factor = 1
+                modifier = {
+                    factor = 0.5
+                    army_size_percentage = 0.5
+                }
+                modifier = {
+                    factor = 0
+                    army_size_percentage = 1
+                }
+			}
+		}
+		jubanzhaijiao_button = { #举办斋醮
+			icon = GFX_jubanzhaijiao_button
+			trigger = {
+				or = {
+				any_owned_province = { 
+				has_building = temple
+				religion = taoism
+				}
+				any_owned_province = { 
+				has_building = cathedral
+				religion = taoism
+				}
+			    }
+				monthly_income = 5
+			}
+			effect = {
+				add_government_power = {
+					mechanic_type = taoism_daode_mechanic
+					power_type = taoism_daode_power
+					value = 5
+				}
+				custom_tooltip = jubanzhaijiao_button_1
+				hidden_effect = {
+				every_owned_province = { 
+					limit = {
+				        has_building = temple
+			        	religion = taoism
+					}
+			    add_province_modifier = { 
+				    name = juban_zhaijiao_didian
+			     	duration = 3650
+			        }
+			    }
+				    every_owned_province = { 
+					limit = {
+				        has_building = cathedral
+			        	religion = taoism
+					    }
+			        add_province_modifier = { 
+				        name = juban_dazhaijiao_didian
+			         	duration = 3650
+			            }
+				    }
+			    }
+			}
+			cooldown_years = 20
+			ai_chance = {
+				factor = 1
+                modifier = {
+                    factor = 0.5
+                    army_size_percentage = 0.5
+                }
+                modifier = {
+                    factor = 0
+                    army_size_percentage = 1
+                }
+			}
+		}
+		guituanle_button = { #归土安乐
+			icon = GFX_guituanle_button
+			trigger = {
+				manpower_percentage = 0.8
+				NOT = { has_country_modifier = taoism_guituanle }
+			}
+			effect = {
+				add_yearly_manpower = -3
+				add_stability = 1
+				add_government_power = {
+					mechanic_type = taoism_daode_mechanic
+					power_type = taoism_daode_power
+					value = 5
+				}
+				tooltip = {
+					add_country_modifier = {
+						name = taoism_guituanle
+						duration = 3650
+					}
+				}
+				add_country_modifier = {
+					name = taoism_guituanle
+					duration = 3650
+					hidden = yes
+				}
+			}
+			cooldown_years = 20
+			ai_chance = {
+				factor = 1
+                modifier = {
+                    factor = 0.5
+                    army_size_percentage = 0.5
+                }
+                modifier = {
+                    factor = 0
+                    army_size_percentage = 1
+                }
+			}
+		}
+	}
+}

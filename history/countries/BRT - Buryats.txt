@@ -1,0 +1,18 @@
+government = tribal   
+add_government_reform = menggu_zhubu
+government_rank = 1
+primary_culture = buryat
+religion = tengri_pagan_reformed
+technology_group = chinese
+capital = 1056
+
+
+1444.11.11 = {
+	monarch = {
+		name = "原住民议会"
+		adm = 3
+		dip = 3
+		mil = 3
+		regent = yes
+	}
+}

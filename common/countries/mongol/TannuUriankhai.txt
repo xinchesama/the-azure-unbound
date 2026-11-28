@@ -1,0 +1,111 @@
+graphical_culture = asiangfx
+color = {
+  110
+  103
+  148
+}
+revolutionary_colors = {
+  8
+  5
+  8
+}
+historical_idea_groups = {
+  administrative_ideas
+  religious_ideas
+  trade_ideas
+  quantity_ideas
+  offensive_ideas
+  expansion_ideas
+  economic_ideas
+  defensive_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+monarch_names = {
+  "Orlök #0" = 0
+  "Uœ¾y^<S #0" = -1  # Sorghaghtani #0
+  "^(gÑN #0" = -1  # Tamülün #0
+  "Ã‹˜&O #0" = -1  # Hoelun #0
+  "±TÅ– #0" = 0  # Zaya #0
+  "6w‹V #0" = 0  # Yelu #0
+  "-PŒT #0" = 0  # Wehe #0
+  "LNpQ #0" = 0  # Ulan #0
+  "%nôT!• #0" = 15  # Ubasi #0
+  "Ãy(g #0" = 0  # Tumu #0
+  "şVè• #0" = 0  # Tumen #0
+  "XbÎ” #0" = 0  # Todo #0
+  "TXÒRán #0" = 0  # Talman #0
+  "?–1Y^(g?Q #0" = 0  # Ostemur #0
+  "LRê #0" = 0  # Radi #0
+  "‰V° #0" = 0  # Sechen #0
+  "¡eÌ‘ #0" = 0  # Oori #0
+  "id&O #0" = 0  # Molon #0
+  "ÈTÆR #0" = 0  # Hami #0
+  "¾ö^ #0" = 0  # Dayan #0
+  "ôTfV #0" = 0  # Bayan #0
+  "+R^N #0" = 0  # Bäki #0
+  "?–Sğl #0" = 0  # Altai #0
+  "XbKQXb #0" = 10  # Toghto #0
+  "ıVıT #0" = 10  # Quduqa #0
+  "ğuôT(„ #0" = 15  # Tsobasa #0
+  "Ï‚ğl #0" = 15  # Sutai #0
+  "WjSÏ… #0" = 15  # Lobzang #0
+  "fı^i #0" = 15  # Kundelung #0
+  "Vr„Y #0" = 20  # Tsewang #0
+  "VrfW #0" = 20  # Tseten #0
+  "çP<h #0" = 20  # Sengge #0
+  "ŒT‘SÒRKQ #0" = 20  # Kho #0
+  "ÈT‡UıVLR #0" = 20  # Khara Khula #0
+  "ÉbÏ… #0" = 20  # Lha-bzang #0
+  "úVËY #0" = 20  # Güshi #0
+  "mNHQ #0" = 20  # Esen #1
+  "¾æt #0" = 20  # Dawa #0
+  "ğuKQşV #0" = 20  # Choghtu #0
+  "˜S·V<S #0" = 20  # Erdeni #0
+  "?–fwS’d³u #0" = 20  # Amursana #0
+  "vVS9N #0" = 40  # Galdan #0
+  "10k #0" = 40  # Toghan #1
+  "ôTÃyLR #0" = 40  # Batula #1
+}
+leader_names = {
+  "Nb¯e±ƒ"  # Jasray
+  "ÅV‡U"  # Bira
+  "ôTşV™„åT"  # Batmunkh
+  "¢”iRWÕ`"  # Ganbold
+  "iWl"  # Saihan
+  "ætPŸIôTÒR"  # Ochirbal
+  "TrôT?–"  # Davaa
+  "ğuW¯e"  # Choros
+  "WSHbyr"  # Torghud
+  "‰yr"  # Khoid
+  "jgS=Oyr"  # Dorbed
+  "NbÈTl"  # Zakhchin
+}
+ship_names = {
+  "ôTSN†"  # Bargut
+  "N-g+Y"  # Buzav
+  "KQÈp"  # Kerait
+  "CNî†"  # Naiman
+  "jgS=Oyr¡e3w5g"  # Dörvn Öörd
+  "ŒTUxyr"  # Khoshut
+  "¡em"  # Olo
+  "ÆQvVS"  # Dzungar
+  "WSHbyr"  # Torgut
+  "jgS=Oyr"  # Dorbot
+  "‰RY"  # Amdo
+  "úOTrWl"  # Altan Khan
+  "ŒTUxyr"  # Khoshot
+  "ætLR"  # Olöts
+  "úVËY"  # Güshi
+}

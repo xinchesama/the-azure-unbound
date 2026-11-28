@@ -1,0 +1,15 @@
+﻿#1087 - Woiworung
+owner = WRU
+controller = WRU
+culture = kulin
+religion = dreamtime
+trade_goods = livestock
+discovered_by = aboriginal_tech
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Wurundjeri"
+add_core = WRU
+hre = no
+center_of_trade = 1

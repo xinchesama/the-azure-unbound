@@ -1,0 +1,12 @@
+government = monarchy
+
+add_government_reform = chinese_dynasty
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+
+add_harmonized_religion = mahayana  
+#add_harmonized_religion = taoism
+
+primary_culture = chihan
+capital = 1836

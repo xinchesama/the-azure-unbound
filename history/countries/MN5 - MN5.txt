@@ -1,0 +1,116 @@
+government = monarchy
+add_government_reform = chinese_warlord
+technology_group = chinese
+religion = confucianism
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+religious_school = zhuzi_school
+
+primary_culture = qin
+add_accepted_culture = xibei
+capital = 698
+historical_rival = QNG
+historical_friend = MNG
+
+1381.1.1 = {
+	monarch = {
+ 		name = "㼵瀿"
+		dynasty = "?㽈"
+		birth_date = 1381.1.1
+		death_date = 1492.1.1
+		adm = 3
+		dip = 2
+		mil = 5
+		leader = { 
+			name = "㽈讁?"
+			type = general
+			fire = 6
+			shock = 4
+			manuever = 4
+			siege = 2
+		}
+	}
+	# heir = {
+	# 	name = "春" 
+	# 	monarch_name = "春"
+	# 	dynasty = "?㽈"
+	# 	birth_date = 1423.1.1
+	# 	death_date = 1498.9.12
+	# 	claim = 90
+	# 	adm = 2
+	# 	dip = 2
+	# 	mil = 4
+	# 	leader = { 
+	# 		name = "沐春"
+	# 		type = general
+	# 		fire = 1
+	# 		shock = 5
+	# 		manuever = 3
+	# 		siege = 0
+	# 	}
+	# }
+	# set_estate_privilege = cestate_officier_training
+}
+# 1392.1.1 = {
+# 	monarch = {
+# 		name = "春"
+# 		dynasty = "¿沐"	
+# 		birth_date = 1363.1.1
+# 		death_date = 1398.9.12
+# 		adm = 2
+# 		dip = 2
+# 		mil = 4
+# 		leader = { 
+# 			name = "沐春"
+# 			type = general
+# 			fire = 1
+# 			shock = 5
+# 			manuever = 3
+# 			siege = 0
+# 		}
+# 	}
+# 	heir = {
+# 		name = "晟" 
+# 		monarch_name = "晟"
+# 		dynasty = "¿沐"
+# 		birth_date = 1368.1.1
+# 		death_date = 1439.5.2
+# 		claim = 90
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+# 1398.9.12 = {
+# add_government_reform = chinese_warlord
+# 	monarch = {
+# 		name = "晟"
+# 		dynasty = "¿沐"	
+# 		birth_date = 1368.1.1
+# 		death_date = 1439.5.2
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+# 1628.1.1 = {
+# 	monarch = {
+# 		name = "天波"	#Tian bo
+# 		dynasty = "¿沐"	#Mu
+# 		birth_date = 1618.1.1
+# 		death_date = 1661.8.13
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# 	add_liberty_desire = -100
+# 	# add_country_modifier = {
+# 	# 	name = "zhuhou_regime_of_china"
+# 	# 	duration = -1
+# 	# }
+# }
+# 1645.12.1 = { 
+# 	#capital = 5386 
+# 	set_country_flag = terminate_shadingzhou_flag
+# }
+# 1647.8.1 = { #capital = 5395 }

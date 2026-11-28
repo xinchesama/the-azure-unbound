@@ -1,0 +1,88 @@
+# country_decisions = {	
+# 	zys_lolita_heir = {	#立储
+# 		major = yes
+# 		color = { 156 100 248 }
+# 		potential = {
+# 			if = {
+# 				limit = { ai = no }
+# 				NOT = { religion = zys_lolita }
+# 			}
+# 			OR = {
+# 				culture_group = east_asian 
+# 				culture_group = zys_culture_group 
+# 				culture_group = altaic 
+# 				culture_group = japanese_g 
+# 				culture_group = Mongolian 
+# 				culture_group = korean_g 
+# 				is_emperor_of_china = yes
+# 				ai = no 
+# 				has_matching_religion = zys_lolita 
+# 				has_reform = zys_fanwang_gov
+# 				has_reform = eyalet_government_zys
+# 				religion_group = eastern
+# 				religion_group = eastern_religion_group
+# 			} 
+# 			has_government_attribute = heir
+# 			NOT = { religion_group = christian }
+# 			NOT = { has_government_attribute = Purple_Muruk_ruler }
+# 			NOT = { has_heir_flag = zys_lh }
+# 			NOT = { has_country_flag = zl_heir}
+# 			NOT = { government = theocracy  }
+# 		}
+# 		allow = { 
+# 			has_regency = no
+# 		}
+# 		effect = {
+# 			custom_tooltip = zys_lolita_heir_tt
+# 			set_country_flag = zl_heir
+# 		}
+# 		ai_will_do = { 
+# 			factor = 3
+# 			modifier = {
+# 				factor = 10
+# 				has_heir = no
+# 				ruler_age = 40
+# 			}
+# 			modifier = {
+# 				factor = 0
+# 				OR = {
+# 					heir_age = 18 
+# 					AND = { heir_age = 12 heir_claim = 75 }
+# 					AND = { NOT = { heir_age = 12 } heir_claim = 90 }
+# 					has_heir_flag = zys_lh
+# 					calc_true_if = {
+# 						heir_adm = 5
+# 						heir_dip = 4
+# 						heir_mil = 4
+# 						amount = 2
+# 					}
+# 				}
+# 			}
+# 		}
+# 	}
+# }
+# # 	zys_zhu_dyn_guilai = {	#
+# # 		major = yes
+# # 		color = { 156 100 248 }
+# # 		potential = {
+# # 			NOT = { has_country_flag = mng_ghj }
+# # 			NOT = { has_country_flag = zys_zhu_dyn_guilai_flag }
+# # 			NOT = { has_country_modifier = zys_zhu_shandian }
+# # 			OR = {
+# # 				TAG = MNG
+# # 				TAG = M0G
+# # 			}
+# # 			mng_no_zhu_dyn_tr = yes
+# # 		}
+# # 		allow = { 
+# # 			has_regency = no
+# # 		}
+# # 		effect = {
+# # 			custom_tooltip = zys_zhu_dyn_guilai_tt
+# # 			set_country_flag = zys_zhu_dyn_guilai_flag
+# # 		}
+# # 		ai_will_do = { 
+# # 			factor = 3
+# # 		}
+# # 	}
+# # }

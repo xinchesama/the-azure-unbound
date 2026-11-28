@@ -1,0 +1,15 @@
+﻿#810 - Huancavelica
+owner = WKA
+controller = WKA
+culture = inca
+religion = inti
+trade_goods = gold
+discovered_by = south_american
+discovered_by = andean
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Huancavelica"
+add_core = WKA
+hre = no

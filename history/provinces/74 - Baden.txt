@@ -1,0 +1,17 @@
+﻿#74 - Baden
+owner = BAD
+controller = BAD
+culture = swabian
+religion = catholic
+trade_goods = wine
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Baden"
+add_core = BAD
+hre = yes

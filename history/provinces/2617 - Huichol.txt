@@ -1,0 +1,14 @@
+﻿#2617 - Huichol
+owner = TON
+controller = TON
+culture = tepic
+religion = nahuatl
+trade_goods = wool
+discovered_by = mesoamerican
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Huichol"
+add_core = TON
+hre = no

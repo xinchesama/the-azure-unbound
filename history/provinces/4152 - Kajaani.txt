@@ -1,0 +1,15 @@
+﻿#4152 - Enare
+owner = SWE
+controller = SWE
+culture = sapmi
+religion = catholic
+trade_goods = fur
+discovered_by = eastern
+discovered_by = western
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Maanselk"
+add_core = SWE
+hre = no

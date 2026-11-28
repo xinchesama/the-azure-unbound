@@ -1,0 +1,3 @@
+﻿#1898 - Tonie Sap Lake
+discovered_by = chinese
+discovered_by = indian

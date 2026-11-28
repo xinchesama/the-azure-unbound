@@ -1,0 +1,12 @@
+# [NE] 非 1444 年剧本，已停用（原版内容注释保留，需恢复时去掉行首 # 即可）
+# bookmark =
+# {
+# 	name = "QUADRUPLE_ALLIANCE_NAME"
+# 	desc = "QUADRUPLE_ALLIANCE_DESC"
+# 	date = 1718.12.17
+#
+# 	country = SPA
+# 	country = HAB
+# 	country = FRA
+# 	country = GBR
+# }

@@ -1,0 +1,429 @@
+#Country Name: Please see filename.
+graphical_culture = easterngfx
+color = { 152 85 92 }
+revolutionary_colors = { 5 0 10 }
+historical_score = 250
+historical_idea_groups = {
+  economic_ideas
+  defensive_ideas
+  diplomatic_ideas
+  offensive_ideas
+  trade_ideas
+  innovativeness_ideas
+  religious_ideas
+  spy_ideas
+}
+historical_units = {
+  bardiche_infantry
+  eastern_knights
+  slavic_stradioti
+  eastern_militia
+  hungarian_hussar
+  germanized_pike
+  polish_musketeer
+  polish_hussar
+  polish_tercio
+  polish_winged_hussar
+  eastern_skirmisher
+  eastern_uhlan
+  eastern_carabinier
+}
+monarch_names = {
+	"伊什特万 #5" = 10  # István #5
+	"拉斯洛 #0" = 10
+	"拉约什" = 10  # Lajos #1  # 来源:原版
+	"阿尔贝特" = 10  # Albert #1  # 来源:原版
+	"亚诺什 #0" = 10  # János #0
+	"瓦迪斯瓦夫 #0" = 10
+	"马加什 #1" = 10  # Mátyás #1
+	"安德拉什 #3" = 10  # András #3
+	"卡罗伊 #2" = 10  # Károly #2
+	"西格蒙德" = 10  # Zsigmond #1  # 来源:原版
+	"贝拉 #4" = 5  # Béla #4
+	"奥瑙斯陶兹 #0" = 5  # Anasztáz #0
+	"巴拿巴斯 #0" = 5  # Barnabás #0
+	"贝尔塔兰 #0" = 5  # Bertalan #0  # 来源:原版
+	"博尔迪萨尔 #0" = 5  # Boldizsár #0
+	"大卫 #0" = 5  # Dávid #0
+	"德默特尔 #0" = 5  # Dömötör #0
+	"艾德瓦尔德 #0" = 5  # Edvárd #0
+	"艾尔内 #0" = 5  # Ernö #0
+	"费伦茨 #0" = 5  # Ferenc #0  # 来源:原版
+	"加博尔 #0" = 5  # Gábor #0
+	"哲尔吉 #0" = 5  # György #0
+	"伊萨克 #0" = 5  # Izsák #0
+	"扬诺 #0" = 5  # Jenö #0
+	"约瑟夫 #0" = 5
+	"卡尔曼 #1" = 5  # Kálmán #1
+	"卡兹梅尔 #0" = 5  # Kázmér #0
+	"罗林茨 #0" = 5  # Lörinc #0
+	"卢卡奇 #0" = 5  # Lukács #0
+	"马克 #0" = 5  # Márk #0
+	"尼古拉斯 #0" = 5
+	"欧斯卡尔 #0" = 5  # Oszkár #0
+	"帕特里克 #0" = 5  # Patrik #0  # 来源:原版
+	"佩泰尔 #0" = 5  # Péter #0
+	"西蒙 #0" = 5  # Simon #0  # 来源:原版
+	"陶马什 #0" = 5  # Tamás #0
+	"文策尔 #0" = 5  # Vencel #0  # 来源:原版
+	"阿拜尔 #0" = 5  # Ábel Abel
+	"阿达恩 #0" = 5  # Ádárn
+	"阿戈什顿 #0" = 5  # Ágoston Augustine
+	"阿尔莫什 #0" = 5  # Álmos
+	"阿帕德 #0" = 5  # Árpád
+	"厄登 #0" = 5  # Õdön Otto
+	"奥洛约什 #0" = 5  # Alajos
+	"安布罗修斯 #0" = 5  # Ambrus Ambrosius
+	"安德拉什 #0" = 5  # András Andrew
+	"安陶尔 #0" = 5  # Antal
+	"阿提拉 #0" = 5  # Attila
+	"巴林特 #0" = 5  # Bálint
+	"贝拉 阿尔伯特 #0" = 5  # Béla Albert
+	"鲍拉日 #0" = 5  # Balázs
+	"贝内迪克特 #0" = 5  # Benedek Benedict
+	"伯纳德 #0" = 5  # Bernát Bernard
+	"拜尔托克 #0" = 5  # Bertók
+	"博努斯洛 #0" = 5  # Bonuslo
+	"鲍里斯 #0" = 5  # Borisz Boris
+	"恰克 #0" = 5  # Csák
+	"乔鲍 #0" = 5  # Csaba
+	"琼戈尔 #0" = 5  # Csongor
+	"德奈什 #0" = 5  # Dénes Denis
+	"德热 #0" = 5  # Dezsõ Desiderius
+	"多莫斯洛伊 #0" = 5  # Domoszló
+	"多纳特 #0" = 5  # Donát 
+	"埃莱克 #0" = 5  # Elek
+	"埃莱梅尔 #0" = 5  # Elemér
+	"安德烈 #0" = 5  # Endre Andrew
+	"艾尔诺 #0" = 5  # Ernõ Ernest
+	"腓力 #0" = 5  # Fulöp Philip
+	"弗里杰什 #0" = 5  # Frigyes Frederick
+	"加博尔 #0" = 5  # Gábor Gabriel
+	"加布里埃尔 #0" = 5  # Gábriel Gabriel
+	"加什帕尔 #0" = 5  # Gáspár Caspar
+	"盖佐 #0" = 5  # Géza
+	"高日 #0" = 5  # Gazsi
+	"盖莱尔特 #0" = 5  # Gellért Gerard
+	"盖尔盖伊 #0" = 5  # Gergely Gregory
+	"久洛 #0" = 5  # Gyula  # 来源:原版
+	"伊姆雷 #0" = 5  # Imre
+	"雅各布 #0" = 5  # Jákob Jacob
+	"约瑟夫 #0" = 5  # József Joseph
+	"耶诺 #0" = 5  # Jenõ
+	"卡尔曼 #0" = 5  # Kálmán
+	"康拉德 #0" = 5  # Konrád Konrad
+	"科尔内尔 #0" = 5  # Kornél Cornelius
+	"克里什托夫 #0" = 5  # Kristóf Christopher
+	"拉扎尔 #0" = 5  # Lázár Lazarus
+	"劳伦斯 #0" = 5  # Lõrinc Laurence
+	"兰佩特 #0" = 5  # Lampert Lambert
+	"列文特 #0" = 5  # Levente
+	"卢卡奇 #0" = 5  # Lukács Luke
+	"马克 #0" = 5  # Márk Marcus
+	"马顿 #0" = 5  # Márton Martin
+	"马泰 #0" = 5  # Máté Matthew
+	"莫里茨 #0" = 5  # Móric Maurice
+	"莫泽什 #0" = 5  # Mózes Moses
+	"米哈伊 #0" = 5  # Mihály Michael
+	"斐迪南 #0" = 5  # Nándor Ferdinand
+	"乌尔班 #0" = 5  # Orbán Urban
+	"保罗 #0" = 5  # Pál Paul
+	"撒母耳 #0" = 5  # Sámuel Samuel
+	"尚多尔 #0" = 5  # Sándor Alexander
+	"沙拉蒙 #0" = 5  # Salamon Solomon
+	"扫罗 #0" = 5  # Saul
+	"相马 #0" = 5  # Soma  # 来源:原版
+	"西尔维斯特 #0" = 5  # Szilveszter Silvester
+	"狄奥多尔 #0" = 5  # Tádor Theodore
+	"陶乔尼 #0" = 5  # Tacsony
+	"蒂博尔 #0" = 5  # Tibor
+	"蒂沃道尔 #0" = 5  # Tivadar
+	"巴西尔 #0" = 5  # Vazul Basil
+	"文采尔 #0" = 5  # Vencel Vaclav
+	"维尔莫什 #0" = 5  # Vilmos William
+	"佐尔坦 #0" = 5  # Zoltán
+	"若尔特 #0" = 5  # Zsolt
+	"安娜 #0" = -10  # Anna #0  # 来源:原版
+	"阿格涅丝 #0" = -1  # Agnes #0  # 来源:原版
+	"阿拜尔 阿贝尔 #0" = -1
+	"阿达恩 #0" = -1
+	"爱娃 #0" = -1  # Éva Eva
+	"阿德莱德 #0" = -1  # Adelaida Adelaide
+	"阿加莎 #0" = -1  # Agáta Agatha
+	"阿梅莉亚 #0" = -1  # Amália Amelia
+	"安吉拉 #0" = -1  # Angyalka Angela
+	"奥蕾莉亚 #0" = -1  # Aranka Aurelia
+	"贝尔塔 #0" = -1  # Berta Bertha
+	" 芭芭拉 #0" = -1  # Borbála Barbara
+	"琪洛 #0" = -1  # Csilla Csilla
+	"琪洛 #0" = -1  # Csillag Csilla
+	"岑琪 #0" = -1  # Czenzi
+	"多萝西 #0" = -1  # Dorottya Dorothy
+	"伊迪丝 #0" = -1  # Edit Edith
+	"埃默凯 #0" = -1  # Emõke
+	"埃迈谢 #0" = -1  # Emese
+	"埃丽卡 #0" = -1  # Erika
+	"伊丽莎白 #0" = -1  # Erzsébet Elizabeth
+	"埃丝特 #0" = -1  # Eszter Esther
+	"埃泰尔 #0" = -1  # Etel
+	"尤菲米娅 #0" = -1  # Euphemia Euphemia
+	"吉泽洛 #0" = -1  # Gizella Gisela
+	"哲尔吉 #0" = -1  # Györgyi Georgia
+	"豪伊瑙尔 #0" = -1  # Hajnal
+	"海德薇格 #0" = -1  # Hedwig Hedwig
+	"约兰达 #0" = -1  # Ibolya Yolanda
+	"希尔德加德 #0" = -1  # Ildikó Hildegard
+	"伊洛娜 #0" = -1  # Illona
+	"伊雷妮 #0" = -1  # Irén Irene
+	"海厄森塔 #0" = -1  # Jácinta Hyacintha
+	"约瑟法 #0" = -1  # Józsa Josepha
+	"尤莉娅 #0" = -1  # Júlia Julia
+	"约兰 #0" = -1  # Jolán
+	"尤迪特 #0" = -1  # Judith Judith
+	"卡米拉 #0" = -1  # Kamilla Camilla
+	"凯瑟琳 #0" = -1  # Katalin Catherine
+	"库妮贡德 #0" = -1  # Kinga Kunigunde
+	"克拉拉 #0" = -1  # Klára Clara
+	"康斯坦丝 #0" = -1  # Konstancia Constance
+	"克里斯蒂娜 #0" = -1  # Krisztina Christina
+	"库妮贡德 #0" = -1  # Kunigunda Kunigunde
+	"露西娅 #0" = -1  # Luca Lucia
+	"玛丽亚 #0" = -1  # Mária Maria
+	"玛莎 #0" = -1  # Márta Martha
+	"玛格达莱娜 #0" = -1  # Magdolna Magdalena
+	"玛格丽特 #0" = -1  # Margaréta Margaret
+	"玛蒂尔达 #0" = -1  # Matild Matilda
+	"纳塔利娅 #0" = -1  # Natália Natalia
+	"奥多拉 #0" = -1  # Odola
+	"乌尔苏拉 #0" = -1  # Orsolya Ursula
+	"蓬妮 安娜 #0" = -1  # Panni Anna
+	"普丽西拉 #0" = -1  # Piroska Priscilla
+	"萝莎 #0" = -1  # Rózsa Rosa
+	"莎拉 #0" = -1  # Sára Sarah
+	"绍萝尔特 #0" = -1  # Sarolt
+	"斯科拉丝蒂卡 #0" = -1  # Skolasztika Scholastica
+	"索菲亚 #0" = -1  # Sophia Sophia
+	"通德尔 #0" = -1  # Tundér
+	"特蕾莎 #0" = -1  # Terezia Teresa
+	"薇奥拉 #0" = -1  # Viola 
+	"维拉格 #0" = -1  # Virág
+	"佐尔塔瑙 #0" = -1  # Zoltána
+	"若菲奥 #0" = -1  # Zsófia 
+	"琼 #0" = -1  # Zsanett Joan
+	"苏珊 #0" = -1  # Zsuzsa Susan
+}
+leader_names = {
+	"安德拉西"  # Andrássy
+	"奥尔温齐"  # Alvinczy  # 来源:模组A
+	"博奇凯"  # Bocskay  # 来源:模组A
+	"拜特伦"  # Bethlen  # 来源:模组A
+	"巴托里"  # Báthory
+	"巴提埃"  # Batthyány
+	"贝诺夫斯基"  # Benovský
+	"拜莱兹瑙伊"  # Beleznay  # 来源:模组A
+	"恰克"  # Csák
+	"戴谢夫菲"  # Dessewffy  # 来源:模组A
+	"埃斯特哈齐"  # Esterházy
+	"费斯特蒂奇"  # Festetics  # 来源:模组A
+	"弗兰根潘"  # Frangepán
+	"高劳伊"  # Garay  # 来源:模组A
+	"匈雅提"  # Hunyadi  # 来源:模组A
+	"哈迪克"  # Hadik  # 来源:模组A
+	"霍尔蒂"  # Horthy  # 来源:模组A
+	"基尼日"  # Kinizsi  # 来源:模组A
+	"卡罗伊"  # Károlyi
+	"卡恩"  # Kán
+	"凯梅尼"  # Kemeny  # 来源:模组A
+	"拉茨科维奇"  # Lackovic'  # 来源:模组A
+	"洛松齐"  # Losonci  # 来源:模组A
+	"梅萨罗什"  # Mészáros
+	"米尔温伊"  # Milványi
+	"纳道什迪"  # Nadasdy  # 来源:模组A
+	"欧佐劳伊"  # Ozoray  # 来源:模组A
+	"拉科齐"  # Rákóczi
+	"罗兹戈尼"  # Rozgonyi  # 来源:模组A
+	"苏比克"  # `ubic'
+	"塞切尼"  # Széchenyi
+	"特克伊"  # Thököly
+	"泰莱基"  # Teleki  # 来源:模组A
+	"兹林斯基"  # Zrinski  # 来源:模组A
+	"扎波尧"  # Zápolya
+	"齐奇"  # Zichy  # 来源:模组A
+	"阿帕德"
+	"科尔温"
+	"绍莫吉"
+	"阿尔帕迪"
+	"恰萨尔"
+	"莫哈"
+	"沃尔芬道莱"
+	"瓦伊洛克"
+	"卡恩"
+	"奥莫代"
+	"扎波尔斯基"
+	"德鲁盖特"
+	"杜勒沙"
+	"察克"
+	"贝克"
+	"鲍尔菲"
+	"奥鲍"
+	"奥保菲"
+	"拜尔切尼"
+	"班菲"
+	"拜泽尼"
+	"博奇考伊"
+	"博尔绍"
+	"恰克"
+	"齐拉基"
+	"德布赖采尼"
+	"德伦切尼"
+	"迪欧塞吉"
+	"德拉格菲"
+	"多例"
+	"埃盖尔瓦里"
+	"福尔加奇"
+	"高劳伊"
+	"帕洛齐"
+	"海代尔瓦里"
+	"匈雅提"
+	"卡恩"
+	"卡罗伊"
+	"昆"
+	"洛松齐"
+	"毛罗蒂"
+	"派雷尼"
+	"拉托特"
+	"罗兹戈尼"
+	"绍科伊"
+	"塞切尼"
+	"塞奇"
+	"泰莱格迪"
+	"图尔佐"
+	"乌伊洛基"
+	"古特凯莱德"
+	"洪特帕兹马尼"
+	"考尼饶伊"
+	"迈杰希"
+	"欧什利"
+	"维曹伊"
+	"鲍洛绍"
+	"圣捷尔吉"
+	"巴托里"
+	"卡尔诺基"
+	"涅吉察"
+	"扎波尧"
+	"塞凯伊"
+	"多饶"
+	"奥保菲"
+	"鲍洛西"
+	"塞克什白堡"
+	"切尔科"
+	"大卫"
+	"德切伊"
+	"梅泽什"
+	"德劳什科维奇"
+	"雷沃伊"
+	"艾尔德迪"
+	"杜鲁日米奇"
+	"厄勒苏尔"
+	"卡菲奥"
+	"阿科什"
+	"乔纳德"
+	"塞迈赖"
+	"波特"
+	"鲍洛格"
+	"亚克"
+	"伯德克兰"
+	"绍洛克"
+	"比卡奇"
+	"哈迪克"
+	"鲍贾尼"
+	"切斯奈吉"
+	"埃斯特哈齐"
+	"豪伊杜"
+	"叶申斯基"
+	"梅德韦茨基"
+	"拉科齐"
+	"绍波尧伊"
+	"齐奇"
+	"兹林斯基"
+	"耶内"
+	"凯尔"
+	"凯西"
+	"屈尔特"
+	"焦尔毛特"
+	"迈杰尔"
+	"涅克"
+	"陶尔扬"
+	"卡尔"
+	"巴托里"  # Báthory
+	"匈雅提"  # Hunyadi  # 来源:模组A
+	"绍波尧伊"  # Szapolyai
+	"拉科齐"  # Rákóczy
+	"博奇考伊"  # Bocskai  # 来源:原版
+	"拜特伦"  # Bethlen  # 来源:模组A
+	"艾玛殊"  # Almásy
+	"安德拉西"  # Andrássy
+	"波恰尼"  # Batthyány
+	"恰基"  # Csáky
+	"戴谢夫菲"  # Dessewffy  # 来源:模组A
+	"艾多蒂"  # Erdody
+	"艾什泰哈齐"  # Eszterházy
+	"费斯特蒂奇"  # Festetics  # 来源:模组A
+	"豪伊杜"  # Hajdú
+	"卡罗伊"  # Károlyi
+	"库恩"  # Kun  # 来源:原版
+	"马伽利"  # Magyary
+	"佩雷尼"  # Perényi
+	"罗奈"  # Rónai
+	"塞切尼"  # Széchenyi
+	"塞派希"  # Szepessy
+	"特克伊"  # Thököly
+	"蒂萨"  # Tisza
+	"兹里尼"  # Zrínyi
+	"泰莱基"  # Teleki  # 来源:模组A
+	"麦拉茨"  # Majláth
+	"杜奇"  # Dóczy
+	"杜布"  # Dobó
+	"库哈里"  # Koháry
+	"奥尔奇"  # Orczy
+	"弗兰科潘"  # Frankopan
+	"高劳伊"  # Garay  # 来源:模组A
+	"米凯什"  # Mikes
+	"西奇"  # Szécsi
+	"伊姆拉斐"  # Imreffy
+	"纳道什迪"  # Nádasdy
+	"雷德伊"  # Rhédey 	# CK2
+	"兹林斯基"  # Zrinski  # 来源:模组A
+	"哈迪克"  # Hadik  # 来源:模组A
+	"波兹"  # Both
+	"拉科齐"  # Rákóczi
+	"福尔加奇"  # Forgách
+	"恰斯那基"  # Cseszneky
+	"德兰齐尼"  # Derencsényi
+	"迪泽伊"  # Décsey
+	"德利瓦伊"  # Révay
+	"埃斯特哈齐"  # Esterházy
+	"凯雷"  # Kállay
+	"凯明尼"  # Kemény
+	"杜利佐"  # Thurzó
+	"齐奇"  # Zichy  # 来源:模组A
+}
+army_names = {
+  "$PROVINCE$军"
+}
+fleet_names = {
+  "$PROVINCE$舰队"
+}
+ship_names = {
+  "金玺诏书"  # Aranybulla  # 来源:模组A
+  "阿尔帕德"  # Arpad  # 来源:模组A
+  "马扎尔"  # Magyar  # 来源:模组A
+  "西吉斯蒙德"  # Sigismund  # 来源:模组A
+  "圣伊什特万"  # Szent Istvan kiraly  # 来源:模组A
+  "匈雅提·马加什"  # Hunyadi Matyas  # 来源:模组A
+  "卡罗伊·罗拜尔特"  # Karoly Robert  # 来源:模组A
+  "拉约什大王"  # Nagy Lajos  # 来源:模组A
+  "拉斯洛"  # Laszlo  # 来源:模组A
+  "卡尔曼"  # Kalman  # 来源:模组A
+  "上帝之鞭"
+}

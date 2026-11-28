@@ -1,0 +1,10 @@
+﻿#738 - Taiwan
+culture = taiwan
+religion = animism
+trade_goods = unknown
+discovered_by = chinese
+base_tax = 4
+base_production = 4
+base_manpower = 3
+center_of_trade = 1
+hre = no

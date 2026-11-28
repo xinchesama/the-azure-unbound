@@ -1,0 +1,22 @@
+﻿#224 - Andaluc¨ªa
+owner = CAS
+controller = CAS
+culture = andalucian
+religion = catholic
+trade_goods = wine
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 8
+base_production = 8
+base_manpower = 4
+is_city = yes
+capital = "Sevilla"
+add_core = CAS
+hre = no
+center_of_trade = 2
+add_permanent_province_modifier = {
+	name = guadiana_estuary_modifier
+	duration = -1
+}

@@ -1,0 +1,580 @@
+# cost is the Meritocracy cost
+# duration is in days
+# ai_will_do has to be 10 for AI to do it (with >=99 Meritocracy).
+
+expand_bureaucracy_decree = {
+    cost = 10
+
+    duration = 7300
+    potential = {
+        NOT = { has_country_flag = mng_expanded_palace_bureaucracy_flag }
+    }
+    trigger = {
+    }
+    modifier = {
+
+        monthly_NE_tianchao_jianbing_power = 0.05
+        development_cost = -0.1
+        core_creation = -0.1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+
+        # if = {
+        # limit = { has_country_flag = mng_expanded_palace_bureaucracy_flag }
+        # add_country_modifier = {
+        # name = eoc_expanded_palace_bureaucracy_modifier
+        # duration = 7300
+        # }
+        # }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+improved_expand_bureaucracy_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+        custom_trigger_tooltip = {
+            tooltip = has_unlocked_this_decree_tt
+            has_country_flag = mng_expanded_palace_bureaucracy_flag
+        }
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        development_cost = -0.1
+        core_creation = -0.1
+        advisor_cost = -0.2
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+
+
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+improved_conduct_census_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+        has_country_flag = mng_empowered_pop_census_flag
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        global_tax_modifier = 0.25
+        state_governing_cost = -0.1
+        country_admin_power = 1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+        modifier = {
+            factor = 0.1
+            NOT = { tax_income_percentage = 0.25 }
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.3
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.35
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.4
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.45
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.5
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.55
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.6
+        }
+    }
+}
+
+conduct_census_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+        NOT = { has_country_flag = mng_empowered_pop_census_flag }
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        global_tax_modifier = 0.25
+        manpower_recovery_speed = 0.1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+
+        # if = {
+        # limit = { has_country_flag = mng_empowered_pop_census_flag }
+        # add_country_modifier = {
+        # name = eoc_census_modifier
+        # duration = 7300
+        # }
+        # }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+        modifier = {
+            factor = 0.1
+            NOT = { tax_income_percentage = 0.25 }
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.3
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.35
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.4
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.45
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.5
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.55
+        }
+        modifier = {
+            factor = 1.5
+            tax_income_percentage = 0.6
+        }
+    }
+}
+
+promote_naval_officers_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        ship_durability = 0.1
+        naval_morale = 0.1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+        modifier = {
+            factor = 3
+            navy_tradition = 50
+        }
+        modifier = {
+            factor = 0
+            NOT = { imperial_mandate = 90 }
+        }
+    }
+}
+
+increase_tariff_control_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        global_prov_trade_power_modifier = 0.25
+        global_own_trade_power = 0.1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+        modifier = {
+            factor = 0.1
+            NOT = { trade_income_percentage = 0.25 }
+        }
+        modifier = {
+            factor = 1.5
+            trade_income_percentage = 0.3
+        }
+        modifier = {
+            factor = 1.5
+            trade_income_percentage = 0.35
+        }
+        modifier = {
+            factor = 1.5
+            trade_income_percentage = 0.4
+        }
+        modifier = {
+            factor = 1.5
+            trade_income_percentage = 0.45
+        }
+        modifier = {
+            factor = 1.5
+            trade_income_percentage = 0.5
+        }
+        modifier = {
+            factor = 1.5
+            trade_income_percentage = 0.55
+        }
+        modifier = {
+            factor = 1.5
+            trade_income_percentage = 0.6
+        }
+    }
+}
+
+improve_defence_effort_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        defensiveness = 0.25
+        fort_maintenance_modifier = -0.1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+        modifier = {
+            factor = 2
+            is_in_important_war = yes
+        }
+    }
+}
+
+boost_officer_corps_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        infantry_power = 0.1
+        reinforce_speed = 0.25
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+        modifier = {
+            factor = 0.1
+            is_at_war = no
+        }
+        modifier = {
+            factor = 10
+            is_in_important_war = yes
+        }
+    }
+}
+
+####################################
+# New Decrees for 1.35
+####################################
+
+fund_new_centers_of_education_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        technology_cost = -0.1
+        global_institution_spread = 0.25
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+proclaim_dynastic_name_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        imperial_mandate = 0.05
+        all_estate_loyalty_equilibrium = 0.1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+issue_the_great_warnings_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        all_estate_influence_modifier = -0.1
+        yearly_corruption  = -0.1
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+# encourage_the_dockyard_industry = {
+# cost = -10
+# duration = 7300
+# modifier = {
+# global_ship_recruit_speed = -0.2
+# global_ship_cost = -0.1
+# }
+# ai_will_do = {
+# factor = 10
+# }
+# }
+
+six_ordinances_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        reduced_liberty_desire = 10
+        global_unrest = -2
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+sacred_edict_of_confucianism_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        harmonization_speed = 0.25
+        monthly_karma = -0.05
+        years_of_nationalism = -5
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+promote_taoist_studies_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        church_loyalty_modifier = 0.1
+        monarch_lifespan = 0.25
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+appoint_entrusted_eunuchs_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        eunuchs_loyalty_modifier = 0.1
+        advisor_cost = -0.15
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+# enforce_haijin_policy_decree = {
+# cost = -10
+# duration = 7300
+# modifier = {
+# burghers_loyalty_modifier = 0.1
+# trade_efficiency = 0.15
+# }
+# ai_will_do = {
+# factor = 10
+# }
+# }
+
+increase_trade_cooperation_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        reduced_trade_penalty_on_non_main_tradenode = 0.25
+        innovativeness_gain = 0.5
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+reinforce_the_inner_guard_decree = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        global_spy_defence = 0.33
+        improve_relation_modifier = 0.2
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}
+
+# exile_lawless_bureaucrats_decree = {
+# cost = -10
+# duration = 7300
+# modifier = {
+# meritocracy = 0.33
+# colonist_placement_chance = 0.15
+# }
+# ai_will_do = {
+# factor = 10
+# }
+# }
+
+# encourage_homogenity_decree = {
+# cost = -10
+# duration = 7300
+# modifier = {
+# culture_conversion_cost = -0.2
+# culture_conversion_speed = 0.5
+# }
+# ai_will_do = {
+# factor = 10
+# }
+# }
+
+issue_bureaucratic_imperial_seal = {
+    cost = -10
+    duration = 7300
+    potential = {
+    }
+    trigger = {
+    }
+    modifier = {
+        monthly_NE_tianchao_jianbing_power = 0.05
+        min_autonomy = -5
+        global_autonomy = -0.05
+    }
+    effect = {
+        add_prestige_or_monarch_power = { amount = 5 }
+    }
+    removed_effect = {}
+    ai_will_do = {
+        factor = 500
+    }
+}

@@ -1,0 +1,14 @@
+﻿#4088 - Munene
+owner = KUB
+controller = KUB
+culture = kuba
+religion = shamanism
+trade_goods = spices
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Mai"
+add_core = KUB
+hre = no

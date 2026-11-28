@@ -1,0 +1,7 @@
+[package]
+name = "tau_core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tau_bridge_api = { path = "../tau_bridge_api" }

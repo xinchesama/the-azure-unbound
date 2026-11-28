@@ -1,0 +1,2 @@
+﻿#1492 - Bay of Fundy
+discovered_by = north_american

@@ -1,0 +1,15 @@
+﻿#1777 - Kola
+owner = NOV
+controller = NOV
+culture = sapmi
+religion = orthodox
+trade_goods = fur
+discovered_by = western
+discovered_by = eastern
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Kola"
+add_core = NOV
+hre = no

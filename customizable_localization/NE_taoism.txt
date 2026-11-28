@@ -1,0 +1,39 @@
+defined_text = {
+    name = taoism_defined_realm_text
+    random = no
+
+    text = {
+        localisation_key = taoismyi_desc
+        trigger = {
+            has_personal_deity = taoismyi
+        }
+    }
+
+    text = {
+        localisation_key = taoismer_desc
+        trigger = {
+            has_personal_deity = taoismer
+        }
+    }
+
+    text = {
+        localisation_key = taoismsan_desc
+        trigger = {
+            has_personal_deity = taoismsan
+        }
+    }
+
+    text = {
+        localisation_key = taoismsi_desc
+        trigger = {
+            has_personal_deity = taoismsi
+        }
+    }
+
+    text = {
+        localisation_key = taoismwu_desc
+        trigger = {
+            has_personal_deity = taoismwu
+        }
+    }
+}

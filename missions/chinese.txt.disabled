@@ -1,0 +1,424 @@
+chinese_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = AAA } 
+
+	bingfa_chengdu = {
+		icon = mission_assemble_an_army
+		position = 2
+		required_missions = { qianchao_yunluo } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zhengfu_xinan = {
+		icon = mission_assemble_an_army
+		position = 3
+		required_missions = { bingfa_chengdu } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	gonggu_dipan = {
+		icon = mission_assemble_an_army
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	xunlian_jundui = {
+		icon = mission_assemble_an_army
+		position = 4
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	dajun_yicheng = {
+		icon = mission_assemble_an_army
+		position = 5
+		required_missions = { xunlian_jundui } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	sanxuan_liuwei = {
+		icon = mission_assemble_an_army
+		position = 8
+		required_missions = { giatu_guiliu } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	jiaozhi_annan = {
+		icon = mission_assemble_an_army
+		position = 6
+		required_missions = { kuozhang_zengce } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	giatu_guiliu = {
+		icon = mission_assemble_an_army
+		position = 7
+		required_missions = { jiaozhi_annan } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	jugang_xuanwei = {
+		icon = mission_assemble_an_army
+		position = 9
+		required_missions = { sanxuan_liuwei } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+chinese_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = AAA } 
+
+	bingfa_changan = {
+		icon = mission_assemble_an_army
+		position = 2
+		required_missions = { qianchao_yunluo } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zhengfu_xibei = {
+		icon = mission_assemble_an_army
+		position = 3
+		required_missions = { bingfa_changan } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	kuozhang_zengce = {
+		icon = mission_assemble_an_army
+		position = 5
+		required_missions = {
+			tongyi_zhongguo
+			zhulu_tianming
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zhulu_tianming = {
+		icon = mission_assemble_an_army
+		position = 4
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	baishan_heishui = {
+		icon = mission_assemble_an_army
+		position = 6
+		required_missions = { kuozhang_zengce } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zhaori_xianming = {
+		icon = mission_assemble_an_army
+		position = 7
+		required_missions = { baishan_heishui } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	shengfeng_buzai = {
+		icon = mission_assemble_an_army
+		position = 8
+		required_missions = { zhaori_xianming } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	yindi_anfou = {
+		icon = mission_assemble_an_army
+		position = 9
+		required_missions = { shengfeng_buzai } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+chinese_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = AAA } 
+
+	qianchao_yunluo = {
+		icon = mission_assemble_an_army
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	bingfa_shuntian = {
+		icon = mission_assemble_an_army
+		position = 2
+		required_missions = { qianchao_yunluo } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zhengfu_huabei = {
+		icon = mission_assemble_an_army
+		position = 3
+		required_missions = { bingfa_shuntian } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	tongyi_zhongguo = {
+		icon = mission_assemble_an_army
+		position = 4
+		required_missions = {
+			zhengfu_xinan
+			zhengfu_xibei
+			zhengfu_huabei
+			zhenggu_huadong
+			zhengfa_huanan
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	julong_shidia = {
+		icon = mission_assemble_an_army
+		position = 5
+		required_missions = { tongyi_zhongguo } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	damo_guyan = {
+		icon = mission_assemble_an_army
+		position = 6
+		required_missions = { kuozhang_zengce } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	tianke_han = {
+		icon = mission_assemble_an_army
+		position = 7
+		required_missions = { damo_guyan } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	jinping_cheqian = {
+		icon = mission_assemble_an_army
+		position = 9
+		required_missions = { zaochuan_xiyu } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zaochuan_xiyu = {
+		icon = mission_assemble_an_army
+		position = 8
+		required_missions = { tianke_han } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+chinese_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = AAA } 
+
+	bingfa_yingtian = {
+		icon = mission_assemble_an_army
+		position = 2
+		required_missions = { qianchao_yunluo } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zhenggu_huadong = {
+		icon = mission_assemble_an_army
+		position = 3
+		required_missions = { bingfa_yingtian } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	guonei_zhengce = {
+		icon = mission_assemble_an_army
+		position = 5
+		required_missions = { tongyi_zhongguo } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	xiushan_shoudu = {
+		icon = mission_assemble_an_army
+		position = 6
+		required_missions = { guonei_zhengce } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}
+chinese_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { tag = AAA } 
+
+	bingfa_guangzhou = {
+		icon = mission_assemble_an_army
+		position = 2
+		required_missions = { qianchao_yunluo } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	zhengfa_huanan = {
+		icon = mission_assemble_an_army
+		position = 3
+		required_missions = { bingfa_guangzhou } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	chaoting_antai = {
+		icon = mission_assemble_an_army
+		position = 6
+		required_missions = { guonei_zhengce } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	sixiang_fansi = {
+		icon = mission_assemble_an_army
+		position = 4
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+
+	poer_houli = {
+		icon = mission_assemble_an_army
+		position = 5
+		required_missions = { sixiang_fansi } 
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = {  } 
+	}
+}

@@ -1,0 +1,10 @@
+﻿#2843 - La Rioja
+culture = huarpe
+religion = animism
+trade_goods = unknown
+discovered_by = south_american
+discovered_by = andean
+base_tax = 3
+base_production = 3
+base_manpower = 1
+hre = no

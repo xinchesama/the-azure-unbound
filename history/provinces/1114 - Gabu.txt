@@ -1,0 +1,15 @@
+﻿#1114 - Gabu
+owner = MAL
+controller = MAL
+culture = senegambian
+religion = shamanism
+trade_goods = ivory
+discovered_by = sub_saharan
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Kansala"
+add_core = MAL
+hre = no
+center_of_trade = 1

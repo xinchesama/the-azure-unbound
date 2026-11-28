@@ -1,0 +1,14 @@
+﻿#1155 - Kano
+owner = KAN
+controller = KAN
+culture = hausa
+religion = sunni
+trade_goods = dyes
+discovered_by = sub_saharan
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+capital = "Kano"
+add_core = KAN
+hre = no

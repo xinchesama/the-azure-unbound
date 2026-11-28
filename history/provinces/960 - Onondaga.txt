@@ -1,0 +1,14 @@
+﻿#960 - Onondaga
+owner = ONO
+controller = ONO
+culture = iroquois
+religion = totemism
+trade_goods = fur
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Onondaga"
+add_core = ONO
+hre = no

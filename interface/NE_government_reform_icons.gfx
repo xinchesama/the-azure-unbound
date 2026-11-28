@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = { # 中华政府改革图标
+		name = "government_reform_chinese_dynasty_refrom"
+		texturefile = "gfx//interface//government_reform_icons//chinese_dynasty.dds"
+	}
+	spriteType = { # 道教政府改革图标
+		name = "government_reform_taoism_dao"
+		texturefile = "gfx//interface//government_reform_icons//taoism_dao.dds"
+	}
+}

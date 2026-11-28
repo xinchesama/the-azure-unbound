@@ -1,0 +1,17 @@
+﻿#661 - Dali
+add_core = MUU
+owner = MUU
+controller = MUU
+culture = bai
+religion = buddhism
+trade_goods = naval_supplies
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Dali"
+hre = no
+center_of_trade = 1

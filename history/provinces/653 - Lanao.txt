@@ -1,0 +1,14 @@
+﻿#653 - Tagoloan
+owner = MGD
+controller = MGD
+culture = filipino
+religion = animism
+trade_goods = spices
+discovered_by = chinese
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Marawi"
+add_core = MGD
+hre = no

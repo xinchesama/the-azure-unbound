@@ -1,0 +1,281 @@
+china_chaodai_mechanic = {
+    alert_icon_gfx = GFX_alerticons_government_mechanics
+    alert_icon_index = 8
+    available = {
+
+    }
+    powers = {
+        NE_china_chaodai_power = {
+            gui = NE_china_chaodai_power_gui
+            max = 100
+            min = 0
+            reset_on_new_ruler = yes
+            default = 50
+            base_monthly_growth = -0.9
+            development_scaled_monthly_growth = 0
+            scaled_modifier = {
+                modifier = {
+                    # global_monthly_devastation = -0.25
+                    # province_warscore_cost = -0.1
+                    governing_capacity = 250
+                    land_morale = 0.1
+                    # global_manpower_modifier = 0.2
+                }
+            }
+            # on_max_reached = {
+            #     # set_government_power = { #设置<government_power_type_id>为指定的数值
+            #     #     mechanic_type = china_chaodai_mechanic
+            #     #     power_type = NE_china_chaodai_power
+            #     #     value = 75
+            #     # }
+            #     if = {
+            #         limit = {
+            #             is_subject = no
+            #         }
+            #         # every_neighbor_province = {
+            #         #     limit = {
+            #         #         NOT = { is_core = root }
+            #         #         superregion = china_superregion
+            #         #     }
+            #         #     add_core = ROOT
+            #         # }
+            #         country_event = { id = chinese_unification.1 }
+            #     }
+            # }
+            # is_good = yes
+        }
+    }
+
+    interactions = {
+        NE_china_chaodai_adm_focus = {
+            gui = NE_china_chaodai_focus_gui
+            icon = GFX_NE_china_chaodai_adm_focus
+            cost_type = NE_china_chaodai_power
+            cost = 0
+            trigger = {
+                if = {
+                    limit = {
+                        has_country_modifier = NE_china_chaodai_modifier_2
+                    }
+                    not = { has_country_modifier = NE_china_chaodai_modifier_5 }
+                }
+                if = {
+                    limit = {
+                        has_country_modifier = NE_china_chaodai_modifier_3
+                    }
+                    not = { has_country_modifier = NE_china_chaodai_modifier_6 }
+                }
+                adm_power = 50
+            }
+            effect = {
+                add_adm_power = -50
+                add_government_power = {
+                    mechanic_type = china_chaodai_mechanic
+                    power_type = NE_china_chaodai_power
+                    value = 10
+                }
+                hidden_effect = {
+                    remove_country_modifier = NE_china_chaodai_modifier_1
+                    remove_country_modifier = NE_china_chaodai_modifier_2
+                    remove_country_modifier = NE_china_chaodai_modifier_3
+                }
+                add_country_modifier = {
+                    name = NE_china_chaodai_modifier_4
+                    duration = 5475
+                    hidden = yes# 隐藏以减少界面拥挤
+                }
+                add_country_modifier = { 
+                    name = NE_china_chaodai_modifier_1
+                    duration = 7300
+                    desc = until_different_focus_tt
+                }
+                # tooltip = {
+                # 	add_country_modifier = { # 显示让你看到发生了什么
+                # 		name = NE_china_chaodai_modifier_1
+                # 		duration = 7300
+                # 		desc = until_different_focus_tt
+                # 	}
+                # }
+            }
+            cooldown_years = 0
+            # cooldown_token = NE_china_chaodai_supportive_mechanic
+            # cooldown_desc = NE_china_chaodai_supportive_focus_cooldown
+            ai_chance = {
+                factor = 5
+                modifier = {
+                    factor = 3
+                    not = { adm = 3 }
+                }
+                modifier = {
+                    factor = 3
+                    not = { dip = 3 }
+                }
+                modifier = {
+                    factor = 3
+                    not = { mil = 3 }
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_1
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_2
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_3
+                }
+            }
+        }
+        NE_china_chaodai_dip_focus = {
+            gui = NE_china_chaodai_focus_gui
+            icon = GFX_NE_china_chaodai_dip_focus
+            cost_type = NE_china_chaodai_power
+            cost = 0
+            trigger = {
+                if = {
+                    limit = {
+                        has_country_modifier = NE_china_chaodai_modifier_1
+                    }
+                    not = { has_country_modifier = NE_china_chaodai_modifier_4 }
+                }
+                if = {
+                    limit = {
+                        has_country_modifier = NE_china_chaodai_modifier_3
+                    }
+                    not = { has_country_modifier = NE_china_chaodai_modifier_6 }
+                }
+                dip_power = 50
+            }
+            effect = {
+                add_dip_power = -50
+                add_government_power = {
+                    mechanic_type = china_chaodai_mechanic
+                    power_type = NE_china_chaodai_power
+                    value = 10
+                }
+                hidden_effect = {
+                    remove_country_modifier = NE_china_chaodai_modifier_1
+                    remove_country_modifier = NE_china_chaodai_modifier_2
+                    remove_country_modifier = NE_china_chaodai_modifier_3
+                }
+                add_country_modifier = {
+                    name = NE_china_chaodai_modifier_5
+                    duration = 5475
+                    hidden = yes
+                }
+                add_country_modifier = {
+                    name = NE_china_chaodai_modifier_2
+                    duration = 7300
+                    desc = until_different_focus_tt
+                    # hidden = yes
+                }
+                # tooltip = {
+                # 	add_country_modifier = {
+                # 		name = NE_china_chaodai_modifier_2
+                # 		duration = 7300
+                # 		desc = until_different_focus_tt
+                # 	}
+                # }
+            }
+            cooldown_years = 0
+            # cooldown_token = NE_china_chaodai_supportive_mechanic
+            # cooldown_desc = NE_china_chaodai_supportive_focus_cooldown
+            ai_chance = {
+                factor = 5
+                modifier = {
+                    factor = 10
+                    is_at_war = no
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_1
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_2
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_3
+                }
+
+            }
+        }
+        NE_china_chaodai_mil_focus = {
+            gui = NE_china_chaodai_focus_gui
+            icon = GFX_NE_china_chaodai_mil_focus
+            cost_type = NE_china_chaodai_power
+            cost = 0
+            trigger = {
+                if = {
+                    limit = {
+                        has_country_modifier = NE_china_chaodai_modifier_1
+                    }
+                    not = { has_country_modifier = NE_china_chaodai_modifier_4 }
+                }
+                if = {
+                    limit = {
+                        has_country_modifier = NE_china_chaodai_modifier_2
+                    }
+                    not = { has_country_modifier = NE_china_chaodai_modifier_5 }
+                }
+                mil_power = 50
+            }
+            effect = {
+                add_mil_power = -50
+                add_government_power = {
+                    mechanic_type = china_chaodai_mechanic
+                    power_type = NE_china_chaodai_power
+                    value = 10
+                }
+                hidden_effect = {
+                    remove_country_modifier = NE_china_chaodai_modifier_1
+                    remove_country_modifier = NE_china_chaodai_modifier_2
+                    remove_country_modifier = NE_china_chaodai_modifier_3
+                }
+                add_country_modifier = {
+                    name = NE_china_chaodai_modifier_6
+                    duration = 5475
+                    hidden = yes
+                }
+                add_country_modifier = {
+                    name = NE_china_chaodai_modifier_3
+                    duration = 7300
+                    desc = until_different_focus_tt
+                    # hidden = yes
+                }
+                # tooltip = {
+                # 	add_country_modifier = {
+                # 		name = NE_china_chaodai_modifier_3
+                # 		duration = 7300
+                # 		desc = until_different_focus_tt
+                # 	}
+                # }
+            }
+            cooldown_years = 0
+            # cooldown_token = NE_china_chaodai_supportive_mechanic
+            # cooldown_desc = NE_china_chaodai_supportive_focus_cooldown
+            ai_chance = {
+                factor = 5
+                modifier = {
+                    factor = 10
+                    is_at_war = yes
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_1
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_2
+                }
+                modifier = {
+                    factor = 0
+                    has_country_modifier = NE_china_chaodai_modifier_3
+                }
+            }
+        }
+    }
+}

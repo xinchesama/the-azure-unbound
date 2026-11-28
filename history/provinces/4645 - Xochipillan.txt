@@ -1,0 +1,9 @@
+﻿#4645 - Xochipillan
+culture = tepic
+religion = nahuatl
+trade_goods = unknown
+discovered_by = mesoamerican
+base_tax = 2
+base_production = 1
+base_manpower = 1
+hre = no

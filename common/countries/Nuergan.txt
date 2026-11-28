@@ -1,0 +1,127 @@
+#Country Name: Please see filename.
+
+graphical_culture = asiangfx
+
+color = { 165  132  57 }
+revolutionary_colors = { 6 1 6 }
+
+historical_idea_groups = {
+	administrative_ideas
+	humanist_ideas
+	trade_ideas
+	quantity_ideas
+	offensive_ideas
+	expansion_ideas
+	economic_ideas
+	defensive_ideas
+}
+
+historical_units = {
+	steppe_riders
+	steppe_lancers
+	steppe_mounted_raiders
+	steppe_cavalry
+	steppe_uhlans
+	steppe_raiders
+	steppe_footmen
+	steppe_musketeers
+	steppe_infantry
+	steppe_rifles
+	reformed_steppe_rifles
+}
+
+monarch_names = {
+	"布库里雍顺" = 10  # 来源:原版
+	"都督孟特穆" = 10  # 来源:原版
+	"充善 #0" = 10  # 来源:原版
+	"妥罗 #0" = 10  # 来源:原版
+	"锡宝齐篇古 #0" = 10  # 来源:原版
+	"福满 #0" = 10  # 来源:原版
+	"觉昌安 #0" = 10  # 来源:原版
+	"塔克世 #0" = 20  # 来源:原版
+	"努尔哈赤 #0" = 20  # 来源:原版
+	"皇太极 #0" = 20  # 来源:原版
+	"多尔衮 #0" = 10  # 来源:原版
+	"豪格 #0" = 10  # 来源:原版
+	"福临 #0" = 20  # 来源:原版
+	"玄烨 #0" = 20  # 来源:原版
+	"胤禛 #0" = 20  # 来源:原版
+	"弘历 #0" = 20  # 来源:原版
+	"颙琰 #0" = 20  # 来源:原版
+	"旻宁 #0" = 20  # 来源:原版
+	"凡察 #0" = 10  # 来源:原版
+	"豪格尔 #0" = 10  # 来源:原版
+	"胤祉 #0" = 10  # 来源:原版
+	"胤礽 #0" = 10  # 来源:原版
+	"胤禵 #0" = 10  # 来源:原版
+	"代善 #0" = 5  # 来源:原版
+	"阿巴泰 #0" = 5  # 来源:原版
+	"阿济格 #0" = 5  # 来源:原版
+	"多铎 #0" = 5  # 来源:原版
+	"胤祥 #0" = 5  # 来源:原版
+	"胤禩 #0" = 5  # 来源:原版
+	"胤禟 #0" = 5  # 来源:原版
+	"弘时 #0" = 5  # 来源:原版
+	"弘昼 #0" = 5  # 来源:原版
+	"永琪 #0" = 5  # 来源:原版
+	"和静 #0" = -5  # 来源:原版
+	"和嘉 #0" = -5  # 来源:原版
+	"和孝 #0" = -5  # 来源:原版
+	"庄静 #0" = -5  # 来源:原版
+	"阿克占 #0" = 0  # 来源:原版
+	"阿彦 #0" = 0  # 来源:原版
+	"宝琥 #0" = 0  # 来源:原版
+	"承钧 #0" = 0  # 来源:原版
+	"多尔济德 #0" = 0  # 来源:原版
+	"额哲 #0" = 0  # 来源:原版
+	"恩彻亨 #0" = 0  # 来源:原版
+	"费馨 #0" = 0  # 来源:原版
+	"福禄 #0" = 0  # 来源:原版
+	"甘勇 #0" = 0  # 来源:原版
+	"甘瞻 #0" = 0  # 来源:原版
+	"乎容 #0" = 0  # 来源:原版
+	"札布善 #0" = 0  # 来源:原版
+	"札克丹 #0" = 0  # 来源:原版
+	"乐礼 #0" = 0  # 来源:原版
+	"乐仪 #0" = 0  # 来源:原版
+	"隆 #0" = 10  # 来源:原版
+	"墨尔根 #0" = 0  # 来源:原版
+	"穆都里 #0" = 0  # 来源:原版
+	"穆津 #0" = 0  # 来源:原版
+	"斡里 #0" = 0  # 来源:原版
+	"剌迪 #0" = 0  # 来源:原版
+	"塔勒满 #0" = 0  # 来源:原版
+	"倭和 #0" = 0  # 来源:原版
+	"耶律 #0" = 0  # 来源:原版
+	"永逸 #0" = 0  # 来源:原版
+	"章格 #0" = 0  # 来源:原版
+	"正琥 #0" = 0  # 来源:原版
+	"正荣 #0" = 0  # 来源:原版
+	"仲承 #0" = 0  # 来源:原版
+	"仲纯 #0" = 0  # 来源:原版
+	"仲垕 #0" = 0  # 来源:原版
+	"仲虎 #0" = 0  # 来源:原版
+	"仲珲 #0" = 0  # 来源:原版
+	"仲谦 #0" = 0  # 来源:原版
+	"仲先 #0" = 0  # 来源:原版
+	"仲雍 #0" = 0  # 来源:原版
+	"钟毓 #0" = 0  # 来源:原版
+	"汾 #0" = -1  # 来源:原版
+	"坚 #0" = -1  # 来源:原版
+	"温 #0" = -1  # 来源:原版
+}
+
+leader_names = {
+	"子子爱新觉罗 " "文文爱新觉罗 " "元元爱新觉罗 " "义义爱新觉罗 " "德德爱新觉罗 "  # 由ai生成
+	"宗宗爱新觉罗 " "景景爱新觉罗 " "正正爱新觉罗 " "彦彦爱新觉罗 " "承承爱新觉罗 " # Qing flavor  # 由ai生成
+	Aihui Arakta Baica Boduri Cemgun Cibukinut Dagiya Donggiya Ecolo Ergi
+	Feiya Futa Gingciri Git Hegiya Heseri Io "Irgen Gioro" Jakuta Jurk Keyere Kuicelik
+	Ledi Lu Magiya Moketo Namutu Niohuru Pan Po Rao Ruburi Si Socoro Taicut Tukdun U Ula
+	Wang Wenggit Yan Yehe
+}
+
+ship_names = {
+	"子子爱新觉罗 " Niuhuru Yehenala Heseri  # 由ai生成
+	Uya Waliuha Janggiya Guwalgiya Tunggiya
+	Magiya Hata Ula Huifa Haixi
+}

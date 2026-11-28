@@ -1,0 +1,14 @@
+﻿#4098 - Upemba
+owner = KIK
+controller = KIK
+culture = luba
+religion = shamanism
+trade_goods = salt
+discovered_by = central_african
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Kikondja"
+add_core = KIK
+hre = no

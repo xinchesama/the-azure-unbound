@@ -1,0 +1,16 @@
+﻿#5113 - 阔滦海
+add_core = KRC
+owner = KRC
+controller = KRC
+culture = mongol
+religion = tengri_pagan_reformed
+trade_goods = livestock
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Barag"
+hre = no
+center_of_trade = 1

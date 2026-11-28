@@ -1,0 +1,333 @@
+#Country Name: Please see filename.
+graphical_culture = asiangfx
+special_unit_culture = south_east_asian_special
+color = { 44 51 65 }
+historical_idea_groups = {
+  defensive_ideas
+  offensive_ideas
+  trade_ideas
+  diplomatic_ideas
+  religious_ideas
+  economic_ideas
+  administrative_ideas
+  spy_ideas
+}
+historical_units = {
+  east_asian_spearmen
+  eastern_bow
+  asian_arquebusier
+  asian_charge_cavalry
+  asian_mass_infantry
+  asian_musketeer
+  reformed_asian_musketeer
+  reformed_asian_cavalry
+}
+monarch_names = {
+  "弘𬀩 #0" = 10  # Hongwi #0  # 来源:原版
+  "他拖弥婆耶 #0" = 10  # Thadominbya #0  # 来源:原版
+  "鄂努 #0" = 10  # Nga Nu #0  # 来源:原版
+  "斯伐修寄 #0" = 10  # Swasawke #0  # 来源:原版
+  "多罗般 #0" = 10  # Tarabya #0  # 来源:原版
+  "鄂瑙山 #0" = 10  # Nga Nauk Hsan #0  # 来源:原版
+  "明恭" = 40  # Minkhaung #1  # 来源:原版
+  "梯诃都 #0" = 10  # Thihathu #0  # 来源:原版
+  "弥罗尼 #0" = 10  # Minhlange #0  # 来源:原版
+  "迦梨夷旦瑜 #0" = 10  # Kale Kyetaungnyo #0  # 来源:原版
+  "弥利乔苴 #0" = 10  # Minyekyawswa #0  # 来源:原版
+  "那罗波帝 #0" = 100  # Narapati #0  # 来源:原版
+  "梯诃都罗 #0" = 10  # Thihathura #0  # 来源:原版
+  "莽纪岁 #0" = 10  # Shwenankyawshin #0  # 来源:原版
+  "思洪发 #0" = 10  # Thohanbwa #0  # 来源:原版
+  "康孟 #0" = 10  # Hkonmaing #0  # 来源:原版
+  "无毗那罗波帝 #0" = 10  # Mobye Narapati #0  # 来源:原版
+  "绍西班杜 #0" = 10  # Sao Sit Pan Tu #0  # 来源:原版
+  "绍艾奥 #0" = 10  # Sao Ai Awn #0  # 来源:原版
+  "艾吴沙 #0" = 10  # Ai Wu Hsa #0  # 来源:原版
+  "彝康卡 #0" = 10  # Yi Hkam Hka #0  # 来源:原版
+  "绍山 #0" = 10  # Sao Hsam #0  # 来源:原版
+  "绍康木 #0" = 10  # Sao Kham Mu #0  # 来源:原版
+  "帕亚江 #0" = 10  # Hpaya Kiao #0  # 来源:原版
+  "绍孟卡 #0" = 10  # Sao Mong Hka #0  # 来源:原版
+  "绍坎道 #0" = 10  # Sao Hkam Tao #0  # 来源:原版
+  "绍孟卡 #0" = 10  # Sao Mong Hkak #0  # 来源:原版
+  "绍温 #0" = 10  # Sao On #0  # 来源:原版
+  "绍因康 #0" = 10  # Sao In Hkam #0  # 来源:原版
+  "绍奥 #0" = 10  # Sao Awk #0  # 来源:原版
+  "绍孟赛 #0" = 10  # Sao Mong Saik #0  # 来源:原版
+  "绍山披 #0" = 10  # Sao Hsam Hpi #0  # 来源:原版
+  "貌纽 #0" = 10  # Maung Nyo #0  # 来源:原版
+  "绍孟辛 #0" = 10  # Sao Mong Sin #0  # 来源:原版
+  "绍芒山 #0" = 10  # Sao Mong Hsam #0  # 来源:原版
+  "绍考泰 #0" = 10  # Sao Kawng Tai #0  # 来源:原版
+  "绍摩诃伽蓝 #0" = 10  # Sao Maha Hkanan #0  # 来源:原版
+  "吞乌莫 #0" = -1  # Thou Umma #0  # 来源:原版
+  "梯波美 #0" = -1  # Thin Bohme #0  # 来源:原版
+  "梭明 #0" = -1  # Soe Min #0  # 来源:原版
+  "白娑 #0" = -1  # Beza #0  # 来源:原版
+  "帕莱 #0" = -1  # Pale #0  # 来源:原版
+  "帕江陀 #0" = -1  # Pye Chantha #0  # 来源:原版
+  "他娑 #0" = -1  # Teza #0  # 来源:原版
+  "乌摩 #0" = -1  # Omma #0  # 来源:原版
+  "陶吴 #0" = -1  # Taw Oo #0  # 来源:原版
+  "吉 #0" = -1  # Gyi #0  # 来源:原版
+  "奎 #0" = -1  # Khway #0  # 来源:原版
+  "骠 #0" = -1  # Pyan #0  # 来源:原版
+  "密 #0" = -1  # Myat #0  # 来源:原版
+  "土 #0" = -1  # Htut #0  # 来源:原版
+  "弥老 #0" = -1  # Mi-Nauk #0  # 来源:原版
+  "波密 #0" = -1  # Bo-Me #0  # 来源:原版
+  "信圭 #0" = 10  # Ji #0  # 来源:原版
+  "遇春 #0" = 0  # Yuchun #0  # 来源:原版
+  "和媖 #0" = -10  # Heying #0  # 来源:原版
+  "春梅 #0" = -10  # Chunmei #0  # 来源:原版
+  "恬慧 #0" = -10  # Tianhui #0  # 来源:原版
+  "戈恩 #0" = -10  # Kon #0  # 来源:原版
+  "毛 #0" = -10  # Mao #0  # 来源:原版
+  "灌 #0" = 1  # Guan
+  "克勤 #0" = 1  # Keqin
+  "福 #0" = 1  # Fu  # 来源:原版
+  "斗南 #0" = 1  # Dounan
+  "诚祖 #0" = 1  # Chengzu
+  "子襄 #0" = 1  # Zixiang
+  "秉彝 #0" = 1  # Bingyi
+  "灌 #0" = 1  # Guan
+  "宗仁 #0" = 1  # Zongren
+  "元 #0" = 1  # Yuan  # 来源:原版
+  "福 #0" = 1  # Fu  # 来源:原版
+  "信圭 #0" = 1  # Xingui
+  "宗琏 #0" = 1  # Zonglian
+  "骥 #0" = 1  # Ji
+  "湘 #0" = 1  # Xiang
+  "余 #0" = 1  # Yu  # 来源:原版
+  "权 #0" = 1  # Quan
+  "衷 #0" = 1  # Zhong
+  "希正 #0" = 1  # Xizheng
+  "坚 #0" = 1  # Jian
+  "绍恩 #0" = 1  # Shao'en
+  "九思 #0" = 1  # Jiusi
+  "宋 #0" = 1  # Song  # 来源:原版
+  "春 #0" = 1  # Chun  # 来源:原版
+  "由孟 #0" = 1  # Youxue  # 由ai生成
+  "祖干 #0" = 1  # Zugan
+  "应芳 #0" = 1  # Yingfang
+  "克宽 #0" = 1  # Kekuan
+  "莫 #0" = 1  # Mo  # 来源:原版
+  "居仁 #0" = 1  # Juren
+  "清 #0" = 1  # Qing
+  "钦顺 #0" = 1  # Qinshun
+  "端 #0" = 1  # Duan
+  "真晟 #0" = 1  # Zhencheng
+  "鲍 #0" = 1  # Bao  # 来源:原版
+  "李 #0" = 1  # Li  # 来源:原版
+  "萧 #0" = 1  # Xiao  # 来源:原版
+  "铣 #0" = 1  # Xian
+  "唐 #0" = 1  # Tang  # 来源:原版
+  "伯元 #0" = 1  # Boyuan
+  "淳耀 #0" = 1  # Chunyao
+  "献章 #0" = 1  # Xianzhang
+  "梁 #0" = 1  # Liang  # 来源:原版
+  "若水 #0" = 1  # Ruoshui
+  "守益 #0" = 1  # Shouyi
+  "德 #0" = 1  # De
+  "悌 #0" = 1  # Ti
+  "洪先 #0" = 1  # Hongxian
+  "时槐 #0" = 1  # Shihuai
+  "时熙 #0" = 1  # Shixi
+  "以赞 #0" = 1  # Yizan
+  "化鲤 #0" = 1  # Huali
+  "知德 #0" = 1  # Zhide
+  "元锡 #0" = 1  # Yuanxi
+  "希学 #0" = 1  # Xixue
+  "维桢 #0" = 1  # Weizhen
+  "韩 #0" = 1  # Han  # 来源:原版
+  "伯衡 #0" = 1  # Boheng
+  "冕 #0" = 1  # Mian
+  "宗仪 #0" = 1  # Zongyi
+  "凯 #0" = 1  # Kai  # 来源:原版
+  "蒙 #0" = 1  # Meng  # 来源:原版
+  "弘 #0" = 1  # Hong  # 来源:原版
+  "杜 #0" = 1  # Du  # 来源:原版
+  "大年 #0" = 1  # Danian
+  "泰 #0" = 1  # Tai  # 来源:原版
+  "敏政 #0" = 1  # Minzheng
+  "梦阳 #0" = 1  # Mengyang
+  "景明 #0" = 1  # Jingming
+  "祯卿 #0" = 1  # Zhenqing
+  "贡 #0" = 1  # Gong
+  "善夫 #0" = 1  # Shanfu
+  "沈 #0" = 1  # Shen  # 来源:原版
+  "徵明 #0" = 1  # Zhengming
+  "左 #0" = 1  # Zuo  # 来源:原版
+  "维骐 #0" = 1  # Weiqi
+  "慎中 #0" = 1  # Shenzhong
+  "攀龙 #0" = 1  # Panlong
+  "有光 #0" = 1  # Youguang
+  "维桢 #0" = 1  # Weizhen
+  "时升 #0" = 1  # Shisheng
+  "其昌 #0" = 1  # Qichang
+  "弘道 #0" = 1  # Hongdao
+  "南英 #0" = 1  # Nanying
+  "绍宗 #0" = 1  # Shaozong
+  "彭 #0" = 1  # Peng  # 来源:原版
+  "闻诗 #0" = 1  # Wenshi
+  "良相 #0" = 1  # Liangxiang
+  "万年 #0" = 1  # Wannian
+  "宗颜 #0" = 1  # Zongyan
+  "廷魁 #0" = 1  # Tingkui
+  "邦佐 #0" = 1  # Bangzuo
+  "儒秀 #0" = 1  # Ruxiu
+  "国昌 #0" = 1  # Guochang
+  "还醇 #0" = 1  # Huanchun
+  "献明 #0" = 1  # Xianming
+  "生斗 #0" = 1  # Shengdou
+  "肇坤 #0" = 1  # Zhaochen
+  "士美 #0" = 1  # Shimei
+  "国玺 #0" = 1  # Guoxi
+  "上珍 #0" = 1  # Shangzhen
+  "道兴 #0" = 1  # Daoxing
+  "廷标 #0" = 1  # Tingbiao
+  "允让 #0" = 1  # Yunrang
+  "万 #0" = 1  # Wan  # 来源:原版
+  "金 #0" = 1  # Jin  # 来源:原版
+  "丁 #0" = 1  # Ding  # 来源:原版
+  "武昌 #0" = 1  # Wuchang  # 来源:原版
+  "成章 #0" = 1  # Chengzhang
+  "介福 #0" = 1  # Jiefu
+  "文咏 #0" = 1  # Wenyong
+  "世名 #0" = 1  # Shiming
+  "重华 #0" = 1  # Chonghua
+  "三丰 #0" = 1  # Sanfeng
+  "万言 #0" = 1  # Wanyan
+  "大用 #0" = 1  # Dayong
+  "仲文 #0" = 1  # Zhongwen
+  "可学 #0" = 1  # Kexue
+  "元节 #0" = 1  # Yuanjie
+  "汝才 #0" = 1  # Rucai
+  "可喜 #0" = 1  # Kexi
+  "仲明 #0" = 1  # Zhongming
+  "金星 #0" = 1  # Jinxing
+  "严 #0" = 1  # Yan  # 来源:原版
+  "迎祥 #0" = 1  # Yingxiang
+  "宗敏 #0" = 1  # Zongmin	
+	"何 #0" = 1  # He  # 来源:原版
+	"骥 #0" = 1  # Ji
+	"大 #0" = 1  # Da  # 来源:原版
+}
+leader_names = {
+  "阿瓦"  # Ava  # 来源:模组A
+  "貌"  # Maw  # 来源:模组A
+  "霍本"  # Hopon  # 来源:模组A
+  "直通"  # Thaton  # 来源:模组A
+  "他孟干"  # Thamaingkan  # 来源:模组A
+  "当都"  # Thaungdut  # 来源:模组A
+  "木邦"  # Theinni  # 来源:模组A
+  "昔吉"  # Thigyit  # 来源:模组A
+  "昔卜"  # Thibaw  # 来源:模组A
+  "迦梨"  # Kale  # 来源:模组A
+  "基蒂 班山"  # Kyithi Bansan  # 来源:模组A
+  "景清"  # Kyaingchaing  # 来源:模组A
+  "景甘"  # Kyaingkan  # 来源:模组A
+  "景栋"  # Kyaingtong  # 来源:模组A
+  "果敢"  # Kokang  # 来源:模组A
+  "基翁"  # Kyon  # 来源:模组A
+  "皎库"  # Kyaukku  # 来源:模组A
+  "莱卡"  # Lègya
+  "雅绍"  # Yatsauk  # 来源:模组A
+  "莱爱"  # Lwee  # 来源:模组A
+  "莱愣"  # Lwelong  # 来源:模组A
+  "莱莫"  # Lwemaw  # 来源:模组A
+  "蟒冷"  # Manglon  # 来源:模组A
+  "孟休"  # Monghsu  # 来源:模组A
+  "孟林"  # Monglin  # 来源:模组A
+  "孟里"  # Mongleam  # 来源:模组A
+  "孟峒"  # Mongtorm  # 来源:模组A
+  "莫迈"  # Maukme  # 来源:模组A
+  "邦宁"  # Bawnin  # 来源:模组A
+  "宝赞"  # Bawzaing  # 来源:模组A
+  "莫冈"  # Mogaung  # 来源:模组A
+  "孟龙"  # Mönglong
+  "孟湄"  # Momeik  # 来源:模组A
+  "孟冒"  # Monè
+  "孟瑙"  # Mongnawng  # 来源:模组A
+  "莫比"  # Mobye  # 来源:模组A
+  "孟班"  # Mong Pan  # 来源:模组A
+  "孟宾"  # Maingpyin  # 来源:模组A
+  "孟昔"  # Maingseik  # 来源:模组A
+  "孟峒"  # Maington  # 来源:模组A
+  "莫宁"  # Mohnyin  # 来源:模组A
+  "孟洋"  # Möngyawng
+  "南凯"  # Nanke  # 来源:模组A
+  "南口"  # Nankok  # 来源:模组A
+  "南孔"  # Nankon  # 来源:模组A
+  "南斗"  # Nantok  # 来源:模组A
+  "班老"  # Panglawng  # 来源:模组A
+  "班米"  # Pangmi  # 来源:模组A
+  "宾达拉"  # Pindara  # 来源:模组A
+  "波维拉"  # Poila  # 来源:模组A
+  "撒奎"  # Sakoi  # 来源:模组A
+  "桑嘎"  # Samka  # 来源:模组A
+  "东本"  # Tawngpeng  # 来源:模组A
+  "八莫"  # Bhamo  # 来源:模组A
+  "班宁"  # Banyin  # 来源:模组A
+  "文多"  # Wynn Tho  # 来源:模组A
+  "良瑞"  # Nyaungshwe  # 来源:模组A
+  "元岗"  # Yengan  # 来源:模组A
+  "刀"
+  "刀"
+  "刀"
+  "刀"
+  "紫"
+  "思"
+  "安"  # An  # 来源:原版
+  "佘"  # She  # 来源:原版
+  "刘"  # Liu  # 来源:原版
+  "陇赞"  # Longzan
+  "冯"  # Feng  # 来源:原版
+  "璞"  # Pu
+  "段"  # Duan
+  "高"  # Gao  # 来源:原版
+  "蒙"  # Meng  # 来源:原版
+  "方"  # Fang  # 来源:原版
+  "项"  # Hang
+  "惠"  # Hue  # 来源:原版
+  "康"  # Khang
+  "孔"  # Kong  # 来源:原版
+  "松"  # Soung
+  "古"  # Kue
+  "罗"  # Lo
+  "罗"  # Lor
+  "李"  # Li  # 来源:原版
+  "马"  # Moua
+  "潘"  # Pha
+  "唐"  # Tang  # 来源:原版
+  "陶"  # Thao
+  "常"  # Chang  # 来源:原版
+  "程"  # Cheng  # 来源:原版
+  "朱"  # Chu  # 来源:原版
+  "王"  # Vang
+  "吴"  # Vue
+  "熊"  # Xiong  # 来源:原版
+  "杨"  # Yang  # 来源:原版
+	"方" "黄" "花" "江" "孔" "宋" "骆" "罗" "黎" "莫" "傅" "唐" 
+  "曹" "张" "陈" "祝" "王" "云" "熊" "杨" "喾峨" 
+}
+army_names = { 
+"$PROVINCE$军"
+}
+fleet_names = { "$PROVINCE$水师"}
+ship_names = {
+  "萨尔温"  # Salween  # 来源:模组A
+  "东枝"  # Taunggyi  # 来源:模组A
+  "景栋"  # Kengtong  # 来源:模组A
+  "大其力"  # Tachileik  # 来源:模组A
+  "楠府"  # Nam  # 来源:模组A
+  "萨尔温"  # Thanlwin  # 来源:模组A
+  "萨尔温"  # Saluen  # 来源:模组A
+  "磊"  # Lui  # 来源:模组A
+  "希姆"  # Hsim  # 来源:模组A
+  "腾"  # Teng  # 来源:模组A
+  "密埃"  # Myitnge  # 来源:模组A
+  "毗禄"  # Pilu  # 来源:模组A
+  "茵莱"  # Inle  # 来源:模组A
+  "瑞丽"  # Shweli  # 来源:模组A
+}

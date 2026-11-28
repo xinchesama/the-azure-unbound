@@ -1,0 +1,14 @@
+﻿#2670 - Tkaronto
+owner = TAH
+controller = TAH
+culture = huron
+religion = totemism
+trade_goods = tobacco
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Tahontaenrat"
+add_core = TAH
+hre = no

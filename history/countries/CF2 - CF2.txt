@@ -1,0 +1,39 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = jin
+capital = 694
+
+
+1444.11.11 = {
+	capital = 2141
+	primary_culture = zhongyuan
+	government = monarchy
+	add_government_reform = chinese_warlord
+	religion = confucianism
+}
+1644.1.1 = {
+	capital = 2137
+	primary_culture = chihan
+	monarch = {
+		name = "度"
+		dynasty = "¿霍"
+		death_date = 1644.11.1
+		adm = 1
+		dip = 1
+		mil = 0
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = well_connected_personality
+	#add_ruler_personality = craven_personality
+	#add_ruler_personality = intricate_web_weaver_personality
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}

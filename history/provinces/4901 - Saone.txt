@@ -1,0 +1,14 @@
+﻿#4901 - Saone
+owner = WCY
+controller = WCY
+culture = dakota
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Saone"
+add_core = WCY
+hre = no

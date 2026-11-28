@@ -1,0 +1,9 @@
+﻿#1177 - Cape
+culture = khoisan
+religion = shamanism
+trade_goods = unknown
+base_tax = 6
+base_production = 6
+base_manpower = 4
+hre = no
+center_of_trade = 1

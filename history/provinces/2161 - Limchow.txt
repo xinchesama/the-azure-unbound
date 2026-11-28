@@ -1,0 +1,16 @@
+﻿#2161 - Limchow
+owner = MNG
+controller = MNG
+culture = cantonese
+religion = confucianism
+trade_goods = sugar
+discovered_by = chinese
+discovered_by = nomad_group
+discovered_by = indian
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Limchow"
+add_core = MNG
+hre = no

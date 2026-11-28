@@ -1,0 +1,14 @@
+﻿#4071 - Buyogoma
+owner = OYO
+controller = OYO
+culture = yorumba
+religion = shamanism
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Oyo"
+add_core = OYO
+hre = no

@@ -1,0 +1,2 @@
+﻿#1503 - Coast of Florida
+discovered_by = north_american

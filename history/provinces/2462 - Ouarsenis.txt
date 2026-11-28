@@ -1,0 +1,16 @@
+﻿#2462 - Ouarsenis
+owner = TLC
+controller = TLC
+culture = berber
+religion = sunni
+trade_goods = livestock
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = western
+base_tax = 2
+base_production = 2
+base_manpower = 1
+is_city = yes
+capital = "Ouarsenis"
+add_core = TLC
+hre = no

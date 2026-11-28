@@ -1,0 +1,16 @@
+﻿#4520 - Rutog
+owner = GUG
+controller = GUG
+culture = ali
+religion = vajrayana
+trade_goods = wool
+discovered_by = chinese
+discovered_by = indian
+discovered_by = nomad_group
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Rutog"
+add_core = GUG
+hre = no

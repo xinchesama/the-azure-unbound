@@ -1,0 +1,15 @@
+﻿#2826 - Chimbote
+owner = CHM
+controller = CHM
+culture = chimuan
+religion = inti
+trade_goods = cocoa
+discovered_by = south_american
+discovered_by = andean
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Chimbote"
+add_core = CHM
+hre = no

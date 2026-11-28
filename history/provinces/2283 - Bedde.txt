@@ -1,0 +1,14 @@
+﻿#2283 - Bedde
+owner = KBO
+controller = KBO
+culture = kanuri
+religion = sunni
+trade_goods = grain
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Bedde"
+add_core = KBO
+hre = no

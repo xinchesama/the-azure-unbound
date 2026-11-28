@@ -1,0 +1,17 @@
+﻿#2711 - Bulungan
+owner = BEU
+controller = BEU
+culture = bornean
+religion = hinduism
+trade_goods = fish
+discovered_by = chinese
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Tarakan"
+add_core = BEU
+hre = no

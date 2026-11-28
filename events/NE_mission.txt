@@ -1,0 +1,20 @@
+﻿namespace = CE_ming_missions_events
+country_event = { #日月换新天
+    id = CE_ming_missions_events.117
+    title = "CE_ming_missions_events.117.t"
+    desc = "CE_ming_missions_events.117.d"
+    picture = song_shidafu
+    is_triggered_only = yes
+    major = yes
+
+    option = {
+        name = "CE_ming_missions_events.117.a"
+        FROM = {
+            create_subject = {
+                subject_type = dahan_zhuwang#tributary_state
+                subject = ROOT
+            }
+        }
+    }
+}
+

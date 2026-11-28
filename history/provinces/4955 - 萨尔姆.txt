@@ -1,0 +1,17 @@
+﻿#4955 - 萨尔姆
+owner = LOR
+controller = LOR
+culture = burgundian
+religion = catholic
+trade_goods = iron
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 5
+base_production = 5
+base_manpower = 2
+is_city = yes
+capital = "Nancy"
+add_core = LOR
+hre = yes

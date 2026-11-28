@@ -1,0 +1,9 @@
+﻿#870 - Yorkuts
+culture = yokuts
+religion = totemism
+trade_goods = unknown
+discovered_by = north_american
+base_tax = 3
+base_production = 3
+base_manpower = 2
+hre = no

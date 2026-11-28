@@ -1,0 +1,14 @@
+﻿#894 - Caddo
+owner = CAD
+controller = CAD
+culture = caddo
+religion = totemism
+trade_goods = cotton
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Caddo"
+add_core = CAD
+hre = no

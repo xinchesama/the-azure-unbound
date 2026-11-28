@@ -1,0 +1,2 @@
+﻿#1395 - Manila Bay
+discovered_by = chinese

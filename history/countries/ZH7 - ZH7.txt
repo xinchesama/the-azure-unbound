@@ -1,0 +1,35 @@
+government = monarchy
+add_government_reform = chinese_warlord
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = shandong_culture
+capital = 5235
+
+1443.1.1 = {
+	monarch = {
+		name = "大定"
+		dynasty = "¿武"
+		death_date = 1458.1.1
+		adm = 5
+		dip = 1
+		mil = 5
+		leader = {
+			name = "武大定" 
+			type = general
+			fire = 1
+			shock = 3
+			manuever = 4
+			siege = 0
+			personality = hardy_warrior_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+#	add_country_modifier = {
+#		name = "junfa_regime_of_china"
+#		duration = -1
+#	}
+}

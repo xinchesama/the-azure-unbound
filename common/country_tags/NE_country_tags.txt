@@ -1,0 +1,152 @@
+
+MN0 = "countries/MN0.txt" #信
+MN1 = "countries/MN1.txt" #肃
+MN2 = "countries/MN2.txt" #庆
+MN3 = "countries/MN3.txt" #湘
+MN4 = "countries/MN4.txt" #辽
+MN5 = "countries/MN5.txt" #黔
+MN6 = "countries/MN6.txt" #靖江
+MN7 = "countries/MN7.txt" #益
+MN8 = "countries/MN8.txt" #周
+MN9 = "countries/MN9.txt" #桂
+FW0 = "countries/FW0.txt" #潭
+FW1 = "countries/FW1.txt" #岷
+FW2 = "countries/FW2.txt" #沈
+FW3 = "countries/FW3.txt" #安
+FW4 = "countries/FW4.txt" #郢
+FW5 = "countries/FW5.txt" #伊
+FW6 = "countries/FW6.txt" #衡
+FW7 = "countries/FW7.txt" #郑
+FW8 = "countries/FW8.txt" #襄
+FW9 = "countries/FW9.txt" #滕
+FG0 = "countries/FG0.txt" #卫
+FG1 = "countries/FG1.txt" #崇
+FG2 = "countries/FG2.txt" #秀
+FG3 = "countries/FG3.txt" #德
+FG4 = "countries/FG4.txt" #吉
+FG5 = "countries/FG5.txt" #徽
+FG6 = "countries/FG6.txt" #瑞
+FG7 = "countries/FG7.txt" #潞
+FG8 = "countries/FG8.txt" #景
+FG9 = "countries/FG9.txt" #兴
+MF0 = "countries/MF0.txt" #岐
+MF1 = "countries/MF1.txt" #寿
+MF2 = "countries/MF2.txt" #汝
+MF3 = "countries/MF3.txt" #泾
+MF4 = "countries/MF4.txt" #荣
+MF5 = "countries/MF5.txt" #申
+MF6 = "countries/MF6.txt" #裕
+MF7 = "countries/MF7.txt" #忻
+MF8 = "countries/MF8.txt" #沂
+MF9 = "countries/MF9.txt" #郕
+CW0 = "countries/CW0.txt" #惠
+CW1 = "countries/CW1.txt" #黎
+CW2 = "countries/CW2.txt" #姜
+CW3 = "countries/CW3.txt" #勋
+CW4 = "countries/CW4.txt" #夔
+CW5 = "countries/CW5.txt" #鄂
+CW6 = "countries/CW6.txt" #庐
+CW7 = "countries/CW7.txt" #阳
+CW8 = "countries/CW8.txt" #曹
+CW9 = "countries/CW9.txt" #项
+CF0 = "countries/CF0.txt" #郭
+CF1 = "countries/CF1.txt" #刘
+CF2 = "countries/CF2.txt" #霍
+CF3 = "countries/CF3.txt" #邓
+CF4 = "countries/CF4.txt" #杨
+CF5 = "countries/CF5.txt" #江
+CF6 = "countries/CF6.txt" #薛
+CF7 = "countries/CF7.txt" #蒋
+CF8 = "countries/CF8.txt" #戴
+CF9 = "countries/CF9.txt" #卢
+ZH0 = "countries/ZH0.txt" #焦
+ZH1 = "countries/ZH1.txt" #程
+ZH2 = "countries/ZH2.txt" #王
+ZH3 = "countries/ZH3.txt" #高
+ZH4 = "countries/ZH4.txt" #西
+ZH5 = "countries/ZH5.txt" #成
+ZH6 = "countries/ZH6.txt" #何
+ZH7 = "countries/ZH7.txt" #武
+ZH8 = "countries/ZH8.txt" #孙
+ZH9 = "countries/ZH9.txt" #叶
+CN0 = "countries/CN0.txt" #马
+CN1 = "countries/CN1.txt" #石
+CN2 = "countries/CN2.txt" #朱
+CN3 = "countries/CN3.txt" #曾
+CN4 = "countries/CN4.txt" #北
+CN5 = "countries/CN5.txt" #济
+CN6 = "countries/CN6.txt" #东
+CN7 = "countries/CN7.txt" #和
+CN8 = "countries/CN8.txt" #邠
+CN9 = "countries/CN9.txt" #张
+CE0 = "countries/CE0.txt" #孔
+CE1 = "countries/CE1.txt" #李
+CE2 = "countries/CE2.txt" #金
+CE3 = "countries/CE3.txt" #貊
+CE4 = "countries/CE4.txt" #义
+CE5 = "countries/CE5.txt" #明
+CE6 = "countries/CE6.txt" #殷
+CE7 = "countries/CE7.txt" #辰
+CE8 = "countries/CE8.txt" #永
+CE9 = "countries/CE9.txt" #宣
+CC0 = "countries/CC0.txt" #颍
+CC1 = "countries/CC1.txt" #潮
+CC2 = "countries/CC2.txt" #漳
+CC3 = "countries/CC3.txt" #叙
+CC4 = "countries/CC4.txt" #涿
+CC5 = "countries/CC5.txt" #昌
+CC6 = "countries/CC6.txt" #田
+CC7 = "countries/CC7.txt" #柳
+CC8 = "countries/CC8.txt" #浔
+CC9 = "countries/CC9.txt" #浙
+
+################################################改元建号
+
+CD0 = "countries/CD0.txt"#大齐
+CD1 = "countries/CD1.txt"#大齐
+CD2 = "countries/CD2.txt"#大商
+CD3 = "countries/CD3.txt"#大汉
+CD4 = "countries/CD4.txt"#大唐
+CD5 = "countries/CD5.txt"#大华
+CD6 = "countries/CD6.txt"#大夏
+CD7 = "countries/CD7.txt"#大秦
+CD8 = "countries/CD8.txt"#大和
+CD9 = "countries/CD9.txt"#大陈
+# JG1 = "countries/JG1.txt"#大吴
+# JG2 = "countries/JG2.txt"#大燕
+# JG3 = "countries/JG3.txt"#大魏
+# JG4 = "countries/JG4.txt"#大楚
+# JG5 = "countries/JG5.txt"#大梁
+# JG6 = "countries/JG6.txt"#大赵
+# JG7 = "countries/JG7.txt"#大凉
+# JG8 = "countries/JG8.txt"#大蜀
+# JG9 = "countries/JG9.txt"#大成
+TG0 = "countries/TG0.txt"#大黎
+TG1 = "countries/TG1.txt"#大黎
+TG2 = "countries/TG2.txt"#大黎
+TG3 = "countries/TG3.txt"#东夷
+TG4 = "countries/TG4.txt"#大黎
+TG5 = "countries/TG5.txt"#大黎
+TG6 = "countries/TG6.txt"#大新
+TG7 = "countries/TG7.txt"#大兴
+TG8 = "countries/TG8.txt"#大乾
+TG9 = "countries/TG9.txt"#大武
+
+
+################################################印度
+
+
+
+################################################边缘中华政权
+
+DXN = "countries/Daxing.txt"#大星
+DYE	= "countries/Dayue.txt"#大月
+DRI = "countries/Dari.txt"  #大日
+
+###################################中华附庸类型扩展
+NEG = "countries/Nuergan.txt"
+WSZ = "countries/Wusizang.txt"
+YST = "countries/Wuliya.txt"
+YLI = "countries/Yili.txt"
+ZDG = "countries/Zhengdong.txt"
+NAN = "countries/NAN.txt" #南明

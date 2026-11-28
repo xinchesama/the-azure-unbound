@@ -1,0 +1,14 @@
+﻿#2643 - Apatzingan
+owner = CLM
+controller = CLM
+culture = purepecha
+religion = nahuatl
+trade_goods = grain
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Apatzingan"
+add_core = CLM
+hre = no

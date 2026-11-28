@@ -1,0 +1,15 @@
+﻿#29 - Tavastland
+owner = SWE
+controller = SWE
+culture = finnish
+religion = catholic
+trade_goods = fur
+discovered_by = western
+discovered_by = eastern
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Tavastehus"
+add_core = SWE
+hre = no

@@ -1,0 +1,14 @@
+﻿#845 - Campeche
+owner = CNP
+controller = CNP
+culture = yucatec
+religion = mesoamerican_religion
+trade_goods = sugar
+discovered_by = mesoamerican
+base_tax = 6
+base_production = 6
+base_manpower = 2
+is_city = yes
+capital = "Campeche"
+add_core = CNP
+hre = no

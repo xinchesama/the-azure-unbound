@@ -1,0 +1,2 @@
+﻿#1739 - Southern Pacifc #24
+discovered_by = polynesian_tech

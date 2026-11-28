@@ -1,0 +1,38 @@
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = castillian
+add_accepted_culture = andalucian
+add_accepted_culture = leonese
+religion = catholic
+technology_group = western
+# historical_rival = GRA
+# historical_friend = POR
+capital = 219
+# national_focus = MIL
+# add_army_professionalism = 0.1
+# change_estate_land_share = {
+#   estate = estate_nobles
+#   share = 10
+# }
+# change_estate_land_share = {
+#   estate = estate_church
+#   share = -10
+# }
+1425.1.5 = {
+  heir = {
+    name = "恩里克"  # Enrique
+    monarch_name = "恩里克 IV"  # Enrique IV
+    dynasty = "德 特拉斯塔马拉"  # de Trastámara
+    birth_date = 1425.1.5
+    death_date = 1474.12.11
+    claim = 95
+    adm = 0
+    dip = 0
+    mil = 0
+  }
+  # clear_scripted_personalities = yes
+  # add_heir_personality = infertile_personality
+  # add_ruler_personality = naive_personality
+  # add_ruler_personality = zealot_personality
+  # add_ruler_personality = well_advised_personality
+}

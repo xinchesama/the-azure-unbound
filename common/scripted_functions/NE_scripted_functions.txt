@@ -1,0 +1,42 @@
+
+can_improve_tax = {
+    condition = {
+        tooltip = "LIMIT_TAX"
+        potential = { }
+        allow = {
+            always = no
+            check_variable = {
+                which = capacity_amount
+                which = current_dev
+            }
+        }
+    }
+}
+
+can_improve_production = {
+    condition = {
+        tooltip = "LIMIT_TAX"
+        potential = { }
+        allow = {
+            always = no
+            check_variable = {
+                which = capacity_amount
+                which = current_dev
+            }
+        }
+    }
+}
+
+can_improve_manpower = {
+    condition = {
+        tooltip = "LIMIT_TAX"
+        potential = { }
+        allow = {
+            always = no
+            check_variable = {
+                which = capacity_amount
+                which = current_dev
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+﻿#1193 - Menabe
+owner = SKA
+controller = SKA
+culture = madagasque
+religion = shamanism
+trade_goods = slaves
+discovered_by = east_african
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Morondava"
+add_core = SKA
+hre = no
+center_of_trade = 1

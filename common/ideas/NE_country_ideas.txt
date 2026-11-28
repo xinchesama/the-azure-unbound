@@ -1,0 +1,396 @@
+# ========== 火德政权 ==========
+
+CD2_ideas = { # 大燕 谶：燕火燎原 美词：大燕扬威
+    start = { land_morale = 0.15 fire_damage = 0.15 }
+    bonus = { artillery_fire = 1 }
+    trigger = { tag = CD2 } free = yes
+    yan_huo_liao_yuan = { core_creation = -0.15 }
+    da_yan_yang_wei = { discipline = 0.05 }
+    yan_feng_po_zhen = { artillery_power = 0.15 }
+    feng_yan_wan_li = { ae_impact = -0.15 }
+    lei_huo_hong_cheng = { siege_ability = 0.2 }
+    bing_feng_su_ji = { manpower_recovery_speed = 0.25 }
+    chi_xiao_guan_ri = { global_manpower_modifier = 0.15 shock_damage_received = -0.1 }
+}
+
+CD5_ideas = { # 大晋 谶：晋日昭天 美词：大晋开疆
+    start = { movement_speed = 0.2 land_morale = 0.15 }
+    bonus = { artillery_fire = 1 }
+    trigger = { tag = CD5 } free = yes
+    jin_ri_zhao_tian = { administrative_efficiency = 0.05 }
+    da_jin_kai_jiang = { province_warscore_cost = -0.1 }
+    ben_lei_zhu_ri = { leader_land_manuever = 1 fire_damage = 0.15 }
+    yan_ren_po_di = { shock_damage_received = -0.1 }
+    fei_huo_lin_cheng = { artillery_power = 0.1  }
+    ding_zhuang_cong_rong = { global_manpower_modifier = 0.2 }
+    bing_ge_suo_xiang = { unjustified_demands = -0.33 siege_ability = 0.2}
+}
+
+CD6_ideas = { # 大楚 谶：楚火承天 美词：大楚雄风
+    start = { land_morale = 0.15 warscore_cost_vs_other_religion = -0.1 }
+    bonus = { artillery_fire = 1 }
+    trigger = { tag = CD6 } free = yes
+    chu_huo_cheng_tian = { core_creation = -0.15 }
+    da_chu_xiong_feng = { shock_damage_received = -0.1 }
+    zhu_rong_yi_lie = { siege_ability = 0.2 fire_damage = 0.15 }
+    rui_zu_chi_tu = { movement_speed = 0.2 }
+    jiang_tu_ri_pi = { years_of_nationalism = -5 ae_impact = -0.1 }
+    ju_zu_wei_bing = { manpower_recovery_speed = 0.25 }
+    hong_lei_po_lei = { artillery_cost = -0.1 artillery_power = 0.1 }
+}
+
+TG0_ideas = { # 大夏 谶：夏火长明 美词：大夏永宁
+    start = { manpower_recovery_speed = 0.2 land_morale = 0.15 }
+    bonus = { artillery_fire = 1 }
+    trigger = { tag = TG0 } free = yes
+    xia_huo_chang_ming = { core_creation = -0.15 }
+    da_xia_yong_ning = { all_power_cost = -0.05 }
+    chi_ri_fen_kong = { fire_damage = 0.15 siege_ability = 0.2 }
+    wu_zu_lie_zhen = { discipline = 0.05 }
+    wei_jia_si_fang = { ae_impact = -0.15 }
+    ren_ding_xing_wang = { global_manpower_modifier = 0.2 }
+    lie_yang_po_cheng = { siege_ability = 0.2 artillery_power = 0.1 }
+}
+
+# ========== 木德政权 ==========
+
+CD0_ideas = { # 大宋 谶：宋木兴邦 美词：大宋永安
+    start = { trade_efficiency = 0.1 development_cost = -0.1 }
+    bonus = { global_trade_power = 0.15 }
+    trigger = { tag = CD0 } free = yes
+    song_mu_xing_bang = { global_trade_goods_size_modifier = 0.2 }
+    da_song_yong_an = { administrative_efficiency = 0.05 all_power_cost = -0.05 }
+    shi_bo_tong_hai = { merchants = 1 trade_range_modifier = 0.2 }
+    wen_jiao_chang_ming = { global_institution_spread = 0.1 }
+    bai_ye_xing_wang = { production_efficiency = 0.1 }
+    li_zhi_qing_ming = { advisor_cost = -0.1 }
+    qing_yao_bo_fu = { infantry_power = 0.15 }
+}
+
+CD1_ideas = { # 大齐 谶：齐禾丰年 美词：大齐治世
+    start = { production_efficiency = 0.1 trade_efficiency = 0.1 }
+    bonus = { global_trade_goods_size_modifier = 0.2 }
+    trigger = { tag = CD1 } free = yes
+    qi_he_feng_nian = { development_cost = -0.1 }
+    da_qi_zhi_shi = { global_unrest = -1.5 }
+    wu_gu_feng_deng = { infantry_power = 0.15 global_manpower_modifier = 0.2 }
+    shang_lv_yun_ji = { global_trade_power = 0.1 }
+    wen_jiao_guang_bu = { culture_conversion_cost = -0.15 }
+    zheng_ling_tong_da = { ae_impact = -0.1 }
+    yu_min_xiu_xi = { manpower_recovery_speed = 0.25 stability_cost_modifier = -0.15 }
+}
+
+CD9_ideas = { # 大和 谶：和禾兴邦 美词：大和雍熙
+    start = { global_unrest = -1 infantry_power = 0.15 }
+    bonus = { num_accepted_cultures = 2 }
+    trigger = { tag = CD9 } free = yes
+    he_he_xing_bang = { global_trade_goods_size_modifier = 0.2 development_cost = -0.1 }
+    da_he_yong_xi = { diplomatic_reputation = 1 }
+    nong_sang_wei_ben = { production_efficiency = 0.1 }
+    shi_chan_xing_wang = { merchants = 1 trade_efficiency = 0.1 }
+    wen_feng_wei_ran = { idea_cost = -0.1 }
+    hua_yi_tong_feng = { tolerance_own = 2 }
+    zheng_tong_ren_he = { all_power_cost = -0.05 }
+}
+
+TG2_ideas = { # 大睦 谶：睦木安邦 美词：大睦亲邻
+    start = { development_cost = -0.1 trade_efficiency = 0.1 }
+    bonus = { diplomatic_reputation = 2 }
+    trigger = { tag = TG2 } free = yes
+    mu_mu_an_bang = { core_creation = -0.15 global_trade_goods_size_modifier = 0.2 }
+    da_mu_qin_lin = { diplomatic_upkeep = 1 improve_relation_modifier = 0.2 }
+    tong_shang_hui_gong = { global_trade_power = 0.15 technology_cost = -0.1 }
+    xiu_wen_yan_wu = { idea_cost = -0.1 }
+    he_zong_lian_heng = { diplomats = 1 spy_offence = 0.1 }
+    qing_fu_an_min = { infantry_power = 0.15 }
+    wan_guo_xian_ning = { religious_unity = 0.25 }
+}
+
+# ========== 土德政权 ==========
+
+TG1_ideas = { # 大初 谶：初土立基 美词：大初开元
+    start = { administrative_efficiency = 0.05 global_unrest = -2 }
+    bonus = { development_cost = -0.15 }
+    trigger = { tag = TG1 } free = yes
+    chu_tu_li_ji = { all_power_cost = -0.05 stability_cost_modifier = -0.25 }
+    da_chu_kai_yuan = { build_cost = -0.1 province_warscore_cost = -0.1 }
+    sheng_min_fan_yu = { global_manpower_modifier = 0.33 }
+    xiang_xu_da_xing = { idea_cost = -0.1 }
+    gu_ben_pei_yuan = { global_autonomy = -0.05 }
+    ken_tu_pi_tian = { tolerance_own = 2 }
+    gang_ju_mu_zhang = { ae_impact = -0.1 }
+}
+
+CD3_ideas = { # 大吴 谶：吴土居中 美词：大吴永康
+    start = { global_tax_modifier = 0.1 global_unrest = -2 }
+    bonus = { administrative_efficiency = 0.05 }
+    trigger = { tag = CD3 } free = yes
+    wu_tu_ju_zhong = { province_warscore_cost = -0.1 }
+    da_wu_yong_kang = { build_cost = -0.15 development_cost = -0.15 }
+    zhong_shu_qing_ming = { tolerance_own = 2 yearly_corruption = -0.1 }
+    ren_ding_fu_sheng = { manpower_recovery_speed = 0.33 }
+    zhou_che_si_tong = { merchants = 1 trade_efficiency = 0.1 }
+    jiao_hua_feng_xing = { global_missionary_strength = 0.03 }
+    jiang_li_si_fang = { global_autonomy = -0.05 }
+}
+
+TG4_ideas = { # 大同 谶：同土安世 美词：大同盛世
+    start = { land_morale = 0.15 global_autonomy = -0.05 }
+    bonus = { global_unrest = -2 }
+    trigger = { tag = TG4 } free = yes
+    tong_tu_an_shi = { tolerance_own = 2 }
+    da_tong_sheng_shi = { development_cost = -0.15  }
+    hua_yi_yi_jia = { num_accepted_cultures = 2 years_of_nationalism = -5 }
+    de_hua_wan_min = { global_institution_spread = 0.15 core_creation = -0.25 }
+    zheng_jian_xing_qing = { administrative_efficiency = 0.05 }
+    min_sheng_yin_shi = { global_trade_goods_size_modifier = 0.1 global_manpower_modifier = 0.1 }
+    mu_lin_you_hao = { diplomats = 1 }
+}
+
+TG8_ideas = { # 大定 谶：定土安疆 美词：大定安邦
+    start = { defensiveness = 0.2 global_unrest = -2 }
+    bonus = { garrison_size = 0.25 }
+    trigger = { tag = TG8 } free = yes
+    ding_tu_an_jiang = { ae_impact = -0.1 administrative_efficiency = 0.05 }
+    da_ding_an_bang = { province_warscore_cost = -0.1 }
+    jin_cheng_tang_chi = { build_cost = -0.15 }
+    an_ju_le_ye = { global_manpower_modifier = 0.33 }
+    chong_wen_zhong_jiao = { tolerance_own = 2 }
+    an_min_zhi_zheng = { all_power_cost = -0.05 }
+    di_li_jin_chu = { development_cost = -0.15 global_trade_goods_size_modifier = 0.1 }
+}
+
+# ========== 水德政权 ==========
+
+TG9_ideas = { # 大祥 谶：祥水润世 美词：大祥和宁
+    start = { global_institution_spread = 0.15 global_unrest = -2 }
+    bonus = { global_missionary_strength = 0.03 }
+    trigger = { tag = TG9 } free = yes
+    xiang_shui_run_shi = { core_creation = -0.25 }
+    da_xiang_he_ning = { tolerance_own = 2 }
+    de_hua_si_fang = { missionaries = 1 religious_unity = 0.25 }
+    feng_xing_cao_yan = { province_warscore_cost = -0.1 }
+    yun_chou_wei_wo = { global_trade_goods_size_modifier = 0.1 }
+    sui_xing_jiu_shi = { num_accepted_cultures = 2 }
+    wen_yi_zai_dao = { idea_cost = -0.1 all_power_cost = -0.05 }
+}
+
+CD7_ideas = { # 大秦 谶：秦水长流 美词：大秦靖宇
+    start = { administrative_efficiency = 0.05 core_creation = -0.25 }
+    bonus = { years_of_nationalism = -10 }
+    trigger = { tag = CD7 } free = yes
+    qin_shui_chang_liu = { province_warscore_cost = -0.15 discipline = 0.05 }
+    da_qin_jing_yu = { ae_impact = -0.15 }
+    fa_du_yan_ming = { global_unrest = -2 }
+    xi_juan_ba_huang = { movement_speed = 0.15 shock_damage = 0.1 }
+    hun_yi_nei_wai = { culture_conversion_cost = -0.2 }
+    rui_shi_wu_qian = { infantry_power = 0.15 }
+    ling_xing_jin_zhi = { global_autonomy = -0.05 all_power_cost = -0.05 }
+}
+
+TG5_ideas = { # 大济 谶：济水安民 美词：大济天下
+    start = { global_unrest = -2 tolerance_own = 2 }
+    bonus = { all_power_cost = -0.05 }
+    trigger = { tag = TG5 } free = yes
+    ji_shui_an_min = { core_creation = -0.25 }
+    da_ji_tian_xia = { diplomatic_reputation = 1 }
+    pu_ji_zhong_sheng = { missionaries = 1 }
+    zhi_zhe_ruo_shui = { advisor_cost = -0.1 }
+    hai_na_bai_chuan = { num_accepted_cultures = 2 global_manpower_modifier = 0.2 }
+    ben_liu_bu_xi = { ae_impact = -0.1 }
+    xiu_yang_sheng_xi = { manpower_recovery_speed = 0.33 development_cost = -0.1 }
+}
+
+TG7_ideas = { # 大衍 谶：衍水行地 美词：大衍万方
+    start = { global_institution_spread = 0.2 idea_cost = -0.1 }
+    bonus = { all_power_cost = -0.05 }
+    trigger = { tag = TG7 } free = yes
+    yan_shui_xing_di = { core_creation = -0.25 }
+    da_yan_wan_fang = { num_accepted_cultures = 2 development_cost = -0.1 }
+    jiao_hua_man_yan = { land_forcelimit_modifier = 0.33 }
+    yan_ce_wu_qiong = { manpower_recovery_speed = 0.25 }
+    fa_yu_pu_shi = { missionaries = 1 }
+    wu_yuan_fu_jie = { province_warscore_cost = -0.1 ae_impact = -0.1 }
+    zheng_ling_liu_bu = { administrative_efficiency = 0.05 }
+}
+
+# ========== 金德政权 ==========
+
+CD8_ideas = { # 大越 谶：越金砺锋 美词：大越开疆
+    start = { discipline = 0.05 shock_damage = 0.2 }
+    bonus = { infantry_power = 0.15 }
+    trigger = { tag = CD8 } free = yes
+    yue_jin_li_feng = { core_creation = -0.15 province_warscore_cost = -0.1 }
+    da_yue_kai_jiang = { unjustified_demands = -0.1 }
+    tie_qi_chi_tu = { cavalry_power = 0.33 }
+    rui_zu_pi_jian = { land_morale = 0.1 }
+    jiao_yue_jing_yan = { army_tradition_from_battle = 0.5 }
+    ju_guo_wei_bing = { global_manpower_modifier = 0.25 }
+    jin_ge_po_cheng = { siege_ability = 0.15 artillery_power = 0.1 }
+}
+
+TG6_ideas = { # 大识 谶：识金断谋 美词：大识定策
+    start = { discipline = 0.05 cavalry_power = 0.33 }
+    bonus = { shock_damage = 0.2 }
+    trigger = { tag = TG6 } free = yes
+    shi_jin_duan_mou = { ae_impact = -0.25 province_warscore_cost = -0.1 }
+    da_shi_ding_ce = { diplomatic_reputation = 1  }
+    shang_bing_fa_mou = { unjustified_demands = -0.15 military_tactics = 0.15  }
+    xiao_qi_po_zhen = { cavalry_flanking = 0.5  }
+    jun_ling_ru_shan = { land_morale = 0.1 }
+    bing_jia_chong_zu = { shock_damage_received = -0.1 fire_damage_received = -0.1 }
+    cui_cheng_ba_zhai = { siege_ability = 0.1 }
+}
+
+CD4_ideas = { # 大梁 谶：梁金固基 美词：大梁擎天
+    start = { discipline = 0.05 infantry_power = 0.1 }
+    bonus = { defensiveness = 0.33 }
+    trigger = { tag = CD4 } free = yes
+    liang_jin_gu_ji = { state_maintenance_modifier = -0.33 province_warscore_cost = -0.1 }
+    da_liang_qing_tian = { development_cost = -0.1 global_manpower_modifier = 0.2 }
+    jia_zhang_jing_liang = { cavalry_power = 0.25 }
+    zheng_jun_jing_wu = { army_tradition_decay = -0.01 }
+    feng_ren_wu_qian = { fire_damage = 0.1 }
+    ding_zhuang_chong_wu = { manpower_recovery_speed = 0.25 }
+    po_lei_gong_jian = { artillery_power = 0.1 shock_damage = 0.2 }
+}
+
+TG3_ideas = { # 大雍 谶：雍金和鸣 美词：大雍雍熙
+    start = { discipline = 0.05 morale_damage = 0.1 }
+    bonus = { diplomatic_reputation = 1 }
+    trigger = { tag = TG3 } free = yes
+    yong_jin_he_ming = { core_creation = -0.15 ae_impact = -0.1 }
+    da_yong_yong_xi = { improve_relation_modifier = 0.25 province_warscore_cost = -0.2 }
+    li_yue_ming_fa = { cavalry_power = 0.33 cavalry_flanking = 0.5 }
+    jin_qi_po_zhen = { shock_damage = 0.2 }
+    zheng_jun_li_ren = { global_manpower_modifier = 0.2 }
+    bing_min_yi_ti = { manpower_recovery_speed = 0.33 }
+    zhi_ge_wei_wu = { siege_ability = 0.2 }
+}
+DYE_ideas = {
+    start = {
+        tolerance_heathen = 3
+        discipline = 0.05
+    }
+
+    bonus = {
+        manpower_recovery_speed = 0.25
+    }
+
+    trigger = {
+        tag = DYE
+    }
+    free = yes
+
+    DYE_economic_revolution = {
+        administrative_efficiency = 0.05
+        infantry_cost = -0.2
+    }
+    DYE_recalling_warring_states = {
+        reinforce_speed = 0.5
+    }
+    DYE_heritage_han = {
+        technology_cost = -0.1
+    }
+    DYE_first_station_silk_road = {
+        global_trade_power = 0.2
+        global_trade_goods_size_modifier = 0.15
+    }
+    DYE_improve_desert = {
+        build_time = -0.1
+    }
+    DYE_unified_hu_lang = {
+        core_creation = -0.1
+    }
+    DYE_prosperity_comes = {
+        idea_cost = -0.1
+    }
+}
+
+DXN_ideas = {
+
+    start = {
+        tolerance_heathen = 3
+        land_forcelimit_modifier = 0.33
+    }
+
+    bonus = {
+        discipline = 0.05
+    }
+
+    trigger = {
+        tag = DXN
+    }
+    free = yes
+
+    DXN_idea1 = {
+        land_morale = 0.1
+        global_autonomy = -0.05
+    }
+    DXN_idea2 = {
+        core_creation = -0.1
+        army_tradition = 1
+    }
+    DXN_idea3 = {
+        discipline = 0.05
+        global_manpower_modifier = 0.3
+    }
+    DXN_idea4 = {
+        global_unrest = -2
+        num_accepted_cultures = 2
+    }
+    DXN_idea5 = {
+        development_cost = -0.1
+    }
+    DXN_idea6 = {
+        technology_cost = -0.1
+        governing_capacity_modifier = 0.3
+    }
+    DXN_idea7 = {
+        administrative_efficiency = 0.05
+        idea_cost = -0.1
+    }
+}
+
+DRI_ideas = {
+
+    start = {
+        tolerance_heathen = 3
+        land_morale = 0.15
+    }
+
+    bonus = {
+        manpower_recovery_speed = 0.33
+    }
+
+    trigger = {
+        tag = DRI
+    }
+    free = yes
+
+    DRI_idea1 = {
+        infantry_power = 0.1
+        core_creation = -0.1
+    }
+    DRI_idea2 = {
+        shock_damage_received = -0.1
+    }
+    DRI_idea3 = {
+        global_manpower_modifier = 0.33
+    }
+    DRI_idea4 = {
+        reinforce_speed = 0.33
+        reinforce_cost_modifier = -0.33
+    }
+    DRI_idea5 = {
+        land_maintenance_modifier = -0.15
+    }
+    DRI_idea6 = {
+        max_absolutism = 10
+    }
+    DRI_idea7 = {
+        administrative_efficiency = 0.05
+    }
+}
+
+#1 8

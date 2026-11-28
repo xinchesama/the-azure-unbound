@@ -1,0 +1,17 @@
+﻿#1879 - Alencon
+owner = ENG
+controller = ENG
+culture = cosmopolitan_french
+religion = catholic
+trade_goods = livestock
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 2
+is_city = yes
+capital = "Alen"
+add_core = ENG
+hre = no

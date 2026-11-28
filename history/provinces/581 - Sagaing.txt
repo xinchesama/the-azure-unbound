@@ -1,0 +1,15 @@
+﻿#581 - Sagaing
+owner = AVA
+controller = AVA
+culture = burmese
+religion = buddhism
+trade_goods = cotton
+discovered_by = chinese
+discovered_by = indian
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Sagaing"
+add_core = AVA
+hre = no

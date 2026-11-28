@@ -1,0 +1,1947 @@
+# Do not change tags in here without changing every other reference to them.
+# Do not change tags in here without changing every other reference to them.
+# If adding new groups or ideas, make sure they are unique.
+
+# ai_will do is only used to determine which idea group is picked if AI_USES_HISTORICAL_IDEA_GROUPS define is 0, OR start is custom/random
+# ai never picks an idea that resolves to ai_will_do = 0, even if AI_USES_HISTORICAL_IDEA_GROUPS = 1
+# ROOT = country picking the idea
+# groups set to colonial=yes will be higher prioritized by the AI when spending power
+
+#ideas in the group can have effect = {} and removed_effect = {}
+
+# 贵族理念组
+aristocracy_ideas = {
+    category = MIL
+
+    bonus = {
+        leader_siege = 1
+        nobles_loyalty_modifier = 0.1
+        rajput_loyalty_modifier = 0.1
+        maratha_loyalty_modifier = 0.1
+    }
+
+    trigger = {
+        has_government_attribute = enables_aristocratic_idea_group
+    }
+
+    noble_knights = { # 贵族骑士
+        cavalry_power = 0.15
+    }
+    serfdom = { # 农奴制
+        global_manpower_modifier = 0.15
+        development_cost = -0.05
+    }
+    noble_resilience = { # 贵族韧性
+        cav_to_inf_ratio = 0.1
+        cavalry_cost = -0.20
+    }
+    noble_officers = { # 贵族军官
+        army_tradition_decay = -0.01
+        navy_tradition_decay = -0.01
+        num_of_pronoiars = 1
+    }
+    international_nobility = { # 国际贵族
+        diplomats = 1
+        general_cost = -0.1
+    }
+    rightful_conquest = { # 合法征服
+        fabricate_claims_cost = -0.5
+        unjustified_demands = -0.25
+    }
+    local_nobility = { # 地方贵族
+        global_autonomy = -0.025
+        yearly_absolutism = 0.5
+    }
+
+
+    ai_will_do = {
+        factor = 3.75
+
+        modifier = {
+            factor = 1.25
+            has_global_modifier_value = {
+                which = cavalry_power
+                value = 0.25
+            }
+        }
+        modifier = {
+            factor = 1.25
+            cavalry_fraction = 0.3
+        }
+        modifier = {
+            factor = 0.5
+            NOT = { monthly_mil = 7 }
+        }
+        modifier = {
+            factor = 1.1
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 0.5
+            is_subject = yes
+        }
+        modifier = {
+            factor = 1.25
+            has_idea_group = spy_ideas
+        }
+    }
+}
+
+# 财阀理念组
+plutocracy_ideas = {
+    category = MIL
+
+    bonus = {
+        global_prov_trade_power_modifier = 0.25
+        burghers_loyalty_modifier = 0.1
+        vaisyas_loyalty_modifier = 0.1
+    }
+
+    trigger = {
+        has_government_attribute = enables_plutocratic_idea_group
+    }
+
+    tradition_of_payment = { # 付款传统
+        mercenary_cost = -0.2
+        global_regiment_cost = -0.05
+    }
+    abolished_serfdom = { # 废除农奴制
+        land_morale = 0.10
+        global_unrest = -1
+    }
+    bill_of_rights = { # 权利法案
+        monthly_reform_progress = 0.1
+    }
+    free_merchants = { # 自由商人
+        merchants = 1
+    }
+    free_subjects = { # 自由臣民
+        global_trade_goods_size_modifier = 0.1
+    }
+    free_cities = { # 自由城市
+        caravan_power = 0.25
+        development_cost = -0.05
+    }
+    emancipation = { # 解放
+        manpower_recovery_speed = 0.2
+    }
+
+    ai_will_do = {
+        factor = 3.75
+
+        modifier = {
+            factor = 1.25
+            trade_income_percentage = 0.4
+        }
+        modifier = {
+            factor = 1.25
+            production_income_percentage = 0.35
+        }
+        modifier = {
+            factor = 0.5
+            NOT = { monthly_mil = 7 }
+        }
+        modifier = {
+            factor = 1.1
+            OR = {
+                personality = ai_capitalist
+                personality = ai_militarist
+            }
+        }
+    }
+}
+
+# 游牧政府理念组
+horde_gov_ideas = {
+    category = MIL
+
+    bonus = {
+        cavalry_power = 0.25
+        nomadic_tribes_loyalty_modifier = 0.1
+    }
+
+    trigger = {
+        has_government_attribute = enables_horde_idea_group
+    }
+
+    horse_lords = { # 马主
+        cavalry_cost = -0.33
+        cav_to_inf_ratio = 0.10
+    }
+    beyond_the_sun = { # 日升之地
+        ae_impact = -0.1
+    }
+    mandate_of_the_khan = { # 大汗天命
+        religious_unity = 0.25
+    }
+    there_shall_be_no_grass = { # 不留青草
+        land_attrition = -0.2
+    }
+    horde_loyalty = { # 部落忠诚
+        global_unrest = -1
+        horde_unity = 0.5
+    }
+    watchers_of_the_silk_road = {	# 丝绸之路守望者
+        caravan_power = 0.20
+    }
+    a_magnanimous_empire = { # 宽宏帝国
+        num_accepted_cultures = 2
+    }
+
+    ai_will_do = {
+        factor = 8
+        modifier = {
+            factor = 1.5
+            personality = ai_militarist
+        }
+    }
+}
+
+# 神权政府理念组
+theocracy_gov_ideas = {
+    category = MIL
+
+    bonus = {
+        global_heretic_missionary_strength = 0.01
+        church_loyalty_modifier = 0.1
+        brahmins_hindu_loyalty_modifier = 0.1
+        brahmins_muslim_loyalty_modifier = 0.1
+    }
+
+    trigger = {
+        has_government_attribute = enables_divine_idea_group
+    }
+    servants_of_god = { # 上帝仆人
+        devotion = 1
+        legitimacy = 0.5
+        development_cost = -0.05
+    }
+    by_the_grace_of_god = { # 承蒙神恩
+        fire_damage_received = -0.1
+    }
+    friends_in_high_places = { # 高层朋友
+        leader_cost = -0.1
+        war_exhaustion_cost = -0.33
+    }
+    flesh_is_weak = { # 肉体脆弱
+        morale_damage_received = -0.1
+    }
+    alpha_and_omega = { # 始与终
+        enforce_religion_cost = -0.3
+        culture_conversion_cost = -0.1
+    }
+    conviction_of_sin = { # 罪之信念
+        global_unrest = -2
+    }
+    martyrs = { # 殉道者
+        manpower_in_true_faith_provinces = 0.15
+        prestige_from_land = 0.5
+    }
+    ai_will_do = {
+        factor = 3.75
+        modifier = {
+            factor = 0
+            has_idea_group = humanist_ideas
+        }
+        modifier = {
+            factor = 1.25
+            any_neighbor_country = {
+                NOT = { religion = ROOT }
+            }
+        }
+        modifier = {
+            factor = 1.25
+            any_neighbor_country = {
+                NOT = { religion = ROOT }
+            }
+        }
+        modifier = {
+            factor = 0.5
+            NOT = { monthly_mil = 7 }
+        }
+        modifier = {
+            factor = 1.25
+            personality = ai_militarist
+        }
+    }
+}
+
+# 土著理念组
+indigenous_ideas = {
+    category = MIL
+
+    bonus = {
+        global_institution_spread = 0.25
+    }
+
+    trigger = {
+        has_government_attribute = enables_natives_idea_group
+    }
+
+    indigenous_bountiful_land = { # 土著丰饶之地
+        tribal_development_growth = 0.015
+        development_cost = -0.05
+    }
+    indigenous_irregular_warfare = { # 土著游击战
+        hostile_attrition = 1
+    }
+    indigenous_constitution = { # 土著宪法
+        monthly_reform_progress_modifier = 0.25
+    }
+    indigenous_braves = { # 土著勇士
+        land_morale = 0.10
+    }
+    indigenous_controlled_burns = { # 土著控制性烧荒
+        global_manpower_modifier = 0.15
+    }
+    indigenous_trade_with_foreigners = { # 土著与外人贸易
+        idea_cost = -0.1
+    }
+    indigenous_treaties = { # 土著条约
+        province_warscore_cost = -0.2
+    }
+
+    ai_will_do = {
+        factor = 10
+    }
+}
+
+# 创新理念组
+innovativeness_ideas = {
+    category = ADM
+
+    bonus = {
+        advisor_cost = -0.2
+    }
+
+    patron_of_art  = { # 艺术赞助人
+        prestige_decay = -0.01
+    }
+    empiricism = { # 经验主义
+        innovativeness_gain = 0.5
+    }
+    scientific_revolution = { # 科学革命
+        technology_cost = -0.1
+        embracement_cost = -0.1
+    }
+    dynamic_court = { # 动态宫廷
+        advisor_pool = 1
+    }
+    print_culture = { # 印刷文化
+        global_institution_spread = 0.25
+    }
+    optimism = { # 乐观主义
+        war_exhaustion = -0.05
+        monthly_splendor = 1
+    }
+    expanded_policies = { # 扩展政策
+        free_policy = 1
+    }
+
+    ai_will_do = {
+        factor = 0.55
+        modifier = {
+            factor = 1.25
+            has_reform = steppe_horde
+        }
+        modifier = {
+            factor = 0.5
+            NOT = { monthly_adm = 8 }
+        }
+        modifier = {
+            factor = 1.25
+            innovativeness = 40
+            NOT = { is_year = 1650 }
+        }
+        modifier = {
+            factor = 1.25
+            OR = {
+                ruler_has_personality = scholar_personality
+                ruler_has_personality = free_thinker_personality
+                in_golden_age = yes
+            }
+        }
+        modifier = {
+            factor = 1.1
+            personality = ai_capitalist
+        }
+        modifier = {
+            factor = 1.25
+            OR = {
+                has_idea_group = economic_ideas
+                has_idea_group = offensive_ideas
+                has_idea_group = naval_ideas
+            }
+        }
+        modifier = {
+            factor = 0
+            OR = {
+                is_year = 1700
+                innovativeness = 80
+            }
+        }
+    }
+}
+
+# 宗教理念组
+religious_ideas = {
+    category = ADM
+
+    bonus = {
+        culture_conversion_cost = -0.25
+        brahmins_hindu_loyalty_modifier = 0.1
+        church_loyalty_modifier = 0.1
+    }
+
+    missionary_schools = { # 传教士学校
+        missionaries = 1
+        missionary_maintenance_cost = -0.5
+    }
+    church_attendance_duty = {  # 教堂出席义务
+        manpower_in_true_faith_provinces = 0.1
+    }
+    divine_supremacy = { # 神权至上
+        global_missionary_strength = 0.03
+    }
+    devoutness = { # 虔诚
+        tolerance_own = 2
+    }
+    inquisition = { # 宗教裁判所
+        papal_influence = 2
+        devotion = 0.25
+        monthly_fervor_increase = 0.25
+        church_power_modifier = 0.1
+        monthly_piety_accelerator = 0.001
+        yearly_karma_decay = 0.1
+        yearly_doom_reduction = 1
+        yearly_authority = 0.15
+        yearly_patriarch_authority = 0.005
+        prestige_per_development_from_conversion = 0.1
+    }
+    religious_tradition = { # 宗教传统
+        reverse_relation_with_same_religion = 10
+    }
+    deus_vult = { # 神之意志
+        cb_on_religious_enemies = yes
+    }
+
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 0
+            has_idea_group = humanist_ideas
+        }
+        modifier = {
+            factor = 1.25
+            NOT = { religious_unity = 0.5 }
+        }
+        modifier = {
+            factor = 0.75
+            personality = ai_diplomat
+        }
+        modifier = {
+            factor = 1.1
+            religion = catholic
+            any_neighbor_country = {
+                is_crusade_target = yes
+            }
+        }
+        modifier = {
+            factor = 0.25
+            religious_unity = 0.95
+        }
+        modifier = {
+            factor = 0.25
+            NOT = {
+                any_neighbor_country = {
+                    religion = ROOT
+                }
+            }
+        }
+        modifier = {
+            factor = 0.5
+            NOT = { monthly_adm = 7 }
+        }
+    }
+}
+
+# 间谍理念组
+spy_ideas = {
+    category = DIP
+
+    bonus = {
+        rebel_support_efficiency = 1
+        spy_action_cost_modifier = -0.2
+    }
+
+    claim_fabrication = { # 伪造宣称
+        can_claim_states = yes
+        can_transfer_vassal_wargoal = yes
+    }
+
+    state_propaganda = { # 国家宣传
+        ae_impact = -0.2
+    }
+
+    efficient_spies = { # 高效间谍
+        spy_offence = 0.5
+        siege_ability = 0.1
+    }
+
+    agent_training = { # 特工训练
+        diplomats = 1
+        advisor_cost = -0.15
+    }
+
+    vetting = { # 审查
+        global_spy_defence = 0.33
+        yearly_corruption = -0.2
+    }
+
+    privateers = { # 私掠者
+        capture_ship_chance = 0.25
+        privateer_efficiency = 0.33
+    }
+
+    blackmailing = { # 敲诈
+        monthly_favor_modifier = 0.33
+        accept_vassalization_reasons = 15
+        num_of_pronoiars = 1
+    }
+
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 1.1
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 0.45
+            NOT = { monthly_dip = 7 }
+        }
+        modifier = {
+            factor = 1.25
+            has_idea_group = aristocracy_ideas
+        }
+    }
+}
+
+# 外交理念组
+diplomatic_ideas = {
+    category = DIP
+    bonus = {
+        reduced_stab_impacts = yes
+    }
+
+    grand_banquets = { # 盛大宴会
+        diplomats = 1
+    }
+    foreign_embassies = { # 外国大使馆
+        dip_advisor_cost = -0.25
+    }
+    cabinet = { # 内阁
+        diplomatic_upkeep = 1
+    }
+    benign_diplomats = { # 温和外交官
+        improve_relation_modifier = 0.25
+        diplomats = 1
+    }
+    experienced_diplomats  = { # 经验丰富的外交官
+        diplomatic_reputation = 2
+    }
+    flexible_negotiation = { # 灵活谈判
+        province_warscore_cost = -0.2
+    }
+    diplomatic_corps = { # 外交使团
+        dip_tech_cost_modifier = -0.1
+    }
+
+    ai_will_do = {
+        factor = 0.5
+
+        modifier = {
+            factor = 2
+            is_emperor = yes
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_dip = 7 }
+        }
+        modifier = {
+            factor = 1.25
+            personality = ai_diplomat
+        }
+    }
+}
+
+# 进攻理念组
+offensive_ideas = {
+    category = MIL
+    trigger = {
+        # [FIX undefined idea group, unfinished] full_idea_group = gunpowder_ideas
+        not = {
+            has_idea_group = defensive_ideas
+        }
+    }
+
+    bonus = {
+        recover_army_morale_speed = 0.1
+        qizilbash_loyalty_modifier = 0.1
+    }
+
+    bayonet_leaders = { # 刺刀领袖
+        leader_land_shock = 1
+    }
+    national_conscripts = { # 国家征兵
+        global_regiment_recruit_speed = -0.1
+    }
+    superior_firepower = { # 优势火力
+        leader_land_fire = 1
+    }
+    glorious_arms = { # 光荣武器
+        prestige_from_land = 1.0
+        num_of_pronoiars = 1
+    }
+    engineer_corps = { # 工兵部队
+        siege_ability = 0.20
+    }
+    grand_army = { # 大军
+        land_forcelimit_modifier = 0.15
+        special_unit_cost_modifier = -0.2
+    }
+    napoleonic_warfare = { # 拿破仑战争
+        discipline = 0.05
+    }
+
+    #shock_tactics = {
+    #	morale_damage = 0.1
+    #}
+    #
+    #melee_combat_training = {
+    #	shock_damage = 0.1
+    #}
+    #
+    #volley_fire = {
+    #	fire_damage = 0.1
+    #}
+    #
+    #fort_breaker = {
+    #	assault_fort_ability = 0.1
+    #	assault_fort_cost_modifier = -1
+    #}
+    #
+    #glory_on_the_battlefield = {
+    #	artillery_barrage_cost = -0.25
+    #	warscore_from_battles_modifier = 0.15
+    #}
+
+    ai_will_do = {
+        factor = 3.51
+        modifier = {
+            factor = 1.1
+            has_global_modifier_value = {
+                which = discipline
+                value = 0.1
+            }
+        }
+        modifier = {
+            factor = 1.25
+            monthly_mil = 7
+        }
+        modifier = {
+            factor = 1.05
+            is_great_power = yes
+        }
+        modifier = {
+            factor = 1.25
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 1.5
+            OR = {
+                num_of_artillery = 30
+                num_of_galley = 50
+                num_of_heavy_ship = 20
+            }
+        }
+        modifier = {
+            factor = 1.1
+            national_focus = MIL
+        }
+        modifier = {
+            factor = 1.15
+            OR = {
+                has_idea_group = economic_ideas
+                has_idea_group = innovativeness_ideas
+                has_idea_group = infrastructure_ideas
+            }
+        }
+        modifier = {
+            factor = 1.25
+            is_march = yes
+        }
+    }
+}
+
+# 防御理念组
+defensive_ideas = {
+    category = MIL
+    trigger = {
+        # [FIX undefined idea group, unfinished] full_idea_group = gunpowder_ideas
+        not = {
+            has_idea_group = offensive_ideas
+        }
+    }
+
+    bonus = {
+        hostile_attrition = 1
+        max_hostile_attrition = 1
+    }
+
+    battlefield_commisions = { # 战场委任
+        army_tradition_from_battle = 1.0
+    }
+    military_drill = { # 军事操练
+        land_morale = 0.15
+    }
+    improved_manuever = { # 改进机动
+        leader_land_manuever = 1
+    }
+    regimental_system = { # 团队系统
+        land_maintenance_modifier = -0.05
+        regiment_manpower_usage = -0.05
+    }
+    defensive_mentality = { # 防御心态
+        defensiveness = 0.25
+        fort_maintenance_modifier = -0.1
+    }
+    supply_trains = { # 补给车队
+        reinforce_speed = 0.3
+    }
+    improved_foraging = { # 改进觅食
+        garrison_size = 0.33
+        effect = {
+            hidden_effect = {
+                if = {
+                    limit = {
+                        has_country_flag = ned_buffed_forts_flag
+                    }
+                    every_owned_province = {
+                        limit = {
+                            region = low_countries_region
+                            has_fort_building_trigger = yes
+                        }
+                        remove_province_modifier = ned_low_countries_fort_buff
+                        add_province_modifier = {
+                            name = ned_low_countries_fort_buff_buffed
+                            duration = -1
+                            hidden = yes
+                        }
+                    }
+                }
+            }
+        }
+        removed_effect = {
+            hidden_effect = {
+                every_owned_province = {
+                    limit = { has_province_modifier = ned_low_countries_fort_buff_buffed }
+                    remove_province_modifier = ned_low_countries_fort_buff_buffed
+                }
+            }
+        }
+    }
+
+    #until_the_last_man = {
+    #	morale_damage_received = -0.1
+    #}
+    #
+    #improved_body_armor = {
+    #	shock_damage_received = -0.1
+    #}
+    #
+    #terrain_defence = {
+    #	fire_damage_received = -0.1
+    #}
+    #
+    #homeland_specialization = {
+    #	attack_bonus_in_capital_terrain = yes
+    #}
+    #
+    #guerilla_warfare_defense = {
+    #	global_defender_dice_roll_bonus = 1
+    #}
+    #
+    #relentless_charge = {
+    #	global_attacker_dice_roll_bonus = 1
+    #}
+    #
+    #ditch_defense = {
+    #	garrison_damage = 0.5
+    #	garrison_size = 0.25
+    #}
+
+    ai_will_do = {
+        factor = 2.5
+        modifier = {
+            factor = 1.1
+            has_global_modifier_value = {
+                which = land_morale
+                value = 0.2
+            }
+        }
+        modifier = {
+            factor = 1.1
+            has_global_modifier_value = {
+                which = defensiveness
+                value = 0.2
+            }
+        }
+        modifier = {
+            factor = 1.25
+            monthly_mil = 7
+        }
+        modifier = {
+            factor = 1.1
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 1.25
+            current_age = age_of_discovery
+            num_of_owned_provinces_with = {
+                has_terrain = mountain
+                value = 5
+            }
+        }
+        modifier = {
+            factor = 1.05
+            any_rival_country = {
+                army_size = ROOT
+            }
+        }
+        modifier = {
+            factor = 1.25
+            is_march = yes
+        }
+    }
+}
+
+# 贸易理念组
+trade_ideas = {
+    category = DIP
+
+    bonus = {
+        merchants = 1
+        burghers_loyalty_modifier = 0.1
+        jains_loyalty_modifier = 0.1
+        vaisyas_loyalty_modifier = 0.1
+    }
+
+    shrewd_commerce_practise = { # 精明商业实践
+        global_trade_power = 0.2
+    }
+    free_trade = { # 自由贸易
+        merchants = 1
+    }
+    merchant_adventures = { # 商人冒险
+        trade_range_modifier = 0.25
+    }
+    national_trade_policy = { # 国家贸易政策
+        trade_efficiency = 0.1
+        mercantilism_cost = -0.25
+    }
+    overseas_merchants = { # 海外商人
+        placed_merchant_power = 15
+    }
+    trade_manipulation = { # 贸易操纵
+        trade_steering = 0.25
+    }
+    fast_negotiations = { # 快速谈判
+        caravan_power = 0.25
+    }
+
+    ai_will_do = {
+        factor = 0.4
+        modifier = {
+            factor = 0
+            NOT = { num_of_cities = 6 }
+            NOT = { has_government_attribute = is_merchant_republic }
+        }
+        modifier = {
+            factor = 2
+            has_government_attribute = is_merchant_republic
+        }
+        modifier = {
+            factor = 1.25
+            personality = ai_capitalist
+            trade_income_percentage = 0.35
+        }
+        modifier = {
+            factor = 1.25
+            home_trade_node = {
+                trade_share = {
+                    country = ROOT
+                    share = 0.4
+                }
+            }
+        }
+        modifier = {
+            factor = 1.25
+            OR = {
+                has_idea_group = infrastructure_ideas
+                has_idea_group = economic_ideas
+            }
+        }
+    }
+}
+
+# 经济理念组
+economic_ideas = {
+    category = ADM
+
+    bonus = {
+        global_trade_goods_size_modifier = 0.1
+    }
+
+    bureaucracy = {  # 官僚制度
+        global_tax_modifier = 0.15
+    }
+    national_bank = { # 国家银行
+        inflation_reduction = 0.1
+    }
+    merchant_passes = { # 商人通行证
+        merchants = 1
+    }
+    efficient_mining = { # 高效采矿
+        gold_depletion_chance_modifier = -0.25
+    }
+    debt_and_loans = { # 债务与贷款
+        interest = -0.5
+    }
+    nationalistic_enthusiasm = { # 民族热情
+        land_maintenance_modifier = -0.05
+    }
+    smithian_economics = {  # 斯密经济学
+        #Mechanic: +1/-1 Dev from Manufactories		#Note for modders; the two mechanics introduced in 1.35
+        production_efficiency = 0.1					#for eco ideas are done so via on_actions
+    }
+
+    ai_will_do = {
+        factor = 0.35
+        modifier = {
+            factor = 2
+            inflation = 5
+        }
+        modifier = {
+            factor = 1.25
+            inflation = 10
+        }
+        modifier = {
+            factor = 1.5
+            has_reform = steppe_horde
+        }
+        modifier = {
+            factor = 1.1
+            num_of_cities = 20
+        }
+        modifier = {
+            factor = 1.1
+            num_of_cities = 50
+        }
+        modifier = {
+            factor = 1.2
+            personality = ai_capitalist
+        }
+        modifier = {
+            factor = 0.8
+            NOT = { monthly_adm = 7 }
+        }
+        modifier = {
+            factor = 1.1
+            national_focus = ADM
+        }
+        modifier = {
+            factor = 1.05
+            OR = {
+                has_idea_group = quality_ideas
+                has_idea_group = trade_ideas
+                has_idea_group = offensive_ideas
+            }
+        }
+    }
+}
+
+# 探索理念组
+exploration_ideas = {
+    category = DIP
+    important = yes
+
+    bonus = {
+        cb_on_primitives = yes
+    }
+    trigger = {
+        has_institution = yuanying_hanghai
+    }
+
+    quest_for_the_new_world	= { # 新世界探险
+        may_explore = yes
+        naval_attrition = -0.1
+    }
+    colonial_ventures = { # 殖民冒险
+        colonists = 1
+        effect = { remove_temporary_colonist = yes }
+    }
+    overseas_exploration = { # 海外探索
+        range = 0.5
+    }
+    land_of_opportunity = { # 机遇之地
+        global_colonial_growth = 10
+    }
+    factories = { # 工厂
+        trade_company_governing_cost = -0.1
+        trade_company_investment_cost = -0.1
+    }
+    free_colonies = { # 自由殖民地
+        colonist_placement_chance = 0.1
+    }
+    global_empire = { # 全球帝国
+        naval_forcelimit_modifier = 0.25
+        treasure_fleet_income = 0.25
+    }
+
+    ai_will_do = {
+        factor = 1
+        modifier = {
+            factor = 0
+            is_colonial_nation = yes
+        }
+        modifier = {
+            factor = 0
+            is_tribal = yes
+        }
+        modifier = {
+            factor = 0
+            is_subject = yes
+        }
+        modifier = {
+            factor = 0
+            primitives = yes
+        }
+        modifier = {
+            factor = 0
+            current_age = age_of_revolutions #too late
+        }
+        modifier = {
+            factor = 0
+            NOT = {
+                any_owned_province = {
+                    has_port = yes
+                    sea_zone = {
+                        NOT = { area = eastern_mediterrenean_area }
+                    }
+                }
+            }
+            NOT = {
+                any_owned_province = {
+                    is_in_capital_area = yes
+                    has_empty_adjacent_province = yes
+                }
+            }
+        }
+        modifier = {
+            factor = 0.5
+            NOT = {
+                any_owned_province = {
+                    has_port = yes
+                    sea_zone = {
+                        OR = {
+                            NOT = { region = mediterrenean_region }
+                            province_id = 1293 #Gibraltar
+                            province_id = 1294 #Almeria
+                        }
+                        NOT = { area = red_sea_area }
+                        NOT = { area = baltic_area }
+                    }
+                }
+            }
+            NOT = {
+                any_owned_province = {
+                    is_in_capital_area = yes
+                    has_empty_adjacent_province = yes
+                }
+            }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { num_of_ports = 3 }
+            NOT = {
+                any_owned_province = {
+                    is_in_capital_area = yes
+                    has_empty_adjacent_province = yes
+                }
+            }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { has_institution = renaissance }
+            NOT = { tag = POR }
+            NOT = { tag = CAS }
+        }
+        modifier = {
+            factor = 0.1
+            capital_scope = {
+                NOT = {
+                    region = france_region
+                    region = iberia_region
+                    region = british_isles_region
+                    region = low_countries_region
+                }
+            }
+            NOT = { technology_group = high_american }
+        }
+        modifier = {
+            factor = 0.5
+            tag = ARA
+        }
+        modifier = {
+            factor = 0.1
+            NOT = { is_year = 1490 }
+            capital_scope = {
+                NOT = {
+                    region = iberia_region
+                }
+            }
+        }
+        modifier = {
+            factor = 10
+            technology_group = high_american
+        }
+        modifier = {
+            factor = 2.0
+            num_of_ports = 5
+        }
+        modifier = {
+            factor = 2.0
+            num_of_ports = 10
+        }
+        modifier = {
+            factor = 2.0
+            num_of_ports = 15
+        }
+        modifier = {
+            factor = 2.0
+            num_of_ports = 20
+        }
+        modifier = {
+            factor = 1000
+            OR = {
+                tag = POR
+                tag = CAS
+                tag = SPA
+            }
+        }
+        modifier = {
+            factor = 2
+            OR = {
+                tag = GBR
+                tag = NED
+                tag = ENG
+                tag = FRA
+                tag = KUR
+            }
+        }
+    }
+}
+
+# 海事理念组
+maritime_ideas = {
+    category = DIP
+
+    trigger = {
+        primitives = no
+    }
+
+    bonus = {
+        sea_repair = yes
+        movement_speed_in_fleet_modifier = 1
+    }
+
+    merchant_traditions = { # 商人传统
+        naval_tradition_from_trade = 1.0
+        trade_range_modifier = 0.25
+    }
+    merchant_marine = { # 商船队
+        global_sailors_modifier = 0.5
+        allowed_marine_fraction = 0.25
+    }
+    sheltered_ports = { # 避风港
+        global_ship_repair = 0.1
+        sailor_maintenance_modifer = -0.1
+    }
+    grand_navy = { # 大海军
+        naval_forcelimit_modifier = 0.5
+        ship_power_propagation = 0.25
+    }
+    ships_penny = { # 廉价造船
+        global_ship_cost = -0.1
+    }
+    sea_hawks = { # 海鹰
+        global_naval_engagement_modifier = 0.1
+        admiral_cost = -0.25
+    }
+    naval_fighting_instruction = { # 海战教导
+        blockade_efficiency = 0.5
+        privateer_efficiency = 0.25
+    }
+
+    ai_will_do = {
+        factor = 0.55
+        modifier = {
+            factor = 0
+            is_tribal = yes
+        }
+        modifier = {
+            factor = 0
+            primitives = yes
+        }
+        modifier = {
+            factor = 0
+            NOT = { num_of_ports = 1 }
+        }
+        modifier = {
+            factor = 0.25
+            NOT = { num_of_ports = 10 }
+            current_age = age_of_discovery
+        }
+        modifier = {
+            factor = 0.25
+            NOT = { num_of_ports = 20 }
+            current_age = age_of_reformation
+        }
+        modifier = {
+            factor = 0.25
+            NOT = { num_of_ports = 30 }
+            current_age = age_of_absolutism
+        }
+        modifier = {
+            factor = 0.25
+            NOT = { num_of_ports = 40 }
+            current_age = age_of_revolutions
+        }
+        modifier = {
+            factor = 0.35
+            NOT = { num_of_ports = 15 }
+        }
+        modifier = {
+            factor = 1.5
+            capital_scope = {
+                is_island = yes
+            }
+        }
+        modifier = {
+            factor = 1.5
+            has_global_modifier_value = {
+                which = naval_forcelimit_modifier
+                value = 0.25
+            }
+        }
+        modifier = {
+            factor = 1.15
+            light_ship_fraction = 0.25
+        }
+        modifier = {
+            factor = 2.5
+            has_government_attribute = is_pirate_republic_reform
+        }
+    }
+}
+
+# 质量理念组
+quality_ideas = {
+    category = MIL
+    trigger = {
+        # [FIX undefined idea group, unfinished] full_idea_group = gunpowder_ideas
+    }
+
+    bonus = {
+        discipline = 0.05
+        janissaries_loyalty_modifier = 0.1
+        ghulams_loyalty_modifier = 0.1
+    }
+
+    private_to_marshal = { # 从士兵到元帅
+        infantry_power = 0.1
+    }
+    quality_education = { # 优质教育
+        army_tradition = 0.5
+        navy_tradition = 0.5
+    }
+    finest_of_horses = { # 最好的马匹
+        cavalry_power = 0.1
+    }
+    escort_ships = { # 护卫舰
+        ship_durability = 0.05
+    }
+    naval_drill = { # 海军操练
+        naval_morale = 0.10
+    }
+    copper_bottoms = { # 铜皮船底
+        naval_attrition = -0.25
+    }
+    massed_battery = { # 集中炮兵
+        artillery_power = 0.1
+    }
+
+    ai_will_do = {
+        factor = 3.5
+        modifier = {
+            factor = 2
+            has_strong_mil_national_ideas = yes
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_mil = 8 }
+        }
+        modifier = {
+            factor = 1.05
+            is_great_power = yes
+        }
+        modifier = {
+            factor = 1.05
+            national_focus = MIL
+        }
+        modifier = {
+            factor = 1.1
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 1.05
+            OR = {
+                has_idea_group = infrastructure_ideas
+                has_idea_group = economic_ideas
+            }
+        }
+        modifier = {
+            factor = 1.25
+            OR = {
+                has_global_modifier_value = {
+                    which = infantry_power
+                    value = 0.2
+                }
+                has_global_modifier_value = {
+                    which = cavalry_power
+                    value = 0.25
+                }
+                has_global_modifier_value = {
+                    which = artillery_power
+                    value = 0.1
+                }
+                has_global_modifier_value = {
+                    which = heavy_ship_power
+                    value = 0.1
+                }
+                has_global_modifier_value = {
+                    which = galley_power
+                    value = 0.15
+                }
+                has_global_modifier_value = {
+                    which = army_tradition
+                    value = 0.01
+                }
+            }
+
+        }
+    }
+}
+
+# 数量理念组
+quantity_ideas = {
+    category = MIL
+
+    bonus = {
+        land_forcelimit_modifier  = 0.33
+        num_of_pronoiars = 1
+    }
+    mass_army = { # 大军
+        global_manpower_modifier = 0.33
+        num_of_pronoiars = 1
+    }
+    the_young_can_serve = { # 年轻人可服役
+        manpower_recovery_speed = 0.20
+    }
+    enforced_service = { # 强制服役
+        global_regiment_cost = -0.1
+    }
+    camp_followers = { # 随营人员
+        global_supply_limit_modifier = 0.33
+    }
+    reinforcement_drafts = { # 补充兵员
+        reinforce_cost_modifier = -0.33
+    }
+    the_old_and_infirm = { # 老弱病残
+        land_maintenance_modifier = -0.05
+    }
+    expanded_supply_trains = { # 扩大补给车队
+        land_attrition = -0.25
+    }
+
+    ai_will_do = {
+        factor = 3.5
+        modifier = {
+            factor = 2
+            has_strong_mil_national_ideas = yes
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_mil = 8 }
+        }
+        modifier = {
+            factor = 1.05
+            is_great_power = yes
+        }
+        modifier = {
+            factor = 1.05
+            national_focus = MIL
+        }
+        modifier = {
+            factor = 1.1
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 1.25
+            OR = {
+                has_global_modifier_value = {
+                    which = global_manpower_modifier
+                    value = 0.2
+                }
+                has_global_modifier_value = {
+                    which = land_forcelimit_modifier
+                    value = 0.15
+                }
+            }
+        }
+        modifier = {
+            factor = 1.05
+            OR = {
+                has_idea_group = trade_ideas
+                has_idea_group = economic_ideas
+            }
+        }
+    }
+}
+
+# 扩张理念组
+expansion_ideas = {
+    category = ADM
+    important = yes
+
+    bonus = {
+        min_autonomy_in_territories = -0.1
+    }
+
+    additional_colonists = { # 额外殖民者
+        colonists = 1
+        effect = { remove_temporary_colonist = yes }
+    }
+    additional_merchants = { # 额外商人
+        merchants = 1
+    }
+    faster_colonists = { # 更快殖民者
+        global_colonial_growth = 20
+    }
+    vice_roys  = { # 总督
+        global_tariffs = 0.10
+        envoy_travel_time = -0.20
+    }
+    additional_diplomats = { # 额外外交官
+        diplomats = 1
+        reduced_liberty_desire_on_other_continent = 5
+    }
+    general_colonization_law  = { # 普通殖民法
+        colonists = 1
+        colonist_placement_chance = 0.05
+        effect = { remove_temporary_colonist = yes }
+    }
+    competetive_merchants  = { # 竞争性商人
+        global_trade_power = 0.2
+    }
+
+    ai_will_do = {
+        factor = 0.5
+        modifier = {
+            factor = 10
+            OR = {
+                has_idea_group = exploration_ideas
+                is_colonial_nation = yes
+            }
+        }
+        modifier = {
+            factor = 5
+            OR = {
+                tag = CAS
+                tag = POR
+                tag = SPA
+            }
+        }
+        modifier = {
+            factor = 10
+            NOT = { has_dlc = "Third Rome" } # Has siberian frontier instead
+            tag = RUS
+            num_of_cities = 20
+            any_owned_province = {
+                has_empty_adjacent_province = yes
+            }
+        }
+        modifier = {
+            factor = 0
+            NOT = { has_idea_group = exploration_ideas }
+            NOT = { is_colonial_nation = yes }
+            NOT = {
+                any_owned_province = {
+                    has_empty_adjacent_province = yes
+                }
+            }
+        }
+        modifier = {
+            factor = 0.1
+            NOT = {
+                technology_group = western
+                technology_group = eastern
+                technology_group = muslim
+            }
+        }
+    }
+}
+
+# 行政理念组
+administrative_ideas = {
+    category = ADM
+    trigger = {
+        has_institution = feudalism
+    }
+
+    bonus = {
+        governing_capacity_modifier = 0.2
+        eunuchs_loyalty_modifier = 0.1
+    }
+
+    administrative_council = { # 行政议会
+        adm_advisor_cost = -0.25
+    }
+    local_rule = { # 地方统治
+        advisor_pool = 1
+        num_of_pronoiars = 1
+    }
+    adaptability = { # 适应性
+        core_creation = -0.25
+    }
+    cultural_regulations = { # 文化规章
+        promote_culture_cost = -0.3
+    }
+    stable_government = { # 稳定政府
+        stability_cost_modifier = -0.25
+    }
+    centralization = { # 中央集权
+        global_autonomy = -0.05
+    }
+    civil_servants = { # 公务员
+        adm_tech_cost_modifier = -0.1
+    }
+
+    ai_will_do = {
+        factor = 0.65
+        modifier = {
+            factor = 2
+            has_strong_mil_national_ideas = yes
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_adm = 8 }
+        }
+        modifier = {
+            factor = 1.05
+            is_great_power = yes
+        }
+        modifier = {
+            factor = 1.05
+            national_focus = ADM
+        }
+        modifier = {
+            factor = 1.1
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 1.25
+            OR = {
+                has_global_modifier_value = {
+                    which = core_creation
+                    value = 0.15
+                }
+                has_reform = livonian_military_monarchy
+                has_reform = prussian_theocratic_reform
+                has_reform = prussian_republic_reform
+                has_reform = prussian_monarchy
+                has_reform = prussian_monarchy_base
+                governing_capacity_percentage = 0.9
+            }
+        }
+    }
+}
+
+# 人文主义理念组
+humanist_ideas = {
+    category = ADM
+
+    bonus = {
+        idea_cost = -0.1
+        yearly_harmony = 0.25  # Used if religion uses harmony (confucianism)
+        brahmins_muslim_loyalty_modifier = 0.1
+        dhimmi_loyalty_modifier = 0.1
+    }
+
+    local_traditions = { # 地方传统
+        global_unrest = -2
+        harmonization_speed = 0.25
+    }
+    indirect_rule = { # 间接统治
+        years_of_nationalism = -10
+    }
+    ecumenism = { # 普世主义
+        tolerance_heretic = 2
+    }
+    cultural_ties = { # 文化纽带
+        num_accepted_cultures = 2
+    }
+    humanist_tolerance = { # 人文宽容
+        tolerance_heathen = 2
+        religious_unity = 0.2
+    }
+    benevolence = { # 仁慈
+        improve_relation_modifier = 0.3
+    }
+    tolerance_idea = { # 宽容理念
+        tolerance_of_heretics_capacity = 1
+        tolerance_of_heathens_capacity = 1
+    }
+
+    ai_will_do = {
+        factor = 0.55
+        modifier = {
+            factor = 0
+            has_idea_group = religious_ideas
+        }
+        modifier = {
+            factor = 0.5
+            any_rival_country = {
+                NOT = { religion = ROOT }
+            }
+        }
+        modifier = {
+            factor = 1.25
+            personality = ai_militarist
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_adm = 8 }
+        }
+        modifier = {
+            factor = 1.25
+            religion = confucianism
+        }
+        modifier = {
+            factor = 1.1
+            national_focus = ADM
+        }
+        modifier = {
+            factor = 1.25
+            has_idea_group = offensive_ideas
+        }
+    }
+}
+
+# 影响理念组
+influence_ideas = {
+    category = DIP
+
+    bonus = {
+        unjustified_demands = -0.5
+    }
+
+    tribute_system = { # 朝贡制度
+        vassal_income = 0.25
+    }
+
+    additional_loyalist_recruitment = { # 额外效忠者招募
+        reduced_liberty_desire = 15
+        vassal_naval_forcelimit_bonus = 0.1
+    }
+
+    integrated_elites = { # 整合精英
+        diplomatic_annexation_cost = -0.25
+    }
+    buffer_states = { # 缓冲国
+        diplomatic_upkeep = 1
+    }
+    diplomatic_influence = { # 外交影响
+        diplomatic_reputation = 2
+    }
+    postal_service = { # 邮政服务
+        envoy_travel_time = -0.25
+        liberty_desire_from_subject_development = -0.1
+    }
+    marcher_lords = { # 边地领主
+        vassal_forcelimit_bonus = 1
+    }
+
+    ai_will_do = {
+        factor = 0.5
+        modifier = {
+            factor = 1.5
+            is_emperor = yes
+        }
+        modifier = {
+            factor = 1.5
+            num_of_subjects = 2
+        }
+        modifier = {
+            factor = 1.5
+            num_of_subjects = 3
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_dip = 8 }
+        }
+    }
+}
+
+# 海军理念组
+naval_ideas = {
+    category = MIL
+
+    trigger = {
+        primitives = no
+    }
+
+    bonus = {
+        global_naval_barrage_cost = -1
+        disengagement_chance = 0.15
+    }
+
+    boarding_parties = { # 登船队
+        leader_naval_shock = 1
+        landing_penalty = -1
+    }
+    improved_rams = { # 改进撞角
+        galley_power = 0.25
+    }
+    naval_cadets = { # 海军学员
+        leader_naval_fire = 1
+        sunk_ship_morale_hit_recieved = -0.33
+    }
+    naval_glory = { # 海军荣耀
+        navy_tradition = 1
+        siege_blockade_progress = 1
+    }
+    press_gangs = { # 强征队
+        sailors_recovery_speed = 0.25
+        allowed_marine_fraction = 0.25
+    }
+    oak_forests_for_ships = { # 橡木林
+        heavy_ship_power = 0.20
+        ship_durability = 0.1
+    }
+    superior_seamanship = { # 优越航海术
+        naval_morale = 0.1
+        global_naval_engagement_modifier = 0.1
+    }
+
+    ai_will_do = {
+        factor = 0.45
+        modifier = {
+            factor = 0
+            is_tribal = yes
+        }
+        modifier = {
+            factor = 0
+            primitives = yes
+        }
+        modifier = {
+            factor = 0
+            NOT = { num_of_ports = 1 }
+            NOT = { is_colonial_nation = yes }
+        }
+        modifier = {
+            factor = 0.31
+            NOT = { num_of_ports = 10 }
+        }
+        modifier = {
+            factor = 0.31
+            num_of_cities = 50
+        }
+
+        modifier = {
+            factor = 10
+            has_government_attribute = is_pirate_republic_reform
+        }
+    }
+}
+
+# 宫廷理念组
+court_ideas = {
+    category = DIP
+
+
+    bonus = {
+        legitimacy = 0.5
+        republican_tradition = 0.2
+        devotion = 0.5
+        horde_unity = 0.5
+        meritocracy = 0.25
+        imperial_mandate = 0.1
+        imperial_authority = 0.05
+        monthly_cultural_unity = 0.5
+    }
+
+    long_echo = { # 长久回响
+        power_projection_from_insults = 1
+        diplomatic_reputation = 1
+    }
+    recognize_hierarchy = { # 承认等级
+        all_estate_loyalty_equilibrium = 0.1
+        loyalty_change_on_revoked = 0.05
+    }
+    welcoming_ceremonies = { # 欢迎仪式
+        prestige = 1
+        monthly_persian_influence = 0.1
+    }
+    tranquil_coordination = { # 安宁协调
+        reform_progress_growth = 0.2
+    }
+    respected_authority = { # 受尊敬权威
+        all_estate_possible_privileges = 1
+    }
+    palace_of_splendor = { # 辉煌宫殿
+        monthly_splendor = 2
+        estate_interaction_cooldown_modifier = -0.20
+    }
+    court_embassies = { # 宫廷大使馆
+        possible_dip_policy = 1
+        monarch_diplomatic_power = 1
+    }
+
+    ai_will_do = {
+        factor = 0.5
+        modifier = {
+            factor = 1.25
+            num_of_powerful_estates = 3
+        }
+        modifier = {
+            factor = 1.2
+            personality = ai_diplomat
+        }
+        modifier = {
+            factor = 1.1
+            national_focus = DIP
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_dip = 8 }
+        }
+    }
+}
+
+# 雇佣兵理念组
+mercenary_ideas = {
+    category = MIL
+
+    bonus = {
+        mercenary_discipline = 0.05
+        possible_condottieri = 1
+    }
+
+    organised_mercenary_payment = { # 组织化雇佣兵付款
+        mercenary_cost = -0.25
+    }
+    war_council = { # 战争议会
+        mil_advisor_cost = -0.25
+        merc_independent_from_trade_range = yes
+    }
+    expanded_contracts = { # 扩展合同
+        merc_maintenance_modifier = -0.25
+    }
+    nation_of_war = { # 战争民族
+        mil_tech_cost_modifier = -0.1
+    }
+    benefits_for_mercenaries = { # 雇佣兵福利
+        war_taxes_cost_modifier = -0.5
+        merc_leader_army_tradition = 0.5
+    }
+    seasoned_veterans = { # 经验丰富的老兵
+        infantry_power = 0.1
+    }
+    organised_mercenary_recruitment = {  # 组织化雇佣兵招募
+        mercenary_manpower = 0.3
+        allow_mercenary_drill = yes
+    }
+
+    ai_will_do = {
+        factor = 0
+    }
+}
+
+# 基础设施理念组
+infrastructure_ideas = {
+    category = ADM
+
+
+    bonus = {
+        development_cost = -0.1
+    }
+
+    state_efficiency = { # 国家效率
+        global_prosperity_growth = 0.25
+        state_maintenance_modifier = -0.33
+    }
+    organised_construction = { # 组织化建设
+        build_cost = -0.1
+    }
+    efficient_construction_plans = { # 高效建设计划
+        expand_infrastructure_cost_modifier = -0.25
+    }
+    expanded_infrastructure_network = { # 扩展基础设施网络
+        movement_speed = 0.1
+        center_of_trade_upgrade_cost = -0.2
+    }
+    administrative_efficiency_idea = { # 行政效率理念
+        state_governing_cost = -0.1
+    }
+    fort_logistics = { # 堡垒后勤
+        fort_maintenance_modifier = -0.25
+    }
+    regulation_bureau = { # 监管局
+        expand_administration_cost = -1
+        build_time = -0.25
+    }
+
+    ai_will_do = {
+        factor = 0.7
+        modifier = {
+            factor = 1.1
+            personality = ai_capitalist
+        }
+        modifier = {
+            factor = 1.1
+            national_focus = ADM
+        }
+        modifier = {
+            factor = 0.75
+            NOT = { monthly_adm = 8 }
+        }
+        modifier = {
+            factor = 1.15
+            OR = {
+                has_idea_group = trade_ideas
+                has_idea_group = naval_ideas
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+﻿#5264 - 乾州
+owner = MNG
+controller = MNG
+culture = qin
+religion = confucianism
+trade_goods = paper
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Xi"
+add_core = MNG
+hre = no

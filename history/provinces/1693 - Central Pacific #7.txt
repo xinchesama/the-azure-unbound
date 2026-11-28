@@ -1,0 +1,2 @@
+﻿#1693 - Central Pacific #7
+discovered_by = polynesian_tech

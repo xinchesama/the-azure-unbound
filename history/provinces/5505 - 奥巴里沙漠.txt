@@ -1,0 +1,3 @@
+﻿#5505 - 奥巴里沙漠
+discovered_by = muslim
+discovered_by = ottoman

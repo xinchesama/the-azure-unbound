@@ -1,0 +1,14 @@
+﻿#2267 - Tenkodogo
+owner = WGD
+controller = WGD
+culture = mossi
+religion = shamanism
+trade_goods = livestock
+discovered_by = sub_saharan
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+capital = "Tenkodogo"
+add_core = WGD
+hre = no

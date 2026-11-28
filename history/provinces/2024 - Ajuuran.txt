@@ -1,0 +1,17 @@
+﻿#2024 - Ajiraan
+owner = MRE
+controller = MRE
+culture = somali
+religion = sunni
+trade_goods = fish
+discovered_by = east_african
+discovered_by = indian
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Garoowe"
+add_core = MRE
+hre = no

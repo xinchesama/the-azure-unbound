@@ -1,0 +1,17 @@
+﻿#1865 - Ghent
+owner = FLA
+controller = FLA
+culture = flemish
+religion = catholic
+trade_goods = cloth
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 6
+base_production = 6
+base_manpower = 4
+is_city = yes
+capital = "Ghent"
+add_core = FLA
+hre = no

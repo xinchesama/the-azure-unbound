@@ -1,0 +1,12 @@
+government = tribal
+add_government_reform = tusi
+primary_culture = bai
+religion = buddhism
+technology_group = chinese
+capital = 661	# Dali
+
+
+federation = {
+    name = "CDL_UION"
+    members = { FW8 MMA }
+}

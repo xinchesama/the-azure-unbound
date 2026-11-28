@@ -1,0 +1,2 @@
+﻿#1413 - Cape Howe
+discovered_by = aboriginal_tech

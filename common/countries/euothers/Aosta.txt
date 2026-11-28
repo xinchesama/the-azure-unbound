@@ -1,0 +1,85 @@
+graphical_culture = westerngfx
+color = { 205  166 211 }
+
+historical_idea_groups = {
+	defensive_ideas
+	offensive_ideas
+	trade_ideas
+	religious_ideas
+	diplomatic_ideas
+	economic_ideas
+	innovativeness_ideas
+	spy_ideas
+}
+historical_units = {
+	western_medieval_infantry
+	western_medieval_knights
+	western_men_at_arms
+	swiss_landsknechten
+	dutch_maurician
+	french_caracolle
+	anglofrench_line
+	french_dragoon
+	french_bluecoat
+	french_cuirassier
+	french_impulse
+	mixed_order_infantry
+	open_order_cavalry
+	napoleonic_square
+	napoleonic_lancers
+}
+
+monarch_names = {
+	"Godefroi #0" = 20
+	"Aymon #0" = 20
+	"Boson #0" = 10
+	"Ébal #0" = 10
+	"Amédée #0" = 5
+	"Oldéric #1" = 5
+	"Manfred #1" = 5
+	"Ardouin #1" = 5
+	"Hugues #0" = 5
+	"Roger #0" = 5
+
+	"Adelaide #0" = -1
+	"Prangarde #0" = -1
+	"Ermengarde #0" = -1
+	"Berthe #0" = -1
+}
+
+leader_names = {
+	"Arduinici"
+	"de Challant"
+	"d'Aosta"
+	"di Susa"
+	"d'Auriate"
+	"Boson"
+	"Ébal"
+	"Amédée"
+	"Oldéric"
+	"Manfred"
+	"Ardouin"
+	"Hugues"
+}
+
+ship_names = {
+	"Marca di Torino"
+	"Marca di Susa"
+	"Marca Arduinica"
+	"Santa Sindone"
+	"Val d'Aosta"
+	"Argent Saint-Pierre Fénis"
+	"Issogne Ussel Sarre Cly"
+	"Châtelard Gressoney-Saint-Jean"
+	"Boson"
+	"Ébal"
+	"Amédée"
+}
+
+army_names = {
+	"Armata di $PROVINCE$"
+}
+
+fleet_names = {
+	"Flotta di $PROVINCE$"
+}

@@ -1,0 +1,14 @@
+﻿#2650 - Champutun
+owner = CNP
+controller = CNP
+culture = yucatec
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Champutun"
+add_core = CNP
+hre = no

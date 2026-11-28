@@ -1,0 +1,421 @@
+spriteTypes = {
+	# spriteType = { name = "GFX_great_project_temple_of_heaven"	texturefile = "gfx//interface//great_projects//monument_Temple_of_Heaven.dds"}
+	# spriteType = { name = "GFX_great_project_great_canal"	texturefile = "gfx//interface//great_projects//monument_canal.dds"}
+	# spriteType = { name = "GFX_great_project_dujiangyan"	texturefile = "gfx//interface//great_projects//Monument_Dujiangyan.dds"}
+	# spriteType = { name = "GFX_great_project_greater_wild_goose_pagoda"	texturefile = "gfx//interface//great_projects//Monument_Giant_Wild_Goose_Pagoda.dds"}
+	# spriteType = { name = "GFX_great_project_shengjing_palace"	texturefile = "gfx//interface//great_projects//Monument_Shengjing_Palace.dds"}
+	# spriteType = { name = "GFX_great_project_mogao_cave"	texturefile = "gfx//interface//great_projects//Monument_Mogao_Cave.dds"}
+	# spriteType = { name = "GFX_great_project_ling_canal"	texturefile = "gfx//interface//great_projects//Monument_Ling_Canal.dds"}
+	# spriteType = { name = "GFX_great_project_wutai_mountain"	texturefile = "gfx//interface//great_projects//Monument_Wutai_Mountain.dds"}
+	# spriteType = { name = "GFX_great_project_anping_bridge"	texturefile = "gfx//interface//great_projects//Monument_Anping_Bridge.dds"}
+	# spriteType = { name = "GFX_great_project_potala_palace"	texturefile = "gfx//interface//great_projects//Monument_Potala_Palace.dds"}
+	# spriteType = { name = "GFX_great_project_longmen_grottoes"	texturefile = "gfx//interface//great_projects//Monument_Longmen_Grottoes.dds"}
+	# spriteType = { name = "GFX_great_project_dian_lake"	texturefile = "gfx//interface//great_projects//Monument_Dian_Lake.dds"}
+	# spriteType = { name = "GFX_great_project_western_lake"	texturefile = "gfx//interface//great_projects//Monument_Western_Lake.dds"}
+	# spriteType = { name = "GFX_great_project_chongsheng_temple"	texturefile = "gfx//interface//great_projects//Monument_Chongsheng_Temple.dds"}
+	# spriteType = { name = "GFX_great_project_mount_tai"	texturefile = "gfx//interface//great_projects//Monument_Mount_Tai.dds"}
+	# spriteType = { name = "GFX_great_project_mount_lu"	texturefile = "gfx//interface//great_projects//Monument_Mount_Lu.dds"}
+	# spriteType = { name = "GFX_great_project_mount_kent"	texturefile = "gfx//interface//great_projects//Monument_Mount_Kent.dds"}
+	# spriteType = { name = "GFX_great_project_mount_changbai"	texturefile = "gfx//interface//great_projects//Monument_Mount_Changbai.dds"}
+	# spriteType = { name = "GFX_great_project_yellow_crane_tower"	texturefile = "gfx//interface//great_projects//Monument_yellow_crane_tower.dds"}
+	# spriteType = { name = "GFX_great_project_yueyang_tower"	texturefile = "gfx//interface//great_projects//Monument_Yueyang_Tower.dds"}
+	# spriteType = { name = "GFX_great_project_the_stork_tower"	texturefile = "gfx//interface//great_projects//Monument_The_Stork_Tower.dds"}
+	# spriteType = { name = "GFX_great_project_pavilion_of_prince_teng"	texturefile = "gfx//interface//great_projects//Monument_Pavilion_of_Prince_Teng.dds"}
+	# spriteType = { name = "GFX_great_project_thang_long"	texturefile = "gfx//interface//great_projects//Monument_Thang_Long.dds"}
+	# spriteType = { name = "GFX_great_project_tripitaka_koreana"	texturefile = "gfx//interface//great_projects//Monument_Tripitaka_Koreana.dds"}
+	# spriteType = { name = "GFX_great_project_doi_suthep"	texturefile = "gfx//interface//great_projects//Monument_Doi_Suthep.dds"}
+	# spriteType = { name = "GFX_great_project_wat_xieng_thong"	texturefile = "gfx//interface//great_projects//Monument_Wat_Xieng_Thong.dds"}
+	# spriteType = { name = "GFX_great_project_house_of_wisdom"	texturefile = "gfx//interface//great_projects//Monument_House_of_Wisdom.dds"}
+	# spriteType = { name = "GFX_great_project_jinci_temple"	texturefile = "gfx//interface//great_projects//Monument_Jinci_Temple.dds"}
+	
+	#大明强化mod
+	spriteType = {  #  奇观-天坛
+		name = "GFX_great_project_hx_tiantan"
+		texturefile = "gfx/interface/great_projects/hx_tiantan.dds"
+	}
+	spriteType = {  #  奇观-南京紫禁城
+		name = "GFX_great_project_hx_nanjinggg"
+		texturefile = "gfx/interface/great_projects/hx_nanjinggg.dds"
+	}
+	spriteType = {  #  奇观-避暑山庄
+		name = "GFX_great_project_hx_bishusz"
+		texturefile = "gfx/interface/great_projects/hx_bishusz.dds"
+	}
+	spriteType = {  #  奇观-钓鱼城
+		name = "GFX_great_project_hx_diaoyuc"
+		texturefile = "gfx/interface/great_projects/hx_diaoyuc.dds"
+	}
+	spriteType = {  #  奇观-武侯祠
+		name = "GFX_great_project_hx_wuhouci"
+		texturefile = "gfx/interface/great_projects/hx_wuhouci.dds"
+	}
+	spriteType = {  #  奇观-太和文庙
+		name = "GFX_great_project_hx_taihewenm"
+		texturefile = "gfx/interface/great_projects/hx_taihewenm.dds"
+	}
+	spriteType = {  #  奇观-关帝庙
+		name = "GFX_great_project_hx_guangdim"
+		texturefile = "gfx/interface/great_projects/hx_guangdim.dds"
+	}
+	spriteType = {  #  奇观-伏波庙
+		name = "GFX_great_project_hx_fubomiao"
+		texturefile = "gfx/interface/great_projects/hx_fubomiao.dds"
+	}
+	spriteType = {  #  奇观-妈祖庙
+		name = "GFX_great_project_hx_mazhumiao"
+		texturefile = "gfx/interface/great_projects/hx_mazhumiao.dds"
+	}
+	spriteType = {  #  奇观-南海神庙
+		name = "GFX_great_project_hx_nanhaishenm"
+		texturefile = "gfx/interface/great_projects/hx_nanhaishenm.dds"
+	}
+	spriteType = {  #  奇观-天师府
+		name = "GFX_great_project_hx_tianshifu"
+		texturefile = "gfx/interface/great_projects/hx_tianshifu.dds"
+	}
+	spriteType = {  #  奇观-太清宫
+		name = "GFX_great_project_hx_taiqinggong"
+		texturefile = "gfx/interface/great_projects/hx_taiqinggong.dds"
+	}
+	spriteType = {  #  奇观-行军大帐
+		name = "GFX_great_project_yz_xjdz"
+		texturefile = "gfx/interface/great_projects/yz_xjdz.dds"
+	}
+	spriteType = {  #  奇观-布达拉宫
+		name = "GFX_great_project_yz_bdlg"
+		texturefile = "gfx/interface/great_projects/yz_bdlg.dds"
+	}
+	spriteType = {  #  奇观-大运河-嘉兴
+		name = "GFX_great_project_dyh_jiaxing"
+		texturefile = "gfx/interface/great_projects/dyh_05.dds"
+	}
+	spriteType = {  #  奇观-大运河-常州
+		name = "GFX_great_project_dyh_changzhou"
+		texturefile = "gfx/interface/great_projects/dyh_05.dds"
+	}
+	spriteType = {  #  奇观-大运河-扬州
+		name = "GFX_great_project_dyh_yangzhou"
+		texturefile = "gfx/interface/great_projects/dyh_04.dds"
+	}
+	spriteType = {  #  奇观-大运河-高邮
+		name = "GFX_great_project_dyh_gaoyou"
+		texturefile = "gfx/interface/great_projects/dyh_04.dds"
+	}
+	spriteType = {  #  奇观-大运河-淮安
+		name = "GFX_great_project_dyh_huaian"
+		texturefile = "gfx/interface/great_projects/dyh_04.dds"
+	}
+	spriteType = {  #  奇观-大运河-邳州
+		name = "GFX_great_project_dyh_pizhou"
+		texturefile = "gfx/interface/great_projects/dyh_03.dds"
+	}
+	spriteType = {  #  奇观-大运河-徐州
+		name = "GFX_great_project_dyh_xuzhou"
+		texturefile = "gfx/interface/great_projects/dyh_03.dds"
+	}
+	spriteType = {  #  奇观-大运河-济宁
+		name = "GFX_great_project_dyh_jining"
+		texturefile = "gfx/interface/great_projects/dyh_03.dds"
+	}
+	spriteType = {  #  奇观-大运河-东平
+		name = "GFX_great_project_dyh_dongping"
+		texturefile = "gfx/interface/great_projects/dyh_03.dds"
+	}
+	spriteType = {  #  奇观-大运河-东昌
+		name = "GFX_great_project_dyh_dongchang"
+		texturefile = "gfx/interface/great_projects/dyh_02.dds"
+	}
+	spriteType = {  #  奇观-大运河-德州
+		name = "GFX_great_project_dyh_dezhou"
+		texturefile = "gfx/interface/great_projects/dyh_02.dds"
+	}
+	spriteType = {  #  奇观-大运河-沧州
+		name = "GFX_great_project_dyh_cangzhou"
+		texturefile = "gfx/interface/great_projects/dyh_02.dds"
+	}
+	spriteType = {  #  奇观-大运河-天津
+		name = "GFX_great_project_dyh_tianjing"
+		texturefile = "gfx/interface/great_projects/dyh_01.dds"
+	}
+	spriteType = {  #  奇观-大运河-北京
+		name = "GFX_great_project_dyh_beijing"
+		texturefile = "gfx/interface/great_projects/dyh_01.dds"
+	}
+	spriteType = {  #  奇观-长城关口-山海关
+		name = "GFX_great_project_ccgk_shanhaiguan"
+		texturefile = "gfx/interface/great_projects/ccgk_shanhaiguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-居庸关
+		name = "GFX_great_project_ccgk_juyongguan"
+		texturefile = "gfx/interface/great_projects/ccgk_juyongguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-紫荆关
+		name = "GFX_great_project_ccgk_zijingguan"
+		texturefile = "gfx/interface/great_projects/ccgk_zijingguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-平型关
+		name = "GFX_great_project_ccgk_pingxingguan"
+		texturefile = "gfx/interface/great_projects/ccgk_pingxingguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-雁门关
+		name = "GFX_great_project_ccgk_yanmenguan"
+		texturefile = "gfx/interface/great_projects/ccgk_yanmenguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-宁武关
+		name = "GFX_great_project_ccgk_ningwuguan"
+		texturefile = "gfx/interface/great_projects/ccgk_ningwuguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-娘子关
+		name = "GFX_great_project_ccgk_niangziguan"
+		texturefile = "gfx/interface/great_projects/ccgk_niangziguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-杀胡关
+		name = "GFX_great_project_ccgk_shahuguan"
+		texturefile = "gfx/interface/great_projects/ccgk_shahuguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-嘉峪关
+		name = "GFX_great_project_ccgk_jiayuguan"
+		texturefile = "gfx/interface/great_projects/ccgk_jiayuguan.dds"
+	}
+	spriteType = {  #  奇观-长城关口-玉门关
+		name = "GFX_great_project_ccgk_yumenguan"
+		texturefile = "gfx/interface/great_projects/ccgk_yumenguan.dds"
+	}
+	spriteType = {  #  奇观-长城九边-辽东
+		name = "GFX_great_project_ccjb_liaodong"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-长城九边-蓟州
+		name = "GFX_great_project_ccjb_jizhou"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-长城九边-宣府
+		name = "GFX_great_project_ccjb_xuanfu"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-长城九边-大同
+		name = "GFX_great_project_ccjb_datong"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-长城九边-山西
+		name = "GFX_great_project_ccjb_shanxi"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-长城九边-榆林
+		name = "GFX_great_project_ccjb_yulin"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-长城九边-固原
+		name = "GFX_great_project_ccjb_guyuan"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-长城九边-甘肃
+		name = "GFX_great_project_ccjb_gansu"
+		texturefile = "gfx/interface/great_projects/ccjb.dds"
+	}
+	spriteType = {  #  奇观-东岳泰山
+		name = "GFX_great_project_shan_dy_taishan"
+		texturefile = "gfx/interface/great_projects/shan_dy_taishan.dds"
+	}
+	spriteType = {  #  奇观-南岳衡山
+		name = "GFX_great_project_shan_ny_hengshan"
+		texturefile = "gfx/interface/great_projects/shan_ny_hengshan.dds"
+	}
+	spriteType = {  #  奇观-西岳华山
+		name = "GFX_great_project_shan_xy_huashan"
+		texturefile = "gfx/interface/great_projects/shan_xy_huashan.dds"
+	}
+	spriteType = {  #  奇观-北岳恒山
+		name = "GFX_great_project_shan_by_hengshan"
+		texturefile = "gfx/interface/great_projects/shan_by_hengshan.dds"
+	}
+	spriteType = {  #  奇观-中岳嵩山
+		name = "GFX_great_project_shan_zy_songshan"
+		texturefile = "gfx/interface/great_projects/shan_zy_songshan.dds"
+	}
+	spriteType = {  #  奇观-黄山
+		name = "GFX_great_project_shan_huangshan"
+		texturefile = "gfx/interface/great_projects/shan_huangshan.dds"
+	}
+	spriteType = {  #  奇观-庐山
+		name = "GFX_great_project_shan_lushan"
+		texturefile = "gfx/interface/great_projects/shan_lushan.dds"
+	}
+	spriteType = {  #  奇观-玉山
+		name = "GFX_great_project_shan_yushan"
+		texturefile = "gfx/interface/great_projects/shan_yushan.dds"
+	}
+	spriteType = {  #  奇观-天柱山
+		name = "GFX_great_project_shan_tianzhushan"
+		texturefile = "gfx/interface/great_projects/shan_tianzhushan.dds"
+	}
+	spriteType = {  #  奇观-终南山
+		name = "GFX_great_project_shan_zhongnanshan"
+		texturefile = "gfx/interface/great_projects/shan_zhongnanshan.dds"
+	}
+	spriteType = {  #  奇观-龙虎山
+		name = "GFX_great_project_shan_longhushan"
+		texturefile = "gfx/interface/great_projects/shan_longhushan.dds"
+	}
+	spriteType = {  #  奇观-武当山
+		name = "GFX_great_project_shan_wudangshan"
+		texturefile = "gfx/interface/great_projects/shan_wudangshan.dds"
+	}
+	spriteType = {  #  奇观-武夷山
+		name = "GFX_great_project_shan_wuyishan"
+		texturefile = "gfx/interface/great_projects/shan_wuyishan.dds"
+	}
+	spriteType = {  #  奇观-五台山
+		name = "GFX_great_project_shan_wutaishan"
+		texturefile = "gfx/interface/great_projects/shan_wutaishan.dds"
+	}
+	spriteType = {  #  奇观-峨眉山
+		name = "GFX_great_project_shan_emeishan"
+		texturefile = "gfx/interface/great_projects/shan_emeishan.dds"
+	}
+	spriteType = {  #  奇观-长白山
+		name = "GFX_great_project_shan_changbaishan"
+		texturefile = "gfx/interface/great_projects/shan_changbaishan.dds"
+	}
+	spriteType = {  #  奇观-珠穆朗玛
+		name = "GFX_great_project_shan_zhumulangma"
+		texturefile = "gfx/interface/great_projects/shan_zhumulangma.dds"
+	}
+	spriteType = {  #  奇观-狼居胥山
+		name = "GFX_great_project_shan_langjuxu"
+		texturefile = "gfx/interface/great_projects/shan_langjuxu.dds"
+	}
+	spriteType = {  #  奇观-应天府书院
+		name = "GFX_great_project_sy_yingtianfu"
+		texturefile = "gfx/interface/great_projects/sy_yingtianfu.dds"
+	}
+	spriteType = {  #  奇观-白鹿洞书院
+		name = "GFX_great_project_sy_bailudong"
+		texturefile = "gfx/interface/great_projects/sy_bailudong.dds"
+	}
+	spriteType = {  #  奇观-嵩阳书院
+		name = "GFX_great_project_sy_songyang"
+		texturefile = "gfx/interface/great_projects/sy_songyang.dds"
+	}
+	spriteType = {  #  奇观-岳麓书院
+		name = "GFX_great_project_sy_yuelu"
+		texturefile = "gfx/interface/great_projects/sy_yuelu.dds"
+	}
+	spriteType = {  #  奇观-石鼓书院
+		name = "GFX_great_project_sy_shigu"
+		texturefile = "gfx/interface/great_projects/sy_shigu.dds"
+	}
+	spriteType = {  #  奇观-石林
+		name = "GFX_great_project_fj_shilin"
+		texturefile = "gfx/interface/great_projects/fj_shilin.dds"
+	}
+	spriteType = {  #  奇观-西湖
+		name = "GFX_great_project_fj_xihu"
+		texturefile = "gfx/interface/great_projects/fj_xihu.dds"
+	}
+	spriteType = {  #  奇观-白塔
+		name = "GFX_great_project_fj_baita"
+		texturefile = "gfx/interface/great_projects/fj_baita.dds"
+	}
+	spriteType = {  #  奇观-文昌阁
+		name = "GFX_great_project_fj_wenchangge"
+		texturefile = "gfx/interface/great_projects/fj_wenchangge.dds"
+	}
+	spriteType = {  #  奇观-天一阁
+		name = "GFX_great_project_fj_tianyige"
+		texturefile = "gfx/interface/great_projects/fj_tianyige.dds"
+	}
+	spriteType = {  #  奇观-蓬莱阁
+		name = "GFX_great_project_fj_penglaige"
+		texturefile = "gfx/interface/great_projects/fj_penglaige.dds"
+	}
+	spriteType = {  #  奇观-鹳雀楼
+		name = "GFX_great_project_fj_guanquelou"
+		texturefile = "gfx/interface/great_projects/fj_guanquelou.dds"
+	}
+	spriteType = {  #  奇观-老君山
+		name = "GFX_great_project_shan_laojunshan"
+		texturefile = "gfx/interface/great_projects/shan_laojunshan.dds"
+	}
+	spriteType = {  #  奇观-黄鹤楼
+		name = "GFX_great_project_fj_huanghelou"
+		texturefile = "gfx/interface/great_projects/fj_huanghelou.dds"
+	}
+	spriteType = {  #  奇观-岳阳楼
+		name = "GFX_great_project_fj_yueyanglou"
+		texturefile = "gfx/interface/great_projects/fj_yueyanglou.dds"
+	}
+	spriteType = {  #  奇观-滕王阁
+		name = "GFX_great_project_fj_tengwangge"
+		texturefile = "gfx/interface/great_projects/fj_tengwangge.dds"
+	}
+	spriteType = {  #  奇观-大雁塔
+		name = "GFX_great_project_fj_dayanta"
+		texturefile = "gfx/interface/great_projects/fj_dayanta.dds"
+	}
+	spriteType = {  #  奇观-日月潭
+		name = "GFX_great_project_fj_riyuetan"
+		texturefile = "gfx/interface/great_projects/fj_riyuetan.dds"
+	}
+	spriteType = {  #  奇观-桂林山水
+		name = "GFX_great_project_fj_glshanshui"
+		texturefile = "gfx/interface/great_projects/fj_glshanshui.dds"
+	}
+	spriteType = {  #  奇观-丹霞地貌
+		name = "GFX_great_project_fj_danxia"
+		texturefile = "gfx/interface/great_projects/fj_danxia.dds"
+	}
+	spriteType = {  #  奇观-开封铁塔
+		name = "GFX_great_project_fj_kftieta"
+		texturefile = "gfx/interface/great_projects/fj_kftieta.dds"
+	}
+	spriteType = {  #  奇观-平遥城
+		name = "GFX_great_project_fj_pingyaogc"
+		texturefile = "gfx/interface/great_projects/fj_pingyaogc.dds"
+	}
+	spriteType = {  #  奇观-大理城
+		name = "GFX_great_project_fj_daligc"
+		texturefile = "gfx/interface/great_projects/fj_daligc.dds"
+	}
+	spriteType = {  #  奇观-商丘城
+		name = "GFX_great_project_fj_shangqiugc"
+		texturefile = "gfx/interface/great_projects/fj_shangqiugc.dds"
+	}
+	spriteType = {  #  奇观-楼兰城
+		name = "GFX_great_project_fj_loulangc"
+		texturefile = "gfx/interface/great_projects/fj_loulangc.dds"
+	}
+	spriteType = {  #  奇观-崇武城
+		name = "GFX_great_project_fj_chongwugc"
+		texturefile = "gfx/interface/great_projects/fj_chongwugc.dds"
+	}
+	spriteType = {  #  奇观-黄果树瀑布
+		name = "GFX_great_project_fj_huangguoshupb"
+		texturefile = "gfx/interface/great_projects/fj_huangguoshupb.dds"
+	}
+	spriteType = {  #  奇观-林海雪原
+		name = "GFX_great_project_fj_linhaixueyuan"
+		texturefile = "gfx/interface/great_projects/fj_linhaixueyuan.dds"
+	}
+	spriteType = {  #  奇观-莫高窟
+		name = "GFX_great_project_zj_mogaoku"
+		texturefile = "gfx/interface/great_projects/zj_mogaoku.dds"
+	}
+	spriteType = {  #  奇观-白马寺
+		name = "GFX_great_project_zj_baimasi"
+		texturefile = "gfx/interface/great_projects/zj_baimasi.dds"
+	}
+	spriteType = {  #  奇观-龙门石窟
+		name = "GFX_great_project_zj_longmensk"
+		texturefile = "gfx/interface/great_projects/zj_longmensk.dds"
+	}
+	spriteType = {  #  奇观-云冈石窟
+		name = "GFX_great_project_zj_yungangsk"
+		texturefile = "gfx/interface/great_projects/zj_yungangsk.dds"
+	}
+	spriteType = {  #  奇观-乐山大佛
+		name = "GFX_great_project_zj_leshandafo"
+		texturefile = "gfx/interface/great_projects/zj_leshandafo.dds"
+	}
+	
+}

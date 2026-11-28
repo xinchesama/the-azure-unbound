@@ -1,0 +1,200 @@
+graphical_culture = asiangfx
+color = {
+  76
+  76
+  76
+}
+revolutionary_colors = {
+  8
+  5
+  8
+}
+historical_idea_groups = {
+  administrative_ideas
+  religious_ideas
+  trade_ideas
+  quantity_ideas
+  offensive_ideas
+  expansion_ideas
+  economic_ideas
+  defensive_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+monarch_names = {
+  "’dLN„U #0"= -1  # Zaufishan #0
+  "(„›sS #0"= -1  # Samar #0
+  "ánıwm #0"= -1  # Mandukhai #0
+  "iR?Q^ #0"= -1  # Börte #0
+  "^(gÑN #0"= -1  # Temülen #0
+  "ÈT‡U #0" = 10 # Hala #0
+  "‰`N9N #0" = 10 # Xiwandan #0
+  "UO'YUO #0" = 10 # Hedah #0
+  "OVÁ #0" = 10 # Fufyu #0
+  "Ëu– #0" = 10 # Yuling #0
+  "åeŞ #0" = 10 # Rilen #0
+  "9Sjt #0" = 10 # Piqi #0
+  "TmQ¼e #0" = 10 # Tuluyu #0
+  "…mÌ‘ #0" = 10 # Neli #0
+  "?–İO:g #0" = 10 # Aboki #0
+  "·VIQ #0" = 10 # Deguang #0
+  "„TW #0" = 10 # Culo #0
+  "idO #0" = 10 # Mohui #0
+  "ŸzåT #0" = 10 # Kugo #0
+  "?–jSúV #0" = 10 # Abugu #0
+  "ZúV #0" = 10 # Sagu #0
+  "Ár^ #0" = 10 # Yugan #0
+  "„Tr^ #0" = 10 # Cugan #0
+  "HSR #0" = 10 # Weli #0
+  "ÎOÌ‘ #0" = 10 # Culi #0
+  "wiK„ #0" = 10 # Kailo #0
+  "HSb #0" = 10 # Qusu #0
+  "`NSKN #0" = 10 # Siazi #0
+  "¦”·V #0" = 10 # Qinde #0
+  "Å–Ì‘ #0" = 10 # Yalei #0
+  "=gÈp #0" = 10 # Sulik #0
+  "'Yów #0" = 10 # Dasik #0
+  "Nßp #0" = 10 # Buyan #0
+  "7YR #0" = 10 # Yiklie #0
+  "nfŒR #0" = 10 # Puswon #0
+  "ôvœäS #0" = 10 # Jeluku #0
+  "‹V #0" = 10 # Lü #0
+  "ZiPg #0" = 10 # Chucai #0
+  "OåT #0" = 10 # Yougo #0
+  "™l #0" = 10 # Sha #0
+  "œex #0" = 10 # Qezen #0
+  "?–wm #0" = 10 # Ahai #0
+  "‰RôTZW #0" = 10 # Anbzen #0
+  "¿N #0" = 10 # Yi #0
+  "’dLR„v #0" = 10 # Saladi #0
+  "LRi„ #0" = 10 # Lago #0
+  "íLR #0" = 10 # Dila #0
+  "ÅR•^ów #0" = 10 # Yandisik #0
+  "‰Rïz #0" = 10 # Andan #0
+  "Ï‚ #0" = 10 # Suu #0
+  "…mÌ‘ #0" = 10 # Nieli #0
+  "ïSzN #0" = 10 # Ketucu #0
+  "×kRr #0" = 10 # Bidie #0
+  "˜†˜ #0" = 10 # Halin #0
+  "(wÌ‘` #0" = 10 # Rulisi #0
+  "(„LR·V #0" = 10 # Salade #0
+  "S·VR #0" = 10 # Yundeshi #0
+  "*mäS #0" = 10 # Hongu #0
+  "YrÌ‘œg #0" = 10 # Yaligo #0
+  "(äS #0" = 10 # Zhigu #0
+}
+leader_names = {
+  "ÈT‡U" # Hala
+  "‰`N9N" # Xiwandan
+  "UO'YUO" # Hedah
+  "OVÁ" # Fufyu
+  "Ëu–" # Yuling
+  "åeŞ" # Rilen
+  "9Sjt" # Piqi
+  "TmQ¼e" # Tuluyu
+  "…mÌ‘" # Neli
+  "?–İO:g" # Aboki
+  "·VIQ" # Deguang
+  "„TW" # Culo
+  "idO" # Mohui
+  "ŸzåT" # Kugo
+  "?–jSúV" # Abugu
+  "ZúV" # Sagu
+  "Ár^" # Yugan
+  "„Tr^" # Cugan
+  "HSR" # Weli
+  "ÎOÌ‘" # Culi
+  "wiK„" # Kailo
+  "HSb" # Qusu
+  "`NSKN" # Siazi
+  "¦”·V" # Qinde
+  "Å–Ì‘" # Yalei
+  "=gÈp" # Sulik
+  "'Yów" # Dasik
+  "Nßp" # Buyan
+  "7YR" # Yiklie
+  "nfŒR" # Puswon
+  "ôvœäS" # Jeluku
+  "‹V" # Lü
+  "ZiPg" # Chucai
+  "OåT" # Yougo
+  "™l" # Sha
+  "œex" # Qezen
+  "?–wm" # Ahai
+  "‰RôTZW" # Anbzen
+  "¿N" # Yi
+  "’dLR„v" # Saladi
+  "LRi„" # Lago
+  "íLR" # Dila
+  "ÅR•^ów" # Yandisik
+  "‰Rïz" # Andan
+  "Ï‚" # Suu
+  "…mÌ‘" # Nieli
+  "ïSzN" # Ketucu
+  "×kRr" # Bidie
+  "˜†˜" # Halin
+  "(wÌ‘`" # Rulisi
+  "(„LR·V" # Salade
+  "S·VR" # Yundeshi
+  "*mäS" # Hongu
+  "YrÌ‘œg" # Yaligo
+  "(äS" # Zhigu
+}
+ship_names = {
+  "Sg"  # Beiji
+  ")Y¢g"  # Tianshu
+  "ÛV…"  # Sifu
+  "şRH–"  # Gouchen
+  ")Yñg"  # Tianzhu
+  "ñgòS"  # Zhushi
+  ")Yªg"  # Tianqiang
+  "„sb"  # Xuange
+  "*YS"  # Taizun
+  "S—e"  # Beidou
+  "  NğS"  # Santai
+  ")Y‘s"  # Tianji
+  "‡ef"  # Wenchang
+  "‘š5–S›Q"  # Qizhenjiangjun
+  "ŒÇ†"  # Tenshe
+  "ËR"  # Liaoning
+  "SK„^è•"  # Beiluoshimen
+  "‰s•N"  # Yujing
+  "Vöe"  # Hongshi
+  "R—™Ÿ"  # Qinglong
+  "‹vN†"  # Baihu
+  "1gÀ–"  # Zhuque
+  "„sfk"  # Xuanwu
+  "-ffk"  # Zhaowu
+  "8l‰R"  # Yongan
+  "WS‰R"  # Nanan
+  "™Ÿwm"  # Longhai
+  "y‰R"  # Fuan
+  "yŸ"  # Fuding
+  "Ñ‘f"  # Jinchang
+  "nŸS"  # Qingyuan
+  "‰R"  # Xining
+  "tQIN"  # Xingyi
+  "fk‰R"  # Wuan
+  "¸TR"  # Xianning
+  "^tf"  # Ruichang
+  "tQS"  # Xinghua
+  "ÛbÜ"  # Zhaoyuan
+  "tQs^"  # Xingping
+  "8lNm"  # Yongji
+  "kRIN"  # Xiaoyi
+  "8l·^"  # Yongkang
+  "ÁN·V"  # Rende
+  "‰RšR"  # Anding
+  "ö^s^"  # Yanping
+}

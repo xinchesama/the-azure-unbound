@@ -1,0 +1,17 @@
+﻿#4371 - Sussex
+owner = ENG
+controller = ENG
+culture = english
+religion = catholic
+trade_goods = grain
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = eastern
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Hastings"
+add_core = ENG
+hre = no

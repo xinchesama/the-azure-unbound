@@ -1,0 +1,14 @@
+﻿#1156 - Damagaram
+owner = KTS
+controller = KTS
+culture = hausa
+religion = sunni
+trade_goods = dyes
+discovered_by = sub_saharan
+base_tax = 2
+base_production = 2
+base_manpower = 2
+is_city = yes
+capital = "Daura"
+add_core = KTS
+hre = no

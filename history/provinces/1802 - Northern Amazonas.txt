@@ -1,0 +1,3 @@
+﻿#1802 - Northern Amazonas
+discovered_by = south_american
+discovered_by = andean

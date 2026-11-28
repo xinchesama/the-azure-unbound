@@ -1,0 +1,14 @@
+﻿#4587 - Qumarkaj
+owner = KIC
+controller = KIC
+culture = highland_mayan
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Qumarkaj"
+add_core = KIC
+hre = no

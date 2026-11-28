@@ -1,0 +1,2 @@
+﻿#1433 - Nauru Island
+discovered_by = polynesian_tech

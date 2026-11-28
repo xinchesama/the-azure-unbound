@@ -1,0 +1,3 @@
+﻿discovered_by = muslim
+discovered_by = east_african
+#4013 - RNW

@@ -1,0 +1,14 @@
+﻿#4582 - Teotitlan
+owner = TEO
+controller = TEO
+culture = aztek
+religion = nahuatl
+trade_goods = dyes
+discovered_by = mesoamerican
+base_tax = 4
+base_production = 4
+base_manpower = 3
+is_city = yes
+capital = "Teotitlan"
+add_core = TEO
+hre = no

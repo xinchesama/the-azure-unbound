@@ -1,0 +1,178 @@
+government = tribal   
+add_government_reform = dahan_zhuwang
+government_rank = 1
+technology_group = nomad_group
+religion = tengri_pagan_reformed
+secondary_religion = vajrayana
+primary_culture = khalkha
+capital = 717
+
+# 1634.1.1 = {
+# 	monarch = {
+# 		name = "Shuolei"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1655.1.1 = {
+# 	monarch = {
+# 		name = "Babu"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1683.1.1 = {
+# 	monarch = {
+# 		name = "Norbu"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1688.1.1 = {
+# 	monarch = {
+# 		name = "Umok"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1709.1.1 = {
+# 	monarch = {
+# 		name = "Gunchen"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1728.1.1 = {
+# 	monarch = {
+# 		name = "Bodenbanjul"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1733.1.1 = {
+# 	monarch = {
+# 		name = "Chuizhabu"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1735.1.1 = {
+# 	monarch = {
+# 		name = "Damalin"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1788.1.1 = {
+# 	monarch = {
+# 		name = "Ziwandorji"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1795.1.1 = {
+# 	monarch = {
+# 		name = "Punchuckdorji"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1796.1.1 = {
+# 	monarch = {
+# 		name = "Sangzhaidorji"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1800.1.1 = {
+# 	monarch = {
+# 		name = "Mahashiri"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1807.1.1 = {
+# 	monarch = {
+# 		name = "Enkturu"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1817.1.1 = {
+# 	monarch = {
+# 		name = "Altashda"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1875.1.1 = {
+# 	monarch = {
+# 		name = "Cherindorji"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1893.1.1 = {
+# 	monarch = {
+# 		name = "Demuchukdorji"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }
+
+# 1910.1.1 = {
+# 	monarch = {
+# 		name = "Akwanarin"
+# 		dynasty = "孛儿꫃S늴e"
+# 		adm = 2
+# 		dip = 2
+# 		mil = 2
+# 	}
+# }

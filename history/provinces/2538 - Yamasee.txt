@@ -1,0 +1,14 @@
+﻿#2538 - Yamasee
+owner = ALT
+controller = ALT
+culture = yamasee
+religion = totemism
+trade_goods = cotton
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Yamasee"
+add_core = ALT
+hre = no

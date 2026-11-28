@@ -1,0 +1,7 @@
+﻿government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+primary_culture = sichuanese
+religion = confucianism
+capital = 5377

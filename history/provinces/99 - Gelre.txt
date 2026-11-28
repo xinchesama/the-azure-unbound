@@ -1,0 +1,17 @@
+﻿#99 - Gelre
+owner = GEL
+controller = GEL
+culture = dutch
+religion = catholic
+trade_goods = livestock
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 7
+base_production = 7
+base_manpower = 3
+is_city = yes
+capital = "Arnhem"
+add_core = GEL
+hre = yes

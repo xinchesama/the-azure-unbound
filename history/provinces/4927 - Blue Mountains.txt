@@ -1,0 +1,2 @@
+﻿#4927 - Blue Mountains
+discovered_by = north_american

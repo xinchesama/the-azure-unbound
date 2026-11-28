@@ -1,0 +1,14 @@
+﻿#784 - Huillimapu
+owner = MPC
+controller = MPC
+culture = mapuche
+religion = animism
+trade_goods = fish
+discovered_by = south_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Huillimapu"
+add_core = MPC
+hre = no

@@ -1,0 +1,43 @@
+government = tribal
+add_government_reform = tusi
+government_rank = 1
+technology_group = chinese
+religion = confucianism 
+religious_school = zhuzi_school
+add_harmonized_religion = mahayana 
+add_harmonized_religion = taoism
+primary_culture = zhongyuan
+#capital = 5248
+
+1444.11.11 = {
+    primary_culture = bai
+	capital = 660
+	#add_government_reform = chinese_warlord
+	monarch = {
+		name = "颖"
+		dynasty = "¿卫"
+		birth_date = 1411.1.1
+		death_date = 1498.1.1
+		adm = 1
+		dip = 1
+		mil = 4
+		leader = {
+			name = "卫颖"
+			type = general
+			fire = 0
+			shock = 4
+			manuever = 3
+			siege = 0
+			personality = goal_oriented_personality
+		}
+	}
+	#clear_scripted_personalities = yes
+	#add_ruler_personality = bold_fighter_personality #勇士
+	#add_ruler_personality = tactical_genius_personality #良将
+	#add_ruler_personality = well_connected_personality #人脉通达
+}
+1444.11.13 = {
+	#capital = 5248
+	primary_culture = zhongyuan
+	#add_government_reform = chinese_warlord
+}

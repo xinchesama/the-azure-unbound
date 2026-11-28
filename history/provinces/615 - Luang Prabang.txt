@@ -1,0 +1,15 @@
+﻿#615 - Luang Prabang
+owner = LXA
+controller = LXA
+culture = lao
+religion = animism
+trade_goods = chinaware
+discovered_by = chinese
+discovered_by = indian
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Xieng"
+add_core = LXA
+hre = no

@@ -1,0 +1,15 @@
+﻿#1051 - Uchurskoye
+owner = OIR
+controller = OIR
+culture = tuvan
+religion = tengri_pagan_reformed
+trade_goods = fur
+discovered_by = chinese
+discovered_by = nomad_group
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Tannu"
+add_core = OIR
+hre = no

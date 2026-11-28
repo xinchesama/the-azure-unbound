@@ -1,0 +1,17 @@
+﻿#4240 - Fejer
+owner = HUN
+controller = HUN
+culture = hungarian
+religion = catholic
+trade_goods = livestock
+discovered_by = western
+discovered_by = eastern
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 3
+base_production = 3
+base_manpower = 2
+is_city = yes
+capital = "Feh"
+add_core = HUN
+hre = no

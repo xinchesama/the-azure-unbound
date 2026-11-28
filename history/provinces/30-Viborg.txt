@@ -1,0 +1,16 @@
+﻿#30 - Viborg
+owner = SWE
+controller = SWE
+culture = finnish
+religion = catholic
+trade_goods = fur
+discovered_by = western
+discovered_by = eastern
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Viborg"
+add_core = SWE
+hre = no
+fort_15th = yes

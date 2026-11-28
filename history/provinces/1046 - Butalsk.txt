@@ -1,0 +1,8 @@
+﻿#1046 - Butalsk
+culture = evenk
+religion = tengri_pagan_reformed
+trade_goods = naval_supplies
+base_tax = 1
+base_production = 1
+base_manpower = 1
+hre = no

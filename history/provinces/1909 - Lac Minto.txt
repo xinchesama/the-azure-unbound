@@ -1,0 +1,2 @@
+﻿#1909 - Lac Minto
+discovered_by = north_american

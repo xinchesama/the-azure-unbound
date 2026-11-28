@@ -1,0 +1,29 @@
+government = monarchy
+add_government_reform = edge_chinese_dynasty
+government_rank = 3
+technology_group = chinese
+religion = jingxue
+# religion = confucianism
+religious_school = guru_school
+add_harmonized_religion = hinduism
+
+# secondary_religion = hinduism
+
+primary_culture = india_shendu
+add_accepted_culture = tamil
+add_accepted_culture = kannada
+add_accepted_culture = malayalam
+add_accepted_culture = telegu
+capital = 2026
+
+1444.11.11 = {
+    monarch = {
+        name = "玉璇"
+        dynasty = "¿宋"
+        birth_date = 1424.7.20
+        female = yes
+        adm = 6
+        dip = 3
+        mil = 4
+    }
+}

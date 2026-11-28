@@ -1,0 +1,32 @@
+﻿# No previous file for Chickamauga
+owner = ---
+controller = ---
+add_core = SAT
+culture = creek
+religion = totemism
+capital = "阿塔利" 	# Atali
+trade_goods = fur
+hre = no
+base_tax = 2
+base_production = 2
+base_manpower = 1
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+discovered_by = north_american
+1540.1.1 = {
+  discovered_by = SPA
+} 	#  Hernando de Soto
+1650.1.1 = {
+  owner = ---
+  controller = ---
+  add_core = CHE
+  is_city = no
+} 	# Natives disruptiosn of the Beaver wars
+1791.7.2 = {
+  owner = ---
+  controller = ---
+  add_core = USA
+  culture = american
+  religion = protestant
+} 	# Treaty of Fort Holston, end of Chickamauga wars and Cherokee resistance

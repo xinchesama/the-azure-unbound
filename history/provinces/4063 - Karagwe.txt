@@ -1,0 +1,14 @@
+﻿#4063 - Karagwe
+owner = KRW
+controller = KRW
+culture = ganda
+religion = shamanism
+trade_goods = iron
+discovered_by = central_african
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Karagwe"
+add_core = KRW
+hre = no

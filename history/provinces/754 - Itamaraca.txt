@@ -1,0 +1,9 @@
+﻿#754 - Itamaraca
+culture = tupinamba
+religion = animism
+trade_goods = unknown
+discovered_by = south_american
+base_tax = 3
+base_production = 3
+base_manpower = 2
+hre = no

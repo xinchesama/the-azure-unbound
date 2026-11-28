@@ -1,0 +1,2 @@
+﻿#1487 - Western Hudson Bay
+discovered_by = north_american

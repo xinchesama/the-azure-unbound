@@ -1,0 +1,2 @@
+﻿#1659 - Lake Ontario
+discovered_by = north_american

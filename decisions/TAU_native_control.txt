@@ -1,0 +1,91 @@
+# =============================================================================
+# TAU_native_control.txt -- native shadow engine control panel
+# -----------------------------------------------------------------------------
+# Player only. Every decision is hidden unless the Rust shim is actually live,
+# i.e. unless province 1 carries TAU_native_active = 1 (set when the shim
+# intercepted TAU:INIT at on_startup). With no shim installed these decisions
+# simply do not appear; the pure-script economy keeps running as before.
+# Effects are defined in common/scripted_effects/TAU_native_bridge.txt.
+# Encoding: UTF-8 (no BOM).
+# =============================================================================
+
+country_decisions = {
+
+    # Switch the shadow engine to MEIOU & Taxes v3.0 autonomous economy mode (default).
+    tau_native_mode_mt = {
+        potential = {
+            ai = no
+            1 = { check_variable = { which = TAU_native_active value = 1 } }
+        }
+        allow = { always = yes }
+        effect = {
+            TAU_cmd_mode_mt = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Switch the shadow engine to Vic3-style POP economics.
+    tau_native_mode_vic3 = {
+        potential = {
+            ai = no
+            1 = { check_variable = { which = TAU_native_active value = 1 } }
+        }
+        allow = { always = yes }
+        effect = {
+            TAU_cmd_mode_vic3 = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Switch the shadow engine to parity (baseline script-equivalent) mode.
+    tau_native_mode_parity = {
+        potential = {
+            ai = no
+            1 = { check_variable = { which = TAU_native_active value = 1 } }
+        }
+        allow = { always = yes }
+        effect = {
+            TAU_cmd_mode_parity = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Ask the engine to log a live summary into tau_native.log.
+    tau_native_status = {
+        potential = {
+            ai = no
+            1 = { check_variable = { which = TAU_native_active value = 1 } }
+        }
+        allow = { always = yes }
+        effect = {
+            TAU_cmd_status = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Force a manual snapshot from the shadow engine.
+    tau_native_save = {
+        potential = {
+            ai = no
+            1 = { check_variable = { which = TAU_native_active value = 1 } }
+        }
+        allow = { always = yes }
+        effect = {
+            TAU_cmd_save = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    # Immediately project all 370 Economy UI variables for the selected province.
+    tau_native_refresh_ui = {
+        potential = {
+            ai = no
+            1 = { check_variable = { which = TAU_native_active value = 1 } }
+        }
+        allow = { always = yes }
+        effect = {
+            TAU_bridge_ui = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

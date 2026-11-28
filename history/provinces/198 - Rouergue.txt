@@ -1,0 +1,17 @@
+﻿#198 - Rouergue
+owner = AMG
+controller = AMG
+culture = occitain
+religion = catholic
+trade_goods = livestock
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+capital = "Rodez"
+add_core = AMG
+hre = no

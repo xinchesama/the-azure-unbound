@@ -1,0 +1,15 @@
+﻿#2668 - Borrado
+owner = HST
+controller = HST
+culture = wastek
+religion = totemism
+trade_goods = unknown
+discovered_by = mesoamerican
+discovered_by = north_american
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+capital = "Borrado"
+add_core = HST
+hre = no

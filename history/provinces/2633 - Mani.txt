@@ -1,0 +1,14 @@
+﻿#2633 - Mani
+owner = XIU
+controller = XIU
+culture = yucatec
+religion = mesoamerican_religion
+trade_goods = cocoa
+discovered_by = mesoamerican
+base_tax = 5
+base_production = 5
+base_manpower = 3
+is_city = yes
+capital = "Ceh"
+add_core = XIU
+hre = no
